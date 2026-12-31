@@ -138,7 +138,7 @@ A Cogbeetle's level can range from 5-22, depending on what round of M0U23's Chal
 
 ## Trivia
 
-* The Cogbeetle is a robot shaped like a beetle, with a gear on its back.
+* The Cogbeetle is a wind-up robot beetle with a key on its back.
 * Cogbeetles have a unique golden counterpart known as a [Golden Cogbeetle](golden-cogbeetle.md).
   * They also have a Beesmas variant called the [Party Cogbeetle](party-cogbeetle.md).
 * Cogbeetles, [Golden Cogbeetles](golden-cogbeetle.md), [Party Cogbeetles](party-cogbeetle.md), [Bugapults](bugapult.md), [Party Bugapults](party-bugapult.md), and [Wild Gale Bee](wild-gale-bee.md) are the only mobs that are able to collect layers of flowers.
