@@ -11,7 +11,7 @@ tags: ["Items", "Inventory", "M0U23 Challenge", "Currency"]
 
 Gear
 
-*"Used for purchases during M0U23's Challenge. Removed when the challenge ends."*
+*"Spent at M0U23's Challenge shop between rounds. Any you hold vanish once the challenge is over."*
 
 COOLDOWN
 

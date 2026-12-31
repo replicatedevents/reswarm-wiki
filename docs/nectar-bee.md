@@ -15,7 +15,7 @@ tags: ["Bees", "Epic", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Nectar Bee" src="img/Honey_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Nectar Bee" src="img/Gifted_Honey_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A satisfied bee always full with the finest honey. If you're lucky it will share some."</i></div>
+<div class="bee-infobox-quote"><i>"A satisfied bee always full of the finest nectar. If you're lucky it will share some."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -36,7 +36,7 @@ tags: ["Bees", "Epic", "Colorless"]
 
 Nectar Bee's favorite sweet is [Pineapples](pineapple.md).
 
-Nectar Bee likes the [Pumpkin Patch](pumpkin-patch.md) and the [Mountain Top Field](mountain-top-field.md). It dislikes the [Spider Field](spider-field.md).
+Nectar Bee likes the [Mountain Top Field](mountain-top-field.md) and the [Pumpkin Patch](pumpkin-patch.md). It dislikes the [Spider Field](spider-field.md).
 
 ## Stats
 

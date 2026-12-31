@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 
 ![Gathering Mutation Sweet](img/Gathering_Atomic_Treat.png){ align=right width=150 }
 
-*"Always gives a bee a Gathering Mutation."*
+*"Gives a bee a Gathering Mutation, guaranteed."*
 
 The **Gathering Mutation Sweet** is a [sweet](sweets.md) that always gives a [bee](bees.md) a **Gather Amount** [mutation](mutation.md). It works like an [Mutation Sweet](mutation-sweet.md), but the mutation is always Gather Amount instead of a random one.
 

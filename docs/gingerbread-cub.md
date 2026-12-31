@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Beesmas", "Currency", "Sweets"]
 
 Gingerbread Cub
 
-*"A cookie shaped like a bear! Gives 250 bond to the fed bee and has a 1% chance to turn that bee Blessed."*
+*"A baked cub-shaped biscuit! Gives 250 bond, with a 1% chance to bless the bee."*
 
 *This article is about the item. For the similarly named Gingerbread Cub skin, see [Cub Buddy](cub-buddy.md)*.
 

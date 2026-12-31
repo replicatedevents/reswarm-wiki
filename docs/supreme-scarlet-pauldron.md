@@ -9,7 +9,7 @@ tags: ["Items", "Accessories", "Guards", "Crafted", "Red"]
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title1">Supreme Scarlet Pauldron</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"A guard bestowed with the heroic power of Scarlet Bee - Defender of the Red Bees."</div>
+<div class="pi-data-value pi-font">"A pauldron bestowed with the heroic power of Scarlet Bee - Defender of the Red Bees."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>

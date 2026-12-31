@@ -14,7 +14,7 @@ tags: ["Items", "Accessories", "Guards", "Crafted", "Colorless"]
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"A right shoulder pad crafted by a Valor Bee."</div>
+<div class="pi-data-value pi-font">"A right shoulder pad crafted by a Valor Bee."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>

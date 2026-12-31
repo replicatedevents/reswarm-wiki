@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 
 ![Critical Mutation Sweet](img/Critical_Atomic_Treat.png){ align=right width=150 }
 
-*"Always gives a bee a Critical Chance Mutation."*
+*"Gives a bee a Critical Chance Mutation, guaranteed."*
 
 The **Critical Mutation Sweet** is a [sweet](sweets.md) that always gives a [bee](bees.md) a **Critical Chance** [mutation](mutation.md). It works like an [Mutation Sweet](mutation-sweet.md), but the mutation is always Critical Chance instead of a random one.
 

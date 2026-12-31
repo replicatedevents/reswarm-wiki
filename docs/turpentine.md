@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Crafted"]
 
 Turpentine
 
-*"A strong solvent that can remove all Resins from a bee's Beequip."*
+*"A powerful cleaner that strips every Resin off a bee's Beequip."*
 
 CAP
 

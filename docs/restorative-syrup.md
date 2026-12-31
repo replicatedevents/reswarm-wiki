@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Nectar Vials"]
 
 Restorative Syrup
 
-*"Grants 4 hours of Refreshing Nectar. (Boosts: Red Pollen, Blue Convert Rate, Bee Ability Pollen)"*
+*"4 hours of Refreshing Nectar. Raises Red Pollen, Blue Convert Rate and Unique Instant Conversion."*
 
 COOLDOWN
 

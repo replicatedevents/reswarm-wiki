@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Resins", "Crafted", "Consumables"]
 
 Soft Resin
 
-*"A squishy hunk of beeswax. Has a 100% chance to slightly improve a bee’s Beequip."*
+*"A soft, bendy lump of resin. Always gives a bee's Beequip a small upgrade."*
 
 **Soft Resin** is an inventory item and a type of [wax](resins.md) added in the 2021-12-26 update that can be used on a [Beequip](beequip.md) to boost its stats. Upon usage, it has a 100% chance to slightly improve the Beequip's stats. Soft wax has [upgrade value](beequip.md#Stats,_Waxes,_Chances) of 1.
 

@@ -15,7 +15,7 @@ tags: ["Bees", "Event", "Colorless", "Jelly Invasion", "Goo"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Jelly Bee" src="img/Gummy_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Jelly Bee" src="img/Gifted_Gummy_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A squishy bee who's sweet as sugar. Covers flowers in goo to grant you bonus honey!"</i></div>
+<div class="bee-infobox-quote"><i>"A squishy jelly bee who's sweet as sugar. Covers flowers in goo to grant you bonus honey!"</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Event", "Colorless", "Jelly Invasion", "Goo"]
 
 Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Jelly Bee likes the [Pineapple Patch](pineapple-patch.md), [Mountain Top Field](mountain-top-field.md), and the [Stump Field](stump-field.md). It dislikes the [Pumpkin Patch](pumpkin-patch.md).
+Jelly Bee likes the [Mountain Top Field](mountain-top-field.md), the [Pineapple Patch](pineapple-patch.md), and the [Stump Field](stump-field.md). It dislikes the [Pumpkin Patch](pumpkin-patch.md).
 
 ## Stats
 

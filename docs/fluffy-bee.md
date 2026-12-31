@@ -15,7 +15,7 @@ tags: ["Bees", "Mythic", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Fluffy Bee" src="img/Fuzzy_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Fluffy Bee" src="img/Gifted_Fuzzy_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This unkempt ball of fluff is actually a bee. Its fur aids in the pollination of flowers."</i></div>
+<div class="bee-infobox-quote"><i>"This unkempt ball of fluff is actually a bee. Its fluffy fur aids in the pollination of flowers."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Mythic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Mythic", "Colorless"]
 
 Fluffy Bee's favorite sweet is [Pineapples](pineapple.md).
 
-Fluffy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Pepper Patch](pepper-patch.md).
+Fluffy Bee likes the [Dandelion Field](dandelion-field.md) and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Pepper Patch](pepper-patch.md).
 
 ## Stats
 

@@ -15,7 +15,7 @@ tags: ["Bees", "Event", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Cyber Bee" src="img/Digital_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Cyber Bee" src="img/Gifted_Digital_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A virtual bee with malfunctioning AI. It corrupts the game itself."</i></div>
+<div class="bee-infobox-quote"><i>"A cyber bee with malfunctioning AI. It corrupts the game itself."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -36,7 +36,9 @@ tags: ["Bees", "Event", "Colorless"]
 
 Unlike most other Event bees, Cyber Bee has favorite sweets: [Corrosive Resin](corrosive-resin.md), [Sunflower Seeds](sunflower-seed.md), [Pineapples](pineapple.md) and [Moon Cakes](moon-cake.md). It can also be made blessed by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Cyber Bee likes the [Dandelion Field](dandelion-field.md), [Mountain Top Field](mountain-top-field.md), and [Coconut Field](coconut-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
+Cyber Bee's favorite sweets are [Corrosive Resin](corrosive-resin.md), [Sunflower Seeds](sunflower-seed.md), [Pineapples](pineapple.md) and [Moon Cakes](moon-cake.md).
+
+Cyber Bee likes the [Coconut Field](coconut-field.md), the [Mountain Top Field](mountain-top-field.md), and the [Dandelion Field](dandelion-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
 
 ## Stats
 

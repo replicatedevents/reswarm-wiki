@@ -15,7 +15,7 @@ tags: ["Bees", "Blue", "Mythic"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Polliwog Bee" src="img/Tadpole_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Polliwog Bee" src="img/Gifted_Tadpole_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A tiny amphibious bee who wants to become a frog when it grows up."</i></div>
+<div class="bee-infobox-quote"><i>"A tiny polliwog bee who wants to become a frog when it grows up."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Mythic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Blue", "Mythic"]
 
 Polliwog Bee's favorite sweet is [Blueberries](blueberry.md).
 
-Polliwog Bee likes the [Pine Tree Forest](pine-tree-forest.md) and [Stump Field](stump-field.md). It dislikes the [Cactus Field](cactus-field.md).
+Polliwog Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Stump Field](stump-field.md). It dislikes the [Cactus Field](cactus-field.md).
 
 ## Stats
 

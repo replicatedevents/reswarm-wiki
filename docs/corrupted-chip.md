@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "M0U23 Challenge"]
 
 Corrupted Chip
 
-*"Looks like a poorly preserved computer part. Maybe someone can fix it..."*
+*"A burnt-out circuit chip. Someone handy might be able to repair it..."*
 
 COOLDOWN
 

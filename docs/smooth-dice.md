@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Dice", "Consumables", "Field Boosters", "Crafted"]
 
 Smooth Dice
 
-*"Boosts 2 random fields for 200% pollen for 15 minutes."*
+*"Rolls for 2 random fields and gives each +200% pollen for 15 minutes."*
 
 COOLDOWN
 

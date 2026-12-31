@@ -15,7 +15,7 @@ tags: ["Bees", "Colorless", "Event"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Calico Bee" src="img/Tabby_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Calico Bee" src="img/Gifted_Tabby_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This affectionate bee was raised by cats. It becomes a better worker as it warms up to you."</i></div>
+<div class="bee-infobox-quote"><i>"This affectionate calico bee was raised by cats. It becomes a better worker as it warms up to you."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Colorless", "Event"]
 
 Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Calico Bee likes the [Spider Field](spider-field.md) and [Clover Field](clover-field.md). It dislikes the [Cactus Field](cactus-field.md).
+Calico Bee likes the [Clover Field](clover-field.md) and the [Spider Field](spider-field.md). It dislikes the [Cactus Field](cactus-field.md).
 
 ## Stats
 

@@ -13,7 +13,7 @@ Eviction is still in the game's item list, but no shop sells it right now, so it
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title1">Eviction</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"Removes a bee from the hive."</div>
+<div class="pi-data-value pi-font">"Takes a bee out of your hive."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>

@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Summoner"]
 
 Dusk Bell
 
-*"Summons nighttime. A Moon Sprout and a Spiked Bee are guaranteed to appear."*
+*"Rings in the night."*
 
 COOLDOWN
 

@@ -17,7 +17,7 @@ tags: ["Bees", "Epic", "Red"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Crimson Captain Bee" src="img/Riley_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Crimson Captain Bee" src="img/Gifted_Riley_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"Leader of the Red bees, and a long time rival of Cobalt Captain Bee. Its fiery nature has elevated it above the rest."</i></div>
+<div class="bee-infobox-quote"><i>"Captain of the Red bees, and a long time rival of Cobalt Captain Bee. Its fiery nature has elevated it above the rest."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">
@@ -36,7 +36,9 @@ tags: ["Bees", "Epic", "Red"]
 
 Crimson Captain Bee's favorite [sweet](sweets.md) is [Strawberries](strawberry.md).
 
-Crimson Captain Bee likes the [Mushroom Field](mushroom-field.md), [Strawberry Field](strawberry-field.md), and [Rose Field](rose-field.md). It dislikes the [Bamboo Field](bamboo-field.md) and the [Pine Tree Forest](pine-tree-forest.md).
+Crimson Captain Bee's favorite sweet is [Strawberries](strawberry.md).
+
+Crimson Captain Bee likes the [Rose Field](rose-field.md), the [Strawberry Field](strawberry-field.md), and the [Mushroom Field](mushroom-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md) and the [Bamboo Field](bamboo-field.md).
 
 ## Stats
 

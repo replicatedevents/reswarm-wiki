@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 
 ![Instant Conversion Mutation Sweet](img/IC_Atomic_Treat.png){ align=right width=150 }
 
-*"Always gives a bee an Instant Conversion Mutation."*
+*"Gives a bee an Instant Conversion Mutation, guaranteed."*
 
 The **Instant Conversion Mutation Sweet** is a [sweet](sweets.md) that always gives a [bee](bees.md) an **Instant Conversion** [mutation](mutation.md). It works like an [Mutation Sweet](mutation-sweet.md), but the mutation is always Instant Conversion instead of a random one.
 

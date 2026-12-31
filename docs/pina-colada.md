@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Crafted"]
 
 Piña Colada
 
-*"Grants x1.25 White Pollen, +10% Instant Conversion and +5% Critical Chance for 10 minutes."*
+*"For 10 minutes: White pollen x1.25, +10% Instant Conversion and +5% Critical Chance."*
 
 COOLDOWN
 

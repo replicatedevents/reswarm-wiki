@@ -15,7 +15,7 @@ tags: ["Bees", "Mythic", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Jester Bee" src="img/Buoyant_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Jester Bee" src="img/Gifted_Buoyant_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"Just like a balloon, nothing can keep this bee down. It's always ready to party."</i></div>
+<div class="bee-infobox-quote"><i>"Just like a balloon, nothing can keep this bee down. It's always ready to put on a show!"</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Mythic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Mythic", "Blue"]
 
 Jester Bee's favorite sweet is [Blueberries](blueberry.md).
 
-Jester Bee likes the [Blue Flower Field](blue-flower-field.md), [Bamboo Field](bamboo-field.md), [Mountain Top Field](mountain-top-field.md), and [Coconut Field](coconut-field.md). It does not dislike any field.
+Jester Bee likes the [Bamboo Field](bamboo-field.md), the [Blue Flower Field](blue-flower-field.md), the [Mountain Top Field](mountain-top-field.md), and the [Coconut Field](coconut-field.md). It does not dislike any field.
 
 ## Stats
 

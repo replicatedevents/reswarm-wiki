@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Re://:Swarm"]
 
 ![Hive Blueprint](img/Honeycomb_Blueprint.png){ align=right width=150 }
 
-*"Manage your hive!"*
+*"Open it to plan out and rearrange your hive."*
 
 The **Hive Blueprint** is a permanent inventory item for managing your [hive](hive.md). Open it from your inventory to see your whole hive and work on your bees from one screen. It has no use cooldown.
 

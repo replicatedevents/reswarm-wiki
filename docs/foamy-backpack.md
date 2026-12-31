@@ -14,7 +14,7 @@ tags: ["Bags", "Items", "Blue", "Crafted"]
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"A Port-O-Jar dipped in shiney <i>[sic]</i> blue paint."</div>
+<div class="pi-data-value pi-font">"A soapy blue backpack that never stops bubbling."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>

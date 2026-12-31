@@ -15,7 +15,7 @@ tags: ["Bees", "Legendary", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Melody Bee" src="img/Music_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Melody Bee" src="img/Gifted_Music_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This bee's buzz is so beautiful it can bring anyone to tears. It uses this gift to motivate others."</i></div>
+<div class="bee-infobox-quote"><i>"This bee's melody is so beautiful it can bring anyone to tears. It uses this gift to motivate others."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">

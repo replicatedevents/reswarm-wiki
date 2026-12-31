@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Ant Challenge"]
 
 Ant Pass
 
-*"Grants you 1 admission to the Ant Challenge."*
+*"One entry into the Ant Challenge."*
 
 COOLDOWN
 

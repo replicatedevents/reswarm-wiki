@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Transport"]
 
 Pinwheel
 
-*"Teleports you and your bees back to your hive and briefly increases Convert Rate."*
+*"Whisks you and your swarm home to your hive and gives a short Convert Rate burst. Recharges in 5s."*
 
 COOLDOWN
 

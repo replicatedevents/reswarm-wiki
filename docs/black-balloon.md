@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Balloons"]
 
 Black Balloon
 
-*"Floats over the field for 5m. Stores up to x25 your capacity and increases pollen inside 4x."*
+*"Hovers over the field for 5 minutes. Holds up to 25x your capacity and multiplies the pollen inside by 4."*
 
 COOLDOWN
 

@@ -15,7 +15,7 @@ tags: ["Bees", "Legendary", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Timber Bee" src="img/Carpenter_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Timber Bee" src="img/Gifted_Carpenter_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A bee with a knack for construction. It built its own body out of wood."</i></div>
+<div class="bee-infobox-quote"><i>"A bee with a knack for construction. It carved its own body out of timber."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Legendary", "Colorless"]
 
 Timber Bee's favorite sweet is [Sunflower Seeds](sunflower-seed.md).
 
-Timber Bee likes the [Bamboo Field](bamboo-field.md), and [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Mountain Top Field](mountain-top-field.md).
+Timber Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Bamboo Field](bamboo-field.md). It dislikes the [Mountain Top Field](mountain-top-field.md).
 
 ## Stats
 

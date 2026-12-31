@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Resins", "Crafted", "Consumables", "Painter Bee Ev
 
 ![Flux Resin](img/Fluxite_Wax.png){ align=right width=150 }
 
-*"Rerolls a Beequip's potential: 1 pot (38%), 2 pot (30%), 3 pot (20%), 4 pot (9%), or 5 pot (3%). Doesn't use a Resin slot."*
+*"Re-rolls a Beequip's potential: 1 (38%), 2 (30%), 3 (20%), 4 (9%) or 5 (3%). Does not take up a Resin slot."*
 
 **Flux Resin** is a [wax](resins.md) added in the [Painter Bee event](painter-bee-event.md). Using it on a [Beequip](beequip.md) rerolls that Beequip's potential. Unlike other waxes, it does **not** use up a wax slot.
 

@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Glowberry
 
-*"Increases bond with a bee by 500 and makes it Radioactive for a while."*
+*"+500 bond for one bee, and it glows Radioactive for a while."*
 
 A **Glowberry** is a type of [sweet](sweets.md) that, when fed to a [bee](bees.md), raises its [bond](bond.md) by 500 and makes it [radioactive](radiation.md) for 11 minutes. This is the only sweet to have guaranteed chance of making the bee radioactive. These are not the favorite sweet of any bee.
 

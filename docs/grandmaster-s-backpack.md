@@ -10,7 +10,7 @@ tags: ["Bags", "Items"]
 <figure class="pi-item pi-image"><img alt="Grandmaster's Backpack" src="img/Porcelain_Port-O-Hive.png" width="150"></figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"A rare and precious Port-O-Jar that boosts white pollen."</div>
+<div class="pi-data-value pi-font">"A rare and precious backpack that boosts white pollen."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>

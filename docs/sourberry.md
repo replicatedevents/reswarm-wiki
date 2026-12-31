@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Sourberry
 
-*"Increases bond with a bee by 100. Small chance to cause Mutations."*
+*"+100 bond for one bee, with a slim chance of giving it a Mutation."*
 
 
 

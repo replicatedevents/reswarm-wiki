@@ -15,7 +15,7 @@ tags: ["Bees", "Red", "Event"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Scarlet Bee" src="img/Crimson_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Scarlet Bee" src="img/Gifted_Crimson_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>""A Superhero and Defender of all things Red! Together with <a href="azure-bee.html">Azure Bee</a> it works to unite bees of all colors.""</i></div>
+<div class="bee-infobox-quote"><i>"A superhero and defender of all things Red! Together with Azure Bee it works to unite bees of all colors."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">
@@ -36,7 +36,7 @@ Its abilities are enhanced when [Azure Bee](azure-bee.md) is also in the hive.
 
 Like all other Event bees, this bee does not have a favorite sweet, and the only ways to make it blessed are by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Scarlet Bee likes the [Clover Field](clover-field.md) and the [Rose Field](rose-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
+Scarlet Bee likes the [Rose Field](rose-field.md) and the [Clover Field](clover-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
 
 ## Stats
 

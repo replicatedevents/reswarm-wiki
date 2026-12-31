@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Sweet
 
-*"Increases your bond with a bee by 10."*
+*"Feed it to a bee for +10 bond."*
 
 A **Sweet** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.md) to raise its bond by 10. They are the easiest **sweet** to obtain but are not the favorite sweet of any bee. They can also be used to craft the [Nectar Visor](nectar-visor.md) where 9,999 **sweets** are needed.
 

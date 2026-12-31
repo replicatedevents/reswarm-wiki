@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Crafted"]
 
 Mega Smoothie
 
-*"Grants the improved boosts of many consumable items combined for 20 minutes!"*
+*"Blends stronger versions of many consumable boosts into one drink that lasts 20 minutes."*
 
 COOLDOWN
 

@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "M0U23 Challenge"]
 
 Robo Pass
 
-*"Used to activate [M0U23's Challenge](m0u23-challenge.md)."*
+*"Starts a run of M0U23's Challenge."*
 
 COOLDOWN
 

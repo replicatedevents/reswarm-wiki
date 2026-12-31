@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Nectar Vials", "Consumables"]
 
 Supreme Syrup Sampler
 
-*"This test item grants 24 hours of all Nectars."*
+*"Testing item. Gives every Nectar type for 24 hours."*
 
 COOLDOWN
 

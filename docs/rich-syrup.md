@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Nectar Vials"]
 
 Rich Syrup
 
-*"Grants 4 hours of Satisfying Nectar. (Boosts: White Pollen, Red Convert Rate, Honey at Hive)"*
+*"4 hours of Satisfying Nectar. Raises White Pollen, Red Convert Rate and Honey at Hive."*
 
 COOLDOWN
 

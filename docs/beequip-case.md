@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Beequips", "Re://:Swarm"]
 
 ![Beequip Case](img/Beequip_Case.png){ align=right width=150 }
 
-*"Holds accessories for your bees to wear!"*
+*"Storage for the gear your bees can wear."*
 
 The **Beequip Case** is a permanent inventory item that holds your [Beequips](beequip.md). Open it to put Beequips on your bees or take them off.
 

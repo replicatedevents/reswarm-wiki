@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Jelly Invasion", "Crafted", "Consumables", "Goo"]
 
 Fruit Drops
 
-*"Use while standing in a field to cover flowers in goo. Goo grants bonus honey."*
+*"Splash sticky goo over the flowers around you. Flowers with goo on them give extra honey."*
 
 COOLDOWN
 

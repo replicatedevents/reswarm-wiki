@@ -15,7 +15,7 @@ tags: ["Bees", "Legendary", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Crystal Bee" src="img/Diamond_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Crystal Bee" src="img/Gifted_Diamond_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"An extremely wealthy and pompous bee who has the money and talent to justify its attitude."</i></div>
+<div class="bee-infobox-quote"><i>"A flawless, crystal-cut bee who has the money and talent to justify its attitude."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -32,9 +32,9 @@ tags: ["Bees", "Legendary", "Blue"]
 
 **Crystal Bee** is a Blue [Legendary bee](bees-legendary.md).
 
-Crystal Bee's favorite sweet are [Blueberries](blueberry.md).
+Crystal Bee's favorite sweet is [Blueberries](blueberry.md).
 
-Crystal Bee likes the [Blue Flower Field](blue-flower-field.md), and [Pineapple Patch](pineapple-patch.md). It dislikes the [Rose Field](rose-field.md).
+Crystal Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Pineapple Patch](pineapple-patch.md). It dislikes the [Rose Field](rose-field.md).
 
 ## Stats
 

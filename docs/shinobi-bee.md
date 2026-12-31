@@ -15,7 +15,7 @@ tags: ["Bees", "Legendary", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Shinobi Bee" src="img/Ninja_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Shinobi Bee" src="img/Gifted_Ninja_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This bee trained vigorously for years to become the swiftest bee that has ever lived."</i></div>
+<div class="bee-infobox-quote"><i>"This shinobi trained in secret for years to become the swiftest bee that has ever lived."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Legendary", "Blue"]
 
 Shinobi Bee's favorite sweet is [Sunflower Seeds](sunflower-seed.md).
 
-Shinobi Bee likes the [Blue Flower Field](blue-flower-field.md) and [Bamboo Field](bamboo-field.md). It dislikes the [Mushroom Field](mushroom-field.md).
+Shinobi Bee likes the [Bamboo Field](bamboo-field.md) and the [Blue Flower Field](blue-flower-field.md). It dislikes the [Mushroom Field](mushroom-field.md).
 
 ## Stats
 

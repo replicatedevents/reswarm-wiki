@@ -15,7 +15,7 @@ tags: ["Bees", "Red", "Event"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Jolly Bee" src="img/Festive_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Jolly Bee" src="img/Gifted_Festive_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A jolly bee who loves giving gifts! It's purely motivated by the joy of others."</i></div>
+<div class="bee-infobox-quote"><i>"A jolly bee wrapped up like a present who loves giving gifts! It's purely motivated by the joy of others."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Red", "Event"]
 
 Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Jolly Bee likes the [Mountain Top Field](mountain-top-field.md), [Mushroom Field](mushroom-field.md), and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
+Jolly Bee likes the [Mountain Top Field](mountain-top-field.md), the [Pine Tree Forest](pine-tree-forest.md), and the [Mushroom Field](mushroom-field.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
 
 ## Stats
 

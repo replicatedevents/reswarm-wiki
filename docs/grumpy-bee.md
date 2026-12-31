@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Grumpy Bee" src="img/Stubborn_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Grumpy Bee" src="img/Gifted_Stubborn_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A hard-headed bee who can't be bossed around. It tells others where to go."</i></div>
+<div class="bee-infobox-quote"><i>"A grumpy, hardheaded bee who can't be bossed around. It tells others where to go."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -32,9 +32,9 @@ tags: ["Bees", "Rare", "Colorless"]
 
 **Grumpy Bee** is a Colorless [Rare bee](bees-rare.md).
 
-Grumpy Bee's favorite sweet is [Strawberries](strawberry.md) .
+Grumpy Bee's favorite sweet is [Strawberries](strawberry.md).
 
-Grumpy Bee likes the [Dandelion Field](dandelion-field.md) and the [Pineapple Patch](pineapple-patch.md). It dislikes the [Rose Field](rose-field.md).
+Grumpy Bee likes the [Dandelion Field](dandelion-field.md) and the [Clover Field](clover-field.md). It dislikes the [Rose Field](rose-field.md).
 
 ## Stats
 

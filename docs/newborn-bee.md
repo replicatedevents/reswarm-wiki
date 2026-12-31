@@ -15,7 +15,7 @@ tags: ["Bees", "Legendary", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Newborn Bee" src="img/Baby_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Newborn Bee" src="img/Gifted_Baby_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This little bee isn't very good at bee tasks yet, but it's guaranteed to bring you joy (and luck)."</i></div>
+<div class="bee-infobox-quote"><i>"This newborn bee isn't very good at bee tasks yet, but it's guaranteed to bring you joy (and luck)."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Legendary", "Colorless"]
 
 Newborn Bee's favorite sweet is [Strawberries](strawberry.md).
 
-Newborn Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Mushroom Field](mushroom-field.md), and the [Blue Flower Field](blue-flower-field.md). It dislikes the [Rose Field](rose-field.md), [Cactus Field](cactus-field.md), [Pine Tree Forest](pine-tree-forest.md), [Spider Field](spider-field.md), [Pepper Patch](pepper-patch.md) and the [Stump Field](stump-field.md).
+Newborn Bee likes the [Dandelion Field](dandelion-field.md), the [Sunflower Field](sunflower-field.md), the [Clover Field](clover-field.md), the [Mushroom Field](mushroom-field.md), and the [Blue Flower Field](blue-flower-field.md). It dislikes the [Spider Field](spider-field.md), the [Cactus Field](cactus-field.md), the [Pine Tree Forest](pine-tree-forest.md), the [Rose Field](rose-field.md), the [Stump Field](stump-field.md), and the [Pepper Patch](pepper-patch.md).
 
 ## Stats
 

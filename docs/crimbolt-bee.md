@@ -31,7 +31,7 @@ Its egg description reads: *"The symbol of all colors in unison. Uses Token Magn
 
 It fires rockets at the field with its own ability, Rocket Volley, and also has [Token Magnet](ability-tokens.md#token-link) and [Swiftness](ability-tokens.md#haste). Its passive, Combined Forces, boosts Instant Conversion of all three colours and your critical hits.
 
-Crimbolt Bee has no favourite sweet. It likes the [Rose Field](rose-field.md) and [Clover Field](clover-field.md), and dislikes the [Pineapple Patch](pineapple-patch.md). Only one can be in a hive.
+Crimbolt Bee has no favourite sweet. It likes the [Rose Field](rose-field.md) and the [Clover Field](clover-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).md). Only one can be in a hive.
 
 ## Stats
 

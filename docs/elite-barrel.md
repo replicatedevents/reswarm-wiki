@@ -14,7 +14,7 @@ tags: ["Bags", "Items"]
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"The worlds <i>[sic]</i> most advanced barrel. Increases pollen from certain fields."</div>
+<div class="pi-data-value pi-font">"The worlds most advanced barrel. Increases pollen from certain fields."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>

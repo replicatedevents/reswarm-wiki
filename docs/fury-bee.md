@@ -15,7 +15,7 @@ tags: ["Bees", "Epic", "Red"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Fury Bee" src="img/Rage_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Fury Bee" src="img/Gifted_Rage_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A very angry bee who has been wronged its whole life. It harnesses its rage to become more powerful."</i></div>
+<div class="bee-infobox-quote"><i>"A furious bee who has been wronged its whole life. It harnesses its fury to become more powerful."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Epic", "Red"]
 
 Fury Bee's favorite sweet is [Strawberries](strawberry.md).
 
-Fury Bee likes the [Spider Field](spider-field.md) and [Rose Field](rose-field.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
+Fury Bee likes the [Rose Field](rose-field.md), the [Spider Field](spider-field.md), and the [Clover Field](clover-field.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
 
 ## Stats
 

@@ -15,7 +15,7 @@ tags: ["Bees", "Colorless", "Mythic"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Prism Bee" src="img/Vector_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Prism Bee" src="img/Gifted_Vector_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A bee brought to life by an extremely complex trigonometric equation."</i></div>
+<div class="bee-infobox-quote"><i>"A bee brought to life by an extremely complex trigonometric equation. It splits light like a prism."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Mythic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Colorless", "Mythic"]
 
 Prism Bee's favorite sweet is [Sunflower Seeds](sunflower-seed.md).
 
-Prism Bee likes the [Spider Field](spider-field.md) and the [Coconut Field](coconut-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
+Prism Bee likes the [Coconut Field](coconut-field.md) and the [Spider Field](spider-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
 
 ## Stats
 

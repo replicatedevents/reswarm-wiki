@@ -34,7 +34,7 @@ tags: ["Bees", "Epic", "Colorless"]
 
 Sapper Bee's favorite sweet is [Sunflower Seeds](sunflower-seed.md).
 
-Sapper Bee likes the [Dandelion Field](dandelion-field.md) and the [Cactus Field](cactus-field.md). It dislikes the [Rose Field](rose-field.md).
+Sapper Bee likes the [Cactus Field](cactus-field.md) and the [Dandelion Field](dandelion-field.md). It dislikes the [Rose Field](rose-field.md).
 
 ## Stats
 

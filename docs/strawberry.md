@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Strawberry
 
-*"Increases your bond with a bee by 25."*
+*"A sweet red berry. Feed it to a bee for +25 bond."*
 
 A **Strawberry** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.md) to raise its bond by 25. However, when fed to a [Rascal](scamp-bee.md), [Rad](groovy-bee.md), [Fury](fury-bee.md), [Crimson Captain](crimson-captain-bee.md), [Baby](newborn-bee.md), [Stubborn](grumpy-bee.md), [Shy](timid-bee.md), or [Spicy](inferno-bee.md) Bee, the amount of [bond](bond.md) they gain is doubled. These bees also have a small chance of becoming blessed when fed strawberries, though this only happens with a 0.0125% (1 in 8,000) chance for [Rare bees](bees-rare.md), 0.01% (1 in 10,000) chance for [Epic bees](bees-epic.md), 0.0083% (1 in 12,000) chance for [Common](bees-common.md) and [Legendary bees](bees-legendary.md), and 0.00417% (1 in 24,000) chance for [Mythic bees](bees-mythic.md) per strawberry. Feeding a radioactive bee a strawberry has a 0.004% (1 in 25,000) to [mutate](mutation.md) a bee.
 

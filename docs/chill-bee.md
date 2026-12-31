@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Chill Bee" src="img/Cool_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Chill Bee" src="img/Gifted_Cool_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A sarcastic bee who's a little better than the others. Sometimes boosts pollen from Blue flowers."</i></div>
+<div class="bee-infobox-quote"><i>"A laid-back bee who's a little better than the others. Sometimes boosts pollen from Blue flowers."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">

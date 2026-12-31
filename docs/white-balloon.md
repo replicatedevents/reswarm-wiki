@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Balloons", "Colorless"]
 
 White Balloon
 
-*"Floats over the field for 5m. Stores up to 10x your capacity and works best with White flowers."*
+*"Hovers over the field for 5 minutes. Holds up to 10x your capacity and likes White flowers best."*
 
 COOLDOWN
 

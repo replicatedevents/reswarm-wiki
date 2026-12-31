@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 
 ![Speed Mutation Sweet](img/Swift_Atomic_Treat.png){ align=right width=150 }
 
-*"Always gives a bee a Movespeed Mutation."*
+*"Gives a bee a Movespeed Mutation, guaranteed."*
 
 The **Speed Mutation Sweet** is a [sweet](sweets.md) that always gives a [bee](bees.md) a **Movespeed** [mutation](mutation.md). It works like an [Mutation Sweet](mutation-sweet.md), but the mutation is always Movespeed instead of a random one.
 

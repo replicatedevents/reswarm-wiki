@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Beesmas", "Currency", "Consumables"]
 
 Snowflake
 
-*"Sends a cool, soothing breeze to all the players on the server (Melts after Beesmas!)."*
+*"A chilly gust drifts through the whole server and gives every player its boost."*
 
 COOLDOWN
 

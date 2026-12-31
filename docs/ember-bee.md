@@ -15,7 +15,7 @@ tags: ["Bees", "Epic", "Red"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Ember Bee" src="img/Fire_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Ember Bee" src="img/Gifted_Fire_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"As an egg, this bee was accidentally left in the trunk of a car in the middle of the summer for over 3 days!"</i></div>
+<div class="bee-infobox-quote"><i>"As an egg, this bee was left in a hot car trunk for over 3 days in the middle of summer! It's glowed like an ember ever since."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Epic", "Red"]
 
 Ember Bee's favorite sweet is [Pineapples](pineapple.md).
 
-Ember Bee likes the [Mushroom Field](mushroom-field.md), and [Strawberry Field](strawberry-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
+Ember Bee likes the [Mushroom Field](mushroom-field.md) and the [Strawberry Field](strawberry-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
 
 ## Stats
 

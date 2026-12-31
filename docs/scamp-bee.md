@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Red"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Scamp Bee" src="img/Rascal_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Scamp Bee" src="img/Gifted_Rascal_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A mischevious [sic] bee who moves quick and hits hard. Keep an eye out on this one!"</i></div>
+<div class="bee-infobox-quote"><i>"A mischievous little scamp who moves quick and hits hard. Keep an eye on this one!"</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">
@@ -32,9 +32,9 @@ tags: ["Bees", "Rare", "Red"]
 
 **Scamp Bee** is a Red [Rare bee](bees-rare.md).
 
-Scamp Bee's favorite sweet are [Strawberries](strawberry.md).
+Scamp Bee's favorite sweet is [Strawberries](strawberry.md).
 
-Scamp Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
+Scamp Bee likes the [Rose Field](rose-field.md) and the [Mushroom Field](mushroom-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
 
 ## Stats
 

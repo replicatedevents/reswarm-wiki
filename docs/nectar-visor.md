@@ -14,7 +14,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Colorless"]
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"This handsome mask is guaranteed to bring satisfaction into your life."</div>
+<div class="pi-data-value pi-font">"This handsome visor is guaranteed to bring satisfaction into your life."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>

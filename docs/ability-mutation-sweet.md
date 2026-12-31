@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 
 ![Ability Mutation Sweet](img/Ability_Atomic_Treat.png){ align=right width=150 }
 
-*"Always gives a bee an Ability Rate Mutation."*
+*"Gives a bee an Ability Rate Mutation, guaranteed."*
 
 The **Ability Mutation Sweet** is a [sweet](sweets.md) that always gives a [bee](bees.md) an **Ability Rate** [mutation](mutation.md). It works like an [Mutation Sweet](mutation-sweet.md), but the mutation is always Ability Rate instead of a random one.
 

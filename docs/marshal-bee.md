@@ -15,7 +15,7 @@ tags: ["Bees", "Epic", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Marshal Bee" src="img/Commander_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Marshal Bee" src="img/Gifted_Commander_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A strong, no-nonsense bee who stays level headed when things get rough."</i></div>
+<div class="bee-infobox-quote"><i>"A strong, no-nonsense bee who keeps the hive in line when things get rough."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Epic", "Colorless"]
 
 Marshal Bee's favorite sweet is [Sunflower Seeds](sunflower-seed.md).
 
-Marshal Bee likes the [Spider Field](spider-field.md) and the [Cactus Field](cactus-field.md). It dislikes the [Dandelion Field](dandelion-field.md).
+Marshal Bee likes the [Cactus Field](cactus-field.md), the [Spider Field](spider-field.md), and the [Clover Field](clover-field.md). It dislikes the [Dandelion Field](dandelion-field.md).
 
 ## Stats
 

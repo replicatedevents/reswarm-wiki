@@ -15,7 +15,7 @@ tags: ["Bees", "Red", "Mythic"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Inferno Bee" src="img/Spicy_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Inferno Bee" src="img/Gifted_Spicy_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"Some like it hot - this bee likes it scorching. Even the honey it makes is spicy."</i></div>
+<div class="bee-infobox-quote"><i>"Some like it hot - this bee likes it blazing. Even the honey it makes is an inferno."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Mythic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">

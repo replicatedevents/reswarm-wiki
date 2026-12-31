@@ -15,7 +15,7 @@ tags: ["Bees", "Epic", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Glacier Bee" src="img/Frosty_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Glacier Bee" src="img/Gifted_Frosty_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A bee made of snow. It magically came to life after someone put a top hat on its head."</i></div>
+<div class="bee-infobox-quote"><i>"A bee made of ice and snow. It magically came to life deep inside a glacier."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Epic", "Blue"]
 
 Glacier Bee's favorite sweet is [Blueberries](blueberry.md).
 
-Glacier Bee likes the [Blue Flower Field](blue-flower-field.md), and the [Mountain Top Field](mountain-top-field.md). It dislikes the [Mushroom Field](mushroom-field.md) and the [Pepper Patch](pepper-patch.md).
+Glacier Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Mountain Top Field](mountain-top-field.md). It dislikes the [Mushroom Field](mushroom-field.md) and the [Pepper Patch](pepper-patch.md).
 
 ## Stats
 

@@ -9,7 +9,7 @@ tags: ["Items", "Inventory"]
 
 Translator
 
-*"A device used to decipher languages you don't understand."*
+*"Lets you read languages you would not otherwise understand."*
 
 COOLDOWN
 

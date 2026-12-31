@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Crafted", "Consumables", "Red"]
 
 Red Jam
 
-*"Grants x1.25 Red Pollen for 10 minutes."*
+*"Red pollen x1.25 for the next 10 minutes."*
 
 COOLDOWN
 

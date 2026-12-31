@@ -15,7 +15,7 @@ tags: ["Bees", "Colorless", "Event"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Electron Bee" src="img/Photon_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Electron Bee" src="img/Gifted_Photon_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"An entity made of pure light temporarily taking on the form of a bee."</i></div>
+<div class="bee-infobox-quote"><i>"An entity made of pure energy temporarily taking on the form of a bee."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">

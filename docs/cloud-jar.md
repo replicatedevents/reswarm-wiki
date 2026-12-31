@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables"]
 
 Cloud Jar
 
-*"Summons a Cloud in the field you're standing in. Lasts for 3 minutes."*
+*"Calls a raincloud over the field you are in for 3 minutes."*
 
 COOLDOWN
 

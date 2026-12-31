@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 
 ![Conversion Mutation Sweet](img/Conversion_Atomic_Treat.png){ align=right width=150 }
 
-*"Always gives a bee a Conversion Mutation."*
+*"Gives a bee a Conversion Mutation, guaranteed."*
 
 The **Conversion Mutation Sweet** is a [sweet](sweets.md) that always gives a [bee](bees.md) a **Convert Amount** [mutation](mutation.md). It works like an [Mutation Sweet](mutation-sweet.md), but the mutation is always Convert Amount instead of a random one.
 

@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Pineapple
 
-*"Increases your bond with a bee by 25."*
+*"A juicy slice of fruit. Feed it to a bee for +25 bond."*
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="Pineapple" src="img/Pineapple.png" width="60"/><figcaption><p class="caption">A <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-pineapple color-template-background-clip">Pineapple</span></strong> token.</p></figcaption></figure>
 

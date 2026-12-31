@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Mutation Sweet
 
-*"Always causes a random Mutation in a bee! Mutations grant bonus stats."*
+*"Gives a bee a random Mutation, every time. Mutations add bonus stats."*
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="atomic sweet" src="img/Atomic_Treat.png" width="60"/><figcaption><p class="caption">An atomic sweet token.</p></figcaption></figure>
 

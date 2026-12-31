@@ -15,7 +15,7 @@ tags: ["Bees", "Event", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Cub Bee" src="img/Bear_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Cub Bee" src="img/Gifted_Bear_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A friendly bee who periodically transforms you into a bear!"</i></div>
+<div class="bee-infobox-quote"><i>"A friendly cub in a bee suit who periodically transforms you into a bear!"</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">

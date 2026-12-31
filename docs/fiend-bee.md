@@ -15,7 +15,7 @@ tags: ["Bees", "Legendary", "Red"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Fiend Bee" src="img/Demon_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Fiend Bee" src="img/Gifted_Demon_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A powerful bee with magical powers fueled by pure hatred."</i></div>
+<div class="bee-infobox-quote"><i>"A fiendish bee with magical powers fueled by pure hatred."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">

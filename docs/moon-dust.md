@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Crafted", "Consumables", "Field Boosters"]
 
 Moon Dust
 
-*"Boosts the field you're standing in, granting +100% pollen for 15 minutes."*
+*"Dust the field you are in for +100% pollen over the next 15 minutes."*
 
 COOLDOWN
 

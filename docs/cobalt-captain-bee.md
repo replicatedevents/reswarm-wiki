@@ -17,7 +17,7 @@ tags: ["Bees", "Epic", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Cobalt Captain Bee" src="img/Bucko_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Cobalt Captain Bee" src="img/Gifted_Bucko_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"Leader of the Blue bees, and a long time rival of Crimson Captain Bee. Its tenacity is its greatest strength."</i></div>
+<div class="bee-infobox-quote"><i>"Captain of the Blue bees, and a long time rival of Crimson Captain Bee. Its tenacity is its greatest strength."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -36,7 +36,9 @@ tags: ["Bees", "Epic", "Blue"]
 
 Cobalt Captain Bee's favorite [sweet](sweets.md) is [Blueberries](blueberry.md).
 
-Cobalt Captain Bee likes the [Blue Flower Field](blue-flower-field.md), [Bamboo Field](bamboo-field.md), and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Strawberry Field](strawberry-field.md), and [Rose Field](rose-field.md).
+Cobalt Captain Bee's favorite sweet is [Blueberries](blueberry.md).
+
+Cobalt Captain Bee likes the [Pine Tree Forest](pine-tree-forest.md), the [Bamboo Field](bamboo-field.md), and the [Blue Flower Field](blue-flower-field.md). It dislikes the [Rose Field](rose-field.md) and the [Strawberry Field](strawberry-field.md).
 
 ## Stats
 

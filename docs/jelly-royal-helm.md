@@ -14,7 +14,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Goo", "Colorless"]
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"The official mask of a Jelly Soldier."</div>
+<div class="pi-data-value pi-font">"The official helm of a Jelly Soldier."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>

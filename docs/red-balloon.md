@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Balloons", "Red"]
 
 Red Balloon
 
-*"Floats over the field for 3 minutes. Stores up to 5x your capacity and works best with Red flowers."*
+*"Hovers over the field for 3 minutes. Holds up to 5x your capacity and likes Red flowers best."*
 
 COOLDOWN
 

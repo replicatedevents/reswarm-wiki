@@ -14,7 +14,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Red"]
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"Ember Burst your mind to enhance your Red Bees."</div>
+<div class="pi-data-value pi-font">"Fire up your mind to enhance your Red bees."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>

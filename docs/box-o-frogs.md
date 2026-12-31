@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Summoner"]
 
 Box-O-Frogs
 
-*"Summons 3 Frogs that last for 3 minutes."*
+*"Lets loose 3 frogs that stick around for 3 minutes."*
 
 COOLDOWN
 

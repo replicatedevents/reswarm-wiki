@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Red"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Groovy Bee" src="img/Rad_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Groovy Bee" src="img/Gifted_Rad_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A stylish bee with a taste for red flowers. Everyone wants to be this bee."</i></div>
+<div class="bee-infobox-quote"><i>"A groovy bee with a taste for Red flowers. Everyone wants to be this bee."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,9 @@ tags: ["Bees", "Rare", "Red"]
 
 Groovy Bee's favorite sweet is [Strawberries](strawberry.md).
 
-Groovy Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
+Groovy Bee's favorite sweet is [Strawberries](strawberry.md).
+
+Groovy Bee likes the [Rose Field](rose-field.md) and the [Mushroom Field](mushroom-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
 
 ## Stats
 

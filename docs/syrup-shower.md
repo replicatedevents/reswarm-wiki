@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Nectar Vials"]
 
 Syrup Shower
 
-*"Grants 4 hours of all Nectar types to every player in the server!"*
+*"Every player in the server gets all Nectar types for 4 hours!"*
 
 COOLDOWN
 

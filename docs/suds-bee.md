@@ -15,7 +15,7 @@ tags: ["Bees", "Epic", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Suds Bee" src="img/Bubble_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Suds Bee" src="img/Gifted_Bubble_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"As a larva, this bee lived in the ocean. It loves Blue flowers cause they remind it of home."</i></div>
+<div class="bee-infobox-quote"><i>"As a larva, this bee lived in the ocean foam. It loves Blue flowers because they remind it of home."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Epic", "Blue"]
 
 Suds Bee's favorite sweet is [Blueberries](blueberry.md).
 
-Suds Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Strawberry Field](strawberry-field.md).
+Suds Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Blue Flower Field](blue-flower-field.md). It dislikes the [Strawberry Field](strawberry-field.md).
 
 ## Stats
 

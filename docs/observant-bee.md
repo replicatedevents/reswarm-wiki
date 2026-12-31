@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Observant Bee" src="img/Looker_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Observant Bee" src="img/Gifted_Looker_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This silent bee is always watching and gaining valuable insights."</i></div>
+<div class="bee-infobox-quote"><i>"This observant bee is always watching and gaining valuable insights."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">

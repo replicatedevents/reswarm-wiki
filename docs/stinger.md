@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables"]
 
 Stinger
 
-*"Grants your bees x1.5 attack for 30 seconds."*
+*"Your bees hit 1.5x harder for the next 30 seconds."*
 
 COOLDOWN
 

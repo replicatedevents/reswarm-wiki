@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Currency"]
 
 Ticket
 
-*"Used to activate and purchase special things!"*
+*"A handy voucher. Trade it in to activate machines and buy special goods."*
 
 **Tickets** are a form of currency added in the 2018-04-27 update. They can be used to purchase certain [items](items.md).
 

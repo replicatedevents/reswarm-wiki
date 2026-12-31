@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Dice", "Consumables", "Field Boosters", "Crafted"]
 
 Loaded Dice
 
-*"Boosts 3 random fields with 300% pollen for 15 minutes. A bit biased towards the field you're in..."*
+*"Rolls for 3 random fields and gives each +300% pollen for 15 minutes. Leans toward the field you are standing in."*
 
 COOLDOWN
 

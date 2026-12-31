@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 
 ![Attack Mutation Sweet](img/Fierce_Atomic_Treat.png){ align=right width=150 }
 
-*"Always gives a bee an Attack Mutation."*
+*"Gives a bee an Attack Mutation, guaranteed."*
 
 The **Attack Mutation Sweet** is a [sweet](sweets.md) that always gives a [bee](bees.md) an **Attack** [mutation](mutation.md). It works like an [Mutation Sweet](mutation-sweet.md), but the mutation is always Attack instead of a random one.
 

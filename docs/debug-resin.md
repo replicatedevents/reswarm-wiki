@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Resins", "Consumables"]
 
 Debug Resin
 
-*"100% chance to greatly improve a Beequip."*
+*"Always gives a Beequip a big upgrade."*
 
 **Debug Resin** is an inventory item and a type of [wax](resins.md) added in the 2024-07-17 update that can be used on a [Beequip](beequip.md) to boost its stats. Upon usage, it has a 100% chance of greatly improving the Beequip's stats. Debug Resin has an [Upgrade Value](beequip.md#Stats,_Waxes,_Chances) of 4.
 

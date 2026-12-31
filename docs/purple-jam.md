@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Crafted"]
 
 Purple Jam
 
-*"Grants x1.25 Capacity and the improved boosts of Red and Blue Jams and Taffy for 15 minutes."*
+*"For 15 minutes: Capacity x1.25 plus stronger versions of the Red Jam, Blue Jam and Taffy boosts."*
 
 COOLDOWN
 

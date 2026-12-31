@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Buzzy Bee" src="img/Bumble_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Buzzy Bee" src="img/Gifted_Bumble_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A mellow fellow who moves a little slow, but works harder and longer than others."</i></div>
+<div class="bee-infobox-quote"><i>"A mellow buzzer who moves a little slow, but works harder and longer than others."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">

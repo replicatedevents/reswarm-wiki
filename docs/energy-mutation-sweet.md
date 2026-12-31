@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 
 ![Energy Mutation Sweet](img/Energized_Atomic_Treat.png){ align=right width=150 }
 
-*"Always gives a bee an Energy Mutation."*
+*"Gives a bee an Energy Mutation, guaranteed."*
 
 The **Energy Mutation Sweet** is a [sweet](sweets.md) that always gives a [bee](bees.md) an **Energy** [mutation](mutation.md). It works like an [Mutation Sweet](mutation-sweet.md), but the mutation is always Energy instead of a random one.
 

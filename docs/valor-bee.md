@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Valor Bee" src="img/Brave_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Valor Bee" src="img/Gifted_Brave_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This loyal bee will do anything to protect its owner."</i></div>
+<div class="bee-infobox-quote"><i>"This valiant bee will do anything to protect its owner."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ tags: ["Bees", "Rare", "Colorless"]
 
 Valor Bee's favorite sweet is [Pineapples](pineapple.md).
 
-Valor Bee likes the [Clover Field](clover-field.md) and the [Spider Field](spider-field.md). It dislikes the [Dandelion Field](dandelion-field.md).
+Valor Bee likes the [Spider Field](spider-field.md) and the [Clover Field](clover-field.md). It dislikes the [Dandelion Field](dandelion-field.md).
 
 ## Stats
 

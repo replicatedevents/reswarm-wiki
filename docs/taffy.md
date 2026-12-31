@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Crafted", "Consumables", "Goo"]
 
 Taffy
 
-*"Grants x1.25 Bee Gather Pollen and Tools for 10 minutes."*
+*"Pollen from your bees and tools x1.25 for the next 10 minutes."*
 
 COOLDOWN
 

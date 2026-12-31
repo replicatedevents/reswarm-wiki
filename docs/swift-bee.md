@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Swift Bee" src="img/Hasty_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Swift Bee" src="img/Gifted_Hasty_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A quick bee who always zips arounds </i>[sic]<i>. Sometimes it even makes YOU move faster."</i></div>
+<div class="bee-infobox-quote"><i>"A swift bee who always zips around. Sometimes it even makes YOU move faster."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -32,9 +32,9 @@ tags: ["Bees", "Rare", "Colorless"]
 
 **Swift Bee** is a Colorless [Rare bee](bees-rare.md).
 
-Swift Bee's favorite sweet is [Pineapples](pineapple.md)
+Swift Bee's favorite sweet is [Pineapples](pineapple.md).
 
-Swift Bee likes the [Sunflower Field](sunflower-field.md) and [Cactus Field](cactus-field.md). It dislikes the [Pumpkin Patch](pumpkin-patch.md) and [Stump Field](stump-field.md).
+Swift Bee likes the [Sunflower Field](sunflower-field.md) and the [Cactus Field](cactus-field.md). It dislikes the [Pumpkin Patch](pumpkin-patch.md) and the [Stump Field](stump-field.md).
 
 ## Stats
 

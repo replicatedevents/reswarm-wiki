@@ -15,7 +15,7 @@ tags: ["Bees", "Epic", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Jolted Bee" src="img/Shocked_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Jolted Bee" src="img/Gifted_Shocked_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This bee is startled by everything it comes acrossed </i>[sic]<i>. It has learned special talents to cope."</i></div>
+<div class="bee-infobox-quote"><i>"This bee is jolted by everything it comes across. It has learned special talents to cope."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Epic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">

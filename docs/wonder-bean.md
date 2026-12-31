@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables"]
 
 Wonder Bean
 
-*"Plants a random [Sprout](sprout.md) in the field you're in"*
+*"Grows a random Sprout in the field you are standing in."*
 
 COOLDOWN
 

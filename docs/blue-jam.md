@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Crafted", "Consumables", "Blue"]
 
 Blue Jam
 
-*"Grants x1.25 Blue Pollen for 10 minutes."*
+*"Blue pollen x1.25 for the next 10 minutes."*
 
 COOLDOWN
 

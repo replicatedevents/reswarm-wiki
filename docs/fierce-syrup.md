@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Nectar Vials"]
 
 Fierce Syrup
 
-*"Grants 4 hours of Invigorating Nectar. (Boosts: Red Pollen, Convert Rate, Bee Attack.)"*
+*"4 hours of Invigorating Nectar. Raises Red Pollen, Convert Rate and Bee Attack."*
 
 COOLDOWN
 

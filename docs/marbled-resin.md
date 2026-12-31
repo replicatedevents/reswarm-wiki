@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Resins", "Crafted", "Consumables"]
 
 Marbled Resin
 
-*"A spiraled hunk of beeswax. Used to redetermine the stats of a Bee's Beequip."*
+*"A streaky lump of resin. Re-rolls the stats on a bee's Beequip."*
 
 **Marbled Resin** is an inventory item and a type of [wax](resins.md) that can be used on a [beequip](beequip.md) to reroll its stats. Beequips with higher potential have a greater chance of having better stats when rerolled. Swirled wax has [Upgrade Value](beequip.md#Stats,_Waxes,_Chances) of 0.
 

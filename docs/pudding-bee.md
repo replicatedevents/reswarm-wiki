@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables"]
 
 Pudding Bee
 
-*"+50% White Pollen, +50% Capacity, and +250% Convert Rate for 30 minutes."*
+*"For 30 minutes: +50% White pollen, +50% Capacity and +250% Convert Rate."*
 
 COOLDOWN
 

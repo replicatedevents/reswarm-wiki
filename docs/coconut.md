@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables"]
 
 Coconut
 
-*"Drops a huge Coconut into the field. Catch it to convert Pollen to Honey Tokens."*
+*"A giant coconut falls onto the field. Get under it before it lands to turn pollen into Honey Tokens."*
 
 COOLDOWN
 

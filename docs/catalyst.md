@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Crafted", "Consumables"]
 
 Catalyst
 
-*"Grants +10% Instant Conversion and x1.25 Convert Rate for 10 minutes."*
+*"+10% Instant Conversion and Convert Rate x1.25 for the next 10 minutes."*
 
 COOLDOWN
 

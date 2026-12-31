@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables"]
 
 Pocket Converter
 
-*"Instantly converts all Pollen in your bag to Honey."*
+*"Turns your whole bag of pollen into honey on the spot."*
 
 COOLDOWN
 

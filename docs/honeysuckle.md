@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables"]
 
 Honeysuckle
 
-*"Automatically makes bees instantly convert some Pollen into Honey when your bag becomes full. (Cooldown 30s)"*
+*"Once your bag fills up, your bees turn part of the pollen into honey right away. Recharges in 30s."*
 
 COOLDOWN
 

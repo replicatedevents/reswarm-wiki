@@ -15,7 +15,7 @@ tags: ["Bees", "Mythic", "Red"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Sniper Bee" src="img/Precise_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Sniper Bee" src="img/Gifted_Precise_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This sharpshooting bee is always on point and expects the same of you."</i></div>
+<div class="bee-infobox-quote"><i>"This sniper never misses its mark, and it expects the same of you."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Mythic</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,9 @@ tags: ["Bees", "Mythic", "Red"]
 
 Sniper Bee's favorite [sweet](sweets.md) is [Sunflower Seeds](sunflower-seed.md).
 
-Sniper Bee likes the [Mountain Top Field](mountain-top-field.md) and [Rose Field](rose-field.md). It dislikes the [Bamboo Field](bamboo-field.md) and [Pine Tree Forest](pine-tree-forest.md).
+Sniper Bee's favorite sweet is [Sunflower Seeds](sunflower-seed.md).
+
+Sniper Bee likes the [Rose Field](rose-field.md) and the [Mountain Top Field](mountain-top-field.md). It dislikes the [Bamboo Field](bamboo-field.md) and the [Pine Tree Forest](pine-tree-forest.md).
 
 ## Stats
 

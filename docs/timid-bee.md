@@ -15,7 +15,7 @@ tags: ["Bees", "Legendary", "Red"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Timid Bee" src="img/Shy_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Timid Bee" src="img/Gifted_Shy_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This talented bee doesn't like to socialize, it just wants to work and be left alone."</i></div>
+<div class="bee-infobox-quote"><i>"This timid but talented bee doesn't like to socialize, it just wants to work and be left alone."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Red</span></div>
 <div class="bee-infobox-stats">

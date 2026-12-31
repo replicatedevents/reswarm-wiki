@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Nectar Vials"]
 
 Soothing Syrup
 
-*"Grants 4 hours of Comforting Nectar. (Boosts: Blue Pollen, Convert Rate, Convert Rate at hive.)"*
+*"4 hours of Comforting Nectar. Raises Blue Pollen, Convert Rate and Convert Rate at Hive."*
 
 COOLDOWN
 

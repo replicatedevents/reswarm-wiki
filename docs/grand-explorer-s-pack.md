@@ -14,7 +14,7 @@ tags: ["Items", "Accessories", "Belts", "Crafted"]
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"A highly-embelished <i>[sic]</i> Satchel imported from a far away land."</div>
+<div class="pi-data-value pi-font">"A highly-embellished Satchel imported from a far away land."</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>

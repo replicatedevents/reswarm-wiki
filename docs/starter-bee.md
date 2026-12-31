@@ -15,7 +15,7 @@ tags: ["Bees", "Common", "Colorless", "Re://:Swarm"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Starter Bee" src="img/Basic_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Starter Bee" src="img/Gifted_Basic_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"An ordinary bee. Well rounded and hard working!"</i></div>
+<div class="bee-infobox-quote"><i>"Where every hive starts. An ordinary bee, well rounded and hard working!"</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Common</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -36,7 +36,7 @@ Starter Bee can be only hatched from a [Starter Egg](egg.md#Basic_Egg), a [Bless
 
 Starter Bee's favorite sweet is [Sunflower Seeds](sunflower-seed.md).
 
-Starter Bee likes the [Sunflower Field](sunflower-field.md), [Clover Field](clover-field.md), and [Mountain Top Field](mountain-top-field.md). It dislikes the [Spider Field](spider-field.md).
+Starter Bee likes the [Clover Field](clover-field.md), the [Sunflower Field](sunflower-field.md), and the [Mountain Top Field](mountain-top-field.md). It dislikes the [Spider Field](spider-field.md).
 
 ## Stats
 

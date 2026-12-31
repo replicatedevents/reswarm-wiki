@@ -14,7 +14,7 @@ tags: ["Items", "Accessories", "Guards", "Crafted", "Blue"]
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="description">
 <h3 class="pi-data-label pi-secondary-font">Description</h3>
-<div class="pi-data-value pi-font">"A piece of armor forged by the leader of Blue Bees!"</div>
+<div class="pi-data-value pi-font">"A piece of armor forged by the leader of the Blue Bees!"</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>

@@ -15,7 +15,7 @@ tags: ["Bees", "Legendary", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Lionel Bee" src="img/Lion_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Lionel Bee" src="img/Gifted_Lion_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"Half lion, half bee. This is the king of both the jungle and bee hive."</i></div>
+<div class="bee-infobox-quote"><i>"Half lion, half bee. Lionel is the king of both the jungle and the bee hive."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">
@@ -34,7 +34,7 @@ The **Lionel Bee** is a Colorless [Legendary bee](bees-legendary.md).
 
 Lionel Bee's favorite sweet is [Pineapples](pineapple.md).
 
-Lionel Bee likes the [Ant Field](ant-field.md) and the [Pineapple Patch](pineapple-patch.md). It dislikes the [Clover Field](clover-field.md).
+Lionel Bee likes the [Pineapple Patch](pineapple-patch.md) and the [Ant Field](ant-field.md). It dislikes the [Clover Field](clover-field.md).
 
 ## Stats
 

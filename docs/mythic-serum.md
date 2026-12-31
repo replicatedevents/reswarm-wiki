@@ -7,7 +7,7 @@ tags: ["Items", "Inventory", "Re://:Swarm"]
 
 ![Mythic Serum](img/Mythic_Jelly.png){ align=right width=150 }
 
-*"Always transforms a bee into a random Mythic!"*
+*"Turns a bee into a random Mythic, guaranteed!"*
 
 **Mythic Serum** is a jelly that, when used on a [bee](bees.md), always turns it into a random [Mythic bee](bees-mythic.md). It uses the same icon as [Royal Serum](royal-serum.md).
 

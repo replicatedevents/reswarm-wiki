@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Nectar Vials"]
 
 Energizing Syrup
 
-*"Grants 4 hours of Motivating Nectar. (Boosts: Blue Pollen, Convert Rate, Bee Ability Rate)"*
+*"4 hours of Motivating Nectar. Raises Blue Pollen, Convert Rate and Bee Ability Rate."*
 
 COOLDOWN
 

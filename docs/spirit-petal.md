@@ -9,7 +9,7 @@ tags: ["Items", "Inventory"]
 
 Spirit Petal
 
-*"A delicate flower petal used in rituals."*
+*"A fragile petal kept for ceremonies."*
 
 COOLDOWN
 

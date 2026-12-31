@@ -15,7 +15,7 @@ tags: ["Bees", "Colorless", "Event"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Gale Bee" src="img/Windy_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Gale Bee" src="img/Gifted_Windy_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"An ethereal bee as powerful and unpredictable as the weather."</i></div>
+<div class="bee-infobox-quote"><i>"An ethereal bee as powerful and unpredictable as a gale."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">

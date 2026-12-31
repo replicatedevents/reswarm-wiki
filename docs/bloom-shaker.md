@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables"]
 
 Bloom Shaker
 
-*"Grows Blooms in the field you're standing in. Catch their Petals for Honey and boosts."*
+*"Makes Blooms sprout across your field. Grab the petals they drop for honey and boosts."*
 
 COOLDOWN
 

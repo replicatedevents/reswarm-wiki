@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Resins", "Crafted", "Consumables"]
 
 Corrosive Resin
 
-*"A glowing hunk of beeswax. Has a 25% chance to GREATLY improve a Beequip - but a 75% chance to DESTROY it!"*
+*"A fizzing lump of resin. 25% chance of a big Beequip upgrade, and a 75% chance the Beequip is DESTROYED!"*
 
 **Corrosive Resin** is an inventory item and a type of [wax](resins.md) added in the 2021-12-26 update that can be used on a [Beequip](beequip.md) to boost its stats. Upon usage, it has a 25% chance of greatly improving the Beequip's stats; however, it has a 75% chance of permanently destroying the Beequip instead, destroying the Beequip and also wasting the Corrosive Resin. Corrosive Resin has [Upgrade Value](beequip.md#Stats,_Waxes,_Chances) of 4.
 

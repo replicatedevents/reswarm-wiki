@@ -15,7 +15,7 @@ Datamined information: The buffs of every candy bean type. While this informatio
 
 Candy Beans
 
-*"Scatters various buff-granting beans on nearby flowers. Works best when shared."*
+*"Throws a handful of beans across the flowers near you, each with its own buff. Better with friends around."*
 
 COOLDOWN
 

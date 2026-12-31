@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Beesmas"]
 
 Jolly Bean
 
-*"Plants a Festive Sprout in the field you're standing in."*
+*"Grows a Jolly Sprout in the field you are standing in."*
 
 COOLDOWN
 

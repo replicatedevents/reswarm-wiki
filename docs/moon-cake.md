@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Moon Cake
 
-*"Increases your bond with a bee by 250."*
+*"A sweet pastry. Feed it to a bee for +250 bond."*
 
 
 

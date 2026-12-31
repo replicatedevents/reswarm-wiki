@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Blessing Sweet
 
-*"Turns a bee into a Blessed bee!"*
+*"Blesses a bee!"*
 
 
 

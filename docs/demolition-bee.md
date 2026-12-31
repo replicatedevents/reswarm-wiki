@@ -15,7 +15,7 @@ tags: ["Bees", "Rare", "Colorless"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Demolition Bee" src="img/Bomber_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Demolition Bee" src="img/Gifted_Bomber_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"This crafty bee makes bombs which collect pollen from all nearby flowers."</i></div>
+<div class="bee-infobox-quote"><i>"This crafty bee builds bombs which blast pollen from all nearby flowers."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Colorless</span></div>
 <div class="bee-infobox-stats">

@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Sweets"]
 
 Sunflower Seed
 
-*"Increases your bond with a bee by 25."*
+*"A crunchy seed. Feed it to a bee for +25 bond."*
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="Sunflower Seed" src="img/Sunflower_Seed.png" width="60"/><figcaption><p class="caption">A Sunflower Seed token.</p></figcaption></figure>
 

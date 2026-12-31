@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Crafted", "Consumables"]
 
 Sunflower Oil
 
-*"Grants x1.2 Bee and Player Movespeed for 10 minutes"*
+*"You and your bees move 1.2x faster for the next 10 minutes."*
 
 COOLDOWN
 

@@ -15,7 +15,7 @@ tags: ["Bees", "Event", "Blue"]
 <div class="bee-infobox-image bee-tab-original"><img alt="Azure Bee" src="img/Cobalt_Bee.png" width="150"></div>
 <div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Azure Bee" src="img/Gifted_Cobalt_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A superhero and defender of all things Blue! Together with <a href="scarlet-bee.html">Scarlet Bee</a> it works to unite bees of all colors."</i></div>
+<div class="bee-infobox-quote"><i>"A superhero and defender of all things Blue! Together with Scarlet Bee it works to unite bees of all colors."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -36,7 +36,7 @@ Its abilities are enhanced when [Scarlet Bee](scarlet-bee.md) is also in the hiv
 
 Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Azure Bee likes the [Clover Field](clover-field.md) and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
+Azure Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Clover Field](clover-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
 
 ## Stats
 

@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Dice", "Consumables", "Field Boosters", "Crafted"]
 
 Field Dice
 
-*"Boosts a random field, granting +100% pollen for 15 minutes."*
+*"Rolls for one random field and gives it +100% pollen for 15 minutes."*
 
 COOLDOWN
 

@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Resins", "Crafted", "Consumables"]
 
 Hard Resin
 
-*"A firm hunk of beeswax. Has a 60% chance to improve a bee's Beequip."*
+*"A solid lump of resin. 60% chance to upgrade a bee's Beequip."*
 
 **Hard Resin** is an inventory item and a type of [wax](resins.md) added in the 2021-12-26 update that can be used on a [Beequip](beequip.md) to improve its stats. Upon usage, it has a 60% chance of improving the Beequip's stats. Hard Resin has [Upgrade Value](beequip.md#Stats,_Waxes,_Chances) of 2.
 

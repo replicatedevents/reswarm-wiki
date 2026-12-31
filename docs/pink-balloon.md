@@ -9,7 +9,7 @@ tags: ["Items", "Inventory", "Consumables", "Balloons"]
 
 Pink Balloon
 
-*"Floats on the field for 3 minutes, storing and doubling pollen you collect beneath it. Then it floats to your hive!"*
+*"Hovers over the field for 3 minutes and keeps a doubled copy of the pollen you gather under it, then drifts home to your hive!"*
 
 COOLDOWN
 
