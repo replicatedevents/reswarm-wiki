@@ -348,7 +348,7 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 
 * When summoning one, 5 - 10 Field Dice/3-5 Sunflower Oils/5-10 Taffy is the best way if the player wants a cheap but reliable way.
   * Other options include: 1 Blessed Serum, 3-5 Moon Dusts.
-* Before summoning one, the player should make sure to defeat any tough mobs and bosses beforehand that would make fighting the windy bee much harder, particularly the [Coconut Crab](coconut-crab.md) and [Mondo Chick](mondo-chick.md).
+* Before summoning one, the player should make sure to defeat any tough mobs and bosses beforehand that would make fighting the Wild Gale Bee much harder, particularly the [Coconut Crab](coconut-crab.md) and [Mondo Chick](mondo-chick.md).
 * [Nectars](nectar.md) such as Invigorating Nectar grants x1.01 - x1.10 Bee attack and Motivating for 1% - 5% Bee Ability Rate.
 * Equip accessories that improve bee attack, such as the [Scorching Visor](scorching-visor.md), [Battle Fiend Helm](battle-fiend-helm.md), [Tropical Sneakers](tropical-sneakers.md) or [Jelly Sneakers](jelly-sneakers.md).
   * You can use [Stingers](stinger.md) for an extra 1.5x bee attack, though if you don't have a Spiked Bee it is not recommended.
@@ -357,7 +357,7 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 * Try and build up a [Keen Eye](ability-tokens.md#Focus) stack before starting the battle as critical chance improves the chances of a critical hit, increasing attack damage.
   * Try and build up a precision stack before starting the battle as precision grants Super-Crit chance that are 33% stronger than a critical hit and also reduces the cooldown for your Sniper Bees to attack again by 75%.
   * You can also collect [Crescendo](ability-tokens.md#Melody) to gain 100% critical power for 30 seconds.
-* The player can use the sound effects created by the windy bee to tell what attack it is going to execute next.
+* The player can use the sound effects created by the Wild Gale Bee to tell what attack it is going to execute next.
   * It will also start using a wind gust attack after summoning three tornadoes.
 * During the wind gust attack, the player should go into an open space to avoid the attack easily.
 * If possible, stand on decorations and ramps around the field to gain some height. This makes the Gale Bee think there is no one in the field and it won't target the player.

@@ -120,7 +120,7 @@ Now let's give it a whirl.<br/>
 <li>Collect 5,000 Tokens from Stick Bug Defense Totems.</li>
 <li>Discard 20 <a href="beequip.html">Beequips</a>.</li>
 <li>Use 20 <a href="red-jam.html">Red Jams</a>.</li>
-<li>Defeat 100 <a href="buzzkill.html">Mechsquitoes</a>.</li>
+<li>Defeat 100 <a href="buzzkill.html">Buzzkills</a>.</li>
 <li>Defeat 10 <a href="werewolf.html">Werewolves</a>.</li>
 <li>Defeat 4 <a href="aphid.html">Aphids</a>.</li>
 <li>Defeat 4 <a href="coconut-crab.html">Coconut Crabs</a>.</li>

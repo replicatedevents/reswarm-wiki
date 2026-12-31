@@ -542,6 +542,28 @@ Has a long cooldown between shots.
 </p>
 </td></tr>
 <tr>
+<td><a href="pillbuggy.html">Pillbuggy</a>
+</td>
+<td>Any field in the main area except the <a href="ant-field.html">Ant Field</a> while the <a href="m0u23-challenge.html">M0U23 Challenge</a> is active.
+</td>
+<td>Same as Cogbeetles
+</td>
+<td>No
+</td>
+<td>A faster Cogbeetle that drives at 18 studs a second instead of 11, with the same health and damage. First comes in round 18; from round 40 on nearly all Cogbeetles are Pillbuggies.
+</td></tr>
+<tr>
+<td><a href="web-crawler.html">Web Crawler</a>
+</td>
+<td>One of the big fields in round 40 of the <a href="m0u23-challenge.html">M0U23 Challenge</a>.
+</td>
+<td>22
+</td>
+<td>No
+</td>
+<td>Boss with 455,000 health that waits under a lid until you step into the field, then fights in three phases. Takes half as much damage from <a href="critical-hits.html">Critical Hits</a>.
+</td></tr>
+<tr>
 <td><a href="puffshroom.html">Puffshroom</a>
 </td>
 <td>All fields in the main area except the <a href="ant-field.html">Ant Field</a>.

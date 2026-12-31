@@ -27,7 +27,7 @@ If all the Party Robots are defeated, the player who used the Party Cake will ge
 
 ### Mobs
 
-The Robo Party summons party variants of [M0U23 Challenge](m0u23-challenge.md) robots. Unlike the M0U23 Challenge, every enemy will spawn in a field and stay there for the duration of the party. The higher the rank, the higher the level, health and quantity of the robots summoned. There are four types of robots that are spawned during the event: [Party Mechsquitoes](party-buzzkill.md), [Party Cogbeetles](party-cogbeetle.md), [Party Bugapults](party-bugapult.md), and [Party Mega Mechsquitoes](party-mega-buzzkill.md). Party Bugapults will spawn on Rank 5, while Party Mega Mechsquitoes will spawn on Rank 15.
+The Robo Party summons party variants of [M0U23 Challenge](m0u23-challenge.md) robots. Unlike the M0U23 Challenge, every enemy will spawn in a field and stay there for the duration of the party. The higher the rank, the higher the level, health and quantity of the robots summoned. There are four types of robots that are spawned during the event: [Party Buzzkills](party-buzzkill.md), [Party Cogbeetles](party-cogbeetle.md), [Party Bugapults](party-bugapult.md), and [Party Mega Buzzkills](party-mega-buzzkill.md). Party Bugapults will spawn on Rank 5, while Party Mega Buzzkills will spawn on Rank 15.
 
 #### Models
 
@@ -610,8 +610,8 @@ One of the following:
 
 ## Strategies for Robo Parties
 
-* Using [Stingers](stinger.md) will give x1.5 attack to your bees for 30 seconds. This can be very useful when killing high-level mobs like Party Bugapults or Party Mega Mechsquitoes.
-* If the amount of mobs are too overwhelming, use [Star Blade](passive-abilities.md#Star_Saw) (if you have it). Star Blade circles around you for 30 seconds after activation, and while it's difficult to hit Party Mechsquitoes and Party Mega Mechsquitoes (owing to their flying hitboxes), Party Cogbeetles and Party Bugapults can easily be hit with it, allowing you to quickly take down these threats if the Bees are preoccupied with Party Mechsquitoes and Party Mega Mechsquitoes.
+* Using [Stingers](stinger.md) will give x1.5 attack to your bees for 30 seconds. This can be very useful when killing high-level mobs like Party Bugapults or Party Mega Buzzkills.
+* If the amount of mobs are too overwhelming, use [Star Blade](passive-abilities.md#Star_Saw) (if you have it). Star Blade circles around you for 30 seconds after activation, and while it's difficult to hit Party Buzzkills and Party Mega Buzzkills (owing to their flying hitboxes), Party Cogbeetles and Party Bugapults can easily be hit with it, allowing you to quickly take down these threats if the Bees are preoccupied with Party Buzzkills and Party Mega Buzzkills.
 * [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since most mobs often come in pairs or packs (other than Party Mega Buzzkills). Cyber Bee can also stun many mobs at once and allow them to take extra damage via Overload.
 * Party Bugapults will always shoot straight at where they are facing so you can avoid their attacks simply by not being in front of them.
 * Party Cogbeetles don't aim for the player, allowing players to easily sidestep them.
