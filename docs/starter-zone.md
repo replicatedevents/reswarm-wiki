@@ -20,7 +20,7 @@ The **Starter Zone** is the collection of places that do not need any [bee](bees
 <th><b>Information</b>
 </th></tr>
 <tr>
-<td>Wax
+<td>Resin
 </td>
 <td>Plays during Daytime
 </td></tr>
@@ -50,26 +50,26 @@ Clover Field
 ### Shops
 
 <tabview>
-Basic Egg Shop
-Noob Shop
+Starter Egg Shop
+Barnaby's Shop
 Ticket Tent
-Treat Shop
+Sweet Shop
 </tabview>
 
 ### Gates
 
 <tabview>
-Basic Bee Gate
+Starter Bee Gate
 Ant Gate
-Windy Bee Gate
+Gale Bee Gate
 </tabview>
 
 ### Quest Givers
 
 <tabview>
-Black Bear
-Brown Bear
-Mother Bear
+Honey Bear
+Ted
+Miss Buttercup
 </tabview>
 
 ### Mobs
@@ -86,7 +86,7 @@ Chicks
 <tabview>
 Hive
 
-### Hives Honey Dispenser Royal Jelly Dispenser Star Hall Instant Converter Wealth Clock Honeystorm
+### Hives Honey Dispenser Royal Serum Dispenser Star Hall Instant Converter Wealth Clock Honeystorm
 
 Honeystorm Summoner
 Slingshot
@@ -105,7 +105,7 @@ The Computer
 Honey Wreath
 Gingerbread House
 Stockings
-Gummy Beacon
+Jelly Beacon
 </tabview>
 
 ## Trivia

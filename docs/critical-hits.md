@@ -40,11 +40,11 @@ You can see the stats for all critical hit statistics in the [System Page](syste
 * **Pollen:** a crit multiplies the pollen collected by Critical Power.
 * **Attacks:** a crit multiplies the damage by Critical Power.
 * **Melittology** adds these pollen-only bonuses after the normal stats:
-    * Upgrade Focus: +2% Critical Chance per Focus stack, up to +40%.
+    * Upgrade Keen Eye: +2% Critical Chance per Keen Eye stack, up to +40%.
     * Critical Edge (tool pollen only): +25% Critical Chance and x2 Critical Power.
     * Critical Abilities (bee abilities, not bombs): +5% Critical Chance and x1.5 Critical Power.
     * Ability Ascension (bee abilities, not bombs): +10% Critical Chance.
-    * Precision Conversion: 20% extra instant conversion on crits (not bomb crits).
+    * Steady Aim Conversion: 20% extra instant conversion on crits (not bomb crits).
 
 ## Critical Chance
 
@@ -54,18 +54,18 @@ You can see the stats for all critical hit statistics in the [System Page](syste
 
 #### Tokens
 
-* [Focus](ability-tokens.md#Focus) gives +3% Critical Chance per token and caps at +30% Critical Chance from 10 tokens.
-* [Precise Mark](ability-tokens.md#Target_Practice) from the [Target Practice](ability-tokens.md#Target_Practice) ability gives +7% Critical Chance per token and caps at +21% Critical Chance from three Marks.
-* The [Tabby Blessing](buffs-debuffs.md#From_Ability_Tokens) buff, granted from collecting [Tabby Love](ability-tokens.md#Tabby_Love) while having maximum Tabby Love stacks, grants +1% Critical Chance.
+* [Keen Eye](ability-tokens.md#Focus) gives +3% Critical Chance per token and caps at +30% Critical Chance from 10 tokens.
+* [Sniper Zone](ability-tokens.md#Target_Practice) from the [Shooting Range](ability-tokens.md#Target_Practice) ability gives +7% Critical Chance per token and caps at +21% Critical Chance from three Zones.
+* The [Calico Pride Bonus](buffs-debuffs.md#From_Ability_Tokens) buff, granted from collecting [Calico Pride](ability-tokens.md#Tabby_Love) while having maximum Calico Pride stacks, grants +1% Critical Chance.
 
-#### [Gifted Hive Bonuses](gifted-bee.md#List_of_Hive_Bonuses)
+#### [Blessed Hive Bonuses](blessed-bee.md#List_of_Hive_Bonuses)
 
-* Gifted [Commander Bee](commander-bee.md) gives +3% Critical Chance.
+* Blessed [Marshal Bee](marshal-bee.md) gives +3% Critical Chance.
 
 #### [Beequips](beequip.md)
 
 * Individual Bee:
-  * A [Bottle Cap](bottle-cap.md) gives from +1% Critical Chance to +2% Critical Chance. Using [waxes](waxes.md) can increase the amount up to +12% Critical Chance.
+  * A [Bottle Cap](bottle-cap.md) gives from +1% Critical Chance to +2% Critical Chance. Using [waxes](resins.md) can increase the amount up to +12% Critical Chance.
   * A [Charm Bracelet](charm-bracelet.md) gives from +1% Critical Chance to +14% Critical Chance.
   * A [Bang Snap](bang-snap.md) gives from +1% Critical Chance to +3% Critical Chance. Using waxes can increase the amount up to +23% Critical Chance.
   * [Pink Shades](pink-shades.md) can give from +22% Critical Chance to +26% Critical Chance. Using waxes can increase the amount up to +50% Critical Chance.
@@ -76,10 +76,10 @@ You can see the stats for all critical hit statistics in the [System Page](syste
 
 ### Guards
 
-* The [Looker Guard](looker-guard.md) gives +1% Critical Chance.
-* The [Elite Red Guard](elite-red-guard.md) gives +5% Critical Chance.
-* The [Riley Guard](riley-guard.md) gives +8% Critical Chance.
-* The [Crimson Guard](crimson-guard.md) gives +10% Critical Chance.
+* The [Observant Pauldron](observant-pauldron.md) gives +1% Critical Chance.
+* The [Royal Scarlet Pauldron](royal-scarlet-pauldron.md) gives +5% Critical Chance.
+* The [Briar Pauldron](briar-pauldron.md) gives +8% Critical Chance.
+* The [Supreme Scarlet Pauldron](supreme-scarlet-pauldron.md) gives +10% Critical Chance.
 
 ### [Amulets](amulet.md)
 
@@ -91,14 +91,14 @@ You can see the stats for all critical hit statistics in the [System Page](syste
 
 ### [Buffs](buffs-debuffs.md)
 
-* Using a [Tropical Drink](tropical-drink.md) gives +5% Critical Chance.
-* Using a [Super Smoothie](super-smoothie.md) gives +6% Critical Chance. The buff can also be given from certain codes.
-* Collecting [green jelly beans](jelly-beans.md) gives +3% Critical Chance per jelly bean and caps and +5% Critical Chance from 3 jelly beans.
+* Using a [Piña Colada](pina-colada.md) gives +5% Critical Chance.
+* Using a [Mega Smoothie](mega-smoothie.md) gives +6% Critical Chance. The buff can also be given from certain codes.
+* Collecting [green candy beans](candy-beans.md) gives +3% Critical Chance per candy bean and caps and +5% Critical Chance from 3 candy beans.
 * Collecting green petals from blooms gives 1% Critical Chance
 
-### [Robo Bear Challenge](robo-bear-challenge.md)
+### [M0U23 Challenge](m0u23-challenge.md)
 
-There are several upgrades that can be bought with [Cogs](cog.md) during the Robo Bear Challenge which can upgrade Critical Chance.
+There are several upgrades that can be bought with [Gears](gear.md) during the M0U23 Challenge which can upgrade Critical Chance.
 
 * Rare Upgrades:
   * Commit: This upgrade starts at +5% Critical Chance and maxes at 2 upgrades with +10% Critical Chance.
@@ -110,7 +110,7 @@ There are several upgrades that can be bought with [Cogs](cog.md) during the Rob
 
 #### Debuffs
 
-There are certain upgrades that can be bought with cogs during the Robo Bear Challenge which can downgrade Critical Chance.
+There are certain upgrades that can be bought with gears during the M0U23 Challenge which can downgrade Critical Chance.
 
 * Rare Upgrades:
   * SSD: Blue: This upgrade starts at -3% Critical Chance and maxes at 3 upgrades with -6% Critical Chance.
@@ -126,13 +126,13 @@ There are certain upgrades that can be bought with cogs during the Robo Bear Cha
 
 #### Tokens
 
-* [Melody](ability-tokens.md#Melody) gives +100% Critical Power.
-* The [Tabby Blessing](buffs-debuffs.md#From_Ability_Tokens) buff, granted from collecting [Tabby Love](ability-tokens.md#Tabby_Love) while having maximum Tabby Love stacks, grants +25% Critical Power.
+* [Crescendo](ability-tokens.md#Melody) gives +100% Critical Power.
+* The [Calico Pride Bonus](buffs-debuffs.md#From_Ability_Tokens) buff, granted from collecting [Calico Pride](ability-tokens.md#Tabby_Love) while having maximum Calico Pride stacks, grants +25% Critical Power.
 
-#### Gifted Hive Bonuses
+#### Blessed Hive Bonuses
 
-* Gifted [Looker Bee](looker-bee.md) gives +25% Critical Power.
-* Gifted [Tabby Bee](tabby-bee.md) gives +50% Critical Power.
+* Blessed [Observant Bee](observant-bee.md) gives +25% Critical Power.
+* Blessed [Calico Bee](calico-bee.md) gives +50% Critical Power.
 
 #### Beequips
 
@@ -150,10 +150,10 @@ There are certain upgrades that can be bought with cogs during the Robo Bear Cha
 
 ### Guards
 
-* The [Looker Guard](looker-guard.md) gives +25% Critical Power.
-* The [Elite Blue Guard](looker-guard.md) gives +50% Critical Power.
-* The [Bucko Guard](bucko-guard.md) gives +75% Critical Power.
-* The [Cobalt Guard](cobalt-guard.md) gives +100% Critical Power.
+* The [Observant Pauldron](observant-pauldron.md) gives +25% Critical Power.
+* The [Royal Azure Pauldron](observant-pauldron.md) gives +50% Critical Power.
+* The [Bramble Guard](bramble-guard.md) gives +75% Critical Power.
+* The [Supreme Azure Pauldron](supreme-azure-pauldron.md) gives +100% Critical Power.
 
 ### Amulets
 
@@ -173,8 +173,8 @@ There are certain upgrades that can be bought with cogs during the Robo Bear Cha
 
 #### [Stickers](sticker.md)
 
-* The Wobbly Looker Bee Sticker gives +1% Critical Power.
-* The Tabby From Behind Sticker gives +1% Critical Power.
+* The Wobbly Observant Bee Sticker gives +1% Critical Power.
+* The Calico From Behind Sticker gives +1% Critical Power.
 * The Uplooking Bear Sticker gives +1% Critical Power.
 * The Wishbone Sticker gives +1% Critical Power.
 * The Triple Exclamation Sticker gives +1% Critical Power.
@@ -185,18 +185,18 @@ There are certain upgrades that can be bought with cogs during the Robo Bear Cha
 * The Blue Square Sticker gives +2% Critical Power.
 * The Black Diamond Sticker gives +2% Critical Power.
 
-### Robo Bear Challenge
+### M0U23 Challenge
 
-There are several upgrades that can be bought with [Cogs](cog.md) during the Robo Bear Challenge which can upgrade Critical Power.
+There are several upgrades that can be bought with [Gears](gear.md) during the M0U23 Challenge which can upgrade Critical Power.
 
 * Rare Upgrades:
   * Nullify: This upgrade starts at x1.5 Critical Power and maxes at 2 upgrades with x2 Critical Power.
 * Epic Upgrades:
-  * Demarcate: This upgrade makes Mark Tokens give x1.03 Critical Power for 15 seconds which can stack up to 10 times at x1.3 Critical Power.
+  * Zone Lock: This upgrade makes Mark Tokens give x1.03 Critical Power for 15 seconds which can stack up to 10 times at x1.3 Critical Power.
 
 #### Debuffs
 
-There are certain upgrades that can be bought with cogs during the Robo Bear Challenge which can downgrade Critical Power.
+There are certain upgrades that can be bought with gears during the M0U23 Challenge which can downgrade Critical Power.
 
 * Common Upgrades:
   * Defragment: This upgrade starts at x0.9 Critical Power and maxes at 10 upgrades with x0.5 Critical Power.
@@ -231,44 +231,44 @@ A **Super-Crit** is a stronger critical hit. Whenever a hit is already a crit, t
 **Super-Crit Chance** is how often a critical hit becomes a Super-Crit. It can be raised by:
 
 * **Bees**
-    * [Precise Bee](precise-bee.md): +3% Super-Crit Chance, and another +3% when [Gifted](gifted-bee.md).
+    * [Sniper Bee](sniper-bee.md): +3% Super-Crit Chance, and another +3% when [Blessed](blessed-bee.md).
 * **Buffs**
-    * Precise Mark (from Precise Bee's ability): +7% Super-Crit Chance and +7% Critical Chance per stack, up to 3 stacks (+21%).
-    * Precision: +2% Super-Crit Chance per stack, up to 10 stacks (+20%) for 60 seconds.
+    * Sniper Zone (from Sniper Bee's ability): +7% Super-Crit Chance and +7% Critical Chance per stack, up to 3 stacks (+21%).
+    * Steady Aim: +2% Super-Crit Chance per stack, up to 10 stacks (+20%) for 60 seconds.
     * Crimbolt's Heat ([Crimbolt Bee](crimbolt-bee.md)): +0% to +5% Super-Crit Chance, higher the more time the buff has left.
-    * [Super Smoothie](super-smoothie.md): +1%.
-    * Tabby Blessing+: +1% (also +1% Critical Chance and +25% Critical Power).
+    * [Mega Smoothie](mega-smoothie.md): +1%.
+    * Calico Pride Bonus+: +1% (also +1% Critical Chance and +25% Critical Power).
     * Galentine's Blessing: +1%.
     * Console Launch Boost (event buff): +1%.
     * Bloxiade (Retro Challenge only): +1% (also +5% Critical Chance).
 * **[Beequips](beequip.md)**
     * Six-Point Shuriken: +15% to +20%, plus +1% to +2% per wax upgrade (up to 12).
     * [Demon Talisman](demon-talisman.md): +5% to +10%, plus +2% per wax upgrade (up to 10).
-    * [Pink Shades](pink-shades.md): +10% to +15%, more from wax upgrades, and +1% from Caustic Wax.
-* **[Robo Bear Challenge](robo-bear-challenge.md)**
+    * [Pink Shades](pink-shades.md): +10% to +15%, more from wax upgrades, and +1% from Corrosive Resin.
+* **[M0U23 Challenge](m0u23-challenge.md)**
     * Bruteforce (Legendary): +6% Super-Crit Chance and x1.25 Red pollen.
 * **Other**
     * Violet petals from blooms: +5%, growing slightly with each stack.
-    * Gummy Globe ornament on the Beesmas Tree: +1%.
+    * Jelly Globe ornament on the Beesmas Tree: +1%.
 
 ### Super-Crit Power
 
 **Super-Crit Power** is how strong a Super-Crit is. It can be raised by:
 
 * **Buffs**
-    * Dark Heat (from the [Dark Scythe](dark-scythe.md) and [Honey Hammer](honey-hammer.md)): x1.05 Super-Crit Power per stack, up to 100 stacks.
+    * Dark Heat (from the [Scorching Hot Scythe](scorching-hot-scythe.md) and [Nectar Hammer](nectar-hammer.md)): x1.05 Super-Crit Power per stack, up to 100 stacks.
     * Crimbolt's Heat ([Crimbolt Bee](crimbolt-bee.md)): x1 to x2 Super-Crit Power, higher the more time the buff has left.
 * **[Beequips](beequip.md)**
     * Six-Point Shuriken: +75% to +110%, plus +7% to +10% per wax upgrade (up to 12).
     * [Pink Shades](pink-shades.md): Super-Crit Power from wax upgrades.
-    * [Demon Talisman](demon-talisman.md): +2% hive bonus per Caustic Wax (up to 5).
-    * [Whistle](whistle.md), [Kazoo](kazoo.md) (+1%) and [Camo Bandana](camo-bandana.md) (+1%): Super-Crit Power hive bonuses from Caustic Wax.
+    * [Demon Talisman](demon-talisman.md): +2% hive bonus per Corrosive Resin (up to 5).
+    * [Whistle](whistle.md), [Kazoo](kazoo.md) (+1%) and [Camo Bandana](camo-bandana.md) (+1%): Super-Crit Power hive bonuses from Corrosive Resin.
 * **[Amulets](amulet.md)**
-    * [Diamond Cog Amulet](cog-amulet.md): +10% to +15% (one of its random stats).
-    * [Supreme Cog Amulet](cog-amulet.md): +15% to +25% (one of its random stats).
-* **[Robo Bear Challenge](robo-bear-challenge.md)**
+    * [Diamond Gear Amulet](gear-amulet.md): +10% to +15% (one of its random stats).
+    * [Supreme Gear Amulet](gear-amulet.md): +15% to +25% (one of its random stats).
+* **[M0U23 Challenge](m0u23-challenge.md)**
     * Pseudo-RNG (Legendary): x1.25 Super-Crit Power, +3% Critical Chance and x2 Clover Field pollen.
-* **[Stickers](sticker.md)** in the Sticker Stack, +1% each: Purple 4-Point Flower, Stretched Head Bear, Squashed Head Bear, Royal Bear, Purple Fleuron, Precise Eye and Royal Symbol.
+* **[Stickers](sticker.md)** in the Sticker Stack, +1% each: Purple 4-Point Flower, Stretched Head Bear, Squashed Head Bear, Royal Bear, Purple Fleuron, Sniper Eye and Royal Symbol.
 * **Other**
     * Bread Climp ornament on the Beesmas Tree: +5%.
 

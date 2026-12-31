@@ -9,11 +9,11 @@ tags: ["Bees", "Event"]
 
 Re://:Swarm adds the **[Crimbolt Bee](crimbolt-bee.md)** and the **[Painter Bee](painter-bee.md)** (from the [Painter Bee event](painter-bee-event.md)).
 
-When hatching an Event Bee Egg, the egg turns into a special [Royal Jelly](royal-jelly.md) that will always transform a bee into that specific Event Bee. Since a hive can only contain one of any given Event Bee, the special royal jelly only exists for the purpose of recovering the Event Bee if the player transformed it.
+When hatching an Event Bee Egg, the egg turns into a special [Royal Serum](royal-serum.md) that will always transform a bee into that specific Event Bee. Since a hive can only contain one of any given Event Bee, the special royal serum only exists for the purpose of recovering the Event Bee if the player transformed it.
 
-There is a strategy that takes advantage of the special Event Bee Jelly to essentially switch the [bond](bond.md) of two bees around. For example, if the player had a level 1 [Cobalt Bee](cobalt-bee.md) and a level 7 bee, such as a [Hasty Bee](hasty-bee.md), the player could use a royal jelly on the Cobalt Bee. This would make the special royal jelly available. If they use the special jelly on the Hasty Bee, the player would now have a level 7 Cobalt Bee and a random level 1 bee.
+There is a strategy that takes advantage of the special Event Bee Serum to essentially switch the [bond](bond.md) of two bees around. For example, if the player had a level 1 [Azure Bee](azure-bee.md) and a level 7 bee, such as a [Swift Bee](swift-bee.md), the player could use a royal serum on the Azure Bee. This would make the special royal serum available. If they use the special jelly on the Swift Bee, the player would now have a level 7 Azure Bee and a random level 1 bee.
 
-All Event Bees can become gifted, though none except [Digital Bee](digital-bee.md) have a favorite treat. Giving an Event Bee a [Star Treat](star-treat.md) has a 100% chance to turn the bee gifted, a [Gingerbread Bear](gingerbread-bear.md) has a 1% chance of turning the bee gifted, and an [Aged Gingerbread Bear](aged-gingerbread-bear.md) has a 1.1% chance to turn the bee gifted. Those currently are the only ways to get a gifted Event Bee (with the exception of the first edition [Bear Bee](bear-bee.md), which is automatically gifted), mentioned by quest-giving [Onett](onett.md) past the 30 Bee Gate, as well as [Panda Bear](panda-bear.md) towards the end of his questline. Note that once an Event Bee becomes gifted, its Event Bee [Royal Jelly](royal-jelly.md) becomes basically useless, since using a [Royal Jelly](royal-jelly.md) on a gifted bee will make it lose its gifted status.
+All Event Bees can become blessed, though none except [Cyber Bee](cyber-bee.md) have a favorite sweet. Giving an Event Bee a [Blessing Sweet](blessing-sweet.md) has a 100% chance to turn the bee blessed, a [Gingerbread Cub](gingerbread-cub.md) has a 1% chance of turning the bee blessed, and an [Aged Gingerbread Bear](aged-gingerbread-bear.md) has a 1.1% chance to turn the bee blessed. Those currently are the only ways to get a blessed Event Bee (with the exception of the first edition [Cub Bee](cub-bee.md), which is automatically blessed), mentioned by quest-giving [Onett](chicken.md) past the 30 Bee Gate, as well as [Bambo](bambo.md) towards the end of his questline. Note that once an Event Bee becomes blessed, its Event Bee [Royal Serum](royal-serum.md) becomes basically useless, since using a [Royal Serum](royal-serum.md) on a blessed bee will make it lose its blessed status.
 
 <table border="0" cellpadding="1" cellspacing="1" class="article-table">
 <tbody><tr>
@@ -24,18 +24,18 @@ All Event Bees can become gifted, though none except [Digital Bee](digital-bee.m
 <th style="width:40%">Description
 </th></tr>
 <tr>
-<td><img alt="Bear Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Bear Bee</a>
+<td><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="cub-bee.html">Cub Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A friendly bee who transforms you into different bears!
 </td></tr>
 <tr>
-<td><img alt="Cobalt Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Cobalt Bee</a>
+<td><img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="azure-bee.html">Azure Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>A superhero and defender of all things Blue! Together with Crimson Bee it works to unite bees of all colors.
+<td>A superhero and defender of all things Blue! Together with Scarlet Bee it works to unite bees of all colors.
 </td></tr>
 <tr>
 <td><img alt="Crimbolt Bee" height="35" src="img/Crimbolt_Bee.png" width="35"/> <a href="crimbolt-bee.html">Crimbolt Bee</a>
@@ -45,63 +45,63 @@ All Event Bees can become gifted, though none except [Digital Bee](digital-bee.m
 <td>A Re://:Swarm bee that fires rockets at the field and boosts all three pollen colours.
 </td></tr>
 <tr>
-<td><img alt="Crimson Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Crimson Bee</a>
+<td><img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="scarlet-bee.html">Scarlet Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>A superhero and defender of all things Red! Together with Cobalt Bee it works to unite bees of all colors.
+<td>A superhero and defender of all things Red! Together with Azure Bee it works to unite bees of all colors.
 </td></tr>
 <tr>
-<td><img alt="Digital Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Digital Bee</a>
+<td><img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="cyber-bee.html">Cyber Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A virtual bee with malfunctioning AI. It corrupts the game itself.
 </td></tr>
 <tr>
-<td><img alt="Festive Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Festive Bee</a>
+<td><img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="jolly-bee.html">Jolly Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A jolly bee who loves giving gifts! It's purely motivated by the joy of others.
 </td></tr>
 <tr>
-<td><img alt="Gummy Bee" height="35" src="img/Gummy_Bee.png" width="35"/><a href="gummy-bee.html">Gummy Bee</a>
+<td><img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/><a href="jelly-bee.html">Jelly Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A squishy bee who's sweet as sugar. Covers flowers in goo to grant you bonus honey!
 </td></tr>
 <tr>
-<td><img alt="Photon Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Photon Bee</a>
+<td><img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="electron-bee.html">Electron Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>An entity made of pure light temporarily taking on the form of a bee.
 </td></tr>
 <tr>
-<td><img alt="Puppy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Puppy Bee</a>
+<td><img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="doggy-bee.html">Doggy Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A playful bee who only cares about two things, its tennis ball and you!
 </td></tr>
 <tr>
-<td><img alt="Tabby Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Tabby Bee</a>
+<td><img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="calico-bee.html">Calico Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This affectionate bee was raised by cats. It becomes a better worker as it warms up to you.
 </td></tr>
 <tr>
-<td><img alt="Vicious Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Vicious Bee</a>
+<td><img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="spiked-bee.html">Spiked Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This cold-blooded bee takes great pleasure in inflicting pain.
 </td></tr>
 <tr>
-<td><img alt="Windy Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Windy Bee</a>
+<td><img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="gale-bee.html">Gale Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
@@ -110,13 +110,13 @@ All Event Bees can become gifted, though none except [Digital Bee](digital-bee.m
 
 ## Trivia
 
-* This and the [Common](bees-common.md) rarity are the only bee rarities that cannot be obtained through normal [Royal Jellies](royal-jelly.md).
-* This rarity has the least ways of getting a bee of this rarity with only two ways which are Event Bee Eggs and Event Bee Jellies.
-* Bear Bee, Digital Bee, Gummy Bee, Vicious Bee, and Windy Bee are the only Event Bees that aren't obtained by tickets.
-  * Prior to the 2019-04-05 update, Gummy Bee was obtainable by tickets.
+* This and the [Common](bees-common.md) rarity are the only bee rarities that cannot be obtained through normal [Royal Serums](royal-serum.md).
+* This rarity has the least ways of getting a bee of this rarity with only two ways which are Event Bee Eggs and Event Bee Serums.
+* Cub Bee, Cyber Bee, Jelly Bee, Spiked Bee, and Gale Bee are the only Event Bees that aren't obtained by tickets.
+  * Prior to the 2019-04-05 update, Jelly Bee was obtainable by tickets.
 * The audio that plays when an Event Bee notification pops up is the same audio when a [Legendary Bee](bees-legendary.md) notification pops up.
-* Bear Bee and Gummy Bee are the only Event Bees that don't have an ability that directly collects pollen.
-* Digital Bee & Bear Bee are the only Event Bees to have a gifted ability.
+* Cub Bee and Jelly Bee are the only Event Bees that don't have an ability that directly collects pollen.
+* Cyber Bee & Cub Bee are the only Event Bees to have a blessed ability.
 * Every Event Bee has 1-3 Ability Tokens that is unique to them. Event Bees share this trait with [Mythic Bees](bees-mythic.md).
 * The Event Bees rarity is tied with the [Epic bees](bees-epic.md) rarity for having the most bees, being 11.
 

@@ -347,7 +347,7 @@ Show/hide tables
 <td>+22.5%
 </td></tr></tbody></table>
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -678,7 +678,7 @@ Show/hide tables
 <td>+17.5%
 </td></tr></tbody></table>
 
-### +Mark Duration%
+### +Zone Duration%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -1032,7 +1032,7 @@ Show/hide tables
 <td>+2.6%
 </td></tr></tbody></table>
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

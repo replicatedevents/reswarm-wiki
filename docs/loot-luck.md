@@ -21,20 +21,20 @@ Loot Luck can be increased through belts, [buffs](buffs-debuffs.md), and other w
 
 Each belt gives an amount of Loot Luck.
 
-* The [Belt Pocket](belt-pocket.md) gives +25% Loot Luck.
-* The [Belt Bag](belt-bag.md) gives +50% Loot Luck.
-* The [Mondo Belt Bag](mondo-belt-bag.md) gives +75% Loot Luck.
-* The [Honeycomb Belt](honeycomb-belt.md) gives +100% Loot Luck.
-* The [Petal Belt](petal-belt.md) gives +101% Loot Luck.
-* The [Coconut Belt](coconut-belt.md) gives +102% Loot Luck.
+* The [Waistpouch](waistpouch.md) gives +25% Loot Luck.
+* The [Satchel](satchel.md) gives +50% Loot Luck.
+* The [Grand Explorer's Pack](grand-explorer-s-pack.md) gives +75% Loot Luck.
+* The [HexCell Bandolier](hexcell-bandolier.md) gives +100% Loot Luck.
+* The [Blossom Weaver's Sash](blossom-weaver-s-sash.md) gives +101% Loot Luck.
+* The [Tropic Husk Girdle](tropic-husk-girdle.md) gives +102% Loot Luck.
 
-### [Gifted Hive Bonuses](gifted-bee.md)
+### [Blessed Hive Bonuses](blessed-bee.md)
 
-* Gifted [Baby Bee](baby-bee.md) gives +25% Loot Luck.
+* Blessed [Newborn Bee](newborn-bee.md) gives +25% Loot Luck.
 
 ### Buffs
 
-* [Baby Love](ability-tokens.md#Baby_Love) gives +50% Loot Luck.
+* [Cuddle](ability-tokens.md#Baby_Love) gives +50% Loot Luck.
 * [Cool Breeze](ability-tokens.md#Snowglobe_Shake) gives from 1% Loot Luck up to 10% Loot Luck at 100% Cool Breeze.
 
 ### [Badges](badges.md)

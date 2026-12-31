@@ -16,15 +16,17 @@ tags: ["Mobs"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="timer">
 <h3 class="pi-data-label pi-secondary-font">Respawns Every</h3>
-<div class="pi-data-value pi-font">5 minutes (4 minutes 15 seconds with <a href="gifted-bee.html">Gifted</a> <a href="vicious-bee.html">Vicious Bee</a>)</div>
+<div class="pi-data-value pi-font">5 minutes (4 minutes 15 seconds with <a href="blessed-bee.html">Blessed</a> <a href="spiked-bee.html">Spiked Bee</a>)</div>
 </div>
 </aside>
 
 The **ladybug** is a mob that defends three different [fields](fields.md).
 
-This is one of the first mobs a player will encounter, as they are in 2 out of 5 of the [starting fields](starter-zone.md) (the others being [Rhino Beetles](rhino-beetle.md) and the possibility of [aphids](aphid.md), [Wild Windy Bee](wild-windy-bee.md), and [Rogue Vicious Bee](rogue-vicious-bee.md)).
+Just before it leaps at the player, the ladybug turns to face them and crouches, which gives a moment to dodge.
 
-It takes 5 minutes for a ladybug to respawn after being defeated (4 minutes 15 seconds with a [Gifted](gifted-bee.md) [Vicious Bee](vicious-bee.md)). Defeating one gives 1 [Battle Point](battle-points.md) and about 75 [Honey](honey.md) (increased by [Honey From Tokens](system-page.md#Honey_From_Tokens)) spread across 4 honey tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).
+This is one of the first mobs a player will encounter, as they are in 2 out of 5 of the [starting fields](starter-zone.md) (the others being [Rhino Beetles](rhino-beetle.md) and the possibility of [aphids](aphid.md), [Wild Gale Bee](wild-gale-bee.md), and [Rogue Spiked Bee](rogue-spiked-bee.md)).
+
+It takes 5 minutes for a ladybug to respawn after being defeated (4 minutes 15 seconds with a [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)). Defeating one gives 1 [Battle Point](battle-points.md) and about 75 [Honey](honey.md) (increased by [Honey From Tokens](system-page.md#Honey_From_Tokens)) spread across 4 honey tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).
 
 A ladybug's level can range from 1–3, depending on the field it is located in.
 
@@ -94,20 +96,20 @@ A ladybug's level can range from 1–3, depending on the field it is located in.
 <tr>
 <td><img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a> (2% Chance, Increments of 1, 5 or 10)<br/>
 <p><img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/><a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> (Increments of 1, 5 or 10)<br/>
-<img alt="Gumdrops" height="35" src="img/Gumdrops.png" width="35"/><a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a> (Increments of 1, 5 or 10)<br/>
-<img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a> (Increments of 1 or 50)<br/>
-<img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a> (Uncommon)<br/>
+<img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a> (Increments of 1, 5 or 10)<br/>
+<img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> (Increments of 1 or 50)<br/>
+<img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a> (Uncommon)<br/>
 <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Pass</span></a> (Rare)<br/>
-<img alt="Magic Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a> (Rare)<br/>
-<img alt="Red Extract" height="35" src="img/Red_Extract.png" width="35"/><a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extract</span></a> (Rare)<br/>
+<img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a> (Rare)<br/>
+<img alt="Red Jam" height="35" src="img/Red_Extract.png" width="35"/><a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jam</span></a> (Rare)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a> (Rare)<br/>
 <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/><a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckle</span></a> (Rare)<br/>
-<img alt="Bitterberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a> (Rare, increments of 1 or 5)<br/>
-<img alt="Neonberry" height="35" src="img/Neonberry.png" width="35"/><a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Neonberry</span></a> (Very Rare)<br/>
+<img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="sourberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a> (Rare, increments of 1 or 5)<br/>
+<img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/><a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberry</span></a> (Very Rare)<br/>
 <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/><a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a> (Very Rare)<br/>
 <img alt="Elf Cap" height="35" src="img/Elf_Cap.png" width="35"/><a href="elf-cap.html"><span class="color-template color-template-elf-cap color-template-background-clip">Elf Cap</span></a> (Rare, Exclusive to Beesmas only)<br/>
-<img alt="Gingerbread Bear" height="35" src="img/Gingerbread_Bear.png" width="35"/><a href="gingerbread-bear.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Bear</span></a> (Rare, Exclusive to Beesmas only)<br/>
-<img alt="Basic Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Rascal_Bee_Egg"><span class="color-template color-template-rascal-bee-egg color-template-background-clip">Rascal Bee Egg</span></a> (Exceptionally Rare)<br/>
+<img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/><a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cub</span></a> (Rare, Exclusive to Beesmas only)<br/>
+<img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Rascal_Bee_Egg"><span class="color-template color-template-rascal-bee-egg color-template-background-clip">Scamp Bee Egg</span></a> (Exceptionally Rare)<br/>
 <img alt="Pink Balloon" height="35" src="img/Pink_Balloon.png" width="35"/><a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a> (Nearly Impossible)
 </p>
 </td></tr></tbody></table>
@@ -136,12 +138,12 @@ A ladybug's level can range from 1–3, depending on the field it is located in.
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -161,14 +163,14 @@ A ladybug's level can range from 1–3, depending on the field it is located in.
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

@@ -1116,7 +1116,7 @@ Show/hide tables
 <td>+2.56
 </td></tr></tbody></table>
 
-### + Bond From Treats %
+### + Bond From Sweets %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

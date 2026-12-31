@@ -1177,7 +1177,7 @@ Show/hide tables
 <td>+26.3%
 </td></tr></tbody></table>
 
-### +Mark Duration%
+### +Zone Duration%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

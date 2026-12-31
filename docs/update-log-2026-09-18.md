@@ -18,7 +18,7 @@ A new Mythic bee, new bag models, the Honeycomb Blueprint and many fixes.
 * New sticker: Flying Mortar Bee, a rare drop from Mortar Bee's shells.
 * **New item: Honeycomb Blueprint**, a free permanent item unlocked at Rebirth 10. Open it from your inventory to rearrange your hive: tap a bee, then another slot, to swap them. Bees keep their gift, mutations, levels and Beequips when moved. Zoom in and out to see more of your hive.
 * **New models for every bag** (see them in the shops).
-* [Bucko Bee](bucko-bee.md) and [Riley Bee](riley-bee.md) quests now give a permanent stacking buff: +0.01x blue pollen (Bucko Stack) or +0.01x red pollen (Riley Stack) per quest completed.
+* [Bucko Bee](cobalt-captain-bee.md) and [Riley Bee](crimson-captain-bee.md) quests now give a permanent stacking buff: +0.01x blue pollen (Bucko Stack) or +0.01x red pollen (Riley Stack) per quest completed.
 * Added a skip option to the [Tutorial](tutorial.md).
 * Buying a Basic Egg auto-hatches it if you have an empty hive slot.
 * New settings: Festive Gifts toggle (sound and popup) and Loot Popups toggle (all loot popups).
@@ -38,7 +38,7 @@ A new Mythic bee, new bag models, the Honeycomb Blueprint and many fixes.
 ## Fixes
 
 * Fixed collector tools breaking apart or having gaps when your avatar is scaled down.
-* Fixed floating tool parts ([Gummyballer](gummyballer.md) ball, [Tide Popper](tide-popper.md) orbs) being pulled around when another player walked into them.
+* Fixed floating tool parts ([Gummyballer](jelly-impactor.md) ball, [Tide Popper](bubble-breaker.md) orbs) being pulled around when another player walked into them.
 * Fixed the Honey Hammer taking your head.
 * Fixed some tools having collision.
 * Fixed some hive issues.

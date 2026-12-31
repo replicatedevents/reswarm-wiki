@@ -11,9 +11,9 @@ tags: ["Bees", "Event", "Colorless", "Re://:Swarm"]
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
+<label for="bee-tab-gifted">Blessed</label>
 <div class="bee-infobox-image bee-tab-original"><img alt="Crimbolt Bee" src="img/Crimbolt_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Crimbolt Bee" src="img/Gifted_Crimbolt_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Crimbolt Bee" src="img/Gifted_Crimbolt_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"A harmonious bee embodying the united force of red, white, and blue."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
@@ -27,11 +27,11 @@ tags: ["Bees", "Event", "Colorless", "Re://:Swarm"]
 
 **Crimbolt Bee** is a Colorless [Event bee](bees-event.md) that is only in Re://:Swarm. Its body is red on the left, blue on the right and white on the front, with a "C" crest, and it carries a rocket tube on its back.
 
-Its egg description reads: *"The symbol of all colors in unison. Uses Token Link, Haste, and Crimbolt Rockets, and empowers its hive through Combined Forces."*
+Its egg description reads: *"The symbol of all colors in unison. Uses Token Magnet, Swiftness, and Rocket Volley, and empowers its hive through Combined Forces."*
 
-It fires rockets at the field with its own ability, Crimbolt Rockets, and also has [Token Link](ability-tokens.md#token-link) and [Haste](ability-tokens.md#haste). Its passive, Combined Forces, boosts Instant Conversion of all three colours and your critical hits.
+It fires rockets at the field with its own ability, Rocket Volley, and also has [Token Magnet](ability-tokens.md#token-link) and [Swiftness](ability-tokens.md#haste). Its passive, Combined Forces, boosts Instant Conversion of all three colours and your critical hits.
 
-Crimbolt Bee has no favourite treat. It likes the [Rose Field](rose-field.md) and [Clover Field](clover-field.md), and dislikes the [Pineapple Patch](pineapple-patch.md). Only one can be in a hive.
+Crimbolt Bee has no favourite sweet. It likes the [Rose Field](rose-field.md) and the [Clover Field](clover-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).md). Only one can be in a hive.
 
 ## Stats
 
@@ -44,21 +44,21 @@ Crimbolt Bee has no favourite treat. It likes the [Rose Field](rose-field.md) an
 | Attack | 12 |
 | Gather | 75 pollen every 4 seconds |
 | Convert | 280 honey every 3 seconds |
-| Gifted bonus | x1.2 Pollen, +8% Instant Conversion, +2 Attack |
+| Blessed bonus | x1.2 Pollen, +8% Instant Conversion, +2 Attack |
 
-The bee info panel lists its bonuses as: *+7,400% Energy, +50% Movespeed, +25% Convert Speed, +50% Gather Amount, +180 Convert Amount, +11 Attack.* Two of those don't match its real stats: it gathers 75 pollen against a Basic Bee's 10 (x7.5), and makes 280 honey against 80 (+200).
+The bee info panel lists its bonuses as: *+7,400% Energy, +50% Movespeed, +25% Convert Speed, +50% Gather Amount, +180 Convert Amount, +11 Attack.* Two of those don't match its real stats: it gathers 75 pollen against a Starter Bee's 10 (x7.5), and makes 280 honey against 80 (+200).
 
 Crimbolt Bee has the highest Energy of any bee in the game.
 
 ## Abilities
 
-### Crimbolt Rockets
+### Rocket Volley
 
-<div class="ability-token-row"><figure class="ability-token"><img alt="Crimbolt Rockets" src="img/Crimbolt_Rockets.png" width="60"/><figcaption>Crimbolt Rockets</figcaption></figure></div>
+<div class="ability-token-row"><figure class="ability-token"><img alt="Rocket Volley" src="img/Crimbolt_Rockets.png" width="60"/><figcaption>Rocket Volley</figcaption></figure></div>
 
-*"Causes Crimbolt Bee to fly into the air and fire 3 rockets at random flowers in the field. Each impact collects pollen in the same 13-flower pattern as a regular Bomb token, and every flower struck spawns a Crimbolt Flame."*
+*"Causes Crimbolt Bee to fly into the air and fire 3 rockets at random flowers in the field. Each impact collects pollen in the same 13-flower pattern as a regular Blast token, and every flower struck spawns a Crimbolt Flame."*
 
-The rockets fire 0.45 seconds apart and land on 3 different flowers. Each impact counts as a Bomb and a Buzz Bomb, so it works with Bomb Combo and Bomb Power.
+The rockets fire 0.45 seconds apart and land on 3 different flowers. Each impact counts as a Blast and a Pollen Blast, so it works with Blast Combo and Blast Power.
 
 * Attempt cooldown: 6 seconds
 * Use cooldown: 24 seconds
@@ -70,18 +70,18 @@ Each rocket that lands in a field has a 1 in 1,750 chance to give the [Menacing 
 
 See [Ability Tokens](ability-tokens.md#crimbolt-rockets) for more.
 
-### Token Link
+### Token Magnet
 
-<div class="ability-token-row"><figure class="ability-token"><img alt="Token Link" src="img/Token_Link.png" width="60"/><figcaption>Token Link</figcaption></figure></div>
+<div class="ability-token-row"><figure class="ability-token"><img alt="Token Magnet" src="img/Token_Link.png" width="60"/><figcaption>Token Magnet</figcaption></figure></div>
 
 *"Collects all other ability tokens, granting 25 Honey (+10 per lvl) per token collected."*
 
 * Cooldown: 5 seconds
 * Chance: 1 in 3
 
-### Haste
+### Swiftness
 
-<div class="ability-token-row"><figure class="ability-token"><img alt="Haste" src="img/Haste.png" width="60"/><figcaption>Haste</figcaption></figure></div>
+<div class="ability-token-row"><figure class="ability-token"><img alt="Swiftness" src="img/Haste.png" width="60"/><figcaption>Swiftness</figcaption></figure></div>
 
 *"Grants +10% player movespeed for 20 seconds. Stacks up to 10 times."*
 
@@ -98,9 +98,9 @@ While Crimbolt Bee is in your hive, you get:
 * +5% Honey Per Pollen
 * +35% Defense Piercing
 
-## Passive: Trio (Gifted only)
+## Passive: Trio (Blessed only)
 
-While gathering, a [Gifted](gifted-bee.md) Crimbolt Bee has an independent 33% chance every 4.5 seconds to spawn a Red, Blue and White [Boost](ability-tokens.md#boost) token together. This doesn't lower its other ability chances.
+While gathering, a [Blessed](blessed-bee.md) Crimbolt Bee has an independent 33% chance every 4.5 seconds to spawn a Red, Blue and White [Boost](ability-tokens.md#boost) token together. This doesn't lower its other ability chances.
 
 ## Crimbolt Flame and Crimbolt's Heat
 
@@ -123,12 +123,12 @@ Crimbolt's Heat and Flame Heat are separate buffs, so you can have both. It is l
 
 ## How to obtain
 
-* **[Sun Bear](sun-bear.md)'s 15th Crimbolt quest, "Crimbolt's Final Test"**, gives a [Crimbolt Bee Egg](egg.md#crimbolt-bee-egg). See [Crimbolt Quests](sun-bear.md#crimbolt-quests-15).
+* **[Leon](leon.md)'s 15th Crimbolt quest, "Crimbolt's Final Test"**, gives a [Crimbolt Bee Egg](egg.md#crimbolt-bee-egg). See [Crimbolt Quests](leon.md#crimbolt-quests-15).
 * **Rebirth 34** rewards a Crimbolt Bee Egg. See [Rebirths](rebirths.md).
 
-Hatching the egg also gives a **Crimbolt Bee Jelly**, which turns any bee into a Crimbolt Bee. Like other Event bees, it can be made Gifted with a [Star Treat](star-treat.md).
+Hatching the egg also gives a **Crimbolt Bee Serum**, which turns any bee into a Crimbolt Bee. Like other Event bees, it can be made Blessed with a [Blessing Sweet](blessing-sweet.md).
 
-The game also has a Gifted Crimbolt Bee Egg, but nothing gives it yet. No shop, code or Robux pack sells any Crimbolt item.
+The game also has a Blessed Crimbolt Bee Egg, but nothing gives it yet. No shop, code or Robux pack sells any Crimbolt item.
 
 ## Stickers
 
@@ -136,8 +136,8 @@ These are the stickers Crimbolt Bee can find for you. Odds are from the game's c
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Menacing Crimbolt Bee](img/Menacing_Crimbolt_Bee.png){ width=40 } | [Menacing Crimbolt Bee](sticker.md) | Each Crimbolt Rockets rocket that lands in a field (3 per token) | 1 in 1,750 per rocket |
-| ![Explosion](img/Explosion.png){ width=40 } | [Explosion](sticker.md) | Each Crimbolt Rockets rocket that lands in a field | 1 in 10,000 per rocket |
+| ![Menacing Crimbolt Bee](img/Menacing_Crimbolt_Bee.png){ width=40 } | [Menacing Crimbolt Bee](sticker.md) | Each Rocket Volley rocket that lands in a field (3 per token) | 1 in 1,750 per rocket |
+| ![Explosion](img/Explosion.png){ width=40 } | [Explosion](sticker.md) | Each Rocket Volley rocket that lands in a field | 1 in 10,000 per rocket |
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).
 
@@ -145,7 +145,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 * [Ability Tokens](ability-tokens.md#crimbolt-rockets)
 * [Bees/Event](bees-event.md)
-* [Sun Bear](sun-bear.md#crimbolt-quests-15)
+* [Leon](leon.md#crimbolt-quests-15)
 * [Mortar Bee](mortar-bee.md), which uses the same rocket code but fires one rocket at a time and makes no Crimbolt Flames
 
 ## All bees

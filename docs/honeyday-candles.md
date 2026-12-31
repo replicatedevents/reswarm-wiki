@@ -15,35 +15,35 @@ Datamined information: The probability of getting every item and bee. — Decemb
 
 
 
-The **Honeyday Candles** are a Beesmas-exclusive machine which is unlocked after completing [Gifted Riley Bee](gifted-riley-bee.md)'s Honeyday Candles [quest](quests.md). They have a cooldown of 10 minutes, and are located next to the [Red HQ](red-hq.md)'s interior ladder.
+The **Honeyday Candles** are a Beesmas-exclusive machine which is unlocked after completing [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md)'s Honeyday Candles [quest](quests.md). They have a cooldown of 10 minutes, and are located next to the [Red HQ](red-hq.md)'s interior ladder.
 
-When activated, 3 random level 10 red [bees](bees.md) are [summoned](bees.md#Summoned_Bees) for 30 minutes, and 3 [waxes](waxes.md) of a random type are spawned.
+When activated, 3 random level 10 red [bees](bees.md) are [summoned](bees.md#Summoned_Bees) for 30 minutes, and 3 [waxes](resins.md) of a random type are spawned.
 
 The chances for each wax type are as follows:
 
 <table class="article-table">
 <tbody><tr>
-<th>Wax
+<th>Resin
 </th>
 <th>Chance
 </th></tr>
 <tr>
-<td><img alt="Soft Wax" height="25" src="img/Soft_Wax.png" width="25"/>3 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a>
+<td><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>3 <a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a>
 </td>
 <td>~81.3%
 </td></tr>
 <tr>
-<td><img alt="Hard Wax" height="25" src="img/Hard_Wax.png" width="25"/>3 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a>
+<td><img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>3 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a>
 </td>
 <td>~16.26%
 </td></tr>
 <tr>
-<td><img alt="Swirled Wax" height="25" src="img/Swirled_Wax.png" width="25"/>3 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Swirled Waxes</span></a>
+<td><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>3 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a>
 </td>
 <td>~1.63%
 </td></tr>
 <tr>
-<td><img alt="Caustic Wax" height="25" src="img/Caustic_Wax.png" width="25"/>3 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Caustic Waxes</span></a>
+<td><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>3 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a>
 </td>
 <td>~0.81%
 </td></tr></tbody></table>
@@ -57,17 +57,17 @@ The chances for each bee are as follows:
 <th>Chance
 </th></tr>
 <tr>
-<td><img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a>
+<td><img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="ember-bee.html">Ember Bee</a>
 </td>
 <td>~70.59%
 </td></tr>
 <tr>
-<td><img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a>
+<td><img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="fiend-bee.html">Fiend Bee</a>
 </td>
 <td>~23.53%
 </td></tr>
 <tr>
-<td><img alt="Spicy Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Spicy Bee</a>
+<td><img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="inferno-bee.html">Inferno Bee</a>
 </td>
 <td>~5.88%
 </td></tr></tbody></table>
@@ -76,13 +76,13 @@ When a player stands on top of the pad before completing the quest, a red text b
 
 ## Trivia
 
-* A [Hard Wax](hard-wax.md) token used to be found hidden behind the candles.
-* These are one of the four machines that grants the player temporary bees, the others being [Onett's Lid Art](onett-s-lid-art.md), [Gummy Beacon](gummy-beacon.md), and the [Honey Wreath](honey-wreath.md) (after completing [Honey Bee's](honey-bee-npc.md) Beesmas quest).
+* A [Hard Resin](hard-resin.md) token used to be found hidden behind the candles.
+* These are one of the four machines that grants the player temporary bees, the others being [Chicken's Lid Art](chicken-s-lid-art.md), [Jelly Beacon](jelly-beacon.md), and the [Honey Wreath](honey-wreath.md) (after completing [Nectar Bee's](nectar-bee-npc.md) Beesmas quest).
 * There is a glitch when the player leaves, the bees generated would stay in place until they despawned.
   * Even when the player joins the same server, the bees will not despawn.
 * They were introduced in the Beesmas 2020 event and returned in all Beesmas updates since.
-* During Beesmas 2020, using these candles were one of the two only ways of getting [Swirled Waxes](swirled-wax.md), the other way is by giving Gifted Riley Bee a [Present](present.md) during that same event.
-  * For every Beesmas event succeeding Beesmas 2020, the Honeyday Candles would no longer guarantee a Swirled Wax.
+* During Beesmas 2020, using these candles were one of the two only ways of getting [Marbled Resins](marbled-resin.md), the other way is by giving Blessed Crimson Captain Bee a [Gift Box](gift-box.md) during that same event.
+  * For every Beesmas event succeeding Beesmas 2020, the Honeyday Candles would no longer guarantee a Marbled Resin.
 * This is the only machine that can summon bees who produce [flames](passive-abilities.md#Gathering_Flames).
 * Loot Luck does not affect Honeyday Candles drops.
 * Summoned bees don't have to rest, even if you die.
@@ -99,17 +99,17 @@ When a player stands on top of the pad before completing the quest, a red text b
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Basic Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Treat Shop</a> • <a href="gumdrop-shop.html">Gumdrop Shop</a> • <a href="royal-jelly-shop.html">Royal Jelly Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Magic Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">Robo Bear's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="barnaby-s-shop.html">Barnaby's Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Basic Bee Gate</a> • <a href="brave-bee-gate.html">Brave Bee Gate</a> • <a href="honey-bee-gate.html">Honey Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lion Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Windy Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="starter-bee-gate.html">Starter Bee Gate</a> • <a href="valor-bee-gate.html">Valor Bee Gate</a> • <a href="nectar-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lionel-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="gale-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Jelly Dispenser</a> • <a href="treat-dispenser.html">Treat Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Extract Dispenser</a> • <a href="red-extract-dispenser.html">Red Extract Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Glue Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-serum-dispenser.html">Royal Serum Dispenser</a> • <a href="sweet-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-jam-dispenser.html">Blue Jam Dispenser</a> • <a href="red-jam-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="taffy-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -119,15 +119,15 @@ When a player stands on top of the pad before completing the quest, a red text b
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Bucko Bee Helpers • Top Riley Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Brown Bear Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest Robo Bear Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Gummy Bear's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Vicious Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Gummy Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="spiked-bee-claimer.html">Spiked Bee Claimer</a> • <a href="jelly-bee-claimer.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Beesmas Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Onett's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <strong class="mw-selflink selflink">Honeyday Candles</strong> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Gummy Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <strong class="mw-selflink selflink">Honeyday Candles</strong> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

@@ -30,7 +30,7 @@ Specific items donated to the Wind Shrine can give specific winds. For example, 
 <tr>
 <td>Dandelion Field
 </td>
-<td>Bitterberries, Moon Charms, Tropical Drinks
+<td>Sourberries, Moon Cakes, Piña Coladas
 </td></tr>
 <tr>
 <td>Clover Field
@@ -40,42 +40,42 @@ Specific items donated to the Wind Shrine can give specific winds. For example, 
 <tr>
 <td>Sunflower field
 </td>
-<td>Sunflower Seeds, Moon Charms, Oil, Tropical Drinks
+<td>Sunflower Seeds, Moon Cakes, Sunflower Oil, Piña Coladas
 </td></tr>
 <tr>
 <td>Blue Flower Field
 </td>
-<td>Blueberries, Blue Extract, Purple Potion,
+<td>Blueberries, Blue Jam, Purple Jam,
 </td></tr>
 <tr>
 <td>Mushroom Field
 </td>
-<td>Strawberries, Red Extract, Purple Potion
+<td>Strawberries, Red Jam, Purple Jam
 </td></tr>
 <tr>
 <td>Strawberry Field
 </td>
-<td>Strawberries, Red Extract, Purple Potion
+<td>Strawberries, Red Jam, Purple Jam
 </td></tr>
 <tr>
 <td>Spider Field
 </td>
-<td>Bitterberries, Moon Charms, Neonberries, Tropical Drinks
+<td>Sourberries, Moon Cakes, Glowberries, Piña Coladas
 </td></tr>
 <tr>
 <td>Bamboo Field
 </td>
-<td>Blueberries, Blue Extracts, Purple Potion
+<td>Blueberries, Blue Jams, Purple Jam
 </td></tr>
 <tr>
 <td>Pineapple Patch
 </td>
-<td>Pineapples, Moon Charms, Enzymes, Tropical Drinks
+<td>Pineapples, Moon Cakes, Catalyst, Piña Coladas
 </td></tr>
 <tr>
 <td>Stump Field
 </td>
-<td>Gumdrops, Glue, Blue Extracts, Purple Potion
+<td>Fruit Drops, Taffy, Blue Jams, Purple Jam
 </td></tr>
 <tr>
 <td>Cactus Field
@@ -90,27 +90,27 @@ Specific items donated to the Wind Shrine can give specific winds. For example, 
 <tr>
 <td>Pine Tree Forest
 </td>
-<td>Blueberries, Blue Extracts, Purple Potion
+<td>Blueberries, Blue Jams, Purple Jam
 </td></tr>
 <tr>
 <td>Rose Field
 </td>
-<td>Strawberries, Red Extracts, Purple Potion
+<td>Strawberries, Red Jams, Purple Jam
 </td></tr>
 <tr>
 <td>Mountain Top Field
 </td>
-<td>Tickets, Basic Eggs
+<td>Tickets, Starter Eggs
 </td></tr>
 <tr>
 <td>Pepper Patch
 </td>
-<td>Strawberries, Red Extracts, Purple Potion, Sunflower Seeds
+<td>Strawberries, Red Jams, Purple Jam, Sunflower Seeds
 </td></tr>
 <tr>
 <td>Coconut Field
 </td>
-<td>Coconuts, Moon Charms, Tropical Drinks, Sunflower Seeds
+<td>Coconuts, Moon Cakes, Piña Coladas, Sunflower Seeds
 </td></tr>
 <tr>
 <td>Hub Field

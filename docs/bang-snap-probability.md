@@ -16,7 +16,7 @@ Show/hide tables
 
 ### Bee Stats
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -370,7 +370,7 @@ Show/hide tables
 
 ### Bee Stats
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -626,7 +626,7 @@ Show/hide tables
 
 ### Hive Bonuses
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

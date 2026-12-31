@@ -19,4 +19,4 @@ Sound effects and soundtracks are back.
 ## Fixes
 
 * Fixed trading.
-* Fixed Mind Hack using the [Buoyant Bee](buoyant-bee.md) sound.
+* Fixed Mind Hack using the [Buoyant Bee](jester-bee.md) sound.

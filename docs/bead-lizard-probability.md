@@ -1285,7 +1285,7 @@ Show/hide tables
 <td>+27.5%
 </td></tr></tbody></table>
 
-### +Gathering Flames Chance%
+### +Ember Trail Chance%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -1472,7 +1472,7 @@ Show/hide tables
 <td>+11%
 </td></tr></tbody></table>
 
-### +Gathering Bubbles Chance%
+### +Foam Trail Chance%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -2212,7 +2212,7 @@ Show/hide tables
 <td>+3.5%
 </td></tr></tbody></table>
 
-### +Gathering Flames Chance%
+### +Ember Trail Chance%
 
 *Note that this stat may be displayed as its rounded value in-game. It is not rounded internally, however.*
 
@@ -2521,7 +2521,7 @@ Show/hide tables
 <td>+1.8%
 </td></tr></tbody></table>
 
-### +Gathering Bubbles Chance%
+### +Foam Trail Chance%
 
 *Note that this stat may be displayed as its rounded value in-game. It is not rounded internally, however.*
 

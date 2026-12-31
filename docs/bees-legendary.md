@@ -14,56 +14,56 @@ tags: ["Bees", "Legendary"]
 <th style="width:40%">Description
 </th></tr>
 <tr>
-<td><img alt="Baby Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Baby Bee</a>
+<td><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="newborn-bee.html">Newborn Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This little bee isn't very good at bee tasks yet, but it's guaranteed to bring you joy (and luck).
 </td></tr>
 <tr>
-<td><img alt="Carpenter Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Carpenter Bee</a>
+<td><img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="timber-bee.html">Timber Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A bee with a knack for construction. It built its own body out of wood.
 </td></tr>
 <tr>
-<td><img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a>
+<td><img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="fiend-bee.html">Fiend Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A powerful bee with magical powers fueled by pure hatred.
 </td></tr>
 <tr>
-<td><img alt="Diamond Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Diamond Bee</a>
+<td><img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="crystal-bee.html">Crystal Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>An extremely wealthy and pompous bee who has the money and talent to justify its attitude.
 </td></tr>
 <tr>
-<td><img alt="Lion Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lion Bee</a>
+<td><img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lionel-bee.html">Lionel Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>Half lion, half bee. This is the king of both the jungle and bee hive.
 </td></tr>
 <tr>
-<td><img alt="Music Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Music Bee</a>
+<td><img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="melody-bee.html">Melody Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This bee's buzz is so beautiful it can bring anyone to tears. It uses this gift to motivate others.
 </td></tr>
 <tr>
-<td><img alt="Ninja Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Ninja Bee</a>
+<td><img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="shinobi-bee.html">Shinobi Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This bee trained vigorously for years to become the swiftest bee that has ever lived.
 </td></tr>
 <tr>
-<td><img alt="Shy Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Shy Bee</a>
+<td><img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="timid-bee.html">Timid Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
@@ -83,7 +83,7 @@ tags: ["Bees", "Legendary"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Basic Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Basic Egg</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a>
 </td>
 <td>0.5%
 </td>
@@ -107,7 +107,7 @@ tags: ["Bees", "Legendary"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Diamond Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Egg</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td>
 <td>95%
 </td>
@@ -123,7 +123,7 @@ tags: ["Bees", "Legendary"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a>
 </td>
 <td>3%
 </td>

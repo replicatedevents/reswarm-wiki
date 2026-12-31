@@ -438,7 +438,7 @@ Show/hide tables
 <td>+8.8%
 </td></tr></tbody></table>
 
-### +Gathering Flames Chance%
+### +Ember Trail Chance%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

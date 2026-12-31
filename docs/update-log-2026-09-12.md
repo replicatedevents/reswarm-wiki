@@ -12,4 +12,4 @@ tags: ["Update Logs", "Re://:Swarm"]
 ## Changes
 
 * 10x capacity on all [bags](bags.md).
-* New players start with 5 eggs and a [Belt Pocket](belt-pocket.md).
+* New players start with 5 eggs and a [Belt Pocket](waistpouch.md).

@@ -7,7 +7,7 @@ tags: ["Quests", "Locations", "Melittology", "Re://:Swarm"]
 
 ![Melittology Quests](img/places/Melittology_Quests.png){ .wiki-photo }
 
-The **Melittology Quests** pad gives out the [Melittology Research](melittology-research.md) quests, which earn [Research Points](research-points.md) for the [Melittology](melittology.md) tree. It's a blue and white pad on the yellow ledge on the [mountain top](mountain-top-field.md), right beside the [Melittology Machine](melittology-machine.md), near the [Boost Market](boost-market.md) and [Onett's Lid Art](onett-s-lid-art.md).
+The **Melittology Quests** pad gives out the [Melittology Research](melittology-research.md) quests, which earn [Research Points](research-points.md) for the [Melittology](melittology.md) tree. It's a blue and white pad on the yellow ledge on the [mountain top](mountain-top-field.md), right beside the [Melittology Machine](melittology-machine.md), near the [Boost Market](boost-market.md) and [Chicken's Lid Art](chicken-s-lid-art.md).
 
 There's no NPC: the pad itself is the quest giver. A floating sign next to it reads *"was too lazy to put together a build for this"*.
 

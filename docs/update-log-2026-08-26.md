@@ -12,4 +12,4 @@ tags: ["Update Logs", "Re://:Swarm"]
 ## What's new
 
 * [Supreme Star Amulet](star-amulet.md) locking.
-* You can now feed a bee [treats](treats.md) using short amounts like 1B instead of typing 1000000000.
+* You can now feed a bee [treats](sweets.md) using short amounts like 1B instead of typing 1000000000.

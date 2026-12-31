@@ -7,15 +7,15 @@ tags: ["Challenges", "Stick Bug Challenge"]
 
 ![Stick Bug Challenge](img/Stick_Bug_Challenge.png){ align=right width=150 }
 
-The **Stick Bug Challenge** is a boss fight feature that lasts 10 minutes. It is primarily activated when a player talks to [Stick Bug](stick-bug.md) and starts the challenge but can also initiate when a player begins [Spirit Bear](spirit-bear.md)'s "Dancing With Stick Bug" [quest](quests.md), when Onett chooses to activate it globally, and during Beesmas when completing Stick Bug's Beesmas quest or giving him a present. Starting the challenge by yourself requires having given a [translator](translator.md) to Stick Bug, and either costs 50 [tickets](ticket.md) or can be started for free once every 36 hours/1.5 days. The option to pay 50 tickets will be unavailable if the challenge can be started for free. The challenge takes place across the entire server and can be participated in by anyone. Giving a [present](present.md) to Stick Bug or starting the Egg Hunt quest will also start the challenge (if a translator has been given to Stick Bug).
+The **Stick Bug Challenge** is a boss fight feature that lasts 10 minutes. It is primarily activated when a player talks to [Stick Bug](stick-bug.md) and starts the challenge but can also initiate when a player begins [Mrs. Petalita](mrs-petalita.md)'s "Dancing With Stick Bug" [quest](quests.md), when Chicken chooses to activate it globally, and during Beesmas when completing Stick Bug's Beesmas quest or giving him a present. Starting the challenge by yourself requires having given a [translator](translator.md) to Stick Bug, and either costs 50 [tickets](ticket.md) or can be started for free once every 36 hours/1.5 days. The option to pay 50 tickets will be unavailable if the challenge can be started for free. The challenge takes place across the entire server and can be participated in by anyone. Giving a [present](gift-box.md) to Stick Bug or starting the Egg Hunt quest will also start the challenge (if a translator has been given to Stick Bug).
 
 
 
 When the challenge starts, a message in the chat appears, saying:  
 ⚠️ {Username} has started the Stick Bug Challenge! ⚠️  
-Then, Stick Bug spawns in the [Sunflower Field](sunflower-field.md). If Onett summons Stick Bug, it would say:  
+Then, Stick Bug spawns in the [Sunflower Field](sunflower-field.md). If Chicken summons Stick Bug, it would say:  
 
-⚠️ Onett has started the Stick Bug Challenge! ⚠️  
+⚠️ Chicken has started the Stick Bug Challenge! ⚠️  
 During the challenge, Stick Bug moves around to different fields and fights players using various attacks. After players deal enough damage to Stick Bug, it will go to a different field, leaving a circle of rewards behind. When Stick Bug moves to different fields, it gains more health, becomes faster, gets better attacks (e.g. more [Stick Nymphs](stick-nymph.md) will spawn) and gains a level. During the challenge, a brown window on the side of the screen shows how long the Stick Bug Challenge will be active, what level and which field Stick Bug is in, and how many points the player has obtained so far.
 
 Stick Bug will only appear in the [Sunflower Field](sunflower-field.md), [Clover Field](clover-field.md), [Strawberry Field](strawberry-field.md), [Bamboo Field](bamboo-field.md), [Pineapple Patch](pineapple-patch.md), [Cactus Field](cactus-field.md), [Pumpkin Patch](pumpkin-patch.md) or [Mountain Top Field](mountain-top-field.md). Stick Bug always starts in the Sunflower Field. When Stick Bug moves to a different field, a message in the chat will appear, saying:  
@@ -74,7 +74,7 @@ Upon hiding, Stick Bug leveling up, or during a level 12+ Stick Bug. Stick Bug s
 When a player is trapped in twigs, they will receive a message in the chat, saying:  
 
 You've been trapped in twigs! Collect pollen to remove them.
-Note that the splinter trap icon is the same as the [Haste+](ability-tokens.md#Haste) icon.
+Note that the splinter trap icon is the same as the [Swiftness+](ability-tokens.md#Haste) icon.
 
 ### Defense Totem
 
@@ -85,13 +85,13 @@ When Stick Bug reaches level 6 and above, Stick Bug will build a defense totem b
 </caption>
 <tbody><tr>
 <td><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a><br/>
-<img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jellies</span></a><br/>
-<img alt="Gumdrops" height="35" src="img/Gumdrops.png" width="35"/><a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a><br/>
+<p><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
+<img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/>
+<img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
 <img alt="Sunflower Seed" height="35" src="img/Sunflower_Seed.png" width="35"/><a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
-<img alt="Oil" height="35" src="img/Oil.png" width="35"/><a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a><br/>
-<img alt="Enzymes" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
+<img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -196,44 +196,44 @@ In this section, there will be some tips to progress further in the Stick Bug Ch
 * Stickbug has a pattern after landing on a field, which is Flailing sticks then attacking the player.
 * Level 12+ Stickbug has a different pattern than Level 1-11, doing 2 Spinner attacks first then attacking the player.
 * Try to use most optimal paths to save time traveling between fields.
-* The Bamboo Glitch can help stun the stickbug. To do this, go to the stairs in Bamboo.
+* The Bamboo Copy Paste can help stun the stickbug. To do this, go to the stairs in Bamboo.
 * Certain equipment can be very useful in the challenge.
   * Many gears boost bee attack in some way.
-  * The [Fire](fire-mask.md) and [Demon Masks](demon-mask.md) boost multiple helpful stats, like bee attack and defense, as well as spawning many flames with their passives.
-  * The [Gummy Mask](gummy-mask.md)'s Gummy Morph passive greatly boosts [Gummy Bee](gummy-bee.md)'s stats, including attack.
-  * The [Dark Scythe](dark-scythe.md) can create Dark Flames, which boost Super-Crit Power. The flames themselves also deal more damage.
-  * The [Coconut Canister](coconut-canister.md) has two useful passives, being Inspire Coconuts and Emergency Coconut Shield.
-    * When activating the Emergency Coconut Shield, it grants 100% defense and x1.25 bee attack for a few seconds. Try to make the most of these boosts, like using the invincibility to escape or using the increased attack to do lots of damage.
+  * The [Fire](scorching-visor.md) and [Battle Fiend Helms](battle-fiend-helm.md) boost multiple helpful stats, like bee attack and defense, as well as spawning many flames with their passives.
+  * The [Jelly Royal Helm](jelly-royal-helm.md)'s Jelly Bear Form passive greatly boosts [Jelly Bee](jelly-bee.md)'s stats, including attack.
+  * The [Scorching Hot Scythe](scorching-hot-scythe.md) can create Dark Flames, which boost Super-Crit Power. The flames themselves also deal more damage.
+  * The [Coconut Delight Canister](coconut-delight-canister.md) has two useful passives, being Rally Coconuts and Coconut Guard.
+    * When activating the Coconut Guard, it grants 100% defense and x1.25 bee attack for a few seconds. Try to make the most of these boosts, like using the invincibility to escape or using the increased attack to do lots of damage.
       * It should be activated later on in the challenge. Activating it early would be a waste. Before the Stick Bug Challenge, the shield should be intentionally activated so that there is no risk of it activating early.
-  * The [Glider](glider.md) and boots can help with navigating the map or escaping tough situations.
-    * The [Coconut Clogs](coconut-clogs.md)/[Gummy Boots](gummy-boots.md)' Coconut Haste Surge can prove useful in a pinch.
+  * The [Hang Glider](hang-glider.md) and boots can help with navigating the map or escaping tough situations.
+    * The [Tropical Sneakers](tropical-sneakers.md)/[Jelly Sneakers](jelly-sneakers.md)' Coconut Rush Surge can prove useful in a pinch.
 * There are many bees that are recommended for the Stick Bug Challenge.
-  * Some bees, like [Lion Bee](lion-bee.md), [Precise Bee](precise-bee.md), [Spicy Bee](spicy-bee.md), [Vicious Bee](vicious-bee.md) and [Windy Bee](windy-bee.md) have high attack stats, passive or abilities that do lots of damage.
-    * Vicious Bee, Windy Bee and Spicy Bee abilities are helpful for dealing with both Stick Bug and Stick Nymphs as they deal damage to every mob within their range.
-      * [Impale](ability-tokens.md#Impale) ability can be used the moment Stick Nymphs are summoned to increase it's efficiency.
-      * [Tornado](ability-tokens.md#Tornado) pathing can't be controlled, but you still can lure Sticks Nymphs into it.
-  * Bees with helpful gifted hive bonuses like [Brave Bee](brave-bee.md), [Looker Bee](looker-bee.md), [Commander Bee](commander-bee.md), [Rage Bee](rage-bee.md) or [Precise Bee](precise-bee.md) will increase damage output.
+  * Some bees, like [Lionel Bee](lionel-bee.md), [Sniper Bee](sniper-bee.md), [Inferno Bee](inferno-bee.md), [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) have high attack stats, passive or abilities that do lots of damage.
+    * Spiked Bee, Gale Bee and Inferno Bee abilities are helpful for dealing with both Stick Bug and Stick Nymphs as they deal damage to every mob within their range.
+      * [Spike Trap](ability-tokens.md#Impale) ability can be used the moment Stick Nymphs are summoned to increase it's efficiency.
+      * [Whirlwind](ability-tokens.md#Tornado) pathing can't be controlled, but you still can lure Sticks Nymphs into it.
+  * Bees with helpful blessed hive bonuses like [Valor Bee](valor-bee.md), [Observant Bee](observant-bee.md), [Marshal Bee](marshal-bee.md), [Fury Bee](fury-bee.md) or [Sniper Bee](sniper-bee.md) will increase damage output.
   * Certain abilities from bees can grant useful buffs.
-    * Precise Bee's Target Practice can boost Super-Crit Chance.
-    * Multiple bees have Focus, which boosts Critical Chance.
-    * Music Bee's Melody boosts Critical Power.
-    * Rage Bee and Spicy Bee have Rage, which boosts attack.
+    * Sniper Bee's Shooting Range can boost Super-Crit Chance.
+    * Multiple bees have Keen Eye, which boosts Critical Chance.
+    * Melody Bee's Crescendo boosts Critical Power.
+    * Fury Bee and Inferno Bee have Fury, which boosts attack.
     * Haste-producing bees are also helpful in traversing the map and dodging attacks.
     * Flame Heat gives additional +5% to +25% Bee Attack
-    * Digital Bee's [Mind Hack](ability-tokens.md) can stun the Nymphs and Stick Bug.
-  * All [gifted bees](gifted-bee.md) have x1.5 attack over their non-gifted counterparts.
+    * Cyber Bee's [Overload](ability-tokens.md) can stun the Nymphs and Stick Bug.
+  * All [blessed bees](blessed-bee.md) have x1.5 attack over their non-gifted counterparts.
   * Certain mutations can grant attack or ability rate bonuses.
   * Certain beequips can grant useful bonuses or abilities.
 * Many items can be used to further enhance helpful stats.
   * Using [Stingers](stinger.md) will boost bee attack by 1.5x for 30 seconds.
-    * Using stingers activates Star Saw, which can deal lots of damage to both Stick Bug and the Stick Nymphs. (Note that you will need the Supreme Star Amulet with the Star Saw passive in order to use it)
-  * The player can use [Oils](oil.md) to increase movespeed, and [Tropical Drinks](tropical-drink.md) to increase the chance for critical hits, each for 10 minutes.
-    * [Super Smoothies](super-smoothie.md) can also be used for both improved buffs and an additional +1% Super-Crit Chance.
+    * Using stingers activates Star Blade, which can deal lots of damage to both Stick Bug and the Stick Nymphs. (Note that you will need the Supreme Star Amulet with the Star Blade passive in order to use it)
+  * The player can use [Sunflower Oils](sunflower-oil.md) to increase movespeed, and [Piña Coladas](pina-colada.md) to increase the chance for critical hits, each for 10 minutes.
+    * [Mega Smoothies](mega-smoothie.md) can also be used for both improved buffs and an additional +1% Super-Crit Chance.
   * [Coconuts](coconut.md) will deal lots of damage when landing on Stick Bug or any Stick Nymphs.
-    * Besides using the coconut item, the two Coconut Canister passives can also summon coconuts.
+    * Besides using the coconut item, the two Coconut Delight Canister passives can also summon coconuts.
 * Try to save <img alt="Invigorating Nectar" height="25" src="img/Invigorating_Nectar_Icon.png" width="25"/> [Invigorating Nectar](nectar.md) for an additional x1.01 to x1.10 bee attack. The bee attack depends on how much time the nectar has left.
 * When Stick Bug builds a defense totem on a nearby field, send the teammate(s) who can deal with it the fastest. For example, if a totem is built in the Blue Flower Field, the player with the best blue pollen collection should be sent to take the totem down.
-  * If the defense totem is in the [Stump Field](stump-field.md), send somebody who has taken down the [Stump Snail](stump-snail.md) recently instead of somebody with a Stump Snail still in the field.
+  * If the defense totem is in the [Stump Field](stump-field.md), send somebody who has taken down the [Mossback Turtle](mossback-turtle.md) recently instead of somebody with a Mossback Turtle still in the field.
   * Stick bug totems can be safely dealt with when Stick Bug hides into flowers, as in this state it's not able to build more and Stick Nymphs are very likely to despawn by player's return to field.
 * One teammate can try to lure the Stick Nymphs away from the other players so that their bees will not be distracted by them.
 * Place [sprinklers](sprinklers.md) in the field in which Stick Bug is currently in. Since flowers (especially in low-level fields) tend to "drain" quickly, this puts players at risk of dying from the Splinter Trap or losing time when Stick Bug is hiding in flower patches.
@@ -241,7 +241,7 @@ In this section, there will be some tips to progress further in the Stick Bug Ch
 * Lag may be an issue for players, so making optimizations, like reducing the graphic settings, could help in the challenge.
 * Stand at higher areas like the ramp at the [Pumpkin Patch](pumpkin-patch.md). Stick Nymphs will not be able to reach these places, and most of Stick Bug's attacks will not hit.
 * [Sticker Stack](sticker-stack.md) may be useful for the challenge, if it has Bee Movespeed, Critical Power, Super Crit Power or Bee Attack buffs.
-* Vector Bee and Precise Bee can help a lot with pollen collection when Stick Bug is hiding in the field.
+* Prism Bee and Sniper Bee can help a lot with pollen collection when Stick Bug is hiding in the field.
 
 ## Points and Health per Level
 
@@ -438,13 +438,13 @@ All regular rewards are also available in token form.
 <table class="article-table">
 <tbody><tr>
 <td><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a><br/>
-<img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jellies</span></a><br/>
-<img alt="Gumdrops" height="35" src="img/Gumdrops.png" width="35"/><a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a><br/>
-<img alt="Magic Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a><br/>
-<img alt="Enzymes" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a><br/>
-<img alt="Oil" height="35" src="img/Oil.png" width="35"/><a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a><br/>
-<img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a> (at least 10,000,000 score)<br/>
+<p><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
+<img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/>
+<img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
+<img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
+<img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
+<img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (at least 10,000,000 score)<br/>
 <img alt="Smiley Sticker" height="35" src="img/Smiley_Sticker.png" width="35"/><a href="smiley-sticker.html"><span class="color-template color-template-smiley-sticker color-template-background-clip">Smiley Sticker</span></a> (Rare)<br/>
 <img alt="Kazoo" height="35" src="img/Kazoo.png" width="35"/><a href="kazoo.html"><span class="color-template color-template-kazoo color-template-background-clip">Kazoo</span></a> (Rare)<br/>
 <img alt="Thumbtack" height="35" src="img/Thumbtack.png" width="35"/><a href="thumbtack.html"><span class="color-template color-template-thumbtack color-template-background-clip">Thumbtack</span></a> (Rare)<br/>

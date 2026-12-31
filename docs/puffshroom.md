@@ -18,7 +18,7 @@ tags: ["Passive Mobs", "Mobs", "Painter Bee Event", "Re://:Swarm"]
 * Mythic (Purple Cap, Pale Purple Stem, exceptionally rare).
 * [Supreme](#supreme-puffshroom) (Re://:Swarm only, above Mythic).
 
-Once spawned, the first (or the main) Puffshroom will last 5 minutes before naturally despawning — a timer is shown above the pushroom that displays the time left to defeat it. Players are required to collect a certain amount of pollen (indicated by the pollen meter) within its vicinity until the meter is full. When the Puffshroom is defeated, it drops loot and turns into concentrated spores to spread to different fields. The loot is separate for all players, meaning that one player will not have the same as the other. The quality of the loot depends on the type, level, and the damage dealt to the Puffshroom before its defeat — if the player has not dealt enough damage to it, it will only drop treats and honey.
+Once spawned, the first (or the main) Puffshroom will last 5 minutes before naturally despawning — a timer is shown above the pushroom that displays the time left to defeat it. Players are required to collect a certain amount of pollen (indicated by the pollen meter) within its vicinity until the meter is full. When the Puffshroom is defeated, it drops loot and turns into concentrated spores to spread to different fields. The loot is separate for all players, meaning that one player will not have the same as the other. The quality of the loot depends on the type, level, and the damage dealt to the Puffshroom before its defeat — if the player has not dealt enough damage to it, it will only drop sweets and honey.
 
 Puffshrooms have a unique way of leveling up, as it heavily depends on the generation. The Puffshroom gains chances of leveling up when the field it goes by has not been touched by its ancestor; if an ancestor Puffshroom has touched the field, it will have a chance of its levels decreasing instead. The effect lasts up to 8 generations, and this effect will not be effective when it has reached more than 8 generations until it has been done again. If the Puffshroom reaches certain levels, it starts to have a chance of spawning a rarer variant. When it reaches higher levels, the chances of getting the rarer variants also increase.
 
@@ -447,8 +447,8 @@ A Puffshroom has to be at least **level 15** before it can become Supreme. For c
 
 ### Supreme drops
 
-* [Fluxite Wax](fluxite-wax.md) (1 in 10). Loot multipliers do not change this chance.
-* Supreme Puffshroom sticker (1 in 100). It is one of the [Painter stickers](painter-stickers.md). Stacking it gives +1% Bee Ability Rate and 5 Neonberry.
+* [Flux Resin](flux-resin.md) (1 in 10). Loot multipliers do not change this chance.
+* Supreme Puffshroom sticker (1 in 100). It is one of the [Painter stickers](painter-stickers.md). Stacking it gives +1% Bee Ability Rate and 5 Glowberry.
 
 ### Hiding Puffshrooms
 
@@ -456,7 +456,7 @@ The "Hide Puffs Below" performance setting (Rare, Epic, Legendary or Mythic) hid
 
 ## Spawning
 
-In the game, Puffshrooms are guaranteed to appear in random fields, except for Hive Hub and Challenge Fields, at the 15th and 45th minute of every hour (e.g. 9:15, 9:45, etc) (note that you might be using the time of a clock that is either delayed or advanced compared to the clock in-game). You can use the clock on the side of the [Mountain Top Shop](mountain-top-shop.md) showing how long until Mondo Chick spawns; they spawn when the timer reaches 45:00 or 15:00. Similarly, during Beesmas, the timer of [Bee Bear's Catalog](bee-bear-s-catalog.md) can be used to determine the time.
+In the game, Puffshrooms are guaranteed to appear in random fields, except for Hive Hub and Challenge Fields, at the 15th and 45th minute of every hour (e.g. 9:15, 9:45, etc) (note that you might be using the time of a clock that is either delayed or advanced compared to the clock in-game). You can use the clock on the side of the [Mountain Top Shop](mountain-top-shop.md) showing how long until Mondo Chick spawns; they spawn when the timer reaches 45:00 or 15:00. Similarly, during Beesmas, the timer of [Santa Claws's Catalog](santa-claws-s-catalog.md) can be used to determine the time.
 
 A [planter](planter.md) that reaches 95% growth has a chance of spawning a Puffshroom:
 
@@ -467,72 +467,72 @@ A [planter](planter.md) that reaches 95% growth has a chance of spawning a Puffs
 <th>Chance
 </th></tr>
 <tr>
-<td><img alt="Ticket Planter" height="35" src="img/Ticket_Planter.png" width="35"/><a href="ticket-planter.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planter</span></a>
+<td><img alt="Ticket Tumbler" height="35" src="img/Ticket_Planter.png" width="35"/><a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumbler</span></a>
 </td>
 <td>1/1 (100%)
 </td></tr>
 <tr>
-<td><img alt="Sticker Planter" height="35" src="img/Sticker_Planter.png" width="35"/><a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="35" src="img/Sticker_Planter.png" width="35"/><a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td>
 <td>1/1 (100%)
 </td></tr>
 <tr>
-<td><img alt="The Planter Of Plenty" height="35" src="img/The_Planter_Of_Plenty.png" width="35"/><a href="the-planter-of-plenty.html"><span class="color-template color-template-the-planter-of-plenty color-template-background-clip">The Planter Of Plenty</span></a>
+<td><img alt="The Planter O' Time" height="35" src="img/The_Planter_Of_Plenty.png" width="35"/><a href="the-planter-o-time.html"><span class="color-template color-template-the-planter-of-plenty color-template-background-clip">The Planter O' Time</span></a>
 </td>
 <td>1/3 (33.33%)
 </td></tr>
 <tr>
-<td><img alt="Petal Planter" height="35" src="img/Petal_Planter.png" width="35"/><a href="petal-planter.html"><span class="color-template color-template-petal-planter color-template-background-clip">Petal Planter</span></a>
+<td><img alt="Petal Pedestal" height="35" src="img/Petal_Planter.png" width="35"/><a href="petal-pedestal.html"><span class="color-template color-template-petal-planter color-template-background-clip">Petal Pedestal</span></a>
 </td>
 <td>1/4 (25%)
 </td></tr>
 <tr>
-<td><img alt="Hydroponic Planter" height="35" src="img/Hydroponic_Planter.png" width="35"/><a href="hydroponic-planter.html"><span class="color-template color-template-hydroponic-planter color-template-background-clip">Hydroponic Planter</span></a>
+<td><img alt="Mother-O-Pearl" height="35" src="img/Hydroponic_Planter.png" width="35"/><a href="mother-o-pearl.html"><span class="color-template color-template-hydroponic-planter color-template-background-clip">Mother-O-Pearl</span></a>
 </td>
 <td>2/9 (22.22%)
 </td></tr>
 <tr>
-<td><img alt="Heat-Treated Planter" height="35" src="img/Heat-Treated_Planter.png" width="35"/><a href="heat-treated-planter.html"><span class="color-template color-template-heat-treated-planter color-template-background-clip">Heat-Treated Planter</span></a>
+<td><img alt="Molten Melting Pot" height="35" src="img/Heat-Treated_Planter.png" width="35"/><a href="molten-melting-pot.html"><span class="color-template color-template-heat-treated-planter color-template-background-clip">Molten Melting Pot</span></a>
 </td>
 <td>2/9 (22.22%)
 </td></tr>
 <tr>
-<td><img alt="Pesticide Planter" height="35" src="img/Pesticide_Planter.png" width="35"/><a href="pesticide-planter.html"><span class="color-template color-template-pesticide-planter color-template-background-clip">Pesticide Planter</span></a>
+<td><img alt="Venom Vat" height="35" src="img/Pesticide_Planter.png" width="35"/><a href="venom-vat.html"><span class="color-template color-template-pesticide-planter color-template-background-clip">Venom Vat</span></a>
 </td>
 <td>1/5 (20%)
 </td></tr>
 <tr>
-<td><img alt="Tacky Planter" height="35" src="img/Tacky_Planter.png" width="35"/><a href="tacky-planter.html"><span class="color-template color-template-tacky-planter color-template-background-clip">Tacky Planter</span></a>
+<td><img alt="Toadstool Trunk" height="35" src="img/Tacky_Planter.png" width="35"/><a href="toadstool-trunk.html"><span class="color-template color-template-tacky-planter color-template-background-clip">Toadstool Trunk</span></a>
 </td>
 <td>1/5 (20%)
 </td></tr>
 <tr>
-<td><img alt="Red Clay Planter" height="35" src="img/Red_Clay_Planter.png" width="35"/><a href="red-clay-planter.html"><span class="color-template color-template-red-clay-planter color-template-background-clip">Red Clay Planter</span></a>
+<td><img alt="Crimson Crackpot" height="35" src="img/Red_Clay_Planter.png" width="35"/><a href="crimson-crackpot.html"><span class="color-template color-template-red-clay-planter color-template-background-clip">Crimson Crackpot</span></a>
 </td>
 <td>1/6 (16.67%)
 </td></tr>
 <tr>
-<td><img alt="Blue Clay Planter" height="35" src="img/Blue_Clay_Planter.png" width="35"/><a href="blue-clay-planter.html"><span class="color-template color-template-blue-clay-planter color-template-background-clip">Blue Clay Planter</span></a>
+<td><img alt="Cobalt Cachepot" height="35" src="img/Blue_Clay_Planter.png" width="35"/><a href="cobalt-cachepot.html"><span class="color-template color-template-blue-clay-planter color-template-background-clip">Cobalt Cachepot</span></a>
 </td>
 <td>1/6 (16.67%)
 </td></tr>
 <tr>
-<td><img alt="Candy Planter" height="35" src="img/Candy_Planter.png" width="35"/><a href="candy-planter.html"><span class="color-template color-template-candy-planter color-template-background-clip">Candy Planter</span></a>
+<td><img alt="Bonbon Bowl" height="35" src="img/Candy_Planter.png" width="35"/><a href="bonbon-bowl.html"><span class="color-template color-template-candy-planter color-template-background-clip">Bonbon Bowl</span></a>
 </td>
 <td>1/7 (14.28%)
 </td></tr>
 <tr>
-<td><img alt="Plastic Planter" height="35" src="img/Plastic_Planter.png" width="35"/><a href="plastic-planter.html"><span class="color-template color-template-plastic-planter color-template-background-clip">Plastic Planter</span></a>
+<td><img alt="Basic Bucket" height="35" src="img/Plastic_Planter.png" width="35"/><a href="basic-bucket.html"><span class="color-template color-template-plastic-planter color-template-background-clip">Basic Bucket</span></a>
 </td>
 <td>1/7 (14.28%)
 </td></tr>
 <tr>
-<td><img alt="Festive Planter" height="35" src="img/Festive_Planter.png" width="35"/><a href="festive-planter.html"><span class="color-template color-template-festive-planter color-template-background-clip">Festive Planter</span></a>
+<td><img alt="Gingerbread Garden" height="35" src="img/Festive_Planter.png" width="35"/><a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Garden</span></a>
 </td>
 <td>1/10 (10%)
 </td></tr>
 <tr>
-<td><img alt="Paper Planter" height="35" src="img/Paper_Planter.png" width="35"/><a href="paper-planter.html"><span class="color-template color-template-paper-planter color-template-background-clip">Paper Planter</span></a>
+<td><img alt="Sack-O-Soil" height="35" src="img/Paper_Planter.png" width="35"/><a href="sack-o-soil.html"><span class="color-template color-template-paper-planter color-template-background-clip">Sack-O-Soil</span></a>
 </td>
 <td>1/10 (10%)
 </td></tr></tbody></table>
@@ -541,18 +541,18 @@ A planter that will spawn a Puffshroom is indicated by clouds of brown smoke (sp
 
 ## Drops
 
-Puffshrooms have daily loot limits, similarly to [Wild Windy Bee](wild-windy-bee.md). The loot drops decrease the more you get and resets every day. They have their own specific loot, specific to each player, meaning loot cannot be stolen from other players. Puffshroom loot is also determined based on how much the player has contributed to defeating the Puffshroom. If a Puffshroom has been defeated and the player has not contributed to its pollen meter, it will only drop Honey tokens and [Treats](treats.md). On the contrary, however, more plentiful and rare rewards will be given the more the player contributes to the Puffshroom's pollen meter.
+Puffshrooms have daily loot limits, similarly to [Wild Gale Bee](wild-gale-bee.md). The loot drops decrease the more you get and resets every day. They have their own specific loot, specific to each player, meaning loot cannot be stolen from other players. Puffshroom loot is also determined based on how much the player has contributed to defeating the Puffshroom. If a Puffshroom has been defeated and the player has not contributed to its pollen meter, it will only drop Honey tokens and [Sweets](sweets.md). On the contrary, however, more plentiful and rare rewards will be given the more the player contributes to the Puffshroom's pollen meter.
 
-All abilities that can collect tokens except for [Token Link](ability-tokens.md#Token_Link) and [Target Practice](ability-tokens.md#Target_Practice) can collect Puffshroom loot. Not all items dropped by the Puffshroom can be dropped by all types; some of them can only be dropped by a specific rarity.
+All abilities that can collect tokens except for [Token Magnet](ability-tokens.md#Token_Link) and [Shooting Range](ability-tokens.md#Target_Practice) can collect Puffshroom loot. Not all items dropped by the Puffshroom can be dropped by all types; some of them can only be dropped by a specific rarity.
 
 ### Guaranteed Drops
 
 * [Honey](honey.md) (Increased with [Honey From Tokens](system-page.md#Honey_From_Tokens) and rarity).
-* Treats (Increments are based on the level).
+* Sweets (Increments are based on the level).
 
 ### Possible Drops
 
-The types and quality of the drops depend on the rarity, level, and the damage dealt to the Puffshroom. The drops also degrade the more loot you collect from them. Treat and Honey are always dropped by a Puffshroom, with the amounts scaling from the level and damage dealt.
+The types and quality of the drops depend on the rarity, level, and the damage dealt to the Puffshroom. The drops also degrade the more loot you collect from them. Sweet and Honey are always dropped by a Puffshroom, with the amounts scaling from the level and damage dealt.
 
 ### Common Drops
 
@@ -563,16 +563,16 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <tr>
 <td>
 <p><img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Gumdrops" height="35" src="img/Gumdrops.png" width="35"/><a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a> (Increments of 1 or 2)<br/>
-<img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jellies</span></a><br/>
+<img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a> (Increments of 1 or 2)<br/>
+<img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/>
 <img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/><a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> (Higher chance in red fields)<br/>
 <img alt="Blueberry" height="35" src="img/Blueberry.png" width="35"/><a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> (Higher chance in blue fields)<br/>
 <img alt="Sunflower Seed" height="35" src="img/Sunflower_Seed.png" width="35"/><a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> (Higher chance in <a href="sunflower-field.html">Sunflower Field</a>)<br/>
 <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> (Higher chance in <a href="pineapple-patch.html">Pineapple Patch</a>)<br/>
-<img alt="Bitterberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a> (Increments of 1 or 2)<br/>
-<img alt="Neonberry" height="35" src="img/Neonberry.png" width="35"/><a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Neonberries</span></a><br/>
+<img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="sourberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a> (Increments of 1 or 2)<br/>
+<img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/><a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/>
 <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/><a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a> (Exclusive to 35 Bee Zone Fields)<br/>
-<img alt="Soft Wax" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a> (Common)<br/>
+<img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a> (Common)<br/>
 <span typeof="mw:Error mw:File"></span> Spore Covered Puffshroom<br/>
 <span typeof="mw:Error mw:File"></span> White Button Mushroom (Exclusive to the 5 Bee Zone)<br/>
 <span typeof="mw:Error mw:File"></span> Fly Agaric Mushroom (Exclusive to the Starter Zone)<br/>
@@ -593,13 +593,13 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <tr>
 <td>
 <p>All common drops.<br/>
-<img alt="Glue" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a> (Common)<br/>
-<img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a> (Common)<br/>
+<img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> (Common)<br/>
+<img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Common)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a> (Common)<br/>
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Uncommon)<br/>
-<img alt="Soft Wax" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a><br/>
-<img alt="Hard Wax" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a> (Common) Limited per day<br/>
-<img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a> (Rare)<br/>
+<img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/>
+<img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a> (Common) Limited per day<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Rare)<br/>
 </p>
 </td></tr></tbody></table>
 
@@ -612,16 +612,16 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <tr>
 <td>
 <p>All common drops.<br/>
-<img alt="Glue" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a> (Common)<br/>
-<img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a> (Common)<br/>
-<img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a> (Rare)<br/>
+<img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> (Common)<br/>
+<img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Common)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Rare)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Common)<br/>
 <img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a> (Rare)<br/>
 <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a> (Common)<br/>
-<img alt="Soft Wax" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a><br/>
-<img alt="Hard Wax" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a> (Common)<br/>
-<img alt="Swirled Wax" height="35" src="img/Swirled_Wax.png" width="35"/><a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Swirled Waxes</span></a> (Rare)<br/>
+<img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/>
+<img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a> (Common)<br/>
+<img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/><a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a> (Rare)<br/>
 <span typeof="mw:Error mw:File"></span> Black Truffle Mushroom (Unbelievably Rare)<br/>
 <span typeof="mw:Error mw:File"></span> Wavy Yellow Hive Skin (Exclusive to the Sunflower Field and Pineapple Patch; Unfathomably Rare)<br/>
 </p>
@@ -636,17 +636,17 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <tr>
 <td>
 <p>All common drops.<br/>
-<img alt="Glue" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a> (Common)<br/>
-<img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a> (Common)<br/>
-<img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a> (Common)<br/>
+<img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> (Common)<br/>
+<img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Common)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Common)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Common)<br/>
 <img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a> (Common)<br/>
 <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a> (Common)<br/>
-<img alt="Soft Wax" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a><br/>
-<img alt="Hard Wax" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a><br/>
-<img alt="Swirled Wax" height="35" src="img/Swirled_Wax.png" width="35"/><a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Swirled Waxes</span></a> (Common)<br/>
-<img alt="Caustic Wax" height="35" src="img/Caustic_Wax.png" width="35"/><a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Caustic Waxes</span></a> (Uncommon)<br/>
+<img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/>
+<img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
+<img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/><a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a> (Common)<br/>
+<img alt="Corrosive Resin" height="35" src="img/Caustic_Wax.png" width="35"/><a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a> (Uncommon)<br/>
 <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/><a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a> (Uncommon)<br/>
 <span typeof="mw:Error mw:File"></span> Black Truffle Mushroom (Unbelievably Rare)<br/>
 <span typeof="mw:Error mw:File"></span> Wavy Yellow Hive Skin (Exclusive to the Sunflower Field and Pineapple Patch; Unfathomably Rare)<br/>
@@ -663,17 +663,17 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <tr>
 <td>
 <p>All common drops.<br/>
-<img alt="Glue" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a> (Common)<br/>
-<img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a> (Common)<br/>
-<img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a> (Common)<br/>
+<img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> (Common)<br/>
+<img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Common)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Common)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Common)<br/>
 <img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a> (Common)<br/>
 <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a> (Common)<br/>
-<img alt="Soft Wax" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a><br/>
-<img alt="Hard Wax" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a><br/>
-<img alt="Swirled Wax" height="35" src="img/Swirled_Wax.png" width="35"/><a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Swirled Waxes</span></a> (Common)<br/>
-<img alt="Caustic Wax" height="35" src="img/Caustic_Wax.png" width="35"/><a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Caustic Waxes</span></a> (Common)<br/>
+<img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/>
+<img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
+<img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/><a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a> (Common)<br/>
+<img alt="Corrosive Resin" height="35" src="img/Caustic_Wax.png" width="35"/><a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a> (Common)<br/>
 <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/><a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a> (Common)<br/>
 <span typeof="mw:Error mw:File"></span> Black Truffle Mushroom (Unbelievably Rare)<br/>
 <span typeof="mw:Error mw:File"></span> Prismatic Mushroom (Unbelievably Rare)<br/>
@@ -708,15 +708,15 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 * The clouds of spores indicate where the Puffshrooms will go next.
 * Having a large team of players can help with collecting the required pollen faster.
 * Activating as many [buffs](buffs-debuffs.md) as possible will help collection become optimal.
-* If the player has many materials, but does not wish to use more expensive ones like the [Super Smoothie](super-smoothie.md), the recommended materials are: [Oil](oil.md), [Tropical Drink](tropical-drink.md), [Blue Extract](blue-extract.md) and [Red Extract](red-extract.md).
+* If the player has many materials, but does not wish to use more expensive ones like the [Mega Smoothie](mega-smoothie.md), the recommended materials are: [Sunflower Oil](sunflower-oil.md), [Piña Colada](pina-colada.md), [Blue Jam](blue-jam.md) and [Red Jam](red-jam.md).
 * Using the [Red Field Booster](red-field-booster.md), [Blue Field Booster](blue-field-booster.md), [Mountain Top Field Booster](field-booster.md), and the [Coconut Dispenser](coconut-dispenser.md).
-* Using [Glitter](glitter.md) or [Field Dice](field-dice.md) in fields where they spawn in can increase efficiency.
-* When the [Coconut Clogs](coconut-clogs.md) or [Gummy Boots](gummy-boots.md) are equipped, using [Coconuts](coconut.md) will grant [Coconut Haste](passive-abilities.md#Coconut_Haste) and an additional stack of [Haste](ability-tokens.md#Haste), which helps when following spore clouds.
-* Using [Windy Bee](windy-bee.md)'s Tornado Ability can help collect heavy amounts of pollen from large groups of Puffshrooms.
+* Using [Moon Dust](moon-dust.md) or [Field Dice](field-dice.md) in fields where they spawn in can increase efficiency.
+* When the [Tropical Sneakers](tropical-sneakers.md) or [Jelly Sneakers](jelly-sneakers.md) are equipped, using [Coconuts](coconut.md) will grant [Coconut Rush](passive-abilities.md#Coconut_Haste) and an additional stack of [Swiftness](ability-tokens.md#Haste), which helps when following spore clouds.
+* Using [Gale Bee](gale-bee.md)'s Whirlwind Ability can help collect heavy amounts of pollen from large groups of Puffshrooms.
 * Setting up [Sprinklers](sprinklers.md) near the Puffshrooms helps the flowers near the Puffshroom to regrow faster.
 * Puffshrooms that go to fields where the previous eight "generations" of that Puffshroom didn't travel to has a greater chance to level up.
-* Using [Whirligigs](whirligig.md) can allow players to reach certain fields with Puffshrooms quicker, especially ones located at the [Starter Zone](starter-zone.md).
-* Using an [Oil](oil.md) or [Super Smoothie](super-smoothie.md) increases movement speed, which can help with reaching different puffshrooms more quickly.
+* Using [Pinwheels](pinwheel.md) can allow players to reach certain fields with Puffshrooms quicker, especially ones located at the [Starter Zone](starter-zone.md).
+* Using an [Sunflower Oil](sunflower-oil.md) or [Mega Smoothie](mega-smoothie.md) increases movement speed, which can help with reaching different puffshrooms more quickly.
 * Targeting higher level Puffshrooms can increase your chance of better rarities.
 * Listening to the spawn sounds of different rarities of Puffshrooms will help you identify them if you can't spot them.
 * Defeating tough mobs that spawn before doing Puffshrooms prevents your bees from being distracted by the mob, such as the [Mondo Chick](mondo-chick.md) and [Coconut Crab](coconut-crab.md).
@@ -728,16 +728,16 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 * Puffshrooms are based on a real-life mushroom called [Calvatia gigantea](https://en.wikipedia.org/wiki/Calvatia_gigantea), which usually sport a similar structure and spread rapidly through spores.
 * Despite having a Level system, there is no way to "miss" a Puffshroom, unlike with most [mobs](mobs.md).
 * Puffshrooms emit faint, unique brown smoke particles, which are meant to be spores.
-* After completing the quest "Puffshrooms for Presents", [Bee Bear](bee-bear.md) mentions that Puffshrooms are an invasive species, implying [Dapper Bear](dapper-bear.md) might have accidentally brought Puffshrooms to the game, similar to how [Sun Bear](sun-bear.md) accidentally brought in the [Bean Bugs](bean-bug.md) and [Chicks](chicks.md) during the Egg Hunt events and how [Spirit Bear](spirit-bear.md) brought the [Coconut Crab](coconut-crab.md).
+* After completing the quest "Puffshrooms for Gift Boxes", [Santa Claws](santa-claws.md) mentions that Puffshrooms are an invasive species, implying [Madame Velvet](madame-velvet.md) might have accidentally brought Puffshrooms to the game, similar to how [Leon](leon.md) accidentally brought in the [Bean Bugs](bean-bug.md) and [Chicks](chicks.md) during the Egg Hunt events and how [Mrs. Petalita](mrs-petalita.md) brought the [Coconut Crab](coconut-crab.md).
 * This is the only mob that is not based on an animal and the only one that requires pollen to defeat — [Sprouts](sprout.md) do not count as a mob.
-* Harvesting [planters](planter.md) can bypass the usual level restrictions for certain rarities. For example, a level 5 Legendary Puffshroom can spawn when harvesting a [Blue Clay Planter](blue-clay-planter.md), despite that their minimum level is level 10.
+* Harvesting [planters](planter.md) can bypass the usual level restrictions for certain rarities. For example, a level 5 Legendary Puffshroom can spawn when harvesting a [Cobalt Cachepot](cobalt-cachepot.md), despite that their minimum level is level 10.
 * Defeating higher-tier Puffshrooms counts toward quests which require specific types of Puffshrooms to be defeated. For example, defeating a Mythic Puffshroom would count towards a quest that requires a player to defeat a Common, Rare, Epic, or Legendary Puffshroom as well.
 * Puffshroom rarities have an increased chance of spawning if it is a higher level.
 * All rarities of Puffshrooms have their own specific spawn sounds. For example, a Epic Puffshroom's spawn sound is lower pitched than the sound of a Rare Puffshroom.
-* Puffshrooms are unable to be damaged during a [Robo Bear Challenge](robo-bear-challenge.md).
-* Onett can spawn Puffshrooms of any rarity and level globally, just like how he can control [Mythic Meteor Showers](mythic-meteor-shower.md), [Snow Storms](snow-storm.md), [Night Bells](night-bell.md) and more.
-  * On 2021-12-28, Onett spawned a global Level 30 Epic Puffshroom in the [Sunflower Field](sunflower-field.md) with 2.68 trillion HP to troll people who complained that [Stick Bug's](stick-bug.md) Beesmas quest was too hard.
-  * On 2022-03-31, Onett spawned a global Level 4 Legendary Puffshroom in the [Dandelion Field](dandelion-field.md) while also summoning nighttime with a message in chat reading; "The Legendary Puffshroom *[sic]* in the Dandelion Field has summoned nighttime..." This was most likely done to help players that were still stuck on Bee Bear's final quest which required a Legendary Puffshroom to be defeated.
+* Puffshrooms are unable to be damaged during a [M0U23 Challenge](m0u23-challenge.md).
+* Chicken can spawn Puffshrooms of any rarity and level globally, just like how he can control [Mythic Meteor Showers](mythic-meteor-shower.md), [Snow Storms](snow-storm.md), [Dusk Bells](dusk-bell.md) and more.
+  * On 2021-12-28, Chicken spawned a global Level 30 Epic Puffshroom in the [Sunflower Field](sunflower-field.md) with 2.68 trillion HP to troll people who complained that [Stick Bug's](stick-bug.md) Beesmas quest was too hard.
+  * On 2022-03-31, Chicken spawned a global Level 4 Legendary Puffshroom in the [Dandelion Field](dandelion-field.md) while also summoning nighttime with a message in chat reading; "The Legendary Puffshroom *[sic]* in the Dandelion Field has summoned nighttime..." This was most likely done to help players that were still stuck on Santa Claws's final quest which required a Legendary Puffshroom to be defeated.
     * Later that same day, he spawned multiple Legendary Puffshrooms in the Sunflower Field. According to Onett in one of his Discord messages, the Puffshrooms were supposed to be Common, but he accidentally spawned Legendary ones instead.
 
 <table class="mw-collapsible NavTable">
@@ -752,12 +752,12 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -777,14 +777,14 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

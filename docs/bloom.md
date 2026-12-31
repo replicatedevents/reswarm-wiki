@@ -16,7 +16,7 @@ Collecting petals from blooms gives the respective petal's buff, and honey equal
 
 When a bloom is first created, it has a 20-second timer and a set "base" petal colour, which will generally make up the majority of the bloom. Once the pollen requirements are met, the bloom will pop, scattering each petal on the bloom in a circular pattern. Once popped, another "child" bloom of higher level and identical base colour will spawn. After a minute after the original "parent" bloom had spawned, child blooms of that parent will no longer be spawned. When a bloom is created, it has a small chance to be "mutated", where one or more petals are a different colour to the base colour of the bloom. As level increases, the chance of a bloom being mutated increases. A parent bloom being mutated does not affect the chance of a child bloom also having a mutation.
 
-Hitting blooms with a Petal Shuriken (either from [Petal Wand](petal-wand.md) or [Petal Belt](petal-belt.md)'s ability) makes them spawn bonus petals. It also deals 20% of the remaining HP and 5% of the Bloom's max HP.
+Hitting blooms with a Petal Shuriken (either from [Petal Parasol](petal-parasol.md) or [Blossom Weaver's Sash](blossom-weaver-s-sash.md)'s ability) makes them spawn bonus petals. It also deals 20% of the remaining HP and 5% of the Bloom's max HP.
 
 ## Levels
 
@@ -553,7 +553,7 @@ A bloom's health depends strongly with its level as well as the field it spawns 
 
 Once the required amount of pollen is collected within the bloom's radius, it explodes, releasing multiple petals that scatter around in arranged in a ring around its position. Collecting these petals grants a stack of petal buff and honey, with the amount scaling based on the bloom's level and field it's on. Its petals are randomized but have altered chances depending on the field. However, the [Hub Field](hub-field.md)'s petals have nearly equal chances as each other.
 
-Additionally, each petal provides a temporary boost corresponding to its color, working similarly to [Jelly Bean](jelly-beans.md) boosts. These boosts can stack up to 100 times, with each individual stack lasting 10 seconds. Every stack grants at least +40% [Unique Instant Conversion](instant-conversion.md#Unique_Instant_Conversion).
+Additionally, each petal provides a temporary boost corresponding to its color, working similarly to [Candy Bean](candy-beans.md) boosts. These boosts can stack up to 100 times, with each individual stack lasting 10 seconds. Every stack grants at least +40% [Unique Instant Conversion](instant-conversion.md#Unique_Instant_Conversion).
 
 <table class="mw-collapsible mw-collapsed fandom-table">
 <tbody><tr>
@@ -711,11 +711,11 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>2x <a href="system-page.html#Bomb_Pollen">Bomb Pollen</a>
+<td>2x <a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
 <p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>3x <a href="system-page.html#Bomb_Pollen">Bomb Pollen</a>
+<td>3x <a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
 <p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
@@ -840,8 +840,8 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 ## Trivia
 
 * The Merigold Petal is misspelled throughout the game. The correct spelling should be 'Marigold'.
-  * The [Merigold Jelly Bean](jelly-beans.md#Types_and_Effects) also has this issue.
-  * The "Festive Fetching Frolic" quest given by [Bee Bear](bee-bear.md#2025) for Beesmas 2025 used the correct spelling prior to the 2026-01-16 update.
+  * The [Merigold Candy Bean](candy-beans.md#Types_and_Effects) also has this issue.
+  * The "Festive Fetching Frolic" quest given by [Santa Claws](santa-claws.md#2025) for Beesmas 2025 used the correct spelling prior to the 2026-01-16 update.
 * Unique to others, Merigold, Scarlet, Violet and Periwinkle Petals have glitter-like particles when falling down.
 
 <table class="mw-collapsible NavTable">
@@ -856,12 +856,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -881,14 +881,14 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

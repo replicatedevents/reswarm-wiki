@@ -7,7 +7,7 @@ tags: ["Locations", "Machines", "Melittology", "Re://:Swarm"]
 
 ![Melittology Machine](img/places/Melittology_Machine.png){ .wiki-photo }
 
-The **Melittology Machine** opens the [Melittology](melittology.md) tree. It's on the yellow ledge on the [mountain top](mountain-top-field.md), near the [Boost Market](boost-market.md) and [Onett's Lid Art](onett-s-lid-art.md), right next to the [Melittology Quests](melittology-quest-giver.md) pad.
+The **Melittology Machine** opens the [Melittology](melittology.md) tree. It's on the yellow ledge on the [mountain top](mountain-top-field.md), near the [Boost Market](boost-market.md) and [Chicken's Lid Art](chicken-s-lid-art.md), right next to the [Melittology Quests](melittology-quest-giver.md) pad.
 
 The machine is a big glass light bulb with a smiling cube inside, on a yellow and blue base with red-tipped rods. Its pad reads **"Melittology Tree"**.
 

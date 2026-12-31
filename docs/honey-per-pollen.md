@@ -43,7 +43,7 @@ The player can increase their Honey Per Pollen from the following sources.
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td><a href="gummy-bee.html">Gummy Bee's</a> <a href="gifted-bee.html">Gifted Hive Bonus</a>
+<td><a href="jelly-bee.html">Jelly Bee's</a> <a href="blessed-bee.html">Blessed Hive Bonus</a>
 </td>
 <td>+5%
 </td>
@@ -65,11 +65,11 @@ The player can increase their Honey Per Pollen from the following sources.
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td><a href="ability-tokens.html#Festive_Mark">Festive Mark</a>
+<td><a href="ability-tokens.html#Festive_Mark">Jolly Zone</a>
 </td>
 <td>+10%
 </td>
-<td>As long as within the Festive Mark range (effectively the Festive Mark's duration).
+<td>As long as within the Jolly Zone range (effectively the Jolly Zone's duration).
 </td>
 <td>Boost only obtainable while in the field.
 </td></tr>
@@ -270,7 +270,7 @@ Each Honey per Pollen variant stacks multiplicatively with Honey per Pollen, and
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Balloon Blessing (from <a href="balloon.html">Balloon</a>)
+<td>Balloon Boon (from <a href="balloon.html">Balloon</a>)
 </td>
 <td>x1.015~2.5
 </td>

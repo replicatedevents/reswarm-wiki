@@ -19,11 +19,11 @@ Pollination is the only method to achieve large and star flowers, as the highest
 
 ## Ways To Pollinate Flowers
 
-* [Fuzzy Bee's](fuzzy-bee.md) [Fuzz Bombs](ability-tokens.md#Fuzz_Bombs) can pollinate flowers upon popping it.
-* Fuzzy Bee's [Fuzzy Coat](passive-abilities.md#Fuzzy_Coat) passive has a chance to pollinate up to 5 surrounding flowers while collecting pollen. This increases to 9 when gifted.
-* Fuzzy Bee's [Pollen Haze](ability-tokens.md#Pollen_Haze) pollinates up to 30 flowers every second. [Bomb](ability-tokens.md#Bomb) tokens produced in a field with pollen haze are automatically collected and pollinate flowers.
-* [Diamond Mask's](diamond-mask.md) [Diamond Drain](passive-abilities.md#Diamond_Drain) pollinates 10 blue flowers when activated. The number of flowers pollinated increases by 3 for every blue bee the player has.
-* If [Guiding Star](star-amulet.md#Supreme_Star_Amulet) is active, the star will pollinate 15 (+1 per [gifted bee](gifted-bee.md) type) flowers every 15 seconds.
+* [Fluffy Bee's](fluffy-bee.md) [Fluff Balls](ability-tokens.md#Fuzz_Bombs) can pollinate flowers upon popping it.
+* Fluffy Bee's [Fluffy Coat](passive-abilities.md#Fuzzy_Coat) passive has a chance to pollinate up to 5 surrounding flowers while collecting pollen. This increases to 9 when blessed.
+* Fluffy Bee's [Pollen Mist](ability-tokens.md#Pollen_Haze) pollinates up to 30 flowers every second. [Blast](ability-tokens.md#Bomb) tokens produced in a field with pollen mist are automatically collected and pollinate flowers.
+* [Crystal Scuba Helm's](crystal-scuba-helm.md) [Crystal Siphon](passive-abilities.md#Diamond_Drain) pollinates 10 blue flowers when activated. The number of flowers pollinated increases by 3 for every blue bee the player has.
+* If [Wander Star](star-amulet.md#Supreme_Star_Amulet) is active, the star will pollinate 15 (+1 per [blessed bee](blessed-bee.md) type) flowers every 15 seconds.
 * A bee with the [Poinsettia](poinsettia.md) [Beequip](beequip.md) equipped has an 11% to 20% chance to pollinate flowers while gathering.
 * A bee with the [Lei](lei.md) Beequip equipped has a 20% to 50% chance to pollinate flowers while gathering.
 * A bee with the [Rose Headband](rose-headband.md) has a 10% to 20% chance to pollinate flowers while gathering.
@@ -31,5 +31,5 @@ Pollination is the only method to achieve large and star flowers, as the highest
 ## Trivia
 
 * This is the only way to directly change flowers in a field.
-* Fuzzy Bee is the only bee in the game to pollinate flowers without a Beequip.
+* Fluffy Bee is the only bee in the game to pollinate flowers without a Beequip.
 

@@ -18,8 +18,8 @@ The Honeycomb Blueprint gets leveling, mutation rolling and hive slot buying.
     * **Rebirth 15:** roll until a chosen [mutation](mutation.md) (pick the mutation, the stat or stat range, and the bees).
     * **Rebirth 20:** roll until a chosen bee with a chosen mutation.
 * Buy hive slots in the blueprint, and use any item there that works on your hive.
-* You can buy a lot more [Royal Jelly](royal-jelly.md).
-* Auto [Cloud Vial](cloud-vial.md).
+* You can buy a lot more [Royal Jelly](royal-serum.md).
+* Auto [Cloud Vial](cloud-jar.md).
 * Badges are claimed automatically.
 * New music track for the 30 Bee Zone and the [Star Hall](star-hall.md).
 

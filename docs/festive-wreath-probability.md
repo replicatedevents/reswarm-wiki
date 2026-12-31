@@ -798,7 +798,7 @@ Show/hide tables
 <td>+26.264
 </td></tr></tbody></table>
 
-### +Red Bomb Pollen%
+### +Red Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -1369,7 +1369,7 @@ Show/hide tables
 <td>+35%
 </td></tr></tbody></table>
 
-### +Mark Duration%
+### +Zone Duration%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

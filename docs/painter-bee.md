@@ -11,9 +11,9 @@ tags: ["Bees", "Event", "Colorless", "Painter Bee Event", "Re://:Swarm"]
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
+<label for="bee-tab-gifted">Blessed</label>
 <div class="bee-infobox-image bee-tab-original"><img alt="Painter Bee" src="img/Painter_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Painter Bee" src="img/Gifted_Painter_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Painter Bee" src="img/Gifted_Painter_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"An artistic bee who sees every field as a blank canvas."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
@@ -30,11 +30,11 @@ tags: ["Bees", "Event", "Colorless", "Painter Bee Event", "Re://:Swarm"]
 </div>
 </div>
 
-**Painter Bee** is a Colorless [Event bee](bees-event.md) added in the [Painter Bee event](painter-bee-event.md). Its body is grey, and the [Gifted](gifted-bee.md) version is light blue.
+**Painter Bee** is a Colorless [Event bee](bees-event.md) added in the [Painter Bee event](painter-bee-event.md). Its body is grey, and the [Blessed](blessed-bee.md) version is light blue.
 
 Painter Bee paints flowers in your **Paint colour** and pollinates them. You pick your Paint colour (Red, Blue or White) in the Painter panel.
 
-Like other Event bees, it has no favourite treat and no favourite fields.
+Like other Event bees, it has no favourite sweet and no favourite fields.
 
 ## Stats
 
@@ -47,31 +47,31 @@ Like other Event bees, it has no favourite treat and no favourite fields.
 | Attack | 4 |
 | Gather | 20 pollen every 4 seconds |
 | Convert | 215 honey every 5 seconds |
-| Gifted bonus | +15% Pollen |
+| Blessed bonus | +15% Pollen |
 
-Bonuses compared to a Basic Bee: +10 Gather Amount, +135 Convert Amount, -14.28% Movespeed, +125% Energy, +3 Attack, -25% Convert Speed.
+Bonuses compared to a Starter Bee: +10 Gather Amount, +135 Convert Amount, -14.28% Movespeed, +125% Energy, +3 Attack, -25% Convert Speed.
 
 ## Abilities
 
-### Color Splat
+### Paint Splash
 
 Turns 18 surrounding flowers your Paint colour for 10 seconds (+2 seconds every 2 levels) and pollinates them.
 
 * Cooldown: 20 seconds
 * Chance: 25%
 
-Collecting a Color Splat token can give a [Paint Splatter sticker](painter-stickers.md) in your Paint colour (1 in 1,000).
+Collecting a Paint Splash token can give a [Paint Splatter sticker](painter-stickers.md) in your Paint colour (1 in 1,000).
 
-### Painter's Haze
+### Paint Mist
 
 Summons a haze in your Paint colour over the field for 30 seconds. Every second it repaints and pollinates a random 3x3 patch of flowers, turning them your Paint colour for 10 seconds (+2 seconds every 2 levels).
 
 * Cooldown: 75 seconds
 * Chance: 1 in 6
 
-Only one haze can exist at a time. While a haze is active, and for 1 minute after it ends, this ability uses Color Splat instead.
+Only one haze can exist at a time. While a haze is active, and for 1 minute after it ends, this ability uses Paint Splash instead.
 
-Summoning a Painter's Haze can give the Gifted Painter Bee sticker (1 in 5,000).
+Summoning a Paint Mist can give the Blessed Painter Bee sticker (1 in 5,000).
 
 ## Passive: Paint Residue
 
@@ -81,8 +81,8 @@ If that flower is already your colour and at max tier, the paint goes to another
 
 ## How to obtain
 
-* **Painter Bee Egg:** always hatches a Painter Bee and also gives a Painter Bee Jelly.
-* **1st Edition Painter Bee Egg:** always hatches a 1st Edition Painter Bee and gives a 1st Edition Painter Bee Jelly, so it can never be lost.
+* **Painter Bee Egg:** always hatches a Painter Bee and also gives a Painter Bee Serum.
+* **1st Edition Painter Bee Egg:** always hatches a 1st Edition Painter Bee and gives a 1st Edition Painter Bee Serum, so it can never be lost.
 * **Painter Bee Voucher** and **1st Edition Painter Bee Voucher:** each turns into the matching egg. One redemption per account.
 * **Rebirth 35** rewards a Painter Bee Egg.
 * [Artisan Bear](artisan-bear.md)'s final quest, The Final Masterpiece, rewards a Painter Bee Voucher.
@@ -94,12 +94,12 @@ These are the stickers Painter Bee can find for you. Odds are from the game's co
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Painter Bee Painting](img/Painter_Bee_Painting.png){ width=40 } | [Painter Bee Painting](sticker.md) | Gathering while not Gifted | 1 in 7,500 per flower gathered |
-| ![Painter Bee Painting](img/Painter_Bee_Painting.png){ width=40 } | [Painter Bee Painting](sticker.md) | Gathering while Gifted | 1 in 6,000 per flower gathered |
-| ![Red Paint Splatter](img/Red_Paint_Splatter.png){ width=40 } | [Red Paint Splatter](sticker.md) | Collecting a Color Splat token while your Paint color is Red | 1 in 1,000 per token |
-| ![Blue Paint Splatter](img/Blue_Paint_Splatter.png){ width=40 } | [Blue Paint Splatter](sticker.md) | Collecting a Color Splat token while your Paint color is Blue | 1 in 1,000 per token |
-| ![White Paint Splatter](img/White_Paint_Splatter.png){ width=40 } | [White Paint Splatter](sticker.md) | Collecting a Color Splat token while your Paint color is White | 1 in 1,000 per token |
-| ![Gifted Painter Bee](img/Gifted_Painter_Bee.png){ width=40 } | [Gifted Painter Bee](sticker.md) | A Gifted Painter Bee summoning a Painter's Haze | 1 in 5,000 per Painter's Haze |
+| ![Painter Bee Painting](img/Painter_Bee_Painting.png){ width=40 } | [Painter Bee Painting](sticker.md) | Gathering while not Blessed | 1 in 7,500 per flower gathered |
+| ![Painter Bee Painting](img/Painter_Bee_Painting.png){ width=40 } | [Painter Bee Painting](sticker.md) | Gathering while Blessed | 1 in 6,000 per flower gathered |
+| ![Red Paint Splatter](img/Red_Paint_Splatter.png){ width=40 } | [Red Paint Splatter](sticker.md) | Collecting a Paint Splash token while your Paint color is Red | 1 in 1,000 per token |
+| ![Blue Paint Splatter](img/Blue_Paint_Splatter.png){ width=40 } | [Blue Paint Splatter](sticker.md) | Collecting a Paint Splash token while your Paint color is Blue | 1 in 1,000 per token |
+| ![White Paint Splatter](img/White_Paint_Splatter.png){ width=40 } | [White Paint Splatter](sticker.md) | Collecting a Paint Splash token while your Paint color is White | 1 in 1,000 per token |
+| ![Blessed Painter Bee](img/Gifted_Painter_Bee.png){ width=40 } | [Blessed Painter Bee](sticker.md) | A Blessed Painter Bee summoning a Paint Mist | 1 in 5,000 per Paint Mist |
 | ![Painter's Doodle](img/Painter's_Doodle.png){ width=40 } | [Painter's Doodle](sticker.md) | Stacking all 3 Paint Splatters in your Sticker Stack | Guaranteed, once |
 | ![Painter Bee's Artistic Hive Skin](img/Painter_Bee's_Artistic_Hive_Skin.png){ width=40 } | [Painter Bee's Artistic Hive Skin](sticker.md) | Stacking every Painter Bee sticker in your Sticker Stack | Guaranteed, once |
 

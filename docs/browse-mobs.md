@@ -40,7 +40,7 @@ Big mobs with long respawn timers, in zone order.
 
 <div class="wiki-cards">
 <a class="wiki-card" href="king-beetle.html"><img src="img/mobs/King_Beetle.png" alt="" loading="lazy"><span>King Beetle</span></a>
-<a class="wiki-card" href="stump-snail.html"><img src="img/mobs/Stump_Snail.png" alt="" loading="lazy"><span>Stump Snail</span></a>
+<a class="wiki-card" href="mossback-turtle.html"><img src="img/mobs/Stump_Snail.png" alt="" loading="lazy"><span>Mossback Turtle</span></a>
 <a class="wiki-card" href="tunnel-bear.html"><img src="img/Tunnel_Bear.png" alt="" loading="lazy"><span>Tunnel Bear</span></a>
 <a class="wiki-card" href="cave-monster.html"><img src="img/mobs/Cave_Monster.png" alt="" loading="lazy"><span>Cave Monster</span></a>
 <a class="wiki-card" href="commando-chick.html"><img src="img/mobs/Commando_Chick.png" alt="" loading="lazy"><span>Commando Chick</span></a>
@@ -59,14 +59,16 @@ Big mobs with long respawn timers, in zone order.
 <a class="wiki-card" href="giant-ant.html"><img src="img/mobs/Giant_Ant.png" alt="" loading="lazy"><span>Giant Ant</span></a>
 </div>
 
-## Robo Bear Challenge
+## M0U23 Challenge
 
 <div class="wiki-cards">
-<a class="wiki-card" href="cogmower.html"><img src="img/mobs/Cogmower.png" alt="" loading="lazy"><span>Cogmower</span></a>
-<a class="wiki-card" href="golden-cogmower.html"><img src="img/mobs/Golden_Cogmower.png" alt="" loading="lazy"><span>Golden Cogmower</span></a>
-<a class="wiki-card" href="cogturret.html"><img src="img/mobs/Cogturret.png" alt="" loading="lazy"><span>Cogturret</span></a>
-<a class="wiki-card" href="mechsquito.html"><img src="img/mobs/Mechsquito.png" alt="" loading="lazy"><span>Mechsquito</span></a>
-<a class="wiki-card" href="mega-mechsquito.html"><img src="img/mobs/Mega_Mechsquito.png" alt="" loading="lazy"><span>Mega Mechsquito</span></a>
+<a class="wiki-card" href="cogbeetle.html"><img src="img/mobs/Cogmower.png" alt="" loading="lazy"><span>Cogbeetle</span></a>
+<a class="wiki-card" href="golden-cogbeetle.html"><img src="img/mobs/Golden_Cogmower.png" alt="" loading="lazy"><span>Golden Cogbeetle</span></a>
+<a class="wiki-card" href="bugapult.html"><img src="img/mobs/Cogturret.png" alt="" loading="lazy"><span>Bugapult</span></a>
+<a class="wiki-card" href="buzzkill.html"><img src="img/mobs/Mechsquito.png" alt="" loading="lazy"><span>Buzzkill</span></a>
+<a class="wiki-card" href="mega-buzzkill.html"><img src="img/mobs/Mega_Mechsquito.png" alt="" loading="lazy"><span>Mega Buzzkill</span></a>
+<a class="wiki-card" href="pillbuggy.html"><img src="img/mobs/Pillbuggy.png" alt="" loading="lazy"><span>Pillbuggy</span></a>
+<a class="wiki-card" href="web-crawler.html"><img src="img/mobs/Web_Crawler.png" alt="" loading="lazy"><span>Web Crawler</span></a>
 </div>
 
 ## Stick Bug Challenge
@@ -79,12 +81,12 @@ Big mobs with long respawn timers, in zone order.
 ## Event and party mobs
 
 <div class="wiki-cards">
-<a class="wiki-card" href="party-cogmower.html"><img src="img/mobs/Party_Cogmower.png" alt="" loading="lazy"><span>Party Cogmower</span></a>
-<a class="wiki-card" href="party-cogturret.html"><img src="img/mobs/Party_Cogturret.png" alt="" loading="lazy"><span>Party Cogturret</span></a>
-<a class="wiki-card" href="party-mechsquito.html"><img src="img/mobs/Party_Mechsquito.png" alt="" loading="lazy"><span>Party Mechsquito</span></a>
-<a class="wiki-card" href="party-mega-mechsquito.html"><img src="img/mobs/Party_Mega_Mechsquito.png" alt="" loading="lazy"><span>Party Mega Mechsquito</span></a>
-<a class="wiki-card" href="rogue-vicious-bee.html"><img src="img/mobs/Rogue_Vicious_Bee.png" alt="" loading="lazy"><span>Rogue Vicious Bee</span></a>
-<a class="wiki-card" href="wild-windy-bee.html"><img src="img/mobs/Wild_Windy_Bee.png" alt="" loading="lazy"><span>Wild Windy Bee</span></a>
+<a class="wiki-card" href="party-cogbeetle.html"><img src="img/mobs/Party_Cogmower.png" alt="" loading="lazy"><span>Party Cogbeetle</span></a>
+<a class="wiki-card" href="party-bugapult.html"><img src="img/mobs/Party_Cogturret.png" alt="" loading="lazy"><span>Party Bugapult</span></a>
+<a class="wiki-card" href="party-buzzkill.html"><img src="img/mobs/Party_Mechsquito.png" alt="" loading="lazy"><span>Party Buzzkill</span></a>
+<a class="wiki-card" href="party-mega-buzzkill.html"><img src="img/mobs/Party_Mega_Mechsquito.png" alt="" loading="lazy"><span>Party Mega Buzzkill</span></a>
+<a class="wiki-card" href="rogue-spiked-bee.html"><img src="img/mobs/Rogue_Vicious_Bee.png" alt="" loading="lazy"><span>Rogue Spiked Bee</span></a>
+<a class="wiki-card" href="wild-gale-bee.html"><img src="img/mobs/Wild_Windy_Bee.png" alt="" loading="lazy"><span>Wild Gale Bee</span></a>
 <a class="wiki-card" href="chicks.html"><img src="img/mobs/Chick.png" alt="" loading="lazy"><span>Chicks</span></a>
 <a class="wiki-card" href="snowbear.html"><img src="img/mobs/Snowbear.png" alt="" loading="lazy"><span>Snowbear</span></a>
 <a class="wiki-card" href="festive-nymph.html"><img src="img/mobs/Festive_Nymph.png" alt="" loading="lazy"><span>Festive Nymph</span></a>

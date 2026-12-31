@@ -7,13 +7,13 @@ tags: ["Items", "Inventory", "Beequips", "Re://:Swarm"]
 
 ![Beequip Case](img/Beequip_Case.png){ align=right width=150 }
 
-*"Holds accessories for your bees to wear!"*
+*"Storage for the gear your bees can wear."*
 
 The **Beequip Case** is a permanent inventory item that holds your [Beequips](beequip.md). Open it to put Beequips on your bees or take them off.
 
 ## Ways to obtain
 
-* [Dapper Bear](dapper-bear.md) gives you one if you don't have a case.
+* [Madame Velvet](madame-velvet.md) gives you one if you don't have a case.
 
 ## Beequip Case Slot
 
@@ -21,7 +21,7 @@ The **Beequip Case** is a permanent inventory item that holds your [Beequips](be
 
 *"Expands the capacity of your Beequip Case by 1."*
 
-* [Dapper Bear](dapper-bear.md)'s quests: every even-numbered quest from 2 to 20 gives 1.
+* [Madame Velvet](madame-velvet.md)'s quests: every even-numbered quest from 2 to 20 gives 1.
 
 ## Beequip Storage Slot
 

@@ -11,11 +11,11 @@ tags: ["Machines", "Locations", "Beesmas", "Beesmas Decorations"]
 <h2 class="pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background">Information</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="usage">
 <h3 class="pi-data-label pi-secondary-font">Usage</h3>
-<div class="pi-data-value pi-font">Obtaining <a href="bond.html">bond</a>, <img alt="Bitterberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>, and various <a href="treats.html">treats</a></div>
+<div class="pi-data-value pi-font">Obtaining <a href="bond.html">bond</a>, <img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="sourberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>, and various <a href="sweets.html">sweets</a></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="requirement">
 <h3 class="pi-data-label pi-secondary-font">Requirement(s)</h3>
-<div class="pi-data-value pi-font">Completion of Polar Bear's Beesmas quest</div>
+<div class="pi-data-value pi-font">Completion of Chef Penny's Beesmas quest</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cooldown">
 <h3 class="pi-data-label pi-secondary-font">Cooldown</h3>
@@ -23,21 +23,21 @@ tags: ["Machines", "Locations", "Beesmas", "Beesmas Decorations"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
-<div class="pi-data-value pi-font">Behind <a href="polar-bear.html">Polar Bear</a></div>
+<div class="pi-data-value pi-font">Behind <a href="chef-penny.html">Chef Penny</a></div>
 </div>
 </section>
 </aside>
 
-The **Beesmas Feast** is a Beesmas-exclusive machine which can be unlocked after completing [Polar Bear](polar-bear.md)'s Beesmas [quest](quests.md).
+The **Beesmas Feast** is a Beesmas-exclusive machine which can be unlocked after completing [Chef Penny](chef-penny.md)'s Beesmas [quest](quests.md).
 
-It can be used every 90 minutes. When used, it grants the player [bond](bond.md) for all of their [bees](bees.md) and a variety of [treats](treats.md). It is positioned behind Polar Bear. The amount of bond and rewards are affected by the amount of [Polar Power](buffs-debuffs.md#From_NPCs) the player currently has.
+It can be used every 90 minutes. When used, it grants the player [bond](bond.md) for all of their [bees](bees.md) and a variety of [sweets](sweets.md). It is positioned behind Chef Penny. The amount of bond and rewards are affected by the amount of [Polar Power](buffs-debuffs.md#From_NPCs) the player currently has.
 
 Upon digging into the feast, two notifications appear:  
 🍴 Serving up some Beesmas Dinner 🍴  
 
 🍴 More Polar Power = Larger Servings! 🍴
 
-If a player walks onto the platform without completing his quest, it displays this message, "An empty plate... where’s the Beesmas Feast, Polar Bear?"
+If a player walks onto the platform without completing his quest, it displays this message, "An empty plate... where’s the Beesmas Feast, Chef Penny?"
 
 ## Rewards
 
@@ -53,12 +53,12 @@ If a player walks onto the platform without completing his quest, it displays th
 <td><span class="arithmatex">\(100+\left\lfloor {\frac {{\text{PolarPower}}^{1.5}}{10}}\right\rfloor \cdot 10\)</span>
 </td></tr>
 <tr>
-<td><img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a> (total)
+<td><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> (total)
 </td>
 <td><span class="arithmatex">\(2\cdot \left\lfloor {\frac {25+\left\lfloor {\text{PolarPower}}^{1.5}+0.5\right\rfloor }{2}}+0.5\right\rfloor\)</span>
 </td></tr>
 <tr>
-<td><img alt="Bitterberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a> (total)
+<td><img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="sourberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a> (total)
 </td>
 <td><span class="arithmatex">\(2\cdot \left\lfloor {\frac {10+\left\lfloor {\text{PolarPower}}^{0.4}+0.5\right\rfloor }{2}}+0.5\right\rfloor\)</span>
 </td></tr>
@@ -76,19 +76,19 @@ If a player walks onto the platform without completing his quest, it displays th
 ## Trivia
 
 * A variety of foods can be seen on the Beesmas feast. These include:
-  * Bitterberries.
-  * Treats.
+  * Sourberries.
+  * Sweets.
   * A floret of broccoli.
   * A carrot.
   * A stew that seems to contain chives, onions, corn, peas, and meat.
 
-* Polar Bear's feast design is reminiscent to Big Ol' Turkey Legs, a running gag within the [ThnxCya](https://www.youtube.com/user/ThnxCya) community.
-  * Polar Bear's dialogue after you complete his Beesmas 2020 quest directly referenced this, with the phrase "*A big ol' turkey and treat...*".
+* Chef Penny's feast design is reminiscent to Big Ol' Turkey Legs, a running gag within the [ThnxCya](https://www.youtube.com/user/ThnxCya) community.
+  * Chef Penny's dialogue after you complete his Beesmas 2020 quest directly referenced this, with the phrase "*A big ol' turkey and sweet...*".
 * Onett stated on Discord that the Beesmas Feast was made using the Hostage Chicks from the Egg Hunt 2020 event.[1]
 * The eating sound is a cut out section of the song "*[Nom Nom Nom Nom Nom Nom Nom](https://www.youtube.com/watch?v=SMWi7CLoZ2Q)*", made by Parry Grip.
-* The Beesmas Feast used to drop all the 4 treats but was changed in Beesmas 2022.
+* The Beesmas Feast used to drop all the 4 sweets but was changed in Beesmas 2022.
 * It was introduced in Beesmas 2020, and has returned in every Beesmas since.
-* During the end of Beesmas 2025, after rebooting servers, Onett forgot to remove the Beesmas Feast causing it to stay in older servers after removing the rest of Beesmas.
+* During the end of Beesmas 2025, after rebooting servers, Chicken forgot to remove the Beesmas Feast causing it to stay in older servers after removing the rest of Beesmas.
 
 ## References
 

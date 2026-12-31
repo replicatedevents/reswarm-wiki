@@ -25,7 +25,7 @@ These leaderboards have to do with how much [Honey](honey.md), [Pollen](pollen.m
 
 <tabview>
 All-Time Top Honeymakers
-All-Time Top Gummy Soldiers
+All-Time Top Jelly Soldiers
 All-Time Top Nectar Collectors
 All-Time Top White Collectors
 All-Time Top Red Collectors
@@ -42,7 +42,7 @@ Monthly Top Honeymakers
 
 <tabview>
 Daily Top Honeymakers
-Daily Top Gummy Soldiers
+Daily Top Jelly Soldiers
 Daily Top Nectar Collectors
 Daily Top White Collectors
 Daily Top Red Collectors
@@ -70,22 +70,22 @@ Daily Top Rare Bee Pollen Collectors
 Daily Top Epic Bee Pollen Collectors
 Daily Top Legendary Bee Pollen Collectors
 Daily Top Mythic Bee Pollen Collectors
-Daily Top Buzz Bomb Pollen Collectors
-Daily Top Haste Token Collectors
+Daily Top Pollen Blast Pollen Collectors
+Daily Top Swiftness Token Collectors
 Daily Top Sprout Token Collectors
-Daily Top Honey Gift Receivers
-Daily Top Wild Windy Token Collectors
+Daily Top Honey Stash Receivers
+Daily Top Wild Gale Token Collectors
 </tabview>
 
 ### Quests
 
 These leaderboards have to do with how many quests players complete for NPCs. There are currently 6 of these.
 <tabview>
-All-Time Top Brown Bear Helpers
-All-Time Top Polar Bear Helpers
-All-Time Top Riley Bee Helpers
-All-Time Top Bucko Bee Helpers
-All-Time Top Honey Bee Helpers
+All-Time Top Ted Helpers
+All-Time Top Chef Penny Helpers
+All-Time Top Crimson Captain Bee Helpers
+All-Time Top Cobalt Captain Bee Helpers
+All-Time Top Nectar Bee Helpers
 All-Time Top Sticker-Seekers
 </tabview>
 
@@ -99,7 +99,7 @@ These leaderboards have to do with hostile mobs, bosses, and challenges. There a
 All-Time Top Battlers (Most Battle Points)
 All-Time Top Ant Exterminators
 All-Time Top Stick Bug Fighters
-All-Time Top Robo Bear Challenge Scores
+All-Time Top M0U23 Challenge Scores
 All-Time Fastest Crab Slayers
 </tabview>
 
@@ -108,7 +108,7 @@ All-Time Fastest Crab Slayers
 <tabview>
 Daily Top Ant Exterminators
 Daily Top Stick Bug Fighters
-Daily Top Robo Bear Challenge Scores
+Daily Top M0U23 Challenge Scores
 Daily Fastest Crab Slayers
 Daily Top Aphid Exterminators
 </tabview>
@@ -136,8 +136,8 @@ Daily Top Firefly Chasers
 
 * All leaderboards that reset on a daily basis reset at 12:00am GMT-5.
 * [The Highest Snowbear Level leaderboard](highest-snowbear-level.md) was added on Christmas Day 2020 with the Beesmas update. This was removed 1 week after Beesmas 2020 ended.
-* The Top Brown Bear Helpers leaderboard is the only leaderboard that does not show the player's current amount of the stated objective.
-  * The player can still view their score either in the leaderboard menu in the System Page or by speaking to [Brown Bear](brown-bear.md) when claiming or turning in a quest.
+* The Top Ted Helpers leaderboard is the only leaderboard that does not show the player's current amount of the stated objective.
+  * The player can still view their score either in the leaderboard menu in the System Page or by speaking to [Ted](ted.md) when claiming or turning in a quest.
   * The Most Commando Captures Leaderboard also shared this property but has since been removed from the game entirely.
-* On 2022-03-17, Onett abbreviated the amount of honey for the Daily Top Honeymakers and the All-Time Top Honeymakers leaderboard due to players having massive amounts of honey.
+* On 2022-03-17, Chicken abbreviated the amount of honey for the Daily Top Honeymakers and the All-Time Top Honeymakers leaderboard due to players having massive amounts of honey.
 * In Winter Beesmas 2024, [The Highest Snowbear Level leaderboard](highest-snowbear-level.md) and [Highest Robo Party Cake Rank](highest-robo-party-cake-rank.md) didn't receive a reset,

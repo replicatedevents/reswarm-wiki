@@ -227,7 +227,7 @@ Show/hide tables
 <td>+8.783
 </td></tr></tbody></table>
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -770,7 +770,7 @@ Show/hide tables
 <td>+1.847
 </td></tr></tbody></table>
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

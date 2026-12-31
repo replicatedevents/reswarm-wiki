@@ -15,9 +15,9 @@ The **Star Amulet** is an [amulet](amulet.md) that can be purchased in five diff
 
 The amulets grant buffs to the owner and always increase [capacity](capacity.md) as they go up a tier. Higher tier amulets grant more and better buffs. Diamond and Supreme Star Amulets also have additional [Star Passive](passive-abilities.md#Star_Amulet_Passives) abilities.
 
-Each Star Amulet requires the user to have a certain number of gifted bee types discovered. After the user generates a Star Amulet, the user must wait 1 second to generate another one.
+Each Star Amulet requires the user to have a certain number of blessed bee types discovered. After the user generates a Star Amulet, the user must wait 1 second to generate another one.
 
-The quality of the amulet increases linearly with the number of discovered gifted bee types up to a certain number, where its quality is maxed:
+The quality of the amulet increases linearly with the number of discovered blessed bee types up to a certain number, where its quality is maxed:
 
 * For non-Supreme Star Amulets, the player needs 45 types.
 * For Supreme Star Amulet, the player needs 50 types.
@@ -33,27 +33,27 @@ The quality of the amulet increases linearly with the number of discovered gifte
 <th>Amulet
 </th></tr>
 <tr>
-<td>5 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="25,000,000">25M</span> <a href="honey.html">honey</a>
+<td>5 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="25,000,000">25M</span> <a href="honey.html">honey</a>
 </td>
 <td><img alt="Bronze Star Amulet" src="img/Bronze_Star_Amulet.png" width="30" height="30"/> Bronze Star Amulet
 </td></tr>
 <tr>
-<td>10 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> <a href="honey.html">honey</a>
+<td>10 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> <a href="honey.html">honey</a>
 </td>
 <td><img alt="Silver Star Amulet" src="img/Silver_Star_Amulet.png" width="30" height="30"/> Silver Star Amulet
 </td></tr>
 <tr>
-<td>20 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="250,000,000">250M</span> <a href="honey.html">honey</a>
+<td>20 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="250,000,000">250M</span> <a href="honey.html">honey</a>
 </td>
 <td><img alt="Gold Star Amulet" src="img/Gold_Star_Amulet.png" width="30" height="30"/> Gold Star Amulet
 </td></tr>
 <tr>
-<td>30 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="1,000,000,000">1B</span> <a href="honey.html">honey</a>
+<td>30 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="1,000,000,000">1B</span> <a href="honey.html">honey</a>
 </td>
 <td><img alt="Diamond Star Amulet" src="img/Diamond_Star_Amulet.png" width="30" height="30"/> Diamond Star Amulet
 </td></tr>
 <tr>
-<td>40 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="10,000,000,000">10B</span> <a href="honey.html">honey</a> and an option to spend <span style="border-bottom:1px dotted;" title="500,000,000,000">500B</span> honey for guaranteed two <a href="passive-abilities.html">Passive Abilities</a>
+<td>40 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="10,000,000,000">10B</span> <a href="honey.html">honey</a> and an option to spend <span style="border-bottom:1px dotted;" title="500,000,000,000">500B</span> honey for guaranteed two <a href="passive-abilities.html">Passive Abilities</a>
 </td>
 <td><img alt="Supreme Star Amulet" src="img/Supreme_Star_Amulet.png" width="30" height="30"/> Supreme Star Amulet
 </td></tr></tbody></table>
@@ -69,7 +69,7 @@ The quality of the amulet increases linearly with the number of discovered gifte
 
 <figure class="amulet-tier-icon"><img alt="Bronze Star Amulet" src="img/Bronze_Star_Amulet.png"/><figcaption>The icon for the Bronze Star Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> 5 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="25,000,000">25M</span> <a href="honey.html">honey</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> 5 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="25,000,000">25M</span> <a href="honey.html">honey</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -184,7 +184,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>x1.15
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>27.17%
 </td>
@@ -201,7 +201,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.08
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>6.88%
 </td>
@@ -218,7 +218,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.086
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>4.04%
 </td>
@@ -235,7 +235,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.092
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>2.88%
 </td>
@@ -252,7 +252,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.097
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -269,7 +269,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.83%
 </td>
@@ -286,7 +286,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.55%
 </td>
@@ -303,7 +303,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>1.34%
 </td>
@@ -320,7 +320,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.19%
 </td>
@@ -361,7 +361,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+15%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>27.17%
 </td>
@@ -378,7 +378,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+8%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>6.88%
 </td>
@@ -395,7 +395,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+8.6%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>4.04%
 </td>
@@ -412,7 +412,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.2%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>2.88%
 </td>
@@ -429,7 +429,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.7%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -446,7 +446,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.83%
 </td>
@@ -463,7 +463,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.55%
 </td>
@@ -480,7 +480,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>1.34%
 </td>
@@ -497,7 +497,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+12%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.19%
 </td>
@@ -538,7 +538,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>37.058%
 </td>
@@ -555,7 +555,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>11.98%
 </td>
@@ -572,7 +572,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>6.55%
 </td>
@@ -589,7 +589,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -606,7 +606,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -623,7 +623,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -640,7 +640,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -657,7 +657,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -674,7 +674,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -715,7 +715,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>37.058%
 </td>
@@ -732,7 +732,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>11.98%
 </td>
@@ -749,7 +749,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>6.55%
 </td>
@@ -766,7 +766,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -783,7 +783,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -800,7 +800,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -817,7 +817,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -834,7 +834,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -851,7 +851,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -892,7 +892,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>37.058%
 </td>
@@ -909,7 +909,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>11.98%
 </td>
@@ -926,7 +926,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>6.55%
 </td>
@@ -943,7 +943,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -960,7 +960,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -977,7 +977,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -994,7 +994,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -1011,7 +1011,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -1028,7 +1028,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -1067,7 +1067,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>18.28%
 </td>
@@ -1082,7 +1082,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.2%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>4.46%
 </td>
@@ -1097,7 +1097,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>2.71%
 </td>
@@ -1112,7 +1112,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -1127,7 +1127,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -1142,7 +1142,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -1157,7 +1157,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -1172,7 +1172,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -1187,7 +1187,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -1224,7 +1224,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>18.28%
 </td>
@@ -1239,7 +1239,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.2%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>4.46%
 </td>
@@ -1254,7 +1254,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>2.71%
 </td>
@@ -1269,7 +1269,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -1284,7 +1284,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -1299,7 +1299,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -1314,7 +1314,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -1329,7 +1329,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -1344,7 +1344,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -1383,7 +1383,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>37.058%
 </td>
@@ -1400,7 +1400,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>11.98%
 </td>
@@ -1417,7 +1417,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>6.55%
 </td>
@@ -1434,7 +1434,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -1451,7 +1451,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -1468,7 +1468,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -1485,7 +1485,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -1502,7 +1502,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -1519,7 +1519,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -1564,7 +1564,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+10%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>3.057%
 </td>
@@ -1585,7 +1585,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -1606,7 +1606,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.6%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.83%
 </td>
@@ -1627,7 +1627,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.9%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -1648,7 +1648,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+6.3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.48%
 </td>
@@ -1669,7 +1669,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+6.7%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -1690,7 +1690,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.1%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.34%
 </td>
@@ -1711,7 +1711,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -1732,7 +1732,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -1760,7 +1760,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 <figure class="amulet-tier-icon"><img alt="Silver Star Amulet" src="img/Silver_Star_Amulet.png"/><figcaption>The icon for the Silver Star Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> 10 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> <a href="honey.html">honey</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> 10 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> <a href="honey.html">honey</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -1875,7 +1875,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>x1.15
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>6.88%
 </td>
@@ -1892,7 +1892,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.086
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>4.04%
 </td>
@@ -1909,7 +1909,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.092
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>2.88%
 </td>
@@ -1926,7 +1926,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.097
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -1943,7 +1943,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.83%
 </td>
@@ -1960,7 +1960,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.55%
 </td>
@@ -1977,7 +1977,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>1.34%
 </td>
@@ -1994,7 +1994,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.19%
 </td>
@@ -2035,7 +2035,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+15%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>6.88%
 </td>
@@ -2052,7 +2052,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+8.6%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>4.04%
 </td>
@@ -2069,7 +2069,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.2%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>2.88%
 </td>
@@ -2086,7 +2086,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.7%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -2103,7 +2103,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.83%
 </td>
@@ -2120,7 +2120,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.55%
 </td>
@@ -2137,7 +2137,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>1.34%
 </td>
@@ -2154,7 +2154,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+12%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.19%
 </td>
@@ -2195,7 +2195,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>11.98%
 </td>
@@ -2212,7 +2212,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>6.55%
 </td>
@@ -2229,7 +2229,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -2246,7 +2246,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -2263,7 +2263,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -2280,7 +2280,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -2297,7 +2297,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -2314,7 +2314,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -2355,7 +2355,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>11.98%
 </td>
@@ -2372,7 +2372,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>6.55%
 </td>
@@ -2389,7 +2389,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -2406,7 +2406,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -2423,7 +2423,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -2440,7 +2440,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -2457,7 +2457,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -2474,7 +2474,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -2515,7 +2515,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>11.98%
 </td>
@@ -2532,7 +2532,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>6.55%
 </td>
@@ -2549,7 +2549,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -2566,7 +2566,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -2583,7 +2583,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -2600,7 +2600,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -2617,7 +2617,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -2634,7 +2634,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -2673,7 +2673,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>4.46%
 </td>
@@ -2688,7 +2688,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>2.71%
 </td>
@@ -2703,7 +2703,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -2718,7 +2718,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -2733,7 +2733,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -2748,7 +2748,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -2763,7 +2763,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -2778,7 +2778,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -2815,7 +2815,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>4.46%
 </td>
@@ -2830,7 +2830,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>2.71%
 </td>
@@ -2845,7 +2845,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -2860,7 +2860,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -2875,7 +2875,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -2890,7 +2890,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -2905,7 +2905,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -2920,7 +2920,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -2959,7 +2959,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>11.98%
 </td>
@@ -2976,7 +2976,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>6.55%
 </td>
@@ -2993,7 +2993,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -3010,7 +3010,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -3027,7 +3027,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -3044,7 +3044,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -3061,7 +3061,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -3078,7 +3078,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -3123,7 +3123,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+10%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -3144,7 +3144,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.6%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.83%
 </td>
@@ -3165,7 +3165,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.9%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -3186,7 +3186,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+6.3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.48%
 </td>
@@ -3207,7 +3207,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+6.7%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -3228,7 +3228,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.1%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.34%
 </td>
@@ -3249,7 +3249,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -3270,7 +3270,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -3298,7 +3298,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 <figure class="amulet-tier-icon"><img alt="Gold Star Amulet" src="img/Gold_Star_Amulet.png"/><figcaption>The icon for the Gold Star Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> 20 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="250,000,000">250M</span> <a href="honey.html">honey</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> 20 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="250,000,000">250M</span> <a href="honey.html">honey</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -3413,7 +3413,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>x1.15
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>2.88%
 </td>
@@ -3430,7 +3430,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.097
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -3447,7 +3447,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.83%
 </td>
@@ -3464,7 +3464,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.55%
 </td>
@@ -3481,7 +3481,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>1.34%
 </td>
@@ -3498,7 +3498,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.19%
 </td>
@@ -3539,7 +3539,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+15%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>2.88%
 </td>
@@ -3556,7 +3556,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.7%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -3573,7 +3573,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.83%
 </td>
@@ -3590,7 +3590,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.55%
 </td>
@@ -3607,7 +3607,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>1.34%
 </td>
@@ -3624,7 +3624,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+12%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.19%
 </td>
@@ -3665,7 +3665,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -3682,7 +3682,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -3699,7 +3699,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -3716,7 +3716,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -3733,7 +3733,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -3750,7 +3750,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -3791,7 +3791,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -3808,7 +3808,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -3825,7 +3825,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -3842,7 +3842,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -3859,7 +3859,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -3876,7 +3876,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -3917,7 +3917,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -3934,7 +3934,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -3951,7 +3951,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -3968,7 +3968,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -3985,7 +3985,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -4002,7 +4002,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -4041,7 +4041,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -4056,7 +4056,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -4071,7 +4071,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -4086,7 +4086,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -4101,7 +4101,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -4116,7 +4116,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -4153,7 +4153,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -4168,7 +4168,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -4183,7 +4183,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -4198,7 +4198,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -4213,7 +4213,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -4228,7 +4228,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -4267,7 +4267,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>4.57%
 </td>
@@ -4284,7 +4284,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>3.52%
 </td>
@@ -4301,7 +4301,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -4318,7 +4318,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -4335,7 +4335,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>2.091%
 </td>
@@ -4352,7 +4352,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -4397,7 +4397,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+10%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -4418,7 +4418,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+6.3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.48%
 </td>
@@ -4439,7 +4439,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+6.7%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -4460,7 +4460,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.1%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.34%
 </td>
@@ -4481,7 +4481,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -4502,7 +4502,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -4530,7 +4530,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 <figure class="amulet-tier-icon"><img alt="Diamond Star Amulet" src="img/Diamond_Star_Amulet.png"/><figcaption>The icon for the Diamond Star Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> 30 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="1,000,000,000">1B</span> <a href="honey.html">honey</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> 30 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="1,000,000,000">1B</span> <a href="honey.html">honey</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -4619,14 +4619,14 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="2">Select 1
 </td>
-<td><a href="passive-abilities.html#Guiding_Star">Guiding Star</a>
+<td><a href="passive-abilities.html#Guiding_Star">Wander Star</a>
 </td>
 <td>-
 </td>
 <td>0.5% (1% chance roll, then 1 of 2)
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Star_Shower">Star Shower</a>
+<td><a href="passive-abilities.html#Star_Shower">Meteor Shower</a>
 </td>
 <td>-
 </td>
@@ -4661,7 +4661,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>x1.15
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.83%
 </td>
@@ -4678,7 +4678,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.65%
 </td>
@@ -4695,7 +4695,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.5%
 </td>
@@ -4712,7 +4712,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>1.38%
 </td>
@@ -4729,7 +4729,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>1.28%
 </td>
@@ -4746,7 +4746,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.19%
 </td>
@@ -4787,7 +4787,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+15%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.83%
 </td>
@@ -4804,7 +4804,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.65%
 </td>
@@ -4821,7 +4821,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.5%
 </td>
@@ -4838,7 +4838,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>1.38%
 </td>
@@ -4855,7 +4855,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>1.28%
 </td>
@@ -4872,7 +4872,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+12%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.19%
 </td>
@@ -4913,7 +4913,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -4930,7 +4930,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>2.58%
 </td>
@@ -4947,7 +4947,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>2.34%
 </td>
@@ -4964,7 +4964,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>2.15%
 </td>
@@ -4981,7 +4981,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>1.98%
 </td>
@@ -4998,7 +4998,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+40%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -5039,7 +5039,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -5056,7 +5056,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>2.58%
 </td>
@@ -5073,7 +5073,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>2.34%
 </td>
@@ -5090,7 +5090,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>2.15%
 </td>
@@ -5107,7 +5107,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>1.98%
 </td>
@@ -5124,7 +5124,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+40%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -5165,7 +5165,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -5182,7 +5182,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>2.58%
 </td>
@@ -5199,7 +5199,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>2.34%
 </td>
@@ -5216,7 +5216,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>2.15%
 </td>
@@ -5233,7 +5233,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>1.98%
 </td>
@@ -5250,7 +5250,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+40%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -5289,7 +5289,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -5304,7 +5304,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -5319,7 +5319,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -5334,7 +5334,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -5349,7 +5349,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -5364,7 +5364,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -5401,7 +5401,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -5416,7 +5416,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -5431,7 +5431,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -5446,7 +5446,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -5461,7 +5461,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -5476,7 +5476,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -5515,7 +5515,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -5532,7 +5532,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>2.58%
 </td>
@@ -5549,7 +5549,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>2.34%
 </td>
@@ -5566,7 +5566,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>2.15%
 </td>
@@ -5583,7 +5583,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>1.98%
 </td>
@@ -5600,7 +5600,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+40%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>1.84%
 </td>
@@ -5645,7 +5645,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+10%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -5666,7 +5666,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.1%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -5687,7 +5687,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.3%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -5708,7 +5708,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.3%
 </td>
@@ -5729,7 +5729,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -5750,7 +5750,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+8%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -5778,7 +5778,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 <figure class="amulet-tier-icon"><img alt="Supreme Star Amulet" src="img/Supreme_Star_Amulet.png"/><figcaption>The icon for the Supreme Star Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> 40 <a href="gifted-bee.html">Gifted Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="10,000,000,000">10B</span> <a href="honey.html">honey</a> and an option to spend <span style="border-bottom:1px dotted;" title="500,000,000,000">500B</span> honey for guaranteed two <a href="passive-abilities.html">Passive Abilities</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> 40 <a href="blessed-bee.html">Blessed Bee</a> types discovered, costs <span style="border-bottom:1px dotted;" title="10,000,000,000">10B</span> <a href="honey.html">honey</a> and an option to spend <span style="border-bottom:1px dotted;" title="500,000,000,000">500B</span> honey for guaranteed two <a href="passive-abilities.html">Passive Abilities</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -5867,42 +5867,42 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="6">Select 1<br/>(2% chance of 2)
 </td>
-<td><a href="passive-abilities.html#Guiding_Star">Guiding Star</a>
+<td><a href="passive-abilities.html#Guiding_Star">Wander Star</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Pop_Star">Pop Star</a>
+<td><a href="passive-abilities.html#Pop_Star">Foam Star</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Star_Shower">Star Shower</a>
+<td><a href="passive-abilities.html#Star_Shower">Meteor Shower</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Gummy_Star">Gummy Star</a>
+<td><a href="passive-abilities.html#Gummy_Star">Jelly Star</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Scorching_Star">Scorching Star</a>
+<td><a href="passive-abilities.html#Scorching_Star">Blaze Star</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Star_Saw">Star Saw</a>
+<td><a href="passive-abilities.html#Star_Saw">Star Blade</a>
 </td>
 <td>-
 </td>
@@ -5913,7 +5913,7 @@ The Supreme Star Passives are the main feature of Supreme Star Amulets. There ar
 
 If the player has 500B honey or more when generating an amulet, they can choose to spend that amount to guarantee a double passive.
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](star-amulet-probability.md#Supreme_Star_Amulet). Note that as of currently, the player can only have at most 46 discovered gifted types; the rest are only added for completion's sake.
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](star-amulet-probability.md#Supreme_Star_Amulet). Note that as of currently, the player can only have at most 46 discovered blessed types; the rest are only added for completion's sake.
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -5939,7 +5939,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>x1.25
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>3.51%
 </td>
@@ -5954,7 +5954,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.18
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>3.42%
 </td>
@@ -5969,7 +5969,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.18
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>3.33%
 </td>
@@ -5984,7 +5984,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.18
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>3.24%
 </td>
@@ -5999,7 +5999,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>3.16%
 </td>
@@ -6014,7 +6014,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>3.081%
 </td>
@@ -6029,7 +6029,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>3.0079%
 </td>
@@ -6044,7 +6044,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>2.94%
 </td>
@@ -6059,7 +6059,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>2.87%
 </td>
@@ -6074,7 +6074,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.2
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>2.81%
 </td>
@@ -6089,7 +6089,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>x1.2
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>2.75%
 </td>
@@ -6124,7 +6124,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+20%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>6.5%
 </td>
@@ -6137,7 +6137,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>6.32%
 </td>
@@ -6150,7 +6150,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>6.14%
 </td>
@@ -6163,7 +6163,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>5.98%
 </td>
@@ -6176,7 +6176,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>5.82%
 </td>
@@ -6189,7 +6189,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>5.67%
 </td>
@@ -6202,7 +6202,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>5.53%
 </td>
@@ -6215,7 +6215,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+16%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>5.4%
 </td>
@@ -6228,7 +6228,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+16%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>5.27%
 </td>
@@ -6241,7 +6241,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+16%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>5.15%
 </td>
@@ -6254,7 +6254,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+16%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>5.033%
 </td>
@@ -6291,7 +6291,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+70%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>2.48%
 </td>
@@ -6308,7 +6308,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -6325,7 +6325,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>2.36%
 </td>
@@ -6342,7 +6342,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>2.3%
 </td>
@@ -6359,7 +6359,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -6376,7 +6376,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>2.19%
 </td>
@@ -6393,7 +6393,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>2.13%
 </td>
@@ -6410,7 +6410,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+54%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>2.085%
 </td>
@@ -6427,7 +6427,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>2.038%
 </td>
@@ -6444,7 +6444,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>1.99%
 </td>
@@ -6461,7 +6461,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+56%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -6502,7 +6502,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+70%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>2.48%
 </td>
@@ -6519,7 +6519,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -6536,7 +6536,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>2.36%
 </td>
@@ -6553,7 +6553,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>2.3%
 </td>
@@ -6570,7 +6570,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -6587,7 +6587,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>2.19%
 </td>
@@ -6604,7 +6604,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>2.13%
 </td>
@@ -6621,7 +6621,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+54%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>2.085%
 </td>
@@ -6638,7 +6638,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>2.038%
 </td>
@@ -6655,7 +6655,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>1.99%
 </td>
@@ -6672,7 +6672,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+56%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -6713,7 +6713,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+70%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>2.48%
 </td>
@@ -6730,7 +6730,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -6747,7 +6747,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>2.36%
 </td>
@@ -6764,7 +6764,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>2.3%
 </td>
@@ -6781,7 +6781,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -6798,7 +6798,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>2.19%
 </td>
@@ -6815,7 +6815,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>2.13%
 </td>
@@ -6832,7 +6832,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+54%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>2.085%
 </td>
@@ -6849,7 +6849,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>2.038%
 </td>
@@ -6866,7 +6866,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>1.99%
 </td>
@@ -6883,7 +6883,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+56%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -6920,7 +6920,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+7%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>4.39%
 </td>
@@ -6933,7 +6933,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+4.9%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>4.27%
 </td>
@@ -6946,7 +6946,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>4.16%
 </td>
@@ -6959,7 +6959,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>4.048%
 </td>
@@ -6972,7 +6972,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.1%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>3.95%
 </td>
@@ -6985,7 +6985,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.1%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>3.85%
 </td>
@@ -6998,7 +6998,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>3.75%
 </td>
@@ -7011,7 +7011,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>3.67%
 </td>
@@ -7024,7 +7024,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.3%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>3.58%
 </td>
@@ -7037,7 +7037,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.4%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>3.5%
 </td>
@@ -7050,7 +7050,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.5%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>3.42%
 </td>
@@ -7083,7 +7083,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+7%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>4.39%
 </td>
@@ -7096,7 +7096,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+4.9%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>4.27%
 </td>
@@ -7109,7 +7109,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>4.16%
 </td>
@@ -7122,7 +7122,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>4.048%
 </td>
@@ -7135,7 +7135,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.1%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>3.95%
 </td>
@@ -7148,7 +7148,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.1%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>3.85%
 </td>
@@ -7161,7 +7161,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>3.75%
 </td>
@@ -7174,7 +7174,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>3.67%
 </td>
@@ -7187,7 +7187,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.3%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>3.58%
 </td>
@@ -7200,7 +7200,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.4%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>3.5%
 </td>
@@ -7213,7 +7213,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+5.5%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>3.42%
 </td>
@@ -7250,7 +7250,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+70%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>2.48%
 </td>
@@ -7267,7 +7267,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>2.42%
 </td>
@@ -7284,7 +7284,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>2.36%
 </td>
@@ -7301,7 +7301,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>2.3%
 </td>
@@ -7318,7 +7318,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>2.24%
 </td>
@@ -7335,7 +7335,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>2.19%
 </td>
@@ -7352,7 +7352,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>2.13%
 </td>
@@ -7369,7 +7369,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+54%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>2.085%
 </td>
@@ -7386,7 +7386,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>2.038%
 </td>
@@ -7403,7 +7403,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>1.99%
 </td>
@@ -7420,7 +7420,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+56%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -7457,7 +7457,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <th>+12%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>5.5%
 </td>
@@ -7470,7 +7470,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+8.8%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>5.35%
 </td>
@@ -7483,7 +7483,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+8.9%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>5.2%
 </td>
@@ -7496,7 +7496,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>5.066%
 </td>
@@ -7509,7 +7509,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.1%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>4.94%
 </td>
@@ -7522,7 +7522,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.2%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>4.81%
 </td>
@@ -7535,7 +7535,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.3%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>4.69%
 </td>
@@ -7548,7 +7548,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.4%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>4.58%
 </td>
@@ -7561,7 +7561,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.4%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>4.47%
 </td>
@@ -7574,7 +7574,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.6%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>4.37%
 </td>
@@ -7587,7 +7587,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>+9.7%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>4.28%
 </td>
@@ -7606,27 +7606,27 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 * The Supreme Star Amulet Generator takes the place of the original spot taken by Diamond Star Amulet Generator, only a bit more moved back.
 * The Diamond Star Amulet and Supreme Star Amulet are the only two Amulets in the game that can have or always have passive abilities on them.
-* The Diamond Star Amulet can only give 2 types of [passive abilities](passive-abilities.md), being Guiding Star and Star Shower.
+* The Diamond Star Amulet can only give 2 types of [passive abilities](passive-abilities.md), being Wander Star and Meteor Shower.
 
 * The Supreme Star Amulet is the only Star Amulet added after the original release of Star Amulets. It was introduced in the 2020-06-06 update, while the others were released in the 2018-07-11 update.
-  * The Star Amulets used to require the gifted bee types in the player's [hive](hive.md). However, this was changed to only requiring discovering gifted bee types when the Supreme Star Amulet was added in the game.
+  * The Star Amulets used to require the blessed bee types in the player's [hive](hive.md). However, this was changed to only requiring discovering blessed bee types when the Supreme Star Amulet was added in the game.
 
 * The Supreme Star Amulet is the only Star Amulet that can have double passive abilities.
 
 * The Diamond Star Amulet is the only Star Amulet that has received a buff after its release.
   * In the 2020-06-06 update, Diamond Star Amulets got a 1/100 chance of getting a passive when generated.
 
-* The summoned Gummy Star/Pop Star/Scorching Star rotates counterclockwise around the player.
-* The background audio of Supreme Star Amulet passive abilities plays 3 times for Gummy and Scorching star, 1.5 times for Pop star and 7 times for Star Saw.
+* The summoned Jelly Star/Pop Star/Scorching Star rotates counterclockwise around the player.
+* The background audio of Supreme Star Amulet passive abilities plays 3 times for Jelly and Scorching star, 1.5 times for Pop star and 7 times for Star Blade.
 
 * An [Ant Pass](ant-pass.md) token is located behind the Supreme Star Amulet Generator.
   * It used to be behind the Diamond Star Amulet Generator before the Supreme Star Amulet Generator took its place.
 
-* The Star Shower passive functions similarly to [Science Bear's](science-bear.md) [Beesmas Lights](beesmas-lights.md).
+* The Meteor Shower passive functions similarly to [Professor Buck's](professor-buck.md) [Twinkle Lights](twinkle-lights.md).
 * The audio for obtaining a Star Amulet was the same audio for completing the Ready Player Two ROBLOX event (if the player has ALL the event badges).
-* When the Star Shower Passive is activated, the big star that indicates the area that the stars will fall has a slightly stretched top.
-* If a player dies while Scorching Star, Pop Star, or Gummy Star is active, the star will continue to hover wherever the player dies. It will be without the star's model and will not follow the player, but it will still play its tune. It will also continue giving the buffs that the passive grants.
-  * In some cases, if the player has activated Pop Star and reaches the time limit, sometimes it will activate another Pop Star buff. However, it won't count the number of popped bubbles.
+* When the Meteor Shower Passive is activated, the big star that indicates the area that the stars will fall has a slightly stretched top.
+* If a player dies while Blaze Star, Foam Star, or Jelly Star is active, the star will continue to hover wherever the player dies. It will be without the star's model and will not follow the player, but it will still play its tune. It will also continue giving the buffs that the passive grants.
+  * In some cases, if the player has activated Foam Star and reaches the time limit, sometimes it will activate another Foam Star buff. However, it won't count the number of popped bubbles.
 * If the player has between 490 billion and 500 billion honey, it is still possible to buy the offer of granting a guaranteed double passive on a Supreme Star Amulet, costing only 490 billion.
 * The Diamond Star Amulet has a 1/1,000,000 chance of giving a Star Cub Skin.
 
@@ -7649,12 +7649,12 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Gumdrops" height="35" src="img/Gumdrops.png" width="35"/> <a href="gumdrops.html">Gumdrops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Micro-Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="micro-converter.html">Micro-Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Whirligig" height="35" src="img/Whirligig.png" width="35"/> <a href="whirligig.html">Whirligig</a> • <img alt="Jelly Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="jelly-beans.html">Jelly Beans</a> • <img alt="Magic Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="magic-bean.html">Magic Bean</a> • <img alt="Cloud Vial" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-vial.html">Cloud Vial</a> • <img alt="Night Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="night-bell.html">Night Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Basic Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-jelly.html">Royal Jelly</a> • <img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-jelly.html#Star_Jelly">Star Jelly</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Red Extract" height="35" src="img/Red_Extract.png" width="35"/> <a href="red-extract.html">Red Extract</a> • <img alt="Blue Extract" height="35" src="img/Blue_Extract.png" width="35"/> <a href="blue-extract.html">Blue Extract</a> • <img alt="Glitter" height="35" src="img/Glitter.png" width="35"/> <a href="glitter.html">Glitter</a> • <img alt="Glue" height="35" src="img/Glue.png" width="35"/> <a href="glue.html">Glue</a> • <img alt="Oil" height="35" src="img/Oil.png" width="35"/> <a href="oil.html">Oil</a> • <img alt="Enzymes" height="35" src="img/Enzymes.png" width="35"/> <a href="enzymes.html">Enzymes</a> • <img alt="Tropical Drink" height="35" src="img/Tropical_Drink.png" width="35"/> <a href="tropical-drink.html">Tropical Drink</a> • <img alt="Purple Potion" height="35" src="img/Purple_Potion.png" width="35"/> <a href="purple-potion.html">Purple Potion</a> • <img alt="Super Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/> <a href="super-smoothie.html">Super Smoothie</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Red Jam" height="35" src="img/Red_Extract.png" width="35"/> <a href="red-jam.html">Red Jam</a> • <img alt="Blue Jam" height="35" src="img/Blue_Extract.png" width="35"/> <a href="blue-jam.html">Blue Jam</a> • <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/> <a href="moon-dust.html">Moon Dust</a> • <img alt="Taffy" height="35" src="img/Glue.png" width="35"/> <a href="taffy.html">Taffy</a> • <img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/> <a href="sunflower-oil.html">Sunflower Oil</a> • <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/> <a href="catalyst.html">Catalyst</a> • <img alt="Piña Colada" height="35" src="img/Tropical_Drink.png" width="35"/> <a href="pina-colada.html">Piña Colada</a> • <img alt="Purple Jam" height="35" src="img/Purple_Potion.png" width="35"/> <a href="purple-jam.html">Purple Jam</a> • <img alt="Mega Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/> <a href="mega-smoothie.html">Mega Smoothie</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Dice
@@ -7662,19 +7662,19 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td class="NavLinks NavLinksBasicEven"><b><img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/> <a href="field-dice.html">Field Dice</a> • <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/> <a href="smooth-dice.html">Smooth Dice</a> • <img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/> <a href="loaded-dice.html">Loaded Dice</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory">Treats
+<th class="NavCategory">Sweets
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Treat" height="35" src="img/Treat.png" width="35"/> <a href="treat.html">Treat</a> • <img alt="Star Treat" height="35" src="img/Star_Treat.png" width="35"/> <a href="star-treat.html">Star Treat</a> • <img alt="Atomic Treat" height="35" src="img/Atomic_Treat.png" width="35"/> <a href="atomic-treat.html">Atomic Treat</a> • <img alt="Sunflower Seed" height="35" src="img/Sunflower_Seed.png" width="35"/> <a href="sunflower-seed.html">Sunflower Seed</a> • <img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/> <a href="strawberry.html">Strawberry</a> • <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/> <a href="pineapple.html">Pineapple</a> • <img alt="Blueberry" height="35" src="img/Blueberry.png" width="35"/> <a href="blueberry.html">Blueberry</a> • <img alt="Bitterberry" height="35" src="img/Bitterberry.png" width="35"/> <a href="bitterberry.html">Bitterberry</a> • <img alt="Neonberry" height="35" src="img/Neonberry.png" width="35"/> <a href="neonberry.html">Neonberry</a> • <img alt="Moon Charm" height="35" src="img/Moon_Charm.png" width="35"/> <a href="moon-charm.html">Moon Charm</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Sweet" height="35" src="img/Treat.png" width="35"/> <a href="sweet.html">Sweet</a> • <img alt="Blessing Sweet" height="35" src="img/Star_Treat.png" width="35"/> <a href="blessing-sweet.html">Blessing Sweet</a> • <img alt="Mutation Sweet" height="35" src="img/Atomic_Treat.png" width="35"/> <a href="mutation-sweet.html">Mutation Sweet</a> • <img alt="Sunflower Seed" height="35" src="img/Sunflower_Seed.png" width="35"/> <a href="sunflower-seed.html">Sunflower Seed</a> • <img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/> <a href="strawberry.html">Strawberry</a> • <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/> <a href="pineapple.html">Pineapple</a> • <img alt="Blueberry" height="35" src="img/Blueberry.png" width="35"/> <a href="blueberry.html">Blueberry</a> • <img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/> <a href="sourberry.html">Sourberry</a> • <img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/> <a href="glowberry.html">Glowberry</a> • <img alt="Moon Cake" height="35" src="img/Moon_Charm.png" width="35"/> <a href="moon-cake.html">Moon Cake</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory">Drives
+<th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Drive" height="35" src="img/White_Drive.png" width="35"/> <a href="drives.html#White_Drive">White Drive</a> • <img alt="Red Drive" height="35" src="img/Red_Drive.png" width="35"/> <a href="drives.html#Red_Drive">Red Drive</a> • <img alt="Blue Drive" height="35" src="img/Blue_Drive.png" width="35"/> <a href="drives.html#Blue_Drive">Blue Drive</a> • <img alt="Glitched Drive" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="drives.html#Glitched_Drive">Glitched Drive</a> • <img alt="Broken Drive" height="35" src="img/Broken_Drive.png" width="35"/> <a href="broken-drive.html">Broken Drive</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Comforting Vial" height="35" src="img/Comforting_Vial.png" width="35"/> <a href="comforting-vial.html">Comforting Vial</a> • <img alt="Invigorating Vial" height="35" src="img/Invigorating_Vial.png" width="35"/> <a href="invigorating-vial.html">Invigorating Vial</a> • <img alt="Motivating Vial" height="35" src="img/Motivating_Vial.png" width="35"/> <a href="motivating-vial.html">Motivating Vial</a> • <img alt="Refreshing Vial" height="35" src="img/Refreshing_Vial.png" width="35"/> <a href="refreshing-vial.html">Refreshing Vial</a> • <img alt="Satisfying Vial" height="35" src="img/Satisfying_Vial.png" width="35"/> <a href="satisfying-vial.html">Satisfying Vial</a> • <img alt="Nectar Shower Vial" height="35" src="img/Nectar_Shower_Vial.png" width="35"/> <a href="nectar-shower-vial.html">Nectar Shower Vial</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Soothing Syrup" height="35" src="img/Comforting_Vial.png" width="35"/> <a href="soothing-syrup.html">Soothing Syrup</a> • <img alt="Fierce Syrup" height="35" src="img/Invigorating_Vial.png" width="35"/> <a href="fierce-syrup.html">Fierce Syrup</a> • <img alt="Energizing Syrup" height="35" src="img/Motivating_Vial.png" width="35"/> <a href="energizing-syrup.html">Energizing Syrup</a> • <img alt="Restorative Syrup" height="35" src="img/Refreshing_Vial.png" width="35"/> <a href="restorative-syrup.html">Restorative Syrup</a> • <img alt="Rich Syrup" height="35" src="img/Satisfying_Vial.png" width="35"/> <a href="rich-syrup.html">Rich Syrup</a> • <img alt="Syrup Shower" height="35" src="img/Nectar_Shower_Vial.png" width="35"/> <a href="syrup-shower.html">Syrup Shower</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Balloons
@@ -7682,21 +7682,21 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td class="NavLinks NavLinksBasicEven"><b><img alt="Pink Balloon" height="35" src="img/Pink_Balloon.png" width="35"/> <a href="pink-balloon.html">Pink Balloon</a> • <img alt="Red Balloon" height="35" src="img/Red_Balloon.png" width="35"/> <a href="red-balloon.html">Red Balloon</a> • <img alt="White Balloon" height="35" src="img/White_Balloon.png" width="35"/> <a href="white-balloon.html">White Balloon</a> • <img alt="Black Balloon" height="35" src="img/Black_Balloon.png" width="35"/> <a href="black-balloon.html">Black Balloon</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory">Waxes
+<th class="NavCategory">Resins
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Soft Wax" height="35" src="img/Soft_Wax.png" width="35"/> <a href="soft-wax.html">Soft Wax</a> • <img alt="Hard Wax" height="35" src="img/Hard_Wax.png" width="35"/> <a href="hard-wax.html">Hard Wax</a> • <img alt="Caustic Wax" height="35" src="img/Caustic_Wax.png" width="35"/> <a href="caustic-wax.html">Caustic Wax</a> • <img alt="Swirled Wax" height="35" src="img/Swirled_Wax.png" width="35"/> <a href="swirled-wax.html">Swirled Wax</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/> <a href="soft-resin.html">Soft Resin</a> • <img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/> <a href="hard-resin.html">Hard Resin</a> • <img alt="Corrosive Resin" height="35" src="img/Caustic_Wax.png" width="35"/> <a href="corrosive-resin.html">Corrosive Resin</a> • <img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/> <a href="marbled-resin.html">Marbled Resin</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Limited<br/>or Event
 </th>
 <th class="NavCategory">Quest Exclusive
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="Translator" height="35" src="img/Translator.png" width="35"/> <a href="translator.html">Translator</a> • <img alt="Spirit Petal" height="35" src="img/Spirit_Petal.png" width="35"/> <a href="spirit-petal.html">Spirit Petal</a> • <img alt="Debug Wax" height="35" src="img/Debug_Wax.png" width="35"/> <a href="debug-wax.html">Debug Wax</a> • <img alt="Nectar Tester" height="35" src="img/Nectar_Tester.png" width="35"/> <a href="nectar-tester.html">Nectar Tester</a></b><b></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="Translator" height="35" src="img/Translator.png" width="35"/> <a href="translator.html">Translator</a> • <img alt="Spirit Petal" height="35" src="img/Spirit_Petal.png" width="35"/> <a href="spirit-petal.html">Spirit Petal</a> • <img alt="Debug Resin" height="35" src="img/Debug_Wax.png" width="35"/> <a href="debug-resin.html">Debug Resin</a> • <img alt="Supreme Syrup Sampler" height="35" src="img/Nectar_Tester.png" width="35"/> <a href="supreme-syrup-sampler.html">Supreme Syrup Sampler</a></b><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Present" height="35" src="img/Present.png" width="35"/> <a href="present.html">Present</a> • <img alt="Festive Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="festive-bean.html">Festive Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Bear" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-bear.html">Gingerbread Bear</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed
@@ -7706,17 +7706,17 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">Unobtainable
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="7-Pronged Cog" height="35" src="img/7-Pronged_Cog.png" width="35"/> <span class="new" data-uncrawlable-url="L3dpa2kvNy1Qcm9uZ2VkX0NvZz9hY3Rpb249ZWRpdCZyZWRsaW5rPTE=" title="7-Pronged Cog (page does not exist)">7-Pronged Cog</span></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="7-Pronged Gear" height="35" src="img/7-Pronged_Cog.png" width="35"/> <span class="new" data-uncrawlable-url="L3dpa2kvNy1Qcm9uZ2VkX0NvZz9hY3Rpb249ZWRpdCZyZWRsaW5rPTE=" title="7-Pronged Gear (page does not exist)">7-Pronged Gear</span></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="Marshmallow Bee" height="35" src="img/Marshmallow_Bee.png" width="35"/> <a href="marshmallow-bee.html">Marshmallow Bee</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="Pudding Bee" height="35" src="img/Marshmallow_Bee.png" width="35"/> <a href="pudding-bee.html">Pudding Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Currencies
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><img alt="Cog" height="35" src="img/Cog.png" width="35"/> <a href="cog.html">Cog</a> • <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/> <a href="ticket.html">Ticket</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><img alt="Gear" height="35" src="img/Cog.png" width="35"/> <a href="gear.html">Gear</a> • <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/> <a href="ticket.html">Ticket</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>
@@ -7729,7 +7729,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">Pollen<br/>Collectors
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Scooper" height="35" src="img/Scooper.png" width="35"/> <a href="scooper.html">Scooper</a> • <img alt="Rake" height="35" src="img/Rake.png" width="35"/> <a href="rake.html">Rake</a> • <img alt="Clippers" height="35" src="img/Clippers.png" width="35"/> <a href="clippers.html">Clippers</a> • <img alt="Magnet" height="35" src="img/Magnet.png" width="35"/> <a href="magnet.html">Magnet</a> • <img alt="Vacuum" height="35" src="img/Vacuum.png" width="35"/> <a href="vacuum.html">Vacuum</a> • <img alt="Super-Scooper" height="35" src="img/Super-Scooper.png" width="35"/> <a href="super-scooper.html">Super-Scooper</a> • <img alt="Pulsar" height="35" src="img/Pulsar.png" width="35"/> <a href="pulsar.html">Pulsar</a> • <img alt="Electro-Magnet" height="35" src="img/Electro-Magnet.png" width="35"/> <a href="electro-magnet.html">Electro-Magnet</a> • <img alt="Scissors" height="35" src="img/Scissors.png" width="35"/> <a href="scissors.html">Scissors</a> • <img alt="Honey Dipper" height="35" src="img/Honey_Dipper.png" width="35"/> <a href="honey-dipper.html">Honey Dipper</a> • <img alt="Bubble Wand" height="35" src="img/Bubble_Wand.png" width="35"/> <a href="bubble-wand.html">Bubble Wand</a> • <img alt="Scythe" height="35" src="img/Scythe.png" width="35"/> <a href="scythe.html">Scythe</a> • <img alt="Sticker-Seeker" height="35" src="img/Sticker-Seeker.png" width="35"/> <a href="sticker-seeker.html">Sticker-Seeker</a> • <img alt="Golden Rake" height="35" src="img/Golden_Rake.png" width="35"/> <a href="golden-rake.html">Golden Rake</a> • <img alt="Spark Staff" height="35" src="img/Spark_Staff.png" width="35"/> <a href="spark-staff.html">Spark Staff</a> • <img alt="Porcelain Dipper" height="35" src="img/Porcelain_Dipper.png" width="35"/> <a href="porcelain-dipper.html">Porcelain Dipper</a> • <img alt="Petal Wand" height="35" src="img/Petal_Wand.png" width="35"/> <a href="petal-wand.html">Petal Wand</a> • <img alt="Dark Scythe" height="35" src="img/Dark_Scythe.png" width="35"/> <a href="dark-scythe.html">Dark Scythe</a> • <img alt="Tide Popper" height="35" src="img/Tide_Popper.png" width="35"/> <a href="tide-popper.html">Tide Popper</a> • <img alt="Gummyballer" height="35" src="img/Gummyballer.png" width="35"/> <a href="gummyballer.html">Gummyballer</a> • <img alt="Honey Hammer" height="35" src="img/Honey_Hammer.png" width="35"/> <a href="honey-hammer.html">Honey Hammer</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Starter Spade" height="35" src="img/Scooper.png" width="35"/> <a href="starter-spade.html">Starter Spade</a> • <img alt="Prickly Pitchfork" height="35" src="img/Rake.png" width="35"/> <a href="prickly-pitchfork.html">Prickly Pitchfork</a> • <img alt="Snip-Snips" height="35" src="img/Clippers.png" width="35"/> <a href="snip-snips.html">Snip-Snips</a> • <img alt="Big Ol' Spoon" height="35" src="img/Magnet.png" width="35"/> <a href="big-ol-spoon.html">Big Ol' Spoon</a> • <img alt="Pollen Buster" height="35" src="img/Vacuum.png" width="35"/> <a href="pollen-buster.html">Pollen Buster</a> • <img alt="Super Spade" height="35" src="img/Super-Scooper.png" width="35"/> <a href="super-spade.html">Super Spade</a> • <img alt="Lick-O-Pop" height="35" src="img/Pulsar.png" width="35"/> <a href="lick-o-pop.html">Lick-O-Pop</a> • <img alt="Whirly Whacker" height="35" src="img/Electro-Magnet.png" width="35"/> <a href="whirly-whacker.html">Whirly Whacker</a> • <img alt="Super Snip-Snips" height="35" src="img/Scissors.png" width="35"/> <a href="super-snip-snips.html">Super Snip-Snips</a> • <img alt="Honey Dipper" height="35" src="img/Honey_Dipper.png" width="35"/> <a href="honey-dipper.html">Honey Dipper</a> • <img alt="Triple Bubble Blower" height="35" src="img/Bubble_Wand.png" width="35"/> <a href="triple-bubble-blower.html">Triple Bubble Blower</a> • <img alt="Crimson Cutter" height="35" src="img/Scythe.png" width="35"/> <a href="crimson-cutter.html">Crimson Cutter</a> • <img alt="Sticker-Seeker" height="35" src="img/Sticker-Seeker.png" width="35"/> <a href="sticker-seeker.html">Sticker-Seeker</a> • <img alt="Diamond Rake" height="35" src="img/Golden_Rake.png" width="35"/> <a href="diamond-rake.html">Diamond Rake</a> • <img alt="Zip-Zap Staff" height="35" src="img/Spark_Staff.png" width="35"/> <a href="zip-zap-staff.html">Zip-Zap Staff</a> • <img alt="Grandmaster's Dipper" height="35" src="img/Porcelain_Dipper.png" width="35"/> <a href="grandmaster-s-dipper.html">Grandmaster's Dipper</a> • <img alt="Petal Parasol" height="35" src="img/Petal_Wand.png" width="35"/> <a href="petal-parasol.html">Petal Parasol</a> • <img alt="Scorching Hot Scythe" height="35" src="img/Dark_Scythe.png" width="35"/> <a href="scorching-hot-scythe.html">Scorching Hot Scythe</a> • <img alt="Bubble Breaker" height="35" src="img/Tide_Popper.png" width="35"/> <a href="bubble-breaker.html">Bubble Breaker</a> • <img alt="Jelly Impactor" height="35" src="img/Gummyballer.png" width="35"/> <a href="jelly-impactor.html">Jelly Impactor</a> • <img alt="Nectar Hammer" height="35" src="img/Honey_Hammer.png" width="35"/> <a href="nectar-hammer.html">Nectar Hammer</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Sprinklers
@@ -7739,7 +7739,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">Gliding<br/>Tools
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Parachute" height="35" src="img/Parachute.png" width="42"/> <a href="parachute.html">Parachute</a> • <img alt="Glider" height="35" src="img/Glider.png" width="44"/> <a href="glider.html">Glider</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Leaf Parachute" height="35" src="img/Parachute.png" width="42"/> <a href="leaf-parachute.html">Leaf Parachute</a> • <img alt="Hang Glider" height="35" src="img/Glider.png" width="44"/> <a href="hang-glider.html">Hang Glider</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>
@@ -7752,32 +7752,32 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">Bags
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><span typeof="mw:File"><a href="pouch.html"><img alt="Pouch" data-image-key="Pouch.png" data-image-name="Pouch.png" data-relevant="1" height="25" src="img/Pouch.png" width="25"/></a></span> <a href="pouch.html">Pouch</a> • <span typeof="mw:File"><a href="jar.html"><img alt="Jar" data-image-key="Jar.png" data-image-name="Jar.png" data-relevant="1" height="25" src="img/Jar.png" width="25"/></a></span> <a href="jar.html">Jar</a> • <span typeof="mw:File"><a href="backpack.html"><img alt="Backpack" data-image-key="Backpack.png" data-image-name="Backpack.png" data-relevant="1" height="25" src="img/Backpack.png" width="25"/></a></span> <a href="backpack.html">Backpack</a> • <span typeof="mw:File"><a href="canister.html"><img alt="Canister" data-image-key="Canister.png" data-image-name="Canister.png" data-relevant="1" height="25" src="img/Canister.png" width="25"/></a></span> <a href="canister.html">Canister</a> • <span typeof="mw:File"><a href="mega-jug.html"><img alt="Mega-Jug" data-image-key="Mega-Jug.png" data-image-name="Mega-Jug.png" data-relevant="1" height="25" src="img/Mega-Jug.png" width="25"/></a></span> <a href="mega-jug.html">Mega-Jug</a> • <span typeof="mw:File"><a href="compressor.html"><img alt="Compressor" data-image-key="Compressor.png" data-image-name="Compressor.png" data-relevant="1" height="25" src="img/Compressor.png" width="25"/></a></span> <a href="compressor.html">Compressor</a> • <span typeof="mw:File"><a href="elite-barrel.html"><img alt="Elite Barrel" data-image-key="Elite_Barrel.png" data-image-name="Elite Barrel.png" data-relevant="1" height="25" src="img/Elite_Barrel.png" width="25"/></a></span> <a href="elite-barrel.html">Elite Barrel</a> • <span typeof="mw:File"><a href="port-o-hive.html"><img alt="Port-O-Hive" data-image-key="Port-O-Hive.png" data-image-name="Port-O-Hive.png" data-relevant="1" height="25" src="img/Port-O-Hive.png" width="25"/></a></span> <a href="port-o-hive.html">Port-O-Hive</a> • <span typeof="mw:File"><a href="red-port-o-hive.html"><img alt="Red Port-O-Hive" data-image-key="Red_Port-O-Hive.png" data-image-name="Red Port-O-Hive.png" data-relevant="1" height="25" src="img/Red_Port-O-Hive.png" width="25"/></a></span> <a href="red-port-o-hive.html">Red Port-O-Hive</a> • <span typeof="mw:File"><a href="blue-port-o-hive.html"><img alt="Blue Port-O-Hive" data-image-key="Blue_Port-O-Hive.png" data-image-name="Blue Port-O-Hive.png" data-relevant="1" height="25" src="img/Blue_Port-O-Hive.png" width="25"/></a></span> <a href="blue-port-o-hive.html">Blue Port-O-Hive</a> • <span typeof="mw:File"><a href="porcelain-port-o-hive.html"><img alt="Porcelain Port-O-Hive" data-image-key="Porcelain_Port-O-Hive.png" data-image-name="Porcelain Port-O-Hive.png" data-relevant="1" height="25" src="img/Porcelain_Port-O-Hive.png" width="25"/></a></span> <a href="porcelain-port-o-hive.html">Porcelain Port-O-Hive</a> • <span typeof="mw:File"><a href="coconut-canister.html"><img alt="Coconut Canister" data-image-key="Coconut_Canister.png" data-image-name="Coconut Canister.png" data-relevant="1" height="25" src="img/Coconut_Canister.png" width="25"/></a></span> <a href="coconut-canister.html">Coconut Canister</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><span typeof="mw:File"><a href="pouch.html"><img alt="Pouch" data-image-key="Pouch.png" data-image-name="Pouch.png" data-relevant="1" height="25" src="img/Pouch.png" width="25"/></a></span> <a href="pouch.html">Pouch</a> • <span typeof="mw:File"><a href="honey-mug.html"><img alt="Honey Mug" data-image-key="Jar.png" data-image-name="Jar.png" data-relevant="1" height="25" src="img/Jar.png" width="25"/></a></span> <a href="honey-mug.html">Honey Mug</a> • <span typeof="mw:File"><a href="backpack.html"><img alt="Backpack" data-image-key="Backpack.png" data-image-name="Backpack.png" data-relevant="1" height="25" src="img/Backpack.png" width="25"/></a></span> <a href="backpack.html">Backpack</a> • <span typeof="mw:File"><a href="gas-can.html"><img alt="Gas Can" data-image-key="Canister.png" data-image-name="Canister.png" data-relevant="1" height="25" src="img/Canister.png" width="25"/></a></span> <a href="gas-can.html">Gas Can</a> • <span typeof="mw:File"><a href="honey-barrel.html"><img alt="Honey Barrel" data-image-key="Mega-Jug.png" data-image-name="Mega-Jug.png" data-relevant="1" height="25" src="img/Mega-Jug.png" width="25"/></a></span> <a href="honey-barrel.html">Honey Barrel</a> • <span typeof="mw:File"><a href="compressor.html"><img alt="Compressor" data-image-key="Compressor.png" data-image-name="Compressor.png" data-relevant="1" height="25" src="img/Compressor.png" width="25"/></a></span> <a href="compressor.html">Compressor</a> • <span typeof="mw:File"><a href="elite-barrel.html"><img alt="Elite Barrel" data-image-key="Elite_Barrel.png" data-image-name="Elite Barrel.png" data-relevant="1" height="25" src="img/Elite_Barrel.png" width="25"/></a></span> <a href="elite-barrel.html">Elite Barrel</a> • <span typeof="mw:File"><a href="port-o-jar.html"><img alt="Port-O-Jar" data-image-key="Port-O-Hive.png" data-image-name="Port-O-Hive.png" data-relevant="1" height="25" src="img/Port-O-Hive.png" width="25"/></a></span> <a href="port-o-jar.html">Port-O-Jar</a> • <span typeof="mw:File"><a href="flaming-backpack.html"><img alt="Flaming Backpack" data-image-key="Red_Port-O-Hive.png" data-image-name="Red Port-O-Hive.png" data-relevant="1" height="25" src="img/Red_Port-O-Hive.png" width="25"/></a></span> <a href="flaming-backpack.html">Flaming Backpack</a> • <span typeof="mw:File"><a href="foamy-backpack.html"><img alt="Foamy Backpack" data-image-key="Blue_Port-O-Hive.png" data-image-name="Blue Port-O-Hive.png" data-relevant="1" height="25" src="img/Blue_Port-O-Hive.png" width="25"/></a></span> <a href="foamy-backpack.html">Foamy Backpack</a> • <span typeof="mw:File"><a href="grandmaster-s-backpack.html"><img alt="Grandmaster's Backpack" data-image-key="Porcelain_Port-O-Hive.png" data-image-name="Porcelain Port-O-Hive.png" data-relevant="1" height="25" src="img/Porcelain_Port-O-Hive.png" width="25"/></a></span> <a href="grandmaster-s-backpack.html">Grandmaster's Backpack</a> • <span typeof="mw:File"><a href="coconut-delight-canister.html"><img alt="Coconut Delight Canister" data-image-key="Coconut_Canister.png" data-image-name="Coconut Canister.png" data-relevant="1" height="25" src="img/Coconut_Canister.png" width="25"/></a></span> <a href="coconut-delight-canister.html">Coconut Delight Canister</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Guards
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><span typeof="mw:File"><a href="brave-guard.html"><img alt="Brave Guard" data-image-key="Brave_Guard.png" data-image-name="Brave Guard.png" data-relevant="1" height="35" src="img/Brave_Guard.png" width="35"/></a></span> <a href="brave-guard.html">Brave Guard</a> • <span typeof="mw:File"><a href="hasty-guard.html"><img alt="Hasty Guard" data-image-key="Hasty_Guard.png" data-image-name="Hasty Guard.png" data-relevant="1" height="35" src="img/Hasty_Guard.png" width="35"/></a></span> <a href="hasty-guard.html">Hasty Guard</a> • <span typeof="mw:File"><a href="bomber-guard.html"><img alt="Bomber Guard" data-image-key="Bomber_Guard.png" data-image-name="Bomber Guard.png" data-relevant="1" height="35" src="img/Bomber_Guard.png" width="35"/></a></span> <a href="bomber-guard.html">Bomber Guard</a> • <span typeof="mw:File"><a href="looker-guard.html"><img alt="Looker Guard" data-image-key="Looker_Guard.png" data-image-name="Looker Guard.png" data-relevant="1" height="35" src="img/Looker_Guard.png" width="35"/></a></span> <a href="looker-guard.html">Looker Guard</a> • <span typeof="mw:File"><a href="blue-guard.html"><img alt="Blue Guard" data-image-key="Blue_Guard.png" data-image-name="Blue Guard.png" data-relevant="1" height="35" src="img/Blue_Guard.png" width="35"/></a></span> <a href="blue-guard.html">Blue Guard</a> • <span typeof="mw:File"><a href="elite-blue-guard.html"><img alt="Elite Blue Guard" data-image-key="Elite_Blue_Guard.png" data-image-name="Elite Blue Guard.png" data-relevant="1" height="35" src="img/Elite_Blue_Guard.png" width="35"/></a></span> <a href="elite-blue-guard.html">Elite Blue Guard</a> • <span typeof="mw:File"><a href="bucko-guard.html"><img alt="Bucko Guard" data-image-key="Bucko_Guard.png" data-image-name="Bucko Guard.png" data-relevant="1" height="35" src="img/Bucko_Guard.png" width="35"/></a></span> <a href="bucko-guard.html">Bucko Guard</a> • <span typeof="mw:File"><a href="cobalt-guard.html"><img alt="Cobalt Guard" data-image-key="Cobalt_Guard.png" data-image-name="Cobalt Guard.png" data-relevant="1" height="35" src="img/Cobalt_Guard.png" width="35"/></a></span> <a href="cobalt-guard.html">Cobalt Guard</a> • <span typeof="mw:File"><a href="red-guard.html"><img alt="Red Guard" data-image-key="Red_Guard.png" data-image-name="Red Guard.png" data-relevant="1" height="35" src="img/Red_Guard.png" width="35"/></a></span> <a href="red-guard.html">Red Guard</a> • <span typeof="mw:File"><a href="elite-red-guard.html"><img alt="Elite Red Guard" data-image-key="Elite_Red_Guard.png" data-image-name="Elite Red Guard.png" data-relevant="1" height="35" src="img/Elite_Red_Guard.png" width="35"/></a></span> <a href="elite-red-guard.html">Elite Red Guard</a> • <span typeof="mw:File"><a href="riley-guard.html"><img alt="Riley Guard" data-image-key="Riley_Guard.png" data-image-name="Riley Guard.png" data-relevant="1" height="35" src="img/Riley_Guard.png" width="35"/></a></span> <a href="riley-guard.html">Riley Guard</a> • <span typeof="mw:File"><a href="crimson-guard.html"><img alt="Crimson Guard" data-image-key="Crimson_Guard.png" data-image-name="Crimson Guard.png" data-relevant="1" height="35" src="img/Crimson_Guard.png" width="35"/></a></span> <a href="crimson-guard.html">Crimson Guard</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><span typeof="mw:File"><a href="valor-pauldron.html"><img alt="Valor Pauldron" data-image-key="Brave_Guard.png" data-image-name="Brave Guard.png" data-relevant="1" height="35" src="img/Brave_Guard.png" width="35"/></a></span> <a href="valor-pauldron.html">Valor Pauldron</a> • <span typeof="mw:File"><a href="swifty-pauldron.html"><img alt="Swifty Pauldron" data-image-key="Hasty_Guard.png" data-image-name="Hasty Guard.png" data-relevant="1" height="35" src="img/Hasty_Guard.png" width="35"/></a></span> <a href="swifty-pauldron.html">Swifty Pauldron</a> • <span typeof="mw:File"><a href="demolition-pauldron.html"><img alt="Demolition Pauldron" data-image-key="Bomber_Guard.png" data-image-name="Bomber Guard.png" data-relevant="1" height="35" src="img/Bomber_Guard.png" width="35"/></a></span> <a href="demolition-pauldron.html">Demolition Pauldron</a> • <span typeof="mw:File"><a href="observant-pauldron.html"><img alt="Observant Pauldron" data-image-key="Looker_Guard.png" data-image-name="Looker Guard.png" data-relevant="1" height="35" src="img/Looker_Guard.png" width="35"/></a></span> <a href="observant-pauldron.html">Observant Pauldron</a> • <span typeof="mw:File"><a href="azure-pauldron.html"><img alt="Azure Pauldron" data-image-key="Blue_Guard.png" data-image-name="Blue Guard.png" data-relevant="1" height="35" src="img/Blue_Guard.png" width="35"/></a></span> <a href="azure-pauldron.html">Azure Pauldron</a> • <span typeof="mw:File"><a href="royal-azure-pauldron.html"><img alt="Royal Azure Pauldron" data-image-key="Elite_Blue_Guard.png" data-image-name="Elite Blue Guard.png" data-relevant="1" height="35" src="img/Elite_Blue_Guard.png" width="35"/></a></span> <a href="royal-azure-pauldron.html">Royal Azure Pauldron</a> • <span typeof="mw:File"><a href="bramble-guard.html"><img alt="Bramble Guard" data-image-key="Bucko_Guard.png" data-image-name="Bucko Guard.png" data-relevant="1" height="35" src="img/Bucko_Guard.png" width="35"/></a></span> <a href="bramble-guard.html">Bramble Guard</a> • <span typeof="mw:File"><a href="supreme-azure-pauldron.html"><img alt="Supreme Azure Pauldron" data-image-key="Cobalt_Guard.png" data-image-name="Cobalt Guard.png" data-relevant="1" height="35" src="img/Cobalt_Guard.png" width="35"/></a></span> <a href="supreme-azure-pauldron.html">Supreme Azure Pauldron</a> • <span typeof="mw:File"><a href="scarlet-pauldron.html"><img alt="Scarlet Pauldron" data-image-key="Red_Guard.png" data-image-name="Red Guard.png" data-relevant="1" height="35" src="img/Red_Guard.png" width="35"/></a></span> <a href="scarlet-pauldron.html">Scarlet Pauldron</a> • <span typeof="mw:File"><a href="royal-scarlet-pauldron.html"><img alt="Royal Scarlet Pauldron" data-image-key="Elite_Red_Guard.png" data-image-name="Elite Red Guard.png" data-relevant="1" height="35" src="img/Elite_Red_Guard.png" width="35"/></a></span> <a href="royal-scarlet-pauldron.html">Royal Scarlet Pauldron</a> • <span typeof="mw:File"><a href="briar-pauldron.html"><img alt="Briar Pauldron" data-image-key="Riley_Guard.png" data-image-name="Riley Guard.png" data-relevant="1" height="35" src="img/Riley_Guard.png" width="35"/></a></span> <a href="briar-pauldron.html">Briar Pauldron</a> • <span typeof="mw:File"><a href="supreme-scarlet-pauldron.html"><img alt="Supreme Scarlet Pauldron" data-image-key="Crimson_Guard.png" data-image-name="Crimson Guard.png" data-relevant="1" height="35" src="img/Crimson_Guard.png" width="35"/></a></span> <a href="supreme-scarlet-pauldron.html">Supreme Scarlet Pauldron</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Hats
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><span typeof="mw:File"><a href="helmet.html"><img alt="Helmet" data-image-key="Helmet.png" data-image-name="Helmet.png" data-relevant="1" height="35" src="img/Helmet.png" width="35"/></a></span> <a href="helmet.html">Helmet</a> • <span typeof="mw:File"><a href="propeller-hat.html"><img alt="Propeller Hat" data-image-key="Propeller_Hat.png" data-image-name="Propeller Hat.png" data-relevant="1" height="35" src="img/Propeller_Hat.png" width="35"/></a></span> <a href="propeller-hat.html">Propeller Hat</a> • <span typeof="mw:File"><a href="beekeeper-s-mask.html"><img alt="Beekeeper's Mask" data-image-key="Beekeeper%27s_Mask.png" data-image-name="Beekeeper's Mask.png" data-relevant="1" height="35" src="img/Beekeeper's_Mask.png" width="35"/></a></span> <a href="beekeeper-s-mask.html">Beekeeper's Mask</a> • <span typeof="mw:File"><a href="honey-mask.html"><img alt="Honey Mask" data-image-key="Honey_Mask.png" data-image-name="Honey Mask.png" data-relevant="1" height="35" src="img/Honey_Mask.png" width="35"/></a></span> <a href="honey-mask.html">Honey Mask</a> • <span typeof="mw:File"><a href="fire-mask.html"><img alt="Fire Mask" data-image-key="Fire_Mask.png" data-image-name="Fire Mask.png" data-relevant="1" height="35" src="img/Fire_Mask.png" width="35"/></a></span> <a href="fire-mask.html">Fire Mask</a> • <span typeof="mw:File"><a href="bubble-mask.html"><img alt="Bubble Mask" data-image-key="Bubble_Mask.png" data-image-name="Bubble Mask.png" data-relevant="1" height="35" src="img/Bubble_Mask.png" width="35"/></a></span> <a href="bubble-mask.html">Bubble Mask</a> • <span typeof="mw:File"><a href="demon-mask.html"><img alt="Demon Mask" data-image-key="Demon_Mask.png" data-image-name="Demon Mask.png" data-relevant="1" height="35" src="img/Demon_Mask.png" width="35"/></a></span> <a href="demon-mask.html">Demon Mask</a> • <span typeof="mw:File"><a href="diamond-mask.html"><img alt="Diamond Mask" data-image-key="Diamond_Mask.png" data-image-name="Diamond Mask.png" data-relevant="1" height="35" src="img/Diamond_Mask.png" width="35"/></a></span> <a href="diamond-mask.html">Diamond Mask</a> • <span typeof="mw:File"><a href="gummy-mask.html"><img alt="Gummy Mask" data-image-key="Gummy_Mask.png" data-image-name="Gummy Mask.png" data-relevant="1" height="35" src="img/Gummy_Mask.png" width="35"/></a></span> <a href="gummy-mask.html">Gummy Mask</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><span typeof="mw:File"><a href="worker-s-hardhat.html"><img alt="Worker's Hardhat" data-image-key="Helmet.png" data-image-name="Helmet.png" data-relevant="1" height="35" src="img/Helmet.png" width="35"/></a></span> <a href="worker-s-hardhat.html">Worker's Hardhat</a> • <span typeof="mw:File"><a href="bee-cap.html"><img alt="Bee Cap" data-image-key="Propeller_Hat.png" data-image-name="Propeller Hat.png" data-relevant="1" height="35" src="img/Propeller_Hat.png" width="35"/></a></span> <a href="bee-cap.html">Bee Cap</a> • <span typeof="mw:File"><a href="apiarist-s-veil.html"><img alt="Apiarist's Veil" data-image-key="Beekeeper%27s_Mask.png" data-image-name="Beekeeper's Mask.png" data-relevant="1" height="35" src="img/Beekeeper's_Mask.png" width="35"/></a></span> <a href="apiarist-s-veil.html">Apiarist's Veil</a> • <span typeof="mw:File"><a href="nectar-visor.html"><img alt="Nectar Visor" data-image-key="Honey_Mask.png" data-image-name="Honey Mask.png" data-relevant="1" height="35" src="img/Honey_Mask.png" width="35"/></a></span> <a href="nectar-visor.html">Nectar Visor</a> • <span typeof="mw:File"><a href="scorching-visor.html"><img alt="Scorching Visor" data-image-key="Fire_Mask.png" data-image-name="Fire Mask.png" data-relevant="1" height="35" src="img/Fire_Mask.png" width="35"/></a></span> <a href="scorching-visor.html">Scorching Visor</a> • <span typeof="mw:File"><a href="foam-visor.html"><img alt="Foam Visor" data-image-key="Bubble_Mask.png" data-image-name="Bubble Mask.png" data-relevant="1" height="35" src="img/Bubble_Mask.png" width="35"/></a></span> <a href="foam-visor.html">Foam Visor</a> • <span typeof="mw:File"><a href="battle-fiend-helm.html"><img alt="Battle Fiend Helm" data-image-key="Demon_Mask.png" data-image-name="Demon Mask.png" data-relevant="1" height="35" src="img/Demon_Mask.png" width="35"/></a></span> <a href="battle-fiend-helm.html">Battle Fiend Helm</a> • <span typeof="mw:File"><a href="crystal-scuba-helm.html"><img alt="Crystal Scuba Helm" data-image-key="Diamond_Mask.png" data-image-name="Diamond Mask.png" data-relevant="1" height="35" src="img/Diamond_Mask.png" width="35"/></a></span> <a href="crystal-scuba-helm.html">Crystal Scuba Helm</a> • <span typeof="mw:File"><a href="jelly-royal-helm.html"><img alt="Jelly Royal Helm" data-image-key="Gummy_Mask.png" data-image-name="Gummy Mask.png" data-relevant="1" height="35" src="img/Gummy_Mask.png" width="35"/></a></span> <a href="jelly-royal-helm.html">Jelly Royal Helm</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Belts
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="Belt Pocket" height="35" src="img/Belt_Pocket.png" width="35"/> <a href="belt-pocket.html">Belt Pocket</a> • <span typeof="mw:File"><a href="belt-bag.html"><img alt="Belt Bag" data-image-key="Belt_Bag.png" data-image-name="Belt Bag.png" data-relevant="1" height="35" src="img/Belt_Bag.png" width="35"/></a></span> <a href="belt-bag.html">Belt Bag</a> • <span typeof="mw:File"><a href="mondo-belt-bag.html"><img alt="Mondo Belt Bag" data-image-key="Mondo_Belt_Bag.png" data-image-name="Mondo Belt Bag.png" data-relevant="1" height="35" src="img/Mondo_Belt_Bag.png" width="35"/></a></span> <a href="mondo-belt-bag.html">Mondo Belt Bag</a> • <span typeof="mw:File"><a href="honeycomb-belt.html"><img alt="Honeycomb Belt" data-image-key="Honeycomb_Belt.png" data-image-name="Honeycomb Belt.png" data-relevant="1" height="35" src="img/Honeycomb_Belt.png" width="35"/></a></span> <a href="honeycomb-belt.html">Honeycomb Belt</a> • <span typeof="mw:File"><a href="petal-belt.html"><img alt="Petal Belt" data-image-key="Petal_Belt.png" data-image-name="Petal Belt.png" data-relevant="1" height="35" src="img/Petal_Belt.png" width="35"/></a></span> <a href="petal-belt.html">Petal Belt</a> • <span typeof="mw:File"><a href="coconut-belt.html"><img alt="Coconut Belt" data-image-key="Coconut_Belt.png" data-image-name="Coconut Belt.png" data-relevant="1" height="35" src="img/Coconut_Belt.png" width="35"/></a></span> <a href="coconut-belt.html">Coconut Belt</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="Waistpouch" height="35" src="img/Belt_Pocket.png" width="35"/> <a href="waistpouch.html">Waistpouch</a> • <span typeof="mw:File"><a href="satchel.html"><img alt="Satchel" data-image-key="Belt_Bag.png" data-image-name="Belt Bag.png" data-relevant="1" height="35" src="img/Belt_Bag.png" width="35"/></a></span> <a href="satchel.html">Satchel</a> • <span typeof="mw:File"><a href="grand-explorer-s-pack.html"><img alt="Grand Explorer's Pack" data-image-key="Mondo_Belt_Bag.png" data-image-name="Mondo Belt Bag.png" data-relevant="1" height="35" src="img/Mondo_Belt_Bag.png" width="35"/></a></span> <a href="grand-explorer-s-pack.html">Grand Explorer's Pack</a> • <span typeof="mw:File"><a href="hexcell-bandolier.html"><img alt="HexCell Bandolier" data-image-key="Honeycomb_Belt.png" data-image-name="Honeycomb Belt.png" data-relevant="1" height="35" src="img/Honeycomb_Belt.png" width="35"/></a></span> <a href="hexcell-bandolier.html">HexCell Bandolier</a> • <span typeof="mw:File"><a href="blossom-weaver-s-sash.html"><img alt="Blossom Weaver's Sash" data-image-key="Petal_Belt.png" data-image-name="Petal Belt.png" data-relevant="1" height="35" src="img/Petal_Belt.png" width="35"/></a></span> <a href="blossom-weaver-s-sash.html">Blossom Weaver's Sash</a> • <span typeof="mw:File"><a href="tropic-husk-girdle.html"><img alt="Tropic Husk Girdle" data-image-key="Coconut_Belt.png" data-image-name="Coconut Belt.png" data-relevant="1" height="35" src="img/Coconut_Belt.png" width="35"/></a></span> <a href="tropic-husk-girdle.html">Tropic Husk Girdle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Boots
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><span typeof="mw:File"><a href="basic-boots.html"><img alt="Basic Boots" data-image-key="Basic_Boots.png" data-image-name="Basic Boots.png" data-relevant="1" height="35" src="img/Basic_Boots.png" width="35"/></a></span> <a href="basic-boots.html">Basic Boots</a> • <span typeof="mw:File"><a href="hiking-boots.html"><img alt="Hiking Boots" data-image-key="Hiking_Boots.png" data-image-name="Hiking Boots.png" data-relevant="1" height="35" src="img/Hiking_Boots.png" width="35"/></a></span> <a href="hiking-boots.html">Hiking Boots</a> • <img alt="Beekeeper&#x27;s Boots" height="35" src="img/Beekeeper&#x27;s_Boots.png" width="35"/> <a href="beekeeper-s-boots.html">Beekeeper's Boots</a>  • <span typeof="mw:File"><a href="coconut-clogs.html"><img alt="Coconut Clogs" data-image-key="Coconut_Clogs.png" data-image-name="Coconut Clogs.png" data-relevant="1" height="35" src="img/Coconut_Clogs.png" width="35"/></a></span> <a href="coconut-clogs.html">Coconut Clogs</a> • <span typeof="mw:File"><a href="gummy-boots.html"><img alt="Gummy Boots" data-image-key="Gummy_Boots.png" data-image-name="Gummy Boots.png" data-relevant="1" height="35" src="img/Gummy_Boots.png" width="35"/></a></span> <a href="gummy-boots.html">Gummy Boots</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><span typeof="mw:File"><a href="novice-field-treads.html"><img alt="Novice Field Treads" data-image-key="Basic_Boots.png" data-image-name="Basic Boots.png" data-relevant="1" height="35" src="img/Basic_Boots.png" width="35"/></a></span> <a href="novice-field-treads.html">Novice Field Treads</a> • <span typeof="mw:File"><a href="trailblazer-striders.html"><img alt="Trailblazer Striders" data-image-key="Hiking_Boots.png" data-image-name="Hiking Boots.png" data-relevant="1" height="35" src="img/Hiking_Boots.png" width="35"/></a></span> <a href="trailblazer-striders.html">Trailblazer Striders</a> • <img alt="Beekeeper&#x27;s Boots" height="35" src="img/Beekeeper&#x27;s_Boots.png" width="35"/> <a href="grand-explorer-s-striders.html">Grand Explorer's Striders</a>  • <span typeof="mw:File"><a href="tropical-sneakers.html"><img alt="Tropical Sneakers" data-image-key="Coconut_Clogs.png" data-image-name="Coconut Clogs.png" data-relevant="1" height="35" src="img/Coconut_Clogs.png" width="35"/></a></span> <a href="tropical-sneakers.html">Tropical Sneakers</a> • <span typeof="mw:File"><a href="jelly-sneakers.html"><img alt="Jelly Sneakers" data-image-key="Gummy_Boots.png" data-image-name="Gummy Boots.png" data-relevant="1" height="35" src="img/Gummy_Boots.png" width="35"/></a></span> <a href="jelly-sneakers.html">Jelly Sneakers</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <strong class="mw-selflink selflink">Star Amulet</strong> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Cog Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="cog-amulet.html">Cog Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <strong class="mw-selflink selflink">Star Amulet</strong> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>
@@ -7808,12 +7808,12 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">One-time Use
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Paper Planter" height="35" src="img/Paper_Planter.png" width="35"/> <a href="paper-planter.html">Paper Planter</a> • <img alt="Ticket Planter" height="35" src="img/Ticket_Planter.png" width="35"/> <a href="ticket-planter.html">Ticket Planter</a> • <img alt="Sticker Planter" height="35" src="img/Sticker_Planter.png" width="35"/> <a href="sticker-planter.html">Sticker Planter</a> • <img alt="Festive Planter" height="35" src="img/Festive_Planter.png" width="35"/> <a href="festive-planter.html">Festive Planter</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Sack-O-Soil" height="35" src="img/Paper_Planter.png" width="35"/> <a href="sack-o-soil.html">Sack-O-Soil</a> • <img alt="Ticket Tumbler" height="35" src="img/Ticket_Planter.png" width="35"/> <a href="ticket-tumbler.html">Ticket Tumbler</a> • <img alt="Sticker Stash" height="35" src="img/Sticker_Planter.png" width="35"/> <a href="sticker-stash.html">Sticker Stash</a> • <img alt="Gingerbread Garden" height="35" src="img/Festive_Planter.png" width="35"/> <a href="gingerbread-garden.html">Gingerbread Garden</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Permanent
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="Plastic Planter" height="35" src="img/Plastic_Planter.png" width="35"/> <a href="plastic-planter.html">Plastic Planter</a> • <img alt="Candy Planter" height="35" src="img/Candy_Planter.png" width="35"/> <a href="candy-planter.html">Candy Planter</a> • <img alt="Red Clay Planter" height="35" src="img/Red_Clay_Planter.png" width="35"/> <a href="red-clay-planter.html">Red Clay Planter</a> • <img alt="Blue Clay Planter" height="35" src="img/Blue_Clay_Planter.png" width="35"/> <a href="blue-clay-planter.html">Blue Clay Planter</a> • <img alt="Tacky Planter" height="35" src="img/Tacky_Planter.png" width="35"/> <a href="tacky-planter.html">Tacky Planter</a> • <img alt="Pesticide Planter" height="35" src="img/Pesticide_Planter.png" width="35"/> <a href="pesticide-planter.html">Pesticide Planter</a> • <img alt="Petal Planter" height="35" src="img/Petal_Planter.png" width="35"/> <a href="petal-planter.html">Petal Planter</a> • <img alt="Heat-Treated Planter" height="35" src="img/Heat-Treated_Planter.png" width="35"/> <a href="heat-treated-planter.html">Heat-Treated Planter</a> • <img alt="Hydroponic Planter" height="35" src="img/Hydroponic_Planter.png" width="35"/> <a href="hydroponic-planter.html">Hydroponic Planter</a> • <img alt="The Planter Of Plenty" height="35" src="img/The_Planter_Of_Plenty.png" width="35"/> <a href="the-planter-of-plenty.html">The Planter Of Plenty</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="Basic Bucket" height="35" src="img/Plastic_Planter.png" width="35"/> <a href="basic-bucket.html">Basic Bucket</a> • <img alt="Bonbon Bowl" height="35" src="img/Candy_Planter.png" width="35"/> <a href="bonbon-bowl.html">Bonbon Bowl</a> • <img alt="Crimson Crackpot" height="35" src="img/Red_Clay_Planter.png" width="35"/> <a href="crimson-crackpot.html">Crimson Crackpot</a> • <img alt="Cobalt Cachepot" height="35" src="img/Blue_Clay_Planter.png" width="35"/> <a href="cobalt-cachepot.html">Cobalt Cachepot</a> • <img alt="Toadstool Trunk" height="35" src="img/Tacky_Planter.png" width="35"/> <a href="toadstool-trunk.html">Toadstool Trunk</a> • <img alt="Venom Vat" height="35" src="img/Pesticide_Planter.png" width="35"/> <a href="venom-vat.html">Venom Vat</a> • <img alt="Petal Pedestal" height="35" src="img/Petal_Planter.png" width="35"/> <a href="petal-pedestal.html">Petal Pedestal</a> • <img alt="Molten Melting Pot" height="35" src="img/Heat-Treated_Planter.png" width="35"/> <a href="molten-melting-pot.html">Molten Melting Pot</a> • <img alt="Mother-O-Pearl" height="35" src="img/Hydroponic_Planter.png" width="35"/> <a href="mother-o-pearl.html">Mother-O-Pearl</a> • <img alt="The Planter O' Time" height="35" src="img/The_Planter_Of_Plenty.png" width="35"/> <a href="the-planter-o-time.html">The Planter O' Time</a></b>
 </td></tr></tbody></table>
 </td></tr></tbody></table>
 

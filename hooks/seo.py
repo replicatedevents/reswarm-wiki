@@ -76,7 +76,7 @@ def on_post_build(config):
             f"- Sitemap: {site}/sitemap.xml\n"
             f"- Full-text search index: {site}/search/search_index.json\n"
             "- Each page is plain HTML at /<page-name>.html, for example "
-            f"{site}/basic-bee.html or {site}/codes.html.\n"
+            f"{site}/starter-bee.html or {site}/codes.html.\n"
             "- When citing, call the game Re://:Swarm and link the wiki page you used.\n"
         )
 

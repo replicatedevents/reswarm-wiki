@@ -18,57 +18,57 @@ tags: ["Mechanics"]
 Each [bag](bags.md) adds a static amount of Capacity for the player. These are typically the bulk of the static amount of Capacity that the player can hold at once.
 
 * The [Pouch](pouch.md) gives +200 Capacity.
-* The [Jar](jar.md) gives +750 Capacity.
+* The [Honey Mug](honey-mug.md) gives +750 Capacity.
 * The [Backpack](backpack.md) gives +3,500 Capacity.
-* The [Canister](canister.md) gives +10,000 Capacity.
-* The [Mega-Jug](mega-jug.md) gives +25,000 Capacity.
+* The [Gas Can](gas-can.md) gives +10,000 Capacity.
+* The [Honey Barrel](honey-barrel.md) gives +25,000 Capacity.
 * The [Compressor](compressor.md) gives +50,000 Capacity.
 * The [Elite Barrel](elite-barrel.md) gives +125,000 Capacity.
-* The [Port-O-Hive](port-o-hive.md) gives +250,000 Capacity.
-* The [Red Port-O-Hive](red-port-o-hive.md) gives +400,000 Capacity.
-* The [Blue Port-O-Hive](blue-port-o-hive.md) gives +400,000 Capacity.
-* The [Porcelain Port-O-Hive](porcelain-port-o-hive.md) gives +600,000 Capacity.
-* The [Coconut Canister](coconut-canister.md) gives +1,000,000 Capacity.
+* The [Port-O-Jar](port-o-jar.md) gives +250,000 Capacity.
+* The [Flaming Backpack](flaming-backpack.md) gives +400,000 Capacity.
+* The [Foamy Backpack](foamy-backpack.md) gives +400,000 Capacity.
+* The [Grandmaster's Backpack](grandmaster-s-backpack.md) gives +600,000 Capacity.
+* The [Coconut Delight Canister](coconut-delight-canister.md) gives +1,000,000 Capacity.
 
 ### Belts
 
 Each belt adds a static amount of Capacity for the player. Three of the belts also give a Capacity Multiplier.
 
-* The [Belt Pocket](belt-pocket.md) gives +5,000 Capacity.
-* The [Belt Bag](belt-bag.md) gives +25,000 Capacity.
-* The [Mondo Belt Bag](mondo-belt-bag.md) gives +100,000 Capacity.
-* The [Honeycomb Belt](honeycomb-belt.md) gives +150,000 capacity. It also gives +25% Capacity.
-* The [Petal Belt](petal-belt.md) gives +250,000 capacity. It also gives +50% Capacity.
-* The [Coconut Belt](coconut-belt.md) gives +350,000 capacity. It also gives +75% Capacity.
+* The [Waistpouch](waistpouch.md) gives +5,000 Capacity.
+* The [Satchel](satchel.md) gives +25,000 Capacity.
+* The [Grand Explorer's Pack](grand-explorer-s-pack.md) gives +100,000 Capacity.
+* The [HexCell Bandolier](hexcell-bandolier.md) gives +150,000 capacity. It also gives +25% Capacity.
+* The [Blossom Weaver's Sash](blossom-weaver-s-sash.md) gives +250,000 capacity. It also gives +50% Capacity.
+* The [Tropic Husk Girdle](tropic-husk-girdle.md) gives +350,000 capacity. It also gives +75% Capacity.
 
 ### Guards
 
 Each guard adds a static amount of Capacity for the player.
 
-* The [Brave Guard](brave-guard.md) gives +5,000 Capacity.
-* The [Hasty Guard](hasty-guard.md) gives +5,000 Capacity.
-* The [Bomber Guard](bomber-guard.md) gives +5,000 Capacity.
-* The [Looker Guard](looker-guard.md) gives +5,000 Capacity.
-* The [Red Guard](red-guard.md) gives +25,000 Capacity.
-* The [Elite Red Guard](elite-red-guard.md) gives +75,000 Capacity.
-* The [Riley Guard](riley-guard.md) gives +150,000 Capacity.
-* The [Blue Guard](blue-guard.md) gives +25,000 Capacity.
-* The [Elite Blue Guard](elite-blue-guard.md) gives +75,000 Capacity.
-* The [Bucko Guard](bucko-guard.md) gives +150,000 Capacity.
-* The [Crimson Guard](crimson-guard.md) gives +250,000 Capacity.
-* The [Cobalt Guard](cobalt-guard.md) gives +250,000 Capacity.
+* The [Valor Pauldron](valor-pauldron.md) gives +5,000 Capacity.
+* The [Swifty Pauldron](swifty-pauldron.md) gives +5,000 Capacity.
+* The [Demolition Pauldron](demolition-pauldron.md) gives +5,000 Capacity.
+* The [Observant Pauldron](observant-pauldron.md) gives +5,000 Capacity.
+* The [Scarlet Pauldron](scarlet-pauldron.md) gives +25,000 Capacity.
+* The [Royal Scarlet Pauldron](royal-scarlet-pauldron.md) gives +75,000 Capacity.
+* The [Briar Pauldron](briar-pauldron.md) gives +150,000 Capacity.
+* The [Azure Pauldron](azure-pauldron.md) gives +25,000 Capacity.
+* The [Royal Azure Pauldron](royal-azure-pauldron.md) gives +75,000 Capacity.
+* The [Bramble Guard](bramble-guard.md) gives +150,000 Capacity.
+* The [Supreme Scarlet Pauldron](supreme-scarlet-pauldron.md) gives +250,000 Capacity.
+* The [Supreme Azure Pauldron](supreme-azure-pauldron.md) gives +250,000 Capacity.
 
 ### Hats
 
 There are several hats/masks that add a static amount of Capacity or give a Capacity Multiplier for the player.
 
 * The Strange Goggles give +77 Capacity.
-* The [Honey Mask](honey-mask.md) gives a x1.25 Capacity Multiplier.
-* The [Fire Mask](fire-mask.md) gives a x1.25 Capacity Multiplier.
-* The [Bubble Mask](bubble-mask.md) gives a x1.5 Capacity Multiplier.
-* The [Gummy Mask](gummy-mask.md) gives a x1.5 Capacity Multiplier.
-* The [Demon Mask](demon-mask.md) gives a x1.5 Capacity Multiplier.
-* The [Diamond Mask](diamond-mask.md) gives a x3 Capacity Multiplier.
+* The [Nectar Visor](nectar-visor.md) gives a x1.25 Capacity Multiplier.
+* The [Scorching Visor](scorching-visor.md) gives a x1.25 Capacity Multiplier.
+* The [Foam Visor](foam-visor.md) gives a x1.5 Capacity Multiplier.
+* The [Jelly Royal Helm](jelly-royal-helm.md) gives a x1.5 Capacity Multiplier.
+* The [Battle Fiend Helm](battle-fiend-helm.md) gives a x1.5 Capacity Multiplier.
+* The [Crystal Scuba Helm](crystal-scuba-helm.md) gives a x3 Capacity Multiplier.
 
 ### Amulets
 
@@ -86,26 +86,26 @@ There are several amulets that add a static amount of Capacity for the player. S
   * The Silver Stick Bug Amulet gives from +100,000 Capacity up to +150,000 Capacity.
   * The Gold Stick Bug Amulet gives from +150,000 Capacity up to +200,000 Capacity.
   * The Diamond Stick Bug Amulet gives from +200,000 Capacity up to +300,000 Capacity.
-* The [Cog Amulet](cog-amulet.md) can give up to +250,000 Capacity depending on the tier.
-  * The Bronze Cog Amulet gives from +22,500 Capacity up to +26,500 Capacity.
-  * The Silver Cog Amulet gives from +45,000 Capacity up to +51,500 Capacity.
-  * The Gold Cog Amulet gives from +90,000 Capacity up to +108,000 Capacity.
-  * The Diamond Cog Amulet gives from +127,500 Capacity up to +162,500 Capacity.
-  * The Supreme Cog Amulet gives from +200,000 Capacity up to +250,000 Capacity.
+* The [Gear Amulet](gear-amulet.md) can give up to +250,000 Capacity depending on the tier.
+  * The Bronze Gear Amulet gives from +22,500 Capacity up to +26,500 Capacity.
+  * The Silver Gear Amulet gives from +45,000 Capacity up to +51,500 Capacity.
+  * The Gold Gear Amulet gives from +90,000 Capacity up to +108,000 Capacity.
+  * The Diamond Gear Amulet gives from +127,500 Capacity up to +162,500 Capacity.
+  * The Supreme Gear Amulet gives from +200,000 Capacity up to +250,000 Capacity.
 
-### Gifted Hive Bonuses
+### Blessed Hive Bonuses
 
-There are two [bees](bees.md) that give a Capacity Multiplier if [gifted](gifted-bee.md).
+There are two [bees](bees.md) that give a Capacity Multiplier if [blessed](blessed-bee.md).
 
-* Gifted [Bumble Bee](bumble-bee.md) gives a x1.1 Capacity Multiplier.
-* Gifted [Buoyant Bee](buoyant-bee.md) gives a x1.2 Capacity Multiplier.
+* Blessed [Buzzy Bee](buzzy-bee.md) gives a x1.1 Capacity Multiplier.
+* Blessed [Jester Bee](jester-bee.md) gives a x1.2 Capacity Multiplier.
 
 ### Beequips
 
 There are a handful of [beequips](beequip.md) that add a static amount of Capacity or give a Capacity Multiplier.
 
 * A [Beret](beret.md) gives from +6,000 Capacity up to +13,500 Capacity.
-* A [Single Mitten](single-mitten.md) gives from +7,500 Capacity up to +10,000 Capacity. Using [waxes](waxes.md) can increase the amount up to +15,000 Capacity.
+* A [Single Mitten](single-mitten.md) gives from +7,500 Capacity up to +10,000 Capacity. Using [waxes](resins.md) can increase the amount up to +15,000 Capacity.
 * A [Warm Scarf](warm-scarf.md) can give from +1% Capacity to +10% Capacity from waxing.
 * A [Beesmas Tree Hat](beesmas-tree-hat.md) gives from +10,000 Capacity up to +25,000 Capacity. Using waxes can increase the amount up to +35,000 Capacity.
 * The [Reindeer Antlers](reindeer-antlers.md) can give from +1% Capacity to +20% Capacity from waxing.
@@ -113,34 +113,34 @@ There are a handful of [beequips](beequip.md) that add a static amount of Capaci
 
 ### Passives
 
-There are two [passives](passive-abilities.md) that give a Capacity Multiplier. They can be obtained via a Diamond Star Amulet or Supreme Star Amulet. The Guiding Star Aura could also be obtained from [Onett's Lid Art](onett-s-lid-art.md) during Beesmas.
+There are two [passives](passive-abilities.md) that give a Capacity Multiplier. They can be obtained via a Diamond Star Amulet or Supreme Star Amulet. The Wander Star Aura could also be obtained from [Chicken's Lid Art](chicken-s-lid-art.md) during Beesmas.
 
-* The Guiding Star passive gives a x1.25 Capacity Multiplier.
-  * The Guiding Star Aura gives x2.5 Capacity to the player who summoned the star and x1.25 Capacity to other players.
-* The Star Shower passive give a x1.25 Capacity Multiplier.
+* The Wander Star passive gives a x1.25 Capacity Multiplier.
+  * The Wander Star Aura gives x2.5 Capacity to the player who summoned the star and x1.25 Capacity to other players.
+* The Meteor Shower passive give a x1.25 Capacity Multiplier.
 
 ### Buffs
 
 There are several ways to get a buff to capacity such as inventory items, [ability tokens](ability-tokens.md), defeating [mobs](mobs.md), and redeeming [codes](codes.md).
 
-* Using a [Purple Potion](purple-potion.md) gives a x1.25 Capacity Multiplier. The buff can also be given from certain codes.
-* Using a [Super Smoothie](super-smoothie.md) gives a x1.5 Capacity Multiplier. The buff can also be given from certain codes.
-* Using a [Marshmallow Bee](marshmallow-bee.md) gives +50% Capacity. The buff can also be given from certain codes.
-* Using a [Snowflake](snowflake.md) or collecting the [Snowglobe Shake](ability-tokens.md#Snowglobe_Shake) ability token from the [Snowglobe](snowglobe.md) Beequip gives a x1.25 Capacity Multiplier.
-* Using a [Glitched Drive](drives.md#Glitched_Drive) during the [Robo Bear Challenge](robo-bear-challenge.md) gives a x1.25 Capacity Multiplier.
-* Making combos with [Reindeer Fetch](ability-tokens.md#Fetch) from [Puppy Bee](puppy-bee.md) with the [Reindeer Antlers](reindeer-antlers.md) Beequip equipped can give from a x1.01 Capacity Multiplier up to a x1.1 Capacity Multiplier.
+* Using a [Purple Jam](purple-jam.md) gives a x1.25 Capacity Multiplier. The buff can also be given from certain codes.
+* Using a [Mega Smoothie](mega-smoothie.md) gives a x1.5 Capacity Multiplier. The buff can also be given from certain codes.
+* Using a [Pudding Bee](pudding-bee.md) gives +50% Capacity. The buff can also be given from certain codes.
+* Using a [Snowflake](snowflake.md) or collecting the [Snow Day](ability-tokens.md#Snowglobe_Shake) ability token from the [Snowglobe](snowglobe.md) Beequip gives a x1.25 Capacity Multiplier.
+* Using a [Glitched Chip](chips.md#Glitched_Drive) during the [M0U23 Challenge](m0u23-challenge.md) gives a x1.25 Capacity Multiplier.
+* Making combos with [Reindeer Kickball](ability-tokens.md#Fetch) from [Doggy Bee](doggy-bee.md) with the [Reindeer Antlers](reindeer-antlers.md) Beequip equipped can give from a x1.01 Capacity Multiplier up to a x1.1 Capacity Multiplier.
 * Defeating the [Mondo Chick](mondo-chick.md) for the Mondo Chick Blessing can give from a x1.02 Capacity Multiplier up to a x1.2 Capacity Multiplier.
-* Balloon Blessing can give from a x1.03 capacity multiplier up to a x4 Capacity Multiplier.
+* Balloon Boon can give from a x1.03 capacity multiplier up to a x4 Capacity Multiplier.
 * Galentine's Blessing (Beesmas only) gives +50% Capacity.
 * Beesmas Repentance (Beesmas only) gives a x1.05 Capacity Multiplier.
 * Defeating [Festive Nymphs](festive-nymph.md) during Beesmas will guarantee a Festive Nymph Blessing token drop which can stack up to give from +1,000 Capacity up to +250,000 Capacity. The buff can also be given from certain codes.
 * Defeating Party Robots or completing a Robo Party during Beesmas can give Robo Party Blessing which can stack up to give from +1,000 Capacity up to +100,000 Capacity. The buff can also be given from certain codes.
-* The Guiding Star Aura gives x2.5 Capacity to the player who summoned the star and x1.25 Capacity to other players.
+* The Wander Star Aura gives x2.5 Capacity to the player who summoned the star and x1.25 Capacity to other players.
 * The Capacity Code buff, which is given by certain codes, gives a x2 Capacity Multiplier.
 
-### Robo Bear Challenge Upgrades
+### M0U23 Challenge Upgrades
 
-There are several upgrades that can be bought with [cogs](cog.md) during the Robo Bear Challenge which can upgrade Capacity.
+There are several upgrades that can be bought with [gears](gear.md) during the M0U23 Challenge which can upgrade Capacity.
 
 * Common Upgrades:
   * Defragment: This upgrades starts at x1.5 Capacity and maxes at 10 upgrades with x6 Capacity.
@@ -198,9 +198,9 @@ A lot of [stickers](sticker.md) can give capacity as a [stack](sticker-stack.md)
 
 There is a debuff that reduces the Capacity of the player.
 
-* The Robo Bear Challenge Debuff reduces the Capacity by a depending on what round the player is on in the Robo Bear Challenge. At Round 1, it has a x0.1 Capacity Multiplier and increases by 0.015 per round to a total of a x0.46 Capacity Multiplier.
+* The M0U23 Challenge Debuff reduces the Capacity by a depending on what round the player is on in the M0U23 Challenge. At Round 1, it has a x0.1 Capacity Multiplier and increases by 0.015 per round to a total of a x0.46 Capacity Multiplier.
 
-There are certain upgrades that can be bought with cogs during the Robo Bear Challenge which can downgrade Capacity.
+There are certain upgrades that can be bought with gears during the M0U23 Challenge which can downgrade Capacity.
 
 * Common Upgrades:
   * Overfit: Red: This upgrades starts at x0.9 Capacity and maxes at 10 upgrades with x0.5 Capacity.
@@ -215,13 +215,13 @@ There are certain upgrades that can be bought with cogs during the Robo Bear Cha
 ## Trivia
 
 * The highest static Capacity the player can have at a time if you were to remove all multipliers is 4,557,000. This is achieved by having:
-  * Coconut Canister (+1M)
-  * Crimson Guard (+250K)
-  * Cobalt Guard (+250K)
-  * Coconut Belt (+350K)
+  * Coconut Delight Canister (+1M)
+  * Supreme Scarlet Pauldron (+250K)
+  * Supreme Azure Pauldron (+250K)
+  * Tropic Husk Girdle (+350K)
   * Moon Amulet (+250K)
   * Stick Bug Amulet (+300K)
-  * Cog Amulet (+250K)
+  * Gear Amulet (+250K)
   * Two Berets (+27K)
   * Three Single Mittens (+45K)
   * Three Beesmas Tree Hats (+105K)
@@ -234,10 +234,10 @@ There are certain upgrades that can be bought with cogs during the Robo Bear Cha
     * If all +(%) multipliers are applied, the player would have a total of 15,704,500 Capacity.
     * If all multipliers were applied, the player would have a total of 771,391,706,905,963 Capacity.
       * This Is achieved by having Most from above and:
-        * Diamond Mask (x3)
+        * Crystal Scuba Helm (x3)
         * Supreme Star Amulet (x2.5)
-        * Gifted Hive Bonuses (x1.1 & x1.2)
-        * Replace one Beret With [Puppy Bee's Antlers](beequip.md)
-* The lowest possible capacity the player can have is 0.7734357 but can not display it. By equipping the [Pouch](pouch.md) (+200) and having every upgrade that reduces capacity in the Robo Bear Challenge while having no other Capacity increasers or multipliers.
-* The Capacity Buff, Field Code Buff, Field Capacity Buff, and the x2 Pollen Boost are the only code exclusive buffs.
+        * Blessed Hive Bonuses (x1.1 & x1.2)
+        * Replace one Beret With [Doggy Bee's Antlers](beequip.md)
+* The lowest possible capacity the player can have is 0.7734357 but can not display it. By equipping the [Pouch](pouch.md) (+200) and having every upgrade that reduces capacity in the M0U23 Challenge while having no other Capacity increasers or multipliers.
+* The Capacity Buff, Field Code Buff, Field Capacity Buff, and the x2 Pollen Bloom are the only code exclusive buffs.
 

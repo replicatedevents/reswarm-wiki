@@ -16,7 +16,7 @@ Show/hide tables
 
 ### Bee Stats
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 *Note that this stat may be displayed as its rounded value in-game. It is not rounded internally, however.*
 
@@ -1697,7 +1697,7 @@ Show/hide tables
 
 ### Bee Stats
 
-### +Bomb Pollen%
+### +Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
