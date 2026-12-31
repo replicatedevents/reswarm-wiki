@@ -5,7 +5,7 @@ tags: ["NPC", "Bears", "Quest Giver", "Starter Zone"]
 
 # Miss Buttercup
 
-![Miss Buttercup](img/bears/Mother_Bear.png){ align=right width=150 }
+![Miss Buttercup](img/bears/idle/Miss_Buttercup.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>

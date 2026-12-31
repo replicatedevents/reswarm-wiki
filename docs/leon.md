@@ -5,7 +5,7 @@ tags: ["NPC", "Bears", "Traveling Bears", "Quest Giver", "Events"]
 
 # Leon
 
-![Leon](img/bears/Sun_Bear.png){ align=right width=150 }
+![Leon](img/bears/idle/Leon.png){ align=right width=150 }
 
 Leon is in the game, but the quests on this page were removed from it. His quests in Re://:Swarm are the [15 Crimbolt quests](#crimbolt-quests-15) for [Crimbolt Bee](crimbolt-bee.md).
 

@@ -5,7 +5,7 @@ tags: ["NPC", "Bears", "Traveling Bears", "Jelly Invasion", "Goo", "Quest Giver"
 
 # Jelly Ant Queen
 
-![Jelly Ant Queen](img/bears/Gummy_Bear.png){ align=right width=150 }
+![Jelly Ant Queen](img/bears/idle/Jelly_Ant_Queen.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>

@@ -5,7 +5,7 @@ tags: ["NPC", "Bears", "Quest Giver", "Starter Zone"]
 
 # Ted
 
-![Ted](img/bears/Brown_Bear.png){ align=right width=150 }
+![Ted](img/bears/idle/Ted.png){ align=right width=150 }
 
 This piece of content contains information obtained through datamining.
 

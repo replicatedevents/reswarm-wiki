@@ -5,7 +5,7 @@ tags: ["Mobs", "Bosses", "Bears"]
 
 # Tunnel Bear
 
-![Tunnel Bear](img/mobs/Tunnel_Bear.png){ align=right width=150 }
+![Tunnel Bear](img/bears/idle/Tunnel_Bear.png){ align=right width=150 }
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Tunnel Bear</h2>

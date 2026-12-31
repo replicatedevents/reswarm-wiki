@@ -5,7 +5,7 @@ tags: ["NPC", "Bears", "Quest Giver", "Starter Zone"]
 
 # Honey Bear
 
-![Honey Bear](img/bears/Black_Bear.png){ align=right width=150 }
+![Honey Bear](img/bears/idle/Honey_Bear.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>

@@ -5,7 +5,7 @@ tags: ["NPC", "Bears"]
 
 # Rusty
 
-![Rusty](img/places/Pro_Bear.png){ .wiki-photo }
+![Rusty](img/bears/idle/Rusty.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>

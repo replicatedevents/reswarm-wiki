@@ -5,6 +5,8 @@ tags: ["NPC", "Bears", "Quest Giver", "Painter Bee Event", "Re://:Swarm"]
 
 # Artisan Bear
 
+![Artisan Bear](img/bears/idle/Artisan_Bear.png){ align=right width=150 }
+
 **Artisan Bear** is a [quest giver](quest-givers.md) added with the [Painter Bee event](painter-bee-event.md). Artisan Bear is a painter who finds the fields "lovely... but so predictable", and paints patches of them in the opposite colour for you to harvest.
 
 The questline has **15 quests**. The last one rewards a **Painter Bee Voucher**, which redeems for a [Painter Bee](painter-bee.md) Egg.

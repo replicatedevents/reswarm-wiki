@@ -22,7 +22,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 
 ### Honey Bear
 
-<img align="right" alt="Honey Bear" src="img/Black_Bear.png" width="150"/>
+<img align="right" alt="Honey Bear" src="img/bears/idle/Honey_Bear.png" width="150"/>
 
 [Honey Bear](honey-bear.md) is likely the first quest-giver the player will encounter when they start the game. His quests completely consist of collecting pollen. He is located to the right of the hives and in front of the [Red Cannon](red-cannon.md).
 
@@ -1478,7 +1478,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 
 ### Miss Buttercup
 
-<img align="right" alt="Miss Buttercup" src="img/bears/Mother_Bear.png" width="150"/>
+<img align="right" alt="Miss Buttercup" src="img/bears/idle/Miss_Buttercup.png" width="150"/>
 
 [Miss Buttercup](miss-buttercup.md) is the second quest-giver available in the game. Her quests consist of raising bees to levels and feeding [sweets](sweets.md) to bees. She is located to the right of the [Sweet Shop](sweet-shop.md).
 
@@ -1703,7 +1703,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 
 ### Ted
 
-<img align="right" alt="Ted" src="img/bears/Brown_Bear.png" width="150"/>
+<img align="right" alt="Ted" src="img/bears/idle/Ted.png" width="150"/>
 
 ## Quests
 
@@ -2026,7 +2026,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 
 ### Bambo
 
-<img align="right" alt="Bambo" src="img/Panda_Bear.png" width="150"/>
+<img align="right" alt="Bambo" src="img/bears/idle/Bambo.png" width="150"/>
 
 [Bambo](bambo.md) is the third quest-giver available in the game. His quests consist largely of defeating mobs and obtaining scores in the Ant Challenge. He is located behind the [Bamboo Field](bamboo-field.md) and to the left of the Global Top Battlers Leaderboard.
 
@@ -2394,7 +2394,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 
 ### Professor Buck
 
-<img align="right" alt="Professor Buck" src="img/bears/Science_Bear.png" width="150"/>
+<img align="right" alt="Professor Buck" src="img/bears/idle/Professor_Buck.png" width="150"/>
 
 [Professor Buck](professor-buck.md) is the fourth quest-giver in the game. His quests largely consist of pollen collection, defeating mobs, crafting materials, and collecting ability tokens. He is located behind the [Yellow Cannon](yellow-cannon.md).
 
@@ -3006,7 +3006,7 @@ x5 Taffy
 
 ### Chef Penny
 
-<img align="right" alt="Chef Penny" src="img/bears/Polar_Bear.png" width="150"/>
+<img align="right" alt="Chef Penny" src="img/bears/idle/Chef_Penny.png" width="150"/>
 
 Chef Penny is the sixth quest-giver in the game. His quests consist of pollen collection and defeating mobs and are randomly assigned. He is located on the path to the [Mountain Top Field](mountain-top-field.md).
 
@@ -3262,7 +3262,7 @@ Chef Penny is the sixth quest-giver in the game. His quests consist of pollen co
 
 ### Mrs. Petalita
 
-<img align="right" alt="Mrs. Petalita" src="img/bears/Spirit_Bear.png" width="150"/>
+<img align="right" alt="Mrs. Petalita" src="img/bears/idle/Mrs_Petalita.png" width="150"/>
 
 Mrs. Petalita is the seventh quest bear in the game. Her quests consist of pollen collection, tokens from leaves collection, donating various items to the [Wind Shrine](wind-shrine.md), and goo collection. She is located to the right of the [Coconut Field](coconut-field.md).
 
@@ -4072,7 +4072,7 @@ Play Memory Match (Upon receiving quest)
 
 ### Madame Velvet
 
-<img align="right" alt="Madame Velvet" src="img/Dapper_Bear.png" width="150"/>
+<img align="right" alt="Madame Velvet" src="img/bears/idle/Madame_Velvet.png" width="150"/>
 
 [Madame Velvet](madame-velvet.md) is the eighth quest-giver available in the game. His quests mainly focus on collecting nectar, collecting tokens from planters, and popping Puffshrooms.
 
@@ -4826,7 +4826,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 
 ### Leon
 
-<img align="right" alt="Leon" src="img/bears/Sun_Bear.png" width="150"/>
+<img align="right" alt="Leon" src="img/bears/idle/Leon.png" width="150"/>
 
 [Leon](leon.md) is one of the three traveling bears to appear in the game. He has appeared four times, with his first visit starting on April 27, 2018, to May 13, 2018, where he gave 12 quests and 2 satchels. His second visit started on September 10, 2018, to October 8, 2018, where he gave 14 quests and 3 boots. His third visit was from September 28, 2019, to October 28, 2019. During that period, he handed out quests that were mainly themed around [bean bugs](bean-bug.md) with a final reward of 250 tickets. His fourth and last visit started on April 6, 2020, where he participated in the Egg Hunt 2020 event and required the player to help three bears with their Egg Hunt quests. Once finished, he would hand out a small variety of rewards and the Swarming Egg of the Hive.
 
@@ -5322,7 +5322,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 
 ### Santa Claws
 
-<img align="right" alt="Santa Claws" src="img/bears/Bee_Bear.png" width="150"/>
+<img align="right" alt="Santa Claws" src="img/bears/idle/Santa_Claws.png" width="150"/>
 
 [Santa Claws](santa-claws.md) is one of the three traveling bears who appears every Beesmas. During his 2018 visit, which started from December 19, 2018, and ended on January 31, 2019, his quests focused on creating presents and, at the very end, a [Jolly Bee](jolly-bee.md) (or 500 tickets if the player has purchased the [Jolly Bee Pack](robux-shop.md)). During his 2019 visit from December 22, 2019, to February 10, 2020, he gave a [Cub Buddy](cub-buddy.md) after 10 quests and the Bee Cub skin after another 5 quests. During his 2020 visit from December 25, 2020 to March 1, 2021, He rewarded players with a Jolly Bee (500 tickets if Jolly Bee was already owned by the player) when his first 15 quests were completed, and rewarded a [Festive Wreath](festive-wreath.md) beequip for the Jolly Bee when all his quests were completed. During his 2021 visit on December 26, 2021, He rewarded players with a special type of his own (Gingerbread Gardens), and a [Cub Buddy](cub-buddy.md) (Tickets if Cub Buddy was already owned by the player) when his first 15 quests were completed.
 
