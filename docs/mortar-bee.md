@@ -13,7 +13,7 @@ tags: ["Bees", "Mythic", "Red", "Re://:Swarm"]
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
 <label for="bee-tab-gifted">Blessed</label>
 <div class="bee-infobox-image bee-tab-original"><img alt="Mortar Bee" src="img/Mortar_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Mortar Bee" src="img/Mortar_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Mortar Bee" src="img/Gifted_Mortar_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"A lazy artillery bee who would rather shell the field than work."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Mythic</span></div>
