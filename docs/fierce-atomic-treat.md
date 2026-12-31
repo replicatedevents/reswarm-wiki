@@ -1,15 +1,15 @@
 ---
-title: "Fierce Atomic Treat"
-tags: ["Items", "Inventory", "Treats", "Re://:Swarm"]
+title: "Attack Mutation Sweet"
+tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 ---
 
-# Fierce Atomic Treat
+# Attack Mutation Sweet
 
-![Fierce Atomic Treat](img/Fierce_Atomic_Treat.png){ align=right width=150 }
+![Attack Mutation Sweet](img/Fierce_Atomic_Treat.png){ align=right width=150 }
 
 *"Always gives a bee an Attack Mutation."*
 
-The **Fierce Atomic Treat** is a [treat](treats.md) that always gives a [bee](bees.md) an **Attack** [mutation](mutation.md). It works like an [Atomic Treat](atomic-treat.md), but the mutation is always Attack instead of a random one.
+The **Attack Mutation Sweet** is a [sweet](treats.md) that always gives a [bee](bees.md) an **Attack** [mutation](mutation.md). It works like an [Mutation Sweet](atomic-treat.md), but the mutation is always Attack instead of a random one.
 
 ## Effect
 
@@ -29,6 +29,6 @@ The value is random and leans towards the low end, but 7% of the time it rolls t
 
 ## See also
 
-* [Atomic Treat](atomic-treat.md)
+* [Mutation Sweet](atomic-treat.md)
 * [Mutation](mutation.md)
-* [Treats](treats.md)
+* [Sweets](treats.md)

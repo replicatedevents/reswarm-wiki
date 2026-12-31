@@ -1,15 +1,15 @@
 ---
-title: "Party Mechsquito"
-tags: ["Mobs", "Robo Bear", "Robo Party", "Beesmas"]
+title: "Party Buzzkill"
+tags: ["Mobs", "M0U23", "Robo Party", "Beesmas"]
 ---
 
-# Party Mechsquito
+# Party Buzzkill
 
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Party Mechsquito</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Party Buzzkill</h2>
 <figure class="pi-item pi-image">
-<img alt="Party Mechsquito" src="img/mobs/Party_Mechsquito.png"/>
+<img alt="Party Buzzkill" src="img/mobs/Party_Mechsquito.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -19,7 +19,7 @@ tags: ["Mobs", "Robo Bear", "Robo Party", "Beesmas"]
 
 *Not to be confused with [Party Mega Mechsquitos](party-mega-mechsquito.md), the larger counterparts of Party Mechsquitos or [Mechsquitos](mechsquito.md), the normal version of these.*
 
-The **Party Mechsquito** is one of the mobs exclusive to Robo Party. It functions similarly to a regular [Mechsquito](mechsquito.md), but roams around a field instead of following the player around.
+The **Party Buzzkill** is one of the mobs exclusive to Robo Party. It functions similarly to a regular [Buzzkill](mechsquito.md), but roams around a field instead of following the player around.
 
 ## Health per Level
 
@@ -173,28 +173,28 @@ The **Party Mechsquito** is one of the mobs exclusive to Robo Party. It function
 ## Drops
 
 * [Honey](honey.md) (Guaranteed)
-* [Gumdrops](gumdrops.md)
+* [Fruit Drops](gumdrops.md)
 * [Honeysuckle](honeysuckle.md)
 * [Pink Balloon](pink-balloon.md) (Uncommon)
-* [Royal Jelly](royal-jelly.md)
-* [Micro-Converter](micro-converter.md)
-* [Soft Wax](soft-wax.md)
-* [Hard Wax](hard-wax.md) (Rare)
+* [Royal Serum](royal-jelly.md)
+* [Pocket Converter](micro-converter.md)
+* [Soft Resin](soft-wax.md)
+* [Hard Resin](hard-wax.md) (Rare)
 * [White Balloon](white-balloon.md) (Very Rare)
 * [Robo Pass](robo-pass.md) (Rare)
-* [Ticket Planter](ticket-planter.md) (Very Rare)
-* [Whirligigs](whirligig.md)
-* [Neonberry](neonberry.md)
+* [Ticket Tumbler](ticket-planter.md) (Very Rare)
+* [Pinwheels](whirligig.md)
+* [Glowberry](neonberry.md)
 * [Mythic Egg](egg.md#Mythic_Egg) (Extremely Rare)
-* [Star Egg](egg.md#Star_Egg) (Exceptionally Rare)
+* [Blessed Egg](egg.md#Star_Egg) (Exceptionally Rare)
 
 ## Strategies
 
 Since they are essentially the same as their normal counterparts, Mechsquitos, the same methods used for them can be followed.
 
 * Party Mechsquitos aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Party Mechsquitos missing their attack.
-* Stand near the Party Mechsquito, and this will allow your bees to lock on to the Party Mechsquito and quickly deal damage.
-* [Vicious Bee](vicious-bee.md) and [Windy Bee](windy-bee.md) provide excellent crowd control, especially since Party Mechsquitos often come in pairs or packs. [Digital Bee](digital-bee.md) can also stun many Party Mechsquitos at once and allow them to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack).
+* Stand near the Party Buzzkill, and this will allow your bees to lock on to the Party Buzzkill and quickly deal damage.
+* [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control, especially since Party Mechsquitos often come in pairs or packs. [Cyber Bee](digital-bee.md) can also stun many Party Mechsquitos at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 * Unlike their normal counterparts, they stay in fields which can be used for the players advantage. Stand right outside the field they are in and your bees will attack it while it doesn't aim for you. Note that this can be a bit risky since they can hover around the other parts of the field and don't come close enough for your bees to target them.
 
 ## Trivia
@@ -214,12 +214,12 @@ Since they are essentially the same as their normal counterparts, Mechsquitos, t
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -239,14 +239,14 @@ Since they are essentially the same as their normal counterparts, Mechsquitos, t
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><strong class="mw-selflink selflink">Party Mechsquito</strong> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><strong class="mw-selflink selflink">Party Buzzkill</strong> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

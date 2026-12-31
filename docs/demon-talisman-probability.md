@@ -1729,7 +1729,7 @@ Show/hide tables
 <td>+65%
 </td></tr></tbody></table>
 
-### +Gathering Flames Chance%
+### +Ember Trail Chance%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -2815,7 +2815,7 @@ Show/hide tables
 
 ### Hive Bonuses
 
-### +Red Bomb Pollen%
+### +Red Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -3285,7 +3285,7 @@ Show/hide tables
 <td>+11.5%
 </td></tr></tbody></table>
 
-### +Instant Red Bomb Conversion%
+### +Instant Red Blast Conversion%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -4243,7 +4243,7 @@ Show/hide tables
 <td>+5.6%
 </td></tr></tbody></table>
 
-### +Gathering Flames Chance%
+### +Ember Trail Chance%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -4360,7 +4360,7 @@ Show/hide tables
 
 ### Hive Bonuses
 
-### +Red Bomb Pollen%
+### +Red Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

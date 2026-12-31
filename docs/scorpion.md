@@ -16,13 +16,13 @@ tags: ["Mobs"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="timer">
 <h3 class="pi-data-label pi-secondary-font">Respawns Every</h3>
-<div class="pi-data-value pi-font">20 minutes (17 minutes with a Gifted Vicious Bee)</div>
+<div class="pi-data-value pi-font">20 minutes (17 minutes with a Blessed Spiked Bee)</div>
 </div>
 </aside>
 
 The **Scorpion** is a [mob](mobs.md) that spawns in the [Rose Field](rose-field.md).
 
-It takes 20 minutes for a scorpion to respawn after being defeated (17 minutes with [Gifted](gifted-bee.md) [Vicious Bee](vicious-bee.md)). Defeating it guarantees 5 [Battle Points](battle-points.md) and 1000 [Honey](honey.md). Various other rewards are possible with their probability increasing with [Loot Luck](loot-luck.md). It deals 25 damage to the player (before accounting [Defense](system-page.md#Defense)).
+It takes 20 minutes for a scorpion to respawn after being defeated (17 minutes with [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md)). Defeating it guarantees 5 [Battle Points](battle-points.md) and 1000 [Honey](honey.md). Various other rewards are possible with their probability increasing with [Loot Luck](loot-luck.md). It deals 25 damage to the player (before accounting [Defense](system-page.md#Defense)).
 
 ## Locations
 
@@ -54,23 +54,23 @@ Guaranteed:
 Possible:
 
 * [Tickets](ticket.md) (2/15 chance)
-* [Gumdrops](gumdrops.md) (increments of 1, 5, 10, or 25)
-* [Royal Jellies](royal-jelly.md)
-* [Treats](treat.md) (Increments of 1, 5, 10, 25, or 50)
+* [Fruit Drops](gumdrops.md) (increments of 1, 5, 10, or 25)
+* [Royal Serums](royal-jelly.md)
+* [Sweets](treat.md) (Increments of 1, 5, 10, 25, or 50)
 * [Strawberries](strawberry.md) (Loot Luck: + drop rate) (increments of 1, 3, 5, 10, 25, 50, or 100)
 * [Pineapples](pineapple.md) (increments of 1, 3, 5, 10, 25, 50, or 100)
 * [Stingers](stinger.md) (increments of 1, 3, or 5)
-* [Red Extracts](red-extract.md) (Rare) (increments of 1, 3, 5, or 10)
+* [Red Jams](red-extract.md) (Rare) (increments of 1, 3, 5, or 10)
 * [Field Dice](field-dice.md) (Increments of 1 or 5)
-* [Bitterberries](bitterberry.md) (Increments of 1 or 5)
-* [Glitter](glitter.md) (Rare)
-* [Enzymes](enzymes.md) (Rare)
-* [Gingerbread Bears](gingerbread-bear.md) (Rare) (increments of 1 or 5) (Beesmas only)
+* [Sourberries](bitterberry.md) (Increments of 1 or 5)
+* [Moon Dust](glitter.md) (Rare)
+* [Catalyst](enzymes.md) (Rare)
+* [Gingerbread Cubs](gingerbread-bear.md) (Rare) (increments of 1 or 5) (Beesmas only)
 * [Robo Pass](robo-pass.md) (Rare)
 * [Warm Scarf](warm-scarf.md) (Rare, Beesmas only)
 * [Gold Egg](egg.md#Gold_Egg) (Exceptionally Rare)
 * [Little Scorpion Sticker](sticker.md#Sticker_Index) (Extremely Rare)
-* [Gifted Silver Egg](egg.md#Gifted_Silver_Egg) (Nearly Impossible)
+* [Blessed Silver Egg](egg.md#Gifted_Silver_Egg) (Nearly Impossible)
 * [Red Balloon](red-balloon.md) (Exceptionally Rare)
 
 <table class="mw-collapsible NavTable">
@@ -85,12 +85,12 @@ Possible:
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -110,14 +110,14 @@ Possible:
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

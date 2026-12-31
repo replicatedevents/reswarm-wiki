@@ -25,7 +25,7 @@ The player can see how many battle points they have by stepping on the pad in fr
 * [King Beetle](king-beetle.md): 150 points.
 * [Tunnel Bear](tunnel-bear.md): 200 points.
 * [Coconut Crab](coconut-crab.md): 400 points.
-* [Stump Snail](stump-snail.md): 500 points.
+* [Mossback Turtle](stump-snail.md): 500 points.
 
 **Mobs not mentioned give zero battle points.**
 

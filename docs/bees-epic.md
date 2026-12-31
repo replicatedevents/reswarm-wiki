@@ -14,77 +14,77 @@ tags: ["Bees", "Epic"]
 <th style="width:40%">Description
 </th></tr>
 <tr>
-<td><img alt="Bubble Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Bubble Bee</a>
+<td><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>As a larva, this bee lived in the ocean. It loves Blue flowers cause they remind it of home.
 </td></tr>
 <tr>
-<td><img alt="Bucko Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Bucko Bee</a>
+<td><img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Leader of the Blue bees, and a long time rival of Riley Bee. Its tenacity is its greatest strength.
+<td>Leader of the Blue bees, and a long time rival of Crimson Captain Bee. Its tenacity is its greatest strength.
 </td></tr>
 <tr>
-<td><img alt="Commander Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Commander Bee</a>
+<td><img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A strong, no-nonsense bee who stays level-headed when things get rough.
 </td></tr>
 <tr>
-<td><img alt="Demo Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Demo Bee</a>
+<td><img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>An elite Bomber Bee who has worked its way up the ranks. It is an expert in explosives.
+<td>An elite Demolition Bee who has worked its way up the ranks. It is an expert in explosives.
 </td></tr>
 <tr>
-<td><img alt="Exhausted Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Exhausted Bee</a>
+<td><img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This bee suffers from insomnia. It moves slowly, but it never has to sleep.
 </td></tr>
 <tr>
-<td><img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a>
+<td><img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>As an egg, this bee was accidentally left in the trunk of a car in the middle of the summer for over 3 days!
 </td></tr>
 <tr>
-<td><img alt="Frosty Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Frosty Bee</a>
+<td><img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A bee made of snow. It magically came to life after someone put a top hat on its head.
 </td></tr>
 <tr>
-<td><img alt="Honey Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Honey Bee</a>
+<td><img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A satisfied bee always full with the finest honey. If you're Iucky it will share some.
 </td></tr>
 <tr>
-<td><img alt="Rage Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Rage Bee</a>
+<td><img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A very angry bee who has been wronged its whole life. It harnesses its rage to become more powerful.
 </td></tr>
 <tr>
-<td><img alt="Riley Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Riley Bee</a>
+<td><img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Leader of the Red bees, and a long time rival of Bucko Bee. Its fiery nature has elevated it above the rest.
+<td>Leader of the Red bees, and a long time rival of Cobalt Captain Bee. Its fiery nature has elevated it above the rest.
 </td></tr>
 <tr>
-<td><img alt="Shocked Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Shocked Bee</a>
+<td><img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
@@ -104,7 +104,7 @@ tags: ["Bees", "Epic"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Basic Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Basic Egg</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a>
 </td>
 <td>2.5%
 </td>
@@ -128,7 +128,7 @@ tags: ["Bees", "Epic"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Diamond Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Egg</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td>
 <td>0%
 </td>
@@ -144,7 +144,7 @@ tags: ["Bees", "Epic"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a>
 </td>
 <td>27%
 </td>

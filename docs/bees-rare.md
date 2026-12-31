@@ -14,63 +14,63 @@ tags: ["Bees", "Rare"]
 <th style="width:40%">Description
 </th></tr>
 <tr>
-<td><img alt="Bomber Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Bomber Bee</a>
+<td><img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This crafty bee makes bombs which collect pollen from all nearby flowers.
 </td></tr>
 <tr>
-<td><img alt="Brave Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Brave Bee</a>
+<td><img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This loyal bee will do anything to protect its owner.
 </td></tr>
 <tr>
-<td><img alt="Bumble Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Bumble Bee</a>
+<td><img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A mellow fellow who moves a little slow, but works harder and longer than others.
 </td></tr>
 <tr>
-<td><img alt="Cool Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Cool Bee</a>
+<td><img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A sarcastic bee who's a little better than the others. Sometimes boosts pollen from Blue flowers.
 </td></tr>
 <tr>
-<td><img alt="Hasty Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Hasty Bee</a>
+<td><img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A quick bee who always zips arounds <i>[sic]</i>. Sometimes it even makes YOU move faster.
 </td></tr>
 <tr>
-<td><img alt="Looker Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Looker Bee</a>
+<td><img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>This silent bee is always watching and gaining valuable insights.
 </td></tr>
 <tr>
-<td><img alt="Rad Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Rad Bee</a>
+<td><img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Groovy Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A stylish bee with a taste for red flowers. Everyone wants to be this bee.
 </td></tr>
 <tr>
-<td><img alt="Rascal Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Rascal Bee</a>
+<td><img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
 <td>A mischievous bee who moves quick and hits hard. Keep an eye out on this one.
 </td></tr>
 <tr>
-<td><img alt="Stubborn Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Stubborn Bee</a>
+<td><img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
@@ -90,7 +90,7 @@ tags: ["Bees", "Rare"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Basic Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Basic Egg</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a>
 </td>
 <td>10%
 </td>
@@ -114,7 +114,7 @@ tags: ["Bees", "Rare"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Diamond Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Egg</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td>
 <td>0%
 </td>
@@ -130,7 +130,7 @@ tags: ["Bees", "Rare"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a>
 </td>
 <td>70%
 </td>
@@ -142,5 +142,5 @@ tags: ["Bees", "Rare"]
 ## Trivia
 
 * A **Rare Bee's** [hive](hive.md) color is white.
-* All colorless Rare Bees except [Stubborn Bee](stubborn-bee.md) have a guard named after them, which are all sold in the [Pro Shop](pro-shop.md).
+* All colorless Rare Bees except [Grumpy Bee](stubborn-bee.md) have a guard named after them, which are all sold in the [Pro Shop](pro-shop.md).
 

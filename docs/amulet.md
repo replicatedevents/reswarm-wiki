@@ -61,7 +61,7 @@ Ant Amulet
 Moon Amulet
 Shell Amulet
 Stick Bug Amulet
-Cog Amulet
+Gear Amulet
 </tabview>
 
 ## Trivia

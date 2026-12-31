@@ -41,11 +41,11 @@ The **Hub Field** is a field that was added in the 2024-01-12 update and is loca
 
 This field contains 697 [flowers](flowers.md). They are white, blue, and red, in single, double, and triple sizes.
 
-When planting a sprout using a [Magic Bean](magic-bean.md) on the Hub Field, there is a rare chance of it spawning a [Sticker Sprout](sprout.md). A Sticker Sprout is also guaranteed to spawn every 3 hours, granted there is no sprout occupying the field.
+When planting a sprout using a [Wonder Bean](magic-bean.md) on the Hub Field, there is a rare chance of it spawning a [Sticker Sprout](sprout.md). A Sticker Sprout is also guaranteed to spawn every 3 hours, granted there is no sprout occupying the field.
 
 All pollen collected in this field will [instantly convert](instant-conversion.md) to [honey](honey.md).
 
-This field can spawn [Blueberry](blueberry.md), [Honey](honey.md), [Pineapple](pineapple.md), [Strawberry](strawberry.md), [Sunflower Seed](sunflower-seed.md), [Treat](treats.md), and [Magic Bean](magic-bean.md) tokens.
+This field can spawn [Blueberry](blueberry.md), [Honey](honey.md), [Pineapple](pineapple.md), [Strawberry](strawberry.md), [Sunflower Seed](sunflower-seed.md), [Sweet](treats.md), and [Wonder Bean](magic-bean.md) tokens.
 
 Only through the use of glitches, this field grants Comforting [Nectar](nectar.md) when a [planter](planter.md) is planted here.
 
@@ -142,23 +142,23 @@ Only through the use of glitches, this field grants Comforting [Nectar](nectar.m
 
 ## Obtaining Boosts
 
-* Using [Glitter](glitter.md) will add 100% Hub Field pollen onto the current boost for 15 minutes if the boost isn't already maxed out.
+* Using [Moon Dust](glitter.md) will add 100% Hub Field pollen onto the current boost for 15 minutes if the boost isn't already maxed out.
 
 ## Trivia
 
 * This, the [Ant Field](ant-field.md), and the [Stump Field](stump-field.md) are the only fields that the player can collect pollen from while not directly standing on the flowers.
   * This and the Stump Field are the only non-quadrilateral fields in the game and the only fields that the player can collect pollen from while not directly standing on the flowers.
-* This, the [Ant Field](ant-field.md), and the Stump Field are the only fields where [Wild Windy Bee](wild-windy-bee.md) cannot spawn in nor fly to.
+* This, the [Ant Field](ant-field.md), and the Stump Field are the only fields where [Wild Gale Bee](wild-windy-bee.md) cannot spawn in nor fly to.
 * This, the [Coconut Field](coconut-field.md), the [Pepper Patch](pepper-patch.md), the Ant Field and the Stump Field are the only fields that were added after the game's first release.
 * This, the [Mountain Top Field](mountain-top-field.md), Ant Field, and the Coconut Field are the only fields that can't be given a field boost by [field boosters](field-booster.md).
 * This field is one of three fields with no decorations in it, indicating what field it is. The other two fields to do this are the Ant Field and the Mountain Top Field.
   * This field gets its name from the place it is located in, the [Hive Hub](hive-hub.md).
 * The Hub Field is the only field in the entire game without a truly unique field boost icon. Instead, the Hub Field’s icon is reused from its associated [field stamp](sticker.md#Stickers).
 * You cannot use many types of consumable items while on this field.
-  * The player cannot use [sprinklers](sprinklers.md), [stingers](stinger.md), [cloud vials](cloud-vial.md), [balloons](balloon.md), [snowflakes](snowflake.md), [planters](planter.md), [whirligigs](whirligig.md), [night bells](night-bell.md) or any kind of dice while in this field.
+  * The player cannot use [sprinklers](sprinklers.md), [stingers](stinger.md), [cloud jars](cloud-vial.md), [balloons](balloon.md), [snowflakes](snowflake.md), [planters](planter.md), [pinwheels](whirligig.md), [dusk bells](night-bell.md) or any kind of dice while in this field.
     * As such, this is the only field in the game where [Sprinklers](sprinklers.md) are completely disabled.
-    * However, you can use [Glitter](glitter.md), [Jelly Beans](jelly-beans.md), and [Box-O-Frogs](box-o-frogs.md).
+    * However, you can use [Moon Dust](glitter.md), [Candy Beans](jelly-beans.md), and [Box-O-Frogs](box-o-frogs.md).
 * This is the only field that instantly converts your collected pollen into honey (the Ant Field does not instantly convert your honey by itself, and it happens instead because of the [Ant Challenge Buff](buffs-debuffs.md#From_Areas)).
-* The Hub Field was used to test the max amount of Combo Coconuts that could be caught from a single Combo Coconuts Ability, the idea behind it was that 34 players can cover all spots on the field where Combo Coconut could land, thus, if it could land infinitely, it would last forever, since in normal conditions Combo Coconut accelerates too fast for players to even reach 40th coconut. So, the final result showed that Combo Coconut can land a total of 50 Times, after which it will just finish as if players didn't catch it, but there won't be a message about the player missing it.
+* The Hub Field was used to test the max amount of Kickup Coconuts that could be caught from a single Kickup Coconuts Ability, the idea behind it was that 34 players can cover all spots on the field where Kickup Coconut could land, thus, if it could land infinitely, it would last forever, since in normal conditions Kickup Coconut accelerates too fast for players to even reach 40th coconut. So, the final result showed that Kickup Coconut can land a total of 50 Times, after which it will just finish as if players didn't catch it, but there won't be a message about the player missing it.
 * 5 minutes before a natural **Sticker Sprout** spawns, the following message will be displayed: [🌱 A Sticker Sprout is about to spawn in Public Server Hive Hubs… 🌱 ]
 * The Hub Field spawns the most colors of [Bloom](bloom.md) petals out of all fields. The only colors that the Hub Field can't spawn are yellow and merigold.

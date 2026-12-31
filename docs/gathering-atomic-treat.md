@@ -1,15 +1,15 @@
 ---
-title: "Gathering Atomic Treat"
-tags: ["Items", "Inventory", "Treats", "Re://:Swarm"]
+title: "Gathering Mutation Sweet"
+tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 ---
 
-# Gathering Atomic Treat
+# Gathering Mutation Sweet
 
-![Gathering Atomic Treat](img/Gathering_Atomic_Treat.png){ align=right width=150 }
+![Gathering Mutation Sweet](img/Gathering_Atomic_Treat.png){ align=right width=150 }
 
 *"Always gives a bee a Gathering Mutation."*
 
-The **Gathering Atomic Treat** is a [treat](treats.md) that always gives a [bee](bees.md) a **Gather Amount** [mutation](mutation.md). It works like an [Atomic Treat](atomic-treat.md), but the mutation is always Gather Amount instead of a random one.
+The **Gathering Mutation Sweet** is a [sweet](treats.md) that always gives a [bee](bees.md) a **Gather Amount** [mutation](mutation.md). It works like an [Mutation Sweet](atomic-treat.md), but the mutation is always Gather Amount instead of a random one.
 
 ## Effect
 
@@ -29,6 +29,6 @@ The value is random and leans towards the low end, but 7% of the time it rolls t
 
 ## See also
 
-* [Atomic Treat](atomic-treat.md)
+* [Mutation Sweet](atomic-treat.md)
 * [Mutation](mutation.md)
-* [Treats](treats.md)
+* [Sweets](treats.md)

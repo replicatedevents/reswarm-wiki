@@ -1,33 +1,33 @@
 ---
-title: "Mega Mechsquito"
-tags: ["Mobs", "Robo Bear Challenge", "Robo Bear"]
+title: "Mega Buzzkill"
+tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 ---
 
-# Mega Mechsquito
+# Mega Buzzkill
 
 
 *Not to be confused with [Mechsquitos](mechsquito.md), the smaller counterparts of Mega Mechsquitos or [Party Mega Mechsquitos](party-mega-mechsquito.md), the Beesmas Edition of these.*
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Mega Mechsquito</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Mega Buzzkill</h2>
 <figure class="pi-item pi-image">
-<img alt="Mega Mechsquito" src="img/mobs/Mega_Mechsquito.png"/>
+<img alt="Mega Buzzkill" src="img/mobs/Mega_Mechsquito.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
-<div class="pi-data-value pi-font">Any field while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active.</div>
+<div class="pi-data-value pi-font">Any field while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active.</div>
 </div>
 </aside>
 
-A **Mega Mechsquito** is a mob that appears during [Robo Bear's Challenge](robo-bear-challenge.md).
+A **Mega Buzzkill** is a mob that appears during [M0U23's Challenge](robo-bear-challenge.md).
 
-This is the fourth and last unique mob type a player will encounter in Robo Bear's Challenge, first appearing at Round 15.
+This is the fourth and last unique mob type a player will encounter in M0U23's Challenge, first appearing at Round 15.
 
-Mega Mechsquitos behave similarly to [Mechsquitos](mechsquito.md). Flies away from the player when they are not attacking and staying in position while attacking the player from a distance. Unlike the Mechsquitos, they try to get away from the player farther than Mechsquitos and consecutively shoot at the player with 6 small exploding projectiles in a short amount of time, inflicting [Mechsquito Toxin](buffs-debuffs.md#Debuffs) debuff upon hitting the player.
+Mega Mechsquitos behave similarly to [Mechsquitos](mechsquito.md). Flies away from the player when they are not attacking and staying in position while attacking the player from a distance. Unlike the Mechsquitos, they try to get away from the player farther than Mechsquitos and consecutively shoot at the player with 6 small exploding projectiles in a short amount of time, inflicting [Buzzkill Toxin](buffs-debuffs.md#Debuffs) debuff upon hitting the player.
 
-A Mega Mechsquito's level can range from 13 to 22 depending on what round of Robo Bear's Challenge the player is on.
+A Mega Buzzkill's level can range from 13 to 22 depending on what round of M0U23's Challenge the player is on.
 
-In Round 15 of the Robo Bear Challenge, the player has to defeat 10 Mega Mechsquitos and collect 2,000,000,000 pollen of a certain color to complete it.
+In Round 15 of the M0U23 Challenge, the player has to defeat 10 Mega Mechsquitos and collect 2,000,000,000 pollen of a certain color to complete it.
 
 ## Health per Level
 
@@ -96,14 +96,14 @@ In Round 15 of the Robo Bear Challenge, the player has to defeat 10 Mega Mechsqu
 ## Strategies
 
 * Mega Mechsquitos aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Mega Mechsquitos missing their attack.
-* Stand near the Mega Mechsquito, this will allow your bees to lock on to the Mechsquito and quickly deal damage.
-* [Vicious Bee](vicious-bee.md) and [Windy Bee](windy-bee.md) provide excellent crowd control, especially since Mega Mechsquitos often come in pairs or packs. [Digital Bee](digital-bee.md) can also stun many Mega Mechsquitos at once and allow them to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack).
+* Stand near the Mega Buzzkill, this will allow your bees to lock on to the Buzzkill and quickly deal damage.
+* [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control, especially since Mega Mechsquitos often come in pairs or packs. [Cyber Bee](digital-bee.md) can also stun many Mega Mechsquitos at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 
 ## Trivia
 
-* Mega Mechsquitos have a party variant of them called a Party Mega Mechsquito.
-  * They also have a smaller counterpart called a Mechsquito.
-* This mob takes the longest to encounter as you need to reach Round 15 first while you can find all the other mob types during Robo Bear's Challenge.
+* Mega Mechsquitos have a party variant of them called a Party Mega Buzzkill.
+  * They also have a smaller counterpart called a Buzzkill.
+* This mob takes the longest to encounter as you need to reach Round 15 first while you can find all the other mob types during M0U23's Challenge.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -117,12 +117,12 @@ In Round 15 of the Robo Bear Challenge, the player has to defeat 10 Mega Mechsqu
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -142,14 +142,14 @@ In Round 15 of the Robo Bear Challenge, the player has to defeat 10 Mega Mechsqu
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <strong class="mw-selflink selflink">Mega Mechsquito</strong> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <strong class="mw-selflink selflink">Mega Buzzkill</strong> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

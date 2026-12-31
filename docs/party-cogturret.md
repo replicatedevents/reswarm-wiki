@@ -1,15 +1,15 @@
 ---
-title: "Party Cogturret"
-tags: ["Mobs", "Robo Bear", "Robo Party", "Beesmas"]
+title: "Party Bugapult"
+tags: ["Mobs", "M0U23", "Robo Party", "Beesmas"]
 ---
 
-# Party Cogturret
+# Party Bugapult
 
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Party Cogturret</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Party Bugapult</h2>
 <figure class="pi-item pi-image">
-<img alt="Party Cogturret" src="img/mobs/Party_Cogturret.png"/>
+<img alt="Party Bugapult" src="img/mobs/Party_Cogturret.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -19,7 +19,7 @@ tags: ["Mobs", "Robo Bear", "Robo Party", "Beesmas"]
 
 *Not to be confused with [Cogturrets](cogturret.md), the normal version of these.*
 
-The **Party Cogturret** is one of the mobs exclusive to the Robo Party. It behaves similarly to a normal [Cogturret](cogturret.md) but spawns on a random field instead of following the player on the field they are standing on. They first appear on Cake Rank 5 and continue to spawn in the following ranks.
+The **Party Bugapult** is one of the mobs exclusive to the Robo Party. It behaves similarly to a normal [Bugapult](cogturret.md) but spawns on a random field instead of following the player on the field they are standing on. They first appear on Cake Rank 5 and continue to spawn in the following ranks.
 
 ## Health per Level
 
@@ -150,28 +150,28 @@ The **Party Cogturret** is one of the mobs exclusive to the Robo Party. It behav
 * [Honey](honey.md) (Guaranteed)
 * [Robo Party Blessing](buffs-debuffs.md#From_Other)
 * [Ticket](ticket.md)
-* [Gumdrops](gumdrops.md)
-* [Jelly Beans](jelly-beans.md)
+* [Fruit Drops](gumdrops.md)
+* [Candy Beans](jelly-beans.md)
 * [Honeysuckle](honeysuckle.md)
-* [Whirligig](whirligig.md)
-* [Micro-Converter](micro-converter.md)
-* [Soft Wax](soft-wax.md)
+* [Pinwheel](whirligig.md)
+* [Pocket Converter](micro-converter.md)
+* [Soft Resin](soft-wax.md)
 * [Pink Balloon](pink-balloon.md) (Uncommon)
 * [Red Balloon](red-balloon.md) (Rare)
 * [Black Balloon](black-balloon.md) (Exceptionally Rare)
-* [Neonberry](neonberry.md) (Rare)
-* [Ticket Planter](ticket-planter.md) (Very Rare)
+* [Glowberry](neonberry.md) (Rare)
+* [Ticket Tumbler](ticket-planter.md) (Very Rare)
 
 ## Strategies
 
 * Party Cogturrets aim for where the player is, not where the player will be. Because of this, moving to the side after they fire a cog will often result in Party Cogturrets missing their attack.
 * Party Cogturrets will always shoot straight at where they are facing so you can avoid their attacks simply by not being in front of them.
 * Stand near the Party Cogturrets, this will allow your bees to lock on to the Party Cogturrets and quickly deal damage.
-* [Vicious Bee](vicious-bee.md) and [Windy Bee](windy-bee.md) provide excellent crowd control, especially since Party Cogturrets often come in pairs or packs. [Digital Bee](digital-bee.md) can also stun many Party Cogturrets at once and allow them to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control, especially since Party Cogturrets often come in pairs or packs. [Cyber Bee](digital-bee.md) can also stun many Party Cogturrets at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 
 ## Trivia
 
-* The Party Cogturret is the only Party Robot not wearing a Party Hat.
+* The Party Bugapult is the only Party Robot not wearing a Party Hat.
 * This, [Party Mechsquitos](party-mechsquito.md), and [Party Mega Mechsquitos](party-mega-mechsquito.md) have the same health per level as their normal counterparts.
 
 <table class="mw-collapsible NavTable">
@@ -186,12 +186,12 @@ The **Party Cogturret** is one of the mobs exclusive to the Robo Party. It behav
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -211,14 +211,14 @@ The **Party Cogturret** is one of the mobs exclusive to the Robo Party. It behav
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <strong class="mw-selflink selflink">Party Cogturret</strong> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <strong class="mw-selflink selflink">Party Bugapult</strong> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

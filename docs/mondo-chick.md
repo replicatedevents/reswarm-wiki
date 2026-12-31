@@ -24,7 +24,7 @@ The **Mondo Chick** is a level 8 boss [chick](chicks.md) located in the [Mountai
 
 The Mondo Chick will always spawn at level 8 with 300,000 health. It takes 333 damage automatically each second, causing its health to reach 300 after 15 minutes. If it isn't defeated within 15 minutes of spawning, it will despawn in a similar fashion as the [Commando Chick](commando-chick.md). Similar to the [Coconut Crab](coconut-crab.md), player(s) will be rewarded depending on how fast the Mondo Chick is defeated. Due to its large range and damage, it's recommended to keep distance between the player and the Mondo Chick.
 
-If a [Rogue Vicious Bee](rogue-vicious-bee.md) spawns in the Mountain Top Field, it can attack the Mondo Chick, causing its health to drop rapidly.
+If a [Rogue Spiked Bee](rogue-vicious-bee.md) spawns in the Mountain Top Field, it can attack the Mondo Chick, causing its health to drop rapidly.
 
 The Mondo Chick will hide in its egg after several seconds, causing it to stop moving and block some attacks. The egg can be cracked by dealing 7,500 damage to it or by waiting 23 seconds via automatic damage.
 
@@ -46,7 +46,7 @@ Sometimes, the notification box may glitch out, and this would be seen instead:
 
  Captured Mondo Chick in [Time] (Fastest Time:)
 
-When its time runs out, it will jump out of the field towards the [Lion Bee Gate](lion-bee-gate.md) entrance. A message notifies players who damaged it when Mondo Chick's time runs out, displaying:
+When its time runs out, it will jump out of the field towards the [Lionel Bee Gate](lion-bee-gate.md) entrance. A message notifies players who damaged it when Mondo Chick's time runs out, displaying:
 
  The Mondo Chick got away!
 
@@ -114,15 +114,15 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 <table class="article-table">
 <tbody><tr>
 <td><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a><br/>
-<img alt="Bitterberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a> (Amount increases the faster it is captured)<br/>
-<img alt="Neonberry" height="35" src="img/Neonberry.png" width="35"/><a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Neonberries</span></a> (Up to 2, very common)<br/>
+<p><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
+<img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a> (Amount increases the faster it is captured)<br/>
+<img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/><a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a> (Up to 2, very common)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a> (Common)<br/>
-<img alt="Micro-Converter" height="35" src="img/Micro-Converter.png" width="35"/><a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a> (Common)<br/>
-<img alt="Magic Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a> (Common)<br/>
-<img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a> (Rare)<br/>
+<img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/><a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a> (Common)<br/>
+<img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a> (Common)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Rare)<br/>
 <img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a> (Extremely rare)<br/>
-<img alt="Star Treat" height="35" src="img/Star_Treat.png" width="35"/><a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Star Treat</span></a> (Unfathomably rare)<br/>
+<img alt="Blessing Sweet" height="35" src="img/Star_Treat.png" width="35"/><a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Blessing Sweet</span></a> (Unfathomably rare)<br/>
 <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/><a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a> (Amount increases the faster it is captured, Beesmas only)<br/>
 <img alt="Snowglobe" height="35" src="img/Snowglobe.png" width="35"/><a href="snowglobe.html"><span class="color-template color-template-snowglobe color-template-background-clip">Snowglobe</span></a> (Rare, Beesmas only)<br/>
 <img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-small-blue-chick-sticker color-template-background-clip">Small Blue Chick Sticker</span></a> (Very Rare)<br/>
@@ -132,18 +132,18 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 
 ## Tips
 
-* If seeking a higher Mondo Chick Blessing or struggling to kill it, have bees specialized in attack, such as [Vicious Bee](vicious-bee.md), [Lion Bee](lion-bee.md), [Rage Bee](rage-bee.md), [Spicy Bee](spicy-bee.md), and [Precise Bee](precise-bee.md).
-* Have bees that produce ability tokens such as Focus, Rage, and Melody, that improve Critical Chance, Critical Power, and Bee Attack.
-* Build a Focus stack before the Mondo Chick spawns.
-  * If the player owns a Precise Bee, they can try and stack Precision to increase Super-Crit Chance.
-* The [Demon Mask](demon-mask.md) or the [Fire Mask](fire-mask.md) is recommended, as they have stats and passives that improve the player's attack damage.
-* If the player has the [Coconut Canister](coconut-canister.md) equipped, they can intentionally activate the Emergency Coconut Shield, giving them 10 seconds of ×1.25 Bee Attack and dropping 5 falling [coconuts](coconut.md) onto the field.
+* If seeking a higher Mondo Chick Blessing or struggling to kill it, have bees specialized in attack, such as [Spiked Bee](vicious-bee.md), [Lionel Bee](lion-bee.md), [Fury Bee](rage-bee.md), [Inferno Bee](spicy-bee.md), and [Sniper Bee](precise-bee.md).
+* Have bees that produce ability tokens such as Keen Eye, Fury, and Crescendo, that improve Critical Chance, Critical Power, and Bee Attack.
+* Build a Keen Eye stack before the Mondo Chick spawns.
+  * If the player owns a Sniper Bee, they can try and stack Steady Aim to increase Super-Crit Chance.
+* The [Battle Fiend Helm](demon-mask.md) or the [Scorching Visor](fire-mask.md) is recommended, as they have stats and passives that improve the player's attack damage.
+* If the player has the [Coconut Delight Canister](coconut-canister.md) equipped, they can intentionally activate the Coconut Guard, giving them 10 seconds of ×1.25 Bee Attack and dropping 5 falling [coconuts](coconut.md) onto the field.
 * Having [Nectars](nectar.md) like Invigorating Nectar, which grants ×1.01 - 1.1 Bee Attack.
 * [Level](bond.md) up bees to level 8 or higher. Bees with a lower level than the Mondo Chick are likely to miss their attacks, while bees with the same level or higher won't miss.
 * Keep a distance from the Mondo Chick, as it can randomly change direction and deal significant damage to the player.
-* Using various consumables and [passives](passive-abilities.md), such as [Stingers](stinger.md), [Coconuts](coconut.md), [Oils](oil.md), or [Star Saw](passive-abilities.md) can help defeat Mondo Chick faster.
-* A [Rogue Vicious Bee](rogue-vicious-bee.md) can help kill the Mondo Chick significantly faster, as Rogue Vicious Bee spikes can damage other [mobs](mobs.md). However, this requires a Vicious Bee to have spawned during a [nighttime sequence](day-night-cycle.md), specifically on the Mountain Top Field and shortly before the Mondo Chick spawns (so the Vicious Bee doesn't despawn).
-  * It is not advised to use a [Night Bell](night-bell.md) to summon a Vicious Bee for this purpose, as the Vicious Bee may not spawn on Mountain Top Field, and Night Bells are very rare to come across.
+* Using various consumables and [passives](passive-abilities.md), such as [Stingers](stinger.md), [Coconuts](coconut.md), [Sunflower Oils](oil.md), or [Star Blade](passive-abilities.md) can help defeat Mondo Chick faster.
+* A [Rogue Spiked Bee](rogue-vicious-bee.md) can help kill the Mondo Chick significantly faster, as Rogue Spiked Bee spikes can damage other [mobs](mobs.md). However, this requires a Spiked Bee to have spawned during a [nighttime sequence](day-night-cycle.md), specifically on the Mountain Top Field and shortly before the Mondo Chick spawns (so the Spiked Bee doesn't despawn).
+  * It is not advised to use a [Dusk Bell](night-bell.md) to summon a Spiked Bee for this purpose, as the Spiked Bee may not spawn on Mountain Top Field, and Dusk Bells are very rare to come across.
 
 
 ## Trivia
@@ -159,8 +159,8 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
   * Mondo Chick does not drop the blessing buff in token form; instead, it goes directly to the player's active buffs.
 * Onett has said on discord that he dislikes Mondo Chick "on a personal level."
 * If the Mondo Chick falls out of the Mountain Top field and into another field, when defeated, the rewards will spawn in that field it was defeated in. However, if it dies outside of a field, its drops will form in a ring.
-* As of the Beesmas 2020 update, the Mondo Chick no longer drops [Marshmallow Bees](marshmallow-bee.md).
-* There is a glitch where the Mondo Chick would fall into other areas outside of the [Mountain Top Field](mountain-top-field.md), such as into the [Bamboo Field](bamboo-field.md), [Blue Flower Field](blue-flower-field.md) or in front of the [Pro Shop](pro-shop.md). Rarely, the fallen Mondo Chick will not be able to move unless it falls into the [Pineapple Patch](pineapple-patch.md). On an even rarer occurrence, the Mondo Chick will get stuck on the tall rocks adjacent to the Lion Bee Gate.
+* As of the Beesmas 2020 update, the Mondo Chick no longer drops [Pudding Bees](marshmallow-bee.md).
+* There is a glitch where the Mondo Chick would fall into other areas outside of the [Mountain Top Field](mountain-top-field.md), such as into the [Bamboo Field](bamboo-field.md), [Blue Flower Field](blue-flower-field.md) or in front of the [Pro Shop](pro-shop.md). Rarely, the fallen Mondo Chick will not be able to move unless it falls into the [Pineapple Patch](pineapple-patch.md). On an even rarer occurrence, the Mondo Chick will get stuck on the tall rocks adjacent to the Lionel Bee Gate.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -174,12 +174,12 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -199,14 +199,14 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

@@ -24,27 +24,27 @@ The player can chase a firefly from its position by walking close to it, forcing
 <th>Rarity
 </th></tr>
 <tr>
-<td><img alt="Moon Charm" height="35" src="img/Moon_Charm.png" width="35"/><a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Charms</span></a>
+<td><img alt="Moon Cake" height="35" src="img/Moon_Charm.png" width="35"/><a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
 </td>
 <td>Common, increments of 1, 5, 10
 </td></tr>
 <tr>
-<td><img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a>
+<td><img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </td>
 <td>Rare
 </td></tr>
 <tr>
-<td><img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a>
+<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </td>
 <td>Very Rare
 </td></tr>
 <tr>
-<td><img alt="Night Bell" height="35" src="img/Night_Bell.png" width="35"/><a href="night-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Night Bell</span></a>
+<td><img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/><a href="night-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a>
 </td>
 <td>Extremely Rare
 </td></tr>
 <tr>
-<td><img alt="Star Treat" height="35" src="img/Star_Treat.png" width="35"/><a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Star Treat</span></a>
+<td><img alt="Blessing Sweet" height="35" src="img/Star_Treat.png" width="35"/><a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Blessing Sweet</span></a>
 </td>
 <td>1/1,000,000<sup class="reference" id="cite_ref-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></sup>
 </td></tr>
@@ -79,11 +79,11 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 
 ## Trivia
 
-* The face of a firefly is the same decal that a [Gummy Bee](gummy-bee.md) has, however the color of the latter's face is teal, whereas the former's is black.
+* The face of a firefly is the same decal that a [Jelly Bee](gummy-bee.md) has, however the color of the latter's face is teal, whereas the former's is black.
 * Fireflies, [frogs](frog.md), [Chicks](chicks.md#Chick), [Hostage Chicks](chicks.md#Hostage_Chick), [Spotted Chicks](chicks.md#Spotted_Chick), and Bean Bugs are the only passive mobs in the game.
   * Fireflies were the first passive mob introduced to the game.
   * Fireflies are also the only passive mobs to spawn exclusively at night.
-* If a player uses a [Night Bell](night-bell.md) when a group of fireflies are leaving, another group will replace them. In an unknown update, the old group will come back instead of a new one.
+* If a player uses a [Dusk Bell](night-bell.md) when a group of fireflies are leaving, another group will replace them. In an unknown update, the old group will come back instead of a new one.
 * Despite the fact there are eight fireflies, the [Glowing Smile Sticker](sticker.md) only shows seven "fireflies".
 
 ## References
@@ -102,12 +102,12 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -127,14 +127,14 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

@@ -1,24 +1,24 @@
 ---
-title: "Treat Dispenser"
+title: "Sweet Dispenser"
 tags: ["Machines", "Locations", "Dispenser"]
 ---
 
-# Treat Dispenser
+# Sweet Dispenser
 
 This piece of content contains information obtained through datamining.
 
 Due to the nature of the information, details may be inaccurate or outdated.
 
-Datamined information: The formula for the amount of Honey and Treats received based on the number of bees in the player's hive. The table was made using in-game tests. — February 26th, 2026
+Datamined information: The formula for the amount of Honey and Sweets received based on the number of bees in the player's hive. The table was made using in-game tests. — February 26th, 2026
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Treat Dispenser</h2>
-<figure class="pi-item pi-image pi-photo"><img alt="Treat Dispenser" src="img/places/Treat_Dispenser.png" width="640" height="385"/></figure>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Sweet Dispenser</h2>
+<figure class="pi-item pi-image pi-photo"><img alt="Sweet Dispenser" src="img/places/Treat_Dispenser.png" width="640" height="385"/></figure>
 <section class="pi-item pi-group pi-border-color">
 <h2 class="pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background">Information</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="usage">
 <h3 class="pi-data-label pi-secondary-font">Usage</h3>
-<div class="pi-data-value pi-font">Gives <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>, <img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a>, <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> and <img alt="Haste" height="35" src="img/Haste.png" width="35"/><a href="ability-tokens.html#Haste"><span class="color-template color-template-haste color-template-background-clip">Haste</span></a></div>
+<div class="pi-data-value pi-font">Gives <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>, <img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a>, <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> and <img alt="Swiftness" height="35" src="img/Haste.png" width="35"/><a href="ability-tokens.html#Haste"><span class="color-template color-template-haste color-template-background-clip">Swiftness</span></a></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="requirement">
 <h3 class="pi-data-label pi-secondary-font">Requirement(s)</h3>
@@ -35,17 +35,17 @@ Datamined information: The formula for the amount of Honey and Treats received b
 </section>
 </aside>
 
-The **Treat Dispenser** is a dispenser located between the [Pineapple Patch](pineapple-patch.md) and the entrance of the [Pro Shop](pro-shop.md). Any player can use it to collect [Honey](honey.md), [Treats](treat.md), 1 [Pineapple](pineapple.md), and x5 [Haste](ability-tokens.md#Haste) every hour. The number of [Treats](treat.md) varies, depending on the number of [bees](bees.md) the player has.
+The **Sweet Dispenser** is a dispenser located between the [Pineapple Patch](pineapple-patch.md) and the entrance of the [Pro Shop](pro-shop.md). Any player can use it to collect [Honey](honey.md), [Sweets](treat.md), 1 [Pineapple](pineapple.md), and x5 [Swiftness](ability-tokens.md#Haste) every hour. The number of [Sweets](treat.md) varies, depending on the number of [bees](bees.md) the player has.
 
 
-## Honey and Treats reward amounts
+## Honey and Sweets reward amounts
 
-The amount of honey and treats given is based on the number of bees the player has in their hive. More specifically, let *cnt* be the number of bees in the player's hive:
+The amount of honey and sweets given is based on the number of bees the player has in their hive. More specifically, let *cnt* be the number of bees in the player's hive:
 
 * The amount of honey the player receives is equal to \(\left\lfloor {cnt}^{1.5}+0.5\right\rfloor \times 50\), or 500 if the result is less than 500.
-* The amount of treats the player receives is equal to \(\left\lfloor {\frac {{cnt}^{2.5}}{100}}+0.5\right\rfloor\), or 10 if the result is less than 10.
+* The amount of sweets the player receives is equal to \(\left\lfloor {\frac {{cnt}^{2.5}}{100}}+0.5\right\rfloor\), or 10 if the result is less than 10.
 
-Below is a table of the amount of honey and treats a player receives, given the number of bees they have.
+Below is a table of the amount of honey and sweets a player receives, given the number of bees they have.
 
 <table class="mw-collapsible mw-collapsed article-table">
 <tbody><tr>
@@ -53,16 +53,16 @@ Below is a table of the amount of honey and treats a player receives, given the 
 </th>
 <th><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </th>
-<th><img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a>
+<th><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a>
 </th>
 <th>Bees
 </th>
 <th><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </th>
-<th><img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a>
+<th><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a>
 </th></tr>
 <tr>
-<td><span style="border-bottom:1px dotted;" title="You cannot use the Treat Dispenser if you have less than 10 bees.">0-9</span>
+<td><span style="border-bottom:1px dotted;" title="You cannot use the Sweet Dispenser if you have less than 10 bees.">0-9</span>
 </td>
 <td>N/A
 </td>
@@ -337,8 +337,8 @@ Below is a table of the amount of honey and treats a player receives, given the 
 
 ## Trivia
 
-* This is one of three dispensers that give [Treats](treat.md) in the game with the other two being the [Blueberry Dispenser](blueberry-dispenser.md) and the [Strawberry Dispenser](strawberry-dispenser.md).
-  * This is the only dispenser to give two different treats, being [Treats](treat.md) and [Pineapples](pineapple.md).
+* This is one of three dispensers that give [Sweets](treat.md) in the game with the other two being the [Blueberry Dispenser](blueberry-dispenser.md) and the [Strawberry Dispenser](strawberry-dispenser.md).
+  * This is the only dispenser to give two different sweets, being [Sweets](treat.md) and [Pineapples](pineapple.md).
 * In Bee Swarm Simulator this dispenser needs Bee Swarm Simulator Club membership, but in Re://:Swarm anyone can use it, like the [Honey Dispenser](honey-dispenser.md), the Blueberry Dispenser and the Strawberry Dispenser.
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -353,17 +353,17 @@ Below is a table of the amount of honey and treats a player receives, given the 
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Basic Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Treat Shop</a> • <a href="gumdrop-shop.html">Gumdrop Shop</a> • <a href="royal-jelly-shop.html">Royal Jelly Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Magic Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">Robo Bear's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Basic Bee Gate</a> • <a href="brave-bee-gate.html">Brave Bee Gate</a> • <a href="honey-bee-gate.html">Honey Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lion Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Windy Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Jelly Dispenser</a> • <strong class="mw-selflink selflink">Treat Dispenser</strong> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Extract Dispenser</a> • <a href="red-extract-dispenser.html">Red Extract Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Glue Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <strong class="mw-selflink selflink">Sweet Dispenser</strong> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -373,15 +373,15 @@ Below is a table of the amount of honey and treats a player receives, given the 
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Bucko Bee Helpers • Top Riley Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Brown Bear Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest Robo Bear Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Gummy Bear's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Vicious Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Gummy Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Beesmas Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Onett's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Gummy Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

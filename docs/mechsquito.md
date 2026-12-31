@@ -1,31 +1,31 @@
 ---
-title: "Mechsquito"
-tags: ["Mobs", "Robo Bear Challenge", "Robo Bear"]
+title: "Buzzkill"
+tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 ---
 
-# Mechsquito
+# Buzzkill
 
 
 *Not to be confused with [Mega Mechsquitos](mega-mechsquito.md), the larger counterparts of Mechsquitos or [Party Mechsquitos](party-mechsquito.md), the Beesmas Edition of these.*
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Mechsquito</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Buzzkill</h2>
 <figure class="pi-item pi-image">
-<img alt="Mechsquito" src="img/mobs/Mechsquito.png"/>
+<img alt="Buzzkill" src="img/mobs/Mechsquito.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
-<div class="pi-data-value pi-font">Anywhere (Including outside of fields) while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active.</div>
+<div class="pi-data-value pi-font">Anywhere (Including outside of fields) while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active.</div>
 </div>
 </aside>
 
-A **Mechsquito** is one of the five [Mobs](mobs.md) that spawns during [Robo Bear's Challenge](robo-bear-challenge.md).
+A **Buzzkill** is one of the five [Mobs](mobs.md) that spawns during [M0U23's Challenge](robo-bear-challenge.md).
 
-This is the first Robo Bear Challenge mob that the player will encounter, appearing as early as round one. Mechsquitos often spawn a few seconds into the round.
+This is the first M0U23 Challenge mob that the player will encounter, appearing as early as round one. Mechsquitos often spawn a few seconds into the round.
 
-Mechquitos spawn far away from the player and will fly towards the players' vicinity. Mechquitos hover away from the player when they are near them when not in an attacking state. When starting to attack, they will become immobile and only aim at the player for a few seconds before shooting a small exploding projectile aimed at the player. The projectile explodes upon contact or after a short while. When in the vicinity of its explosion radius, the player will get damaged and receive [Mechsquito Toxin](buffs-debuffs.md#Debuffs), lowering the Pollen and Movespeed of the player and can stack up to 10 times. Note: The toxin projectile cannot damage and/or affect other players, only the player playing the challenge.
+Mechquitos spawn far away from the player and will fly towards the players' vicinity. Mechquitos hover away from the player when they are near them when not in an attacking state. When starting to attack, they will become immobile and only aim at the player for a few seconds before shooting a small exploding projectile aimed at the player. The projectile explodes upon contact or after a short while. When in the vicinity of its explosion radius, the player will get damaged and receive [Buzzkill Toxin](buffs-debuffs.md#Debuffs), lowering the Pollen and Movespeed of the player and can stack up to 10 times. Note: The toxin projectile cannot damage and/or affect other players, only the player playing the challenge.
 
-A Mechsquito's level can increase depending on what round of Robo Bear's Challenge the player is on.
+A Buzzkill's level can increase depending on what round of M0U23's Challenge the player is on.
 
 ## Health per Level
 
@@ -159,16 +159,16 @@ A Mechsquito's level can increase depending on what round of Robo Bear's Challen
 ## Strategies
 
 * Mechsquitos aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Mechsquitos missing their attack.
-* Stand near the Mechsquito, this will allow your bees to lock on to the Mechsquito and quickly deal damage.
-* [Vicious Bee](vicious-bee.md) and [Windy Bee](windy-bee.md) provide excellent crowd control, especially since Mechsquitos often come in pairs or packs. [Digital Bee](digital-bee.md) can also stun many Mechsquitos at once and allow them to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack).
+* Stand near the Buzzkill, this will allow your bees to lock on to the Buzzkill and quickly deal damage.
+* [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control, especially since Mechsquitos often come in pairs or packs. [Cyber Bee](digital-bee.md) can also stun many Mechsquitos at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 
 ## Trivia
 
-* Mechsquito is a portmanteau of "Mechanical" and "Mosquito".
-* Mechsquitos have a party variant called Party Mechsquito.
-* Mechsquitos have a stronger variant called [Mega Mechsquito](mega-mechsquito.md).
-* Mechsquitos are the only mob that can appear in every round of Robo Bear's Challenge.
-  * It's also the mob with the most levels in Robo Bear's Challenge.
+* Buzzkill is a portmanteau of "Mechanical" and "Mosquito".
+* Mechsquitos have a party variant called Party Buzzkill.
+* Mechsquitos have a stronger variant called [Mega Buzzkill](mega-mechsquito.md).
+* Mechsquitos are the only mob that can appear in every round of M0U23's Challenge.
+  * It's also the mob with the most levels in M0U23's Challenge.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -182,12 +182,12 @@ A Mechsquito's level can increase depending on what round of Robo Bear's Challen
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -207,14 +207,14 @@ A Mechsquito's level can increase depending on what round of Robo Bear's Challen
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><strong class="mw-selflink selflink">Mechsquito</strong> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><strong class="mw-selflink selflink">Buzzkill</strong> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

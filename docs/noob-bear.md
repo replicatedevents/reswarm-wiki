@@ -1,15 +1,15 @@
 ---
-title: "Noob Bear"
+title: "Barnaby"
 tags: ["NPC", "Bears"]
 ---
 
-# Noob Bear
+# Barnaby
 
-![Noob Bear](img/places/Noob_Bear.png){ .wiki-photo }
+![Barnaby](img/places/Noob_Bear.png){ .wiki-photo }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>
-<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Noob Bear</b>
+<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Barnaby</b>
 </td></tr>
 <tr>
 <td colspan="2"><center> <span typeof="mw:Error mw:File"></span></center>
@@ -78,13 +78,13 @@ tags: ["NPC", "Bears"]
 </tbody></table>
 </td></tr></tbody></table>
 
-**Noob Bear** is the bear who runs the [Noob Shop](noob-shop.md). Like other Shop Bears, his presence is not required to purchase from the shop, and players cannot interact with him.
+**Barnaby** is the bear who runs the [Noob Shop](noob-shop.md). Like other Shop Bears, his presence is not required to purchase from the shop, and players cannot interact with him.
 
 ## Trivia
 
 * He is the first shop bear to be accessed in the game.
-* As with the other bears, Noob Bear can sometimes fall over or fall apart.
+* As with the other bears, Barnaby can sometimes fall over or fall apart.
   * This glitch has been mostly patched, so it occurs very rarely as of now.
-* This bear, [Pro Bear](pro-bear.md), [Top Bear](top-bear.md), and [Shadow Bear](shadow-bear.md) are the only bears without any significant purpose.
-* Noob Bear uses the [Cartoony Animation Package](https://www.roblox.com/bundles/56/Cartoony-Animation-Package).
-* Noob Bear is represented by one of the twelve [Cub Buddy](cub-buddy.md) skins, specifically the [Noob Cub](cub-buddy.md#Skins). This skin was obtainable by buying the [Cub Buddy Launch Pack](robux-shop.md).
+* This bear, [Rusty](pro-bear.md), [Hazel](top-bear.md), and [Shadow Bear](shadow-bear.md) are the only bears without any significant purpose.
+* Barnaby uses the [Cartoony Animation Package](https://www.roblox.com/bundles/56/Cartoony-Animation-Package).
+* Barnaby is represented by one of the twelve [Cub Buddy](cub-buddy.md) skins, specifically the [Noob Cub](cub-buddy.md#Skins). This skin was obtainable by buying the [Cub Buddy Launch Pack](robux-shop.md).

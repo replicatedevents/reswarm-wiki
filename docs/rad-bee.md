@@ -1,19 +1,19 @@
 ---
-title: "Rad Bee"
+title: "Groovy Bee"
 tags: ["Bees", "Rare", "Red"]
 ---
 
-# Rad Bee
+# Groovy Bee
 
 <div class="bee-infobox bee-rarity-rare">
-<div class="bee-infobox-title">Rad Bee</div>
+<div class="bee-infobox-title">Groovy Bee</div>
 <div class="bee-infobox-tabs">
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
-<div class="bee-infobox-image bee-tab-original"><img alt="Rad Bee" src="img/Rad_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Rad Bee" src="img/Gifted_Rad_Bee.png" width="150"></div>
+<label for="bee-tab-gifted">Blessed</label>
+<div class="bee-infobox-image bee-tab-original"><img alt="Groovy Bee" src="img/Rad_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Groovy Bee" src="img/Gifted_Rad_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"A stylish bee with a taste for red flowers. Everyone wants to be this bee."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Rare</span></div>
@@ -30,27 +30,27 @@ tags: ["Bees", "Rare", "Red"]
 </div>
 </div>
 
-**Rad Bee** is a Red [Rare bee](bees-rare.md).
+**Groovy Bee** is a Red [Rare bee](bees-rare.md).
 
-Rad Bee's favorite treat is [Strawberries](strawberry.md).
+Groovy Bee's favorite sweet is [Strawberries](strawberry.md).
 
-Rad Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
+Groovy Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-field.md). It dislikes the [Pine Tree Forest](pine-tree-forest.md).
 
 ## Stats
 
 * Collects 13 [pollen](pollen.md) in 4 seconds.
 * Makes 80 [honey](honey.md) in 3 seconds.
 * +25% convert speed, +3 [gather amount](stats.md#Gather_Amount).
-* 🌟 [Gifted Hive Bonus](gifted-bee.md): x1.1 [Red Pollen](system-page.md#Red_Pollen).
+* 🌟 [Blessed Hive Bonus](gifted-bee.md): x1.1 [Red Pollen](system-page.md#Red_Pollen).
 
 ### Abilities
 
-* <img alt="Red Boost" src="img/Red_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Boost](ability-tokens.md#Boost)** Grants x1.2 pollen from red [flowers](flowers.md) for 15s. Stacks up to 10 times.
+* <img alt="Red Bloom" src="img/Red_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Bloom](ability-tokens.md#Boost)** Grants x1.2 pollen from red [flowers](flowers.md) for 15s. Stacks up to 10 times.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Rad Bee has a base pollen collection of <b>13 <span typeof="mw:Error mw:File"></span></b> in <b>4 seconds</b>. 
+<p>Groovy Bee has a base pollen collection of <b>13 <span typeof="mw:Error mw:File"></span></b> in <b>4 seconds</b>. 
 </p><p>That's equivalent to 3.25 <span typeof="mw:Error mw:File"></span> per second. 
 </p><p>(<b>26 <span typeof="mw:Error mw:File"></span></b> in <b>4 seconds</b> with x2 Bee Pollen gamepass)
 </p>
@@ -68,8 +68,8 @@ Rad Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-
 <tr>
 <td>Base Value
 </td><td>Red Flower
-</td><td>without Melody
-</td><td>with Melody
+</td><td>without Crescendo
+</td><td>with Crescendo
 </td></tr>
 <tr>
 <td>Single
@@ -172,7 +172,7 @@ Rad Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-
 <table style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #FFB75E, #ED8F03); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Rad Bee can make <b>80 <span typeof="mw:Error mw:File"></span></b> in <b>3 seconds</b>!
+<p>Groovy Bee can make <b>80 <span typeof="mw:Error mw:File"></span></b> in <b>3 seconds</b>!
 </p><p>That's equivalent to <b>26.66667 <span typeof="mw:Error mw:File"></span> per second</b>.
 </p><p>(<b>80 <span typeof="mw:Error mw:File"></span> in 1.5 seconds</b> with x2 Honeymaking Speed)
 </p>
@@ -375,7 +375,7 @@ Rad Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-
 </td><td>Base Probability
 </td><td>Probability of getting a particular rare bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Basic Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Basic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
 </td><td>10%
 </td><td>1.11111%
 </td></tr><tr>
@@ -387,7 +387,7 @@ Rad Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Diamond Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Diamond Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -395,7 +395,7 @@ Rad Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html">Royal Jelly</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html">Royal Serum</a>
 </td><td>70%
 </td><td>7.77778%
 </td></tr>
@@ -403,20 +403,20 @@ Rad Bee likes the [Mushroom Field](mushroom-field.md) and the [Rose Field](rose-
 
 ## Stickers
 
-These are the stickers Rad Bee can find for you. Odds are from the game's code.
+These are the stickers Groovy Bee can find for you. Odds are from the game's code.
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Flying Rad Bee](img/Flying_Rad_Bee.png){ width=40 } | [Flying Rad Bee](sticker.md) | Gathering in a field it likes ([Rose Field](rose-field.md), [Mushroom Field](mushroom-field.md)) | 1 in 100,000 per flower gathered |
+| ![Flying Groovy Bee](img/Flying_Rad_Bee.png){ width=40 } | [Flying Groovy Bee](sticker.md) | Gathering in a field it likes ([Rose Field](rose-field.md), [Mushroom Field](mushroom-field.md)) | 1 in 100,000 per flower gathered |
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).
 
 ## Trivia
 
-* Rad Bee used to have the entry: "A stylish bee with a taste for red flowers. Everyone wants to be him." This was changed to the current entry in the 2018-11-25 update.
-* Its blue counterpart is [Cool Bee](cool-bee.md).
-* A [special jelly](royal-jelly.md#Specific_Bee_Jelly) that changes a bee into a Rad Bee can be obtained from the codes, 'Nonchalant' and 'Strawbeary' (both expired).
-* This bee has the same field preferences as [Rascal Bee](rascal-bee.md).
+* Groovy Bee used to have the entry: "A stylish bee with a taste for red flowers. Everyone wants to be him." This was changed to the current entry in the 2018-11-25 update.
+* Its blue counterpart is [Chill Bee](cool-bee.md).
+* A [special jelly](royal-jelly.md#Specific_Bee_Jelly) that changes a bee into a Groovy Bee can be obtained from the codes, 'Nonchalant' and 'Strawbeary' (both expired).
+* This bee has the same field preferences as [Scamp Bee](rascal-bee.md).
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -425,27 +425,27 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 <tr>
 <th class="NavCategory">Common &amp; Rare
 </th>
-<td class="NavLinks NavLinksRare"><b><img alt="Basic Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Basic Bee</a> • <img alt="Bomber Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Bomber Bee</a>  • <img alt="Brave Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Brave Bee</a> • <img alt="Bumble Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Bumble Bee</a> • <img alt="Cool Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Cool Bee</a> • <img alt="Hasty Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Hasty Bee</a> • <img alt="Looker Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Looker Bee</a> • <img alt="Rad Bee" height="35" src="img/Rad_Bee.png" width="35"/> <strong class="mw-selflink selflink">Rad Bee</strong> • <img alt="Rascal Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Rascal Bee</a> • <img alt="Stubborn Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Stubborn Bee</a></b>
+<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <strong class="mw-selflink selflink">Groovy Bee</strong> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Epic
 </th>
-<td class="NavLinks NavLinksEpic"><b><img alt="Bubble Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Bubble Bee</a> • <img alt="Bucko Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Bucko Bee</a> • <img alt="Commander Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Commander Bee</a> • <img alt="Demo Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Demo Bee</a> • <img alt="Exhausted Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Exhausted Bee</a> • <img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a> • <img alt="Frosty Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Frosty Bee</a> • <img alt="Honey Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Honey Bee</a> • <img alt="Rage Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Rage Bee</a> • <img alt="Riley Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Riley Bee</a> • <img alt="Shocked Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Shocked Bee</a></b>
+<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Legendary
 </th>
-<td class="NavLinks NavLinksLegend"><b><img alt="Baby Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Baby Bee</a> • <img alt="Carpenter Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Carpenter Bee</a> • <img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a> • <img alt="Diamond Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Diamond Bee</a> • <img alt="Lion Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lion Bee</a> • <img alt="Music Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Music Bee</a> • <img alt="Ninja Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Ninja Bee</a> • <img alt="Shy Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Shy Bee</a></b>
+<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Newborn Bee</a> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Timid Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mythic
 </th>
-<td class="NavLinks NavLinksMythic"><b><img alt="Buoyant Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Buoyant Bee</a> • <img alt="Fuzzy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fuzzy Bee</a> • <img alt="Precise Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Precise Bee</a> • <img alt="Spicy Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Spicy Bee</a> • <img alt="Tadpole Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Tadpole Bee</a> • <img alt="Vector Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Vector Bee</a></b>
+<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fluffy Bee</a> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Prism Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event
 </th>
-<td class="NavLinks NavLinksEvent"><b><img alt="Bear Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Bear Bee</a> • <img alt="Cobalt Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Cobalt Bee</a> • <img alt="Crimson Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Crimson Bee</a> • <img alt="Digital Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Digital Bee</a> • <img alt="Festive Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Festive Bee</a> • <img alt="Gummy Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Gummy Bee</a> • <img alt="Photon Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Photon Bee</a> • <img alt="Puppy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Puppy Bee</a> • <img alt="Tabby Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Tabby Bee</a> • <img alt="Vicious Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Vicious Bee</a> • <img alt="Windy Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Windy Bee</a></b>
+<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Cub Bee</a> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>
 
 ## All bees

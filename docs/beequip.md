@@ -23,7 +23,7 @@ A **beequip** is a type of inventory item that can be worn by [bees](bees.md). W
 
 When a beequip is obtained, they are initially stored in a **Beequip Case**. Beequips in a case can be given to bees by dragging the beequip to a hive slot, or moved between the case, storage, and inbox.
 
-The Beequip Case is obtained when the player first talks to [Dapper Bear](dapper-bear.md) at his [shop](dapper-bear-s-shop.md). The player starts off with five slots but can obtain additional slots from [Dapper Bear](dapper-bear.md)'s quests and [Bee Bear](bee-bear.md)'s quests during Beesmas 2020, with the total amount of slots being 15 beequips.
+The Beequip Case is obtained when the player first talks to [Madame Velvet](dapper-bear.md) at his [shop](dapper-bear-s-shop.md). The player starts off with five slots but can obtain additional slots from [Madame Velvet](dapper-bear.md)'s quests and [Santa Claws](bee-bear.md)'s quests during Beesmas 2020, with the total amount of slots being 15 beequips.
 
 Opening the Beequip Case allows the player to see all equipped Beequips on everyone's hives, albeit they can only interact with their own hive. Holding or clicking on an equipped Beequip in the case will cause said Beequip that is currently on a hive slot to enlarge and sway, highlighting it's location. Directly reviewing a beequip from the hive slot will not cause this effect.
 
@@ -35,7 +35,7 @@ Opening the Beequip Case allows the player to see all equipped Beequips on every
 
 If all the slots of the beequip case are filled, or if the player have not gotten a Beequip Case, Beequips are moved to the Beequip Storage, located near the [Dandelion Field](dandelion-field.md), or the [Public Sticker Board](public-sticker-board.md) in the Hive Hub. Beequips in the storage *cannot* be given to bees.
 
-By default, the storage has 10 slots. However, the player can purchase 90 additional slots, for a max total of 100, with a total of 123,500 tickets. Additional slots could have been obtained by completing some of Bee Bear's quests during Beesmas 2020.
+By default, the storage has 10 slots. However, the player can purchase 90 additional slots, for a max total of 100, with a total of 123,500 tickets. Additional slots could have been obtained by completing some of Santa Claws's quests during Beesmas 2020.
 
 If both the storage and case are full, the beequips are stored in the Beequip Inbox. The inbox can store the player's 25 most recent beequips, but they have a 48-hour time limit before being discarded automatically. If the player doesn't want a certain beequip in the inbox to be deleted, they can empty a slot in the case, and then they can keep the beequip.
 
@@ -151,7 +151,7 @@ Permanent beequips can be stored in the 'Permanents' section of the Beequip Stor
 
 Beequips have a potential that can range from 0-5 stars. The potential of a beequip **cannot** change.
 
-When displayed, the potential will round to the nearest star (nearest half-circle in Dapper Bear's Shop).
+When displayed, the potential will round to the nearest star (nearest half-circle in Madame Velvet's Shop).
 
 Generally, the higher the potential a beequip has:
 
@@ -161,7 +161,7 @@ Generally, the higher the potential a beequip has:
 
 ### Base Stats
 
-When a beequip is first generated, or when a [Swirled Wax](swirled-wax.md) is applied to it, it is given a new set of base stats.
+When a beequip is first generated, or when a [Marbled Resin](swirled-wax.md) is applied to it, it is given a new set of base stats.
 
 Each possible stat on the beequip has a chance of being in this new set of base stats, with either an exact value, or a value between 2 pre-determined limits that is biased to values near a value that may increase with the beequip's potential.
 
@@ -169,39 +169,39 @@ Usually, the better the beequip's potential is, the more likely the beequip is t
 
 Interally, this process is done using a complex function. For more information on how this function works, visit the linked module page. For more information on how this function is used, visit [the linked subsection.](beequip-generation.md#Base)
 
-*Note that the base stats are not dependent on [Caustic Waxes](caustic-wax.md), so it is possible to have an otherwise Caustic-only stat on a beequip as its base stats.*
+*Note that the base stats are not dependent on [Corrosive Resins](caustic-wax.md), so it is possible to have an otherwise Caustic-only stat on a beequip as its base stats.*
 
-### Waxes
+### Resins
 
-Main article: [Waxes](waxes.md)
+Main article: [Resins](waxes.md)
 
-When a wax is applied successfully, it gives the beequip a number of **wax points**. Each wax point can upgrade exactly 1 of the beequip's stat. Swirled Waxes do not give any wax points, but it rerolls every wax point that has been applied to the beequip.
+When a wax is applied successfully, it gives the beequip a number of **wax points**. Each wax point can upgrade exactly 1 of the beequip's stat. Marbled Resins do not give any wax points, but it rerolls every wax point that has been applied to the beequip.
 
 The amount of wax points a wax can give is given by the below table:
 
 <table class="article-table">
 <tbody><tr>
-<th>Wax
+<th>Resin
 </th>
-<th>Wax points
+<th>Resin points
 </th></tr>
 <tr>
-<td><img alt="Soft Wax" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Wax</span></a>
+<td><img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resin</span></a>
 </td>
 <td>1
 </td></tr>
 <tr>
-<td><img alt="Hard Wax" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Wax</span></a>
+<td><img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resin</span></a>
 </td>
 <td>2
 </td></tr>
 <tr>
-<td><img alt="Caustic Wax" height="35" src="img/Caustic_Wax.png" width="35"/><a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Caustic Wax</span></a> / <img alt="Debug Wax" height="35" src="img/Debug_Wax.png" width="35"/><a href="debug-wax.html"><span class="color-template color-template-debug-wax">Debug Wax</span></a>
+<td><img alt="Corrosive Resin" height="35" src="img/Caustic_Wax.png" width="35"/><a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a> / <img alt="Debug Resin" height="35" src="img/Debug_Wax.png" width="35"/><a href="debug-wax.html"><span class="color-template color-template-debug-wax">Debug Resin</span></a>
 </td>
 <td>4
 </td></tr>
 <tr>
-<td><img alt="Swirled Wax" height="35" src="img/Swirled_Wax.png" width="35"/><a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Swirled Wax</span></a>
+<td><img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/><a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a>
 </td>
 <td>0
 </td></tr></tbody></table>

@@ -119,15 +119,15 @@ Fire Ants are one of the most threatening of the five ant types, as their flame 
 
 * Fire Ants move in predetermined straight lines and are quite slow. This enables to player to easily dodge any coming their way.
 * Standing near the Fire Ant will allow your [bees](bees.md) to quickly target the Fire Ant to quickly deal damage and defeat it.
-* Focus on taking out Fire Ants first as they can make the field very hard to navigate without taking damage from their flame trails. This is especially true if there is a large amount of them on the field.
-* Fire Ants will come out in groups and they could overwhelm the player if they are collecting pollen quickly to advance to the next waves. [Vicious Bee](vicious-bee.md) and [Windy Bee](windy-bee.md) provide excellent crowd control with their [Impale](ability-tokens.md#Impale) and [Tornado](ability-tokens.md#Tornado) abilities which could greatly help counter the large amounts of Fire Ants landing on the field. [Digital Bee](digital-bee.md) can also stun many Fire Ants at once and allow them to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack).
+* Keen Eye on taking out Fire Ants first as they can make the field very hard to navigate without taking damage from their flame trails. This is especially true if there is a large amount of them on the field.
+* Fire Ants will come out in groups and they could overwhelm the player if they are collecting pollen quickly to advance to the next waves. [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control with their [Spike Trap](ability-tokens.md#Impale) and [Whirlwind](ability-tokens.md#Tornado) abilities which could greatly help counter the large amounts of Fire Ants landing on the field. [Cyber Bee](digital-bee.md) can also stun many Fire Ants at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 * The player can walk through the gap between the Ant Challenge's window and the field to avoid stepping over fire trails.
 
 ## Trivia
 
 * This is the only ant to have a second method of attack.
 * They have the same health per level as Regular Ants.
-* Noted by [Panda Bear](panda-bear.md), the fire from a Fire Ant is not affected by [defense](system-page.md#Defense), but this seems to be untrue. Addition, having 100% defense (through [Emergency Coconut Shield](passive-abilities.md#Emergency_Coconut_Shield)) will nullify any damage altogether.
+* Noted by [Bambo](panda-bear.md), the fire from a Fire Ant is not affected by [defense](system-page.md#Defense), but this seems to be untrue. Addition, having 100% defense (through [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield)) will nullify any damage altogether.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -141,12 +141,12 @@ Fire Ants are one of the most threatening of the five ant types, as their flame 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -166,14 +166,14 @@ Fire Ants are one of the most threatening of the five ant types, as their flame 
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

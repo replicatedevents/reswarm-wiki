@@ -18,20 +18,20 @@ Blue HQ
 Red HQ
 Mountain Top Shop
 Ticket Tent
-Royal Jelly Shop
-Basic Egg Shop
+Royal Serum Shop
+Starter Egg Shop
 Ticket Shop
 Robux Shop
-Treat Shop
-Gumdrop Shop
+Sweet Shop
+Fruit Drop Shop
 Petal Shop
 Coconut Cave
 Stinger Shop
 Badge Bearer's Guild
 Boost Market
-Gummy Bear's Lair
-Magic Bean Shop
-Dapper Bear's Shop
-Robo Bear's Shop
-Bee Bear's Catalog
+Jelly Ant Queen's Lair
+Wonder Bean Shop
+Madame Velvet's Shop
+M0U23's Shop
+Santa Claws's Catalog
 </tabview>

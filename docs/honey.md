@@ -13,15 +13,15 @@ tags: ["Currency", "Gameplay", "Mechanics"]
 
 ### Usage
 
-**Honey** can be used to purchase many [items](items.md) such as [tools](tools.md), [bags](bags.md), and in-game accessories such as guards and gliding tools, and to play [Memory Match](memory-match.md). Honey can also be used to purchase products such as [Tickets](ticket.md), [Basic Eggs](egg.md#Basic_Egg), [Royal Jellies](royal-jelly.md), [Treats](treat.md), and [hive slots](hive-slot.md). In addition, Honey used along with [Tickets](ticket.md), could have been used to purchase [Market Boosts](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md), which is now removed. The price of many consumables increases with each purchase, for example, [Basic Eggs](egg.md#Basic_Egg).
+**Honey** can be used to purchase many [items](items.md) such as [tools](tools.md), [bags](bags.md), and in-game accessories such as guards and gliding tools, and to play [Memory Match](memory-match.md). Honey can also be used to purchase products such as [Tickets](ticket.md), [Basic Eggs](egg.md#Basic_Egg), [Royal Serums](royal-jelly.md), [Sweets](treat.md), and [hive slots](hive-slot.md). In addition, Honey used along with [Tickets](ticket.md), could have been used to purchase [Market Boosts](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md), which is now removed. The price of many consumables increases with each purchase, for example, [Basic Eggs](egg.md#Basic_Egg).
 
 ### Obtaining Honey
 
-Honey is usually obtained by converting [Pollen](pollen.md) into it. It can be converted at the [Hive](hive.md) or (partly) instantly converted using an [Instant Converter](instant-converter.md) or with a [Micro-Converter](micro-converter.md), catching a falling [Coconut](coconut.md) or Science Bear's falling [Beesmas Light](beesmas-lights.md) (only during Beesmas), activating [Coin Scatter](passive-abilities.md#Coin_Scatter) and/or [Diamond Drain](passive-abilities.md#Diamond_Drain). Honey can also be obtained by completing [quests](quests.md), redeeming [codes](codes.md), defeating [mobs](mobs.md), and collecting [Sparkles](sparkles.md) and [Goo](goo.md) from [fields](fields.md). [Vicious Bee](vicious-bee.md)'s [Impale](ability-tokens.md#Impale) ability spawns a honey token if it hits a mob. [Festive Bee](festive-bee.md)'s [festive gift](ability-tokens.md#Festive_Gift) ability always spawns Honey tokens. Some other [bees](bees.md) have the ability to give a [Honey Gift](ability-tokens.md#Honey_Gift) or a [Token Link](ability-tokens.md#Token_Link). Certain hats, guards, and [amulets](amulet.md) have the ability to [instantly convert](instant-conversion.md) a percentage of pollen into honey. Popping [bubbles](bubble.md), spawning a [flame](flame.md), having field conversion such as [Field Winds](field-wind.md), collecting a [Bomb token](ability-tokens.md#Bomb) produced by a bee can result in instant conversion as well. The player can also get honey for participating in the [Ant Challenge](ant-challenge.md). Honey tokens can appear when the player collects pollen in a [field](fields.md) and can be obtained from Honeystorms. The [Mythic Meteor Shower](mythic-meteor-shower.md) awards Honey tokens after catching a meteor. The [Honey Dispenser](honey-dispenser.md) is also an option, however, it is only available to those who are in the [Bee Swarm Simulator Club](https://www.roblox.com/groups/3982592/Bee-Swarm-Simulator-Club#!/about).
+Honey is usually obtained by converting [Pollen](pollen.md) into it. It can be converted at the [Hive](hive.md) or (partly) instantly converted using an [Instant Converter](instant-converter.md) or with a [Pocket Converter](micro-converter.md), catching a falling [Coconut](coconut.md) or Professor Buck's falling [Beesmas Light](beesmas-lights.md) (only during Beesmas), activating [Honey Spill](passive-abilities.md#Coin_Scatter) and/or [Crystal Siphon](passive-abilities.md#Diamond_Drain). Honey can also be obtained by completing [quests](quests.md), redeeming [codes](codes.md), defeating [mobs](mobs.md), and collecting [Sparkles](sparkles.md) and [Goo](goo.md) from [fields](fields.md). [Spiked Bee](vicious-bee.md)'s [Spike Trap](ability-tokens.md#Impale) ability spawns a honey token if it hits a mob. [Jolly Bee](festive-bee.md)'s [jolly gifts](ability-tokens.md#Festive_Gift) ability always spawns Honey tokens. Some other [bees](bees.md) have the ability to give a [Honey Stash](ability-tokens.md#Honey_Gift) or a [Token Magnet](ability-tokens.md#Token_Link). Certain hats, guards, and [amulets](amulet.md) have the ability to [instantly convert](instant-conversion.md) a percentage of pollen into honey. Popping [bubbles](bubble.md), spawning a [flame](flame.md), having field conversion such as [Field Winds](field-wind.md), collecting a [Blast token](ability-tokens.md#Bomb) produced by a bee can result in instant conversion as well. The player can also get honey for participating in the [Ant Challenge](ant-challenge.md). Honey tokens can appear when the player collects pollen in a [field](fields.md) and can be obtained from Honeystorms. The [Mythic Meteor Shower](mythic-meteor-shower.md) awards Honey tokens after catching a meteor. The [Honey Dispenser](honey-dispenser.md) is also an option, however, it is only available to those who are in the [Bee Swarm Simulator Club](https://www.roblox.com/groups/3982592/Bee-Swarm-Simulator-Club#!/about).
 
 ## [Convert Rate](system-page.md#Convert_Rate)
 
-Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee.md) makes 80 honey in 4 seconds, translating into a conversion rate of 20 honey per second. [Badges](badges.md), accessories, [gamepasses](robux-shop.md#Gamepasses), [Enzymes](enzymes.md), and [Science Enhancement](buffs-debuffs.md#From_NPCs) can increase the convert rate. The production rate stacks and adds up. There is currently no convert rate cap in the game.
+Bees convert pollen into Honey at a set rate. For example, [Starter Bee](basic-bee.md) makes 80 honey in 4 seconds, translating into a conversion rate of 20 honey per second. [Badges](badges.md), accessories, [gamepasses](robux-shop.md#Gamepasses), [Catalyst](enzymes.md), and [Science Enhancement](buffs-debuffs.md#From_NPCs) can increase the convert rate. The production rate stacks and adds up. There is currently no convert rate cap in the game.
 
 <table align="center" class="wikitable" style="text-align:center; width:75%">
 <tbody><tr>
@@ -32,7 +32,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <tbody><tr>
 <th><i>Science Enhancement</i>
 </th><th>Production Rate
-</th><th><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Honey per second (Basic Bee)</span>
+</th><th><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Honey per second (Starter Bee)</span>
 </th></tr>
 <tr>
 <td>1
@@ -118,7 +118,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <tbody><tr>
 <th><i>Science Enhancement</i>
 </th><th>Production Rate
-</th><th><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Honey per second (Basic Bee)</span>
+</th><th><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Honey per second (Starter Bee)</span>
 </th></tr>
 <tr>
 <td>17
@@ -211,7 +211,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 </td>
 <td rowspan="2"><span style="border-bottom:1px dotted gray;cursor:help;" title="Rate% of honey that is produced from the hive.">Convert Rate</span>
 </td>
-<td colspan="2"><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Produced Honey (Basic Bee)</span>
+<td colspan="2"><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Produced Honey (Starter Bee)</span>
 </td></tr>
 <tr>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="Honey output where it is instantly produced (while on the field)">Instant</span>
@@ -221,7 +221,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <tr>
 <td colspan="1" rowspan="8">Bags
 </td>
-<td>Canister
+<td>Gas Can
 </td>
 <td>
 </td>
@@ -232,7 +232,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <td>100
 </td></tr>
 <tr>
-<td>Mega-Jug
+<td>Honey Barrel
 </td>
 <td>
 </td>
@@ -265,7 +265,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <td>136
 </td></tr>
 <tr>
-<td>Port-O-Hive
+<td>Port-O-Jar
 </td>
 <td>5%
 </td>
@@ -276,7 +276,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <td>160
 </td></tr>
 <tr>
-<td>Blue/Red Port-O-Hive
+<td>Blue/Red Port-O-Jar
 </td>
 <td>10% (Blue/Red)
 </td>
@@ -287,7 +287,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <td>200
 </td></tr>
 <tr>
-<td>Porcelain Port-O-Hive
+<td>Grandmaster's Backpack
 </td>
 <td>10%
 </td>
@@ -298,7 +298,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <td>280
 </td></tr>
 <tr>
-<td>Coconut Canister
+<td>Coconut Delight Canister
 </td>
 <td>10%
 </td>
@@ -311,7 +311,7 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <tr>
 <td colspan="1" rowspan="3">Hats
 </td>
-<td>Gummy Mask
+<td>Jelly Royal Helm
 </td>
 <td>10% (Goo)
 </td>
@@ -338,6 +338,6 @@ Bees convert pollen into Honey at a set rate. For example, [Basic Bee](basic-bee
 <th class="NavTitle">Currencies
 </th></tr>
 <tr>
-<td class="NavLinks NavLinksBasicEven"><b><span typeof="mw:Error mw:File"></span> <a href="pollen.html">Pollen</a> • <img alt="Honey" height="35" src="img/Honey.png" width="35"/> <strong class="mw-selflink selflink">Honey</strong> • <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/> <a href="ticket.html">Ticket</a> • <img alt="Cog" height="35" src="img/Cog.png" width="35"/> <a href="cog.html">Cog</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Bear" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-bear.html">Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><span typeof="mw:Error mw:File"></span> <a href="pollen.html">Pollen</a> • <img alt="Honey" height="35" src="img/Honey.png" width="35"/> <strong class="mw-selflink selflink">Honey</strong> • <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/> <a href="ticket.html">Ticket</a> • <img alt="Gear" height="35" src="img/Cog.png" width="35"/> <a href="cog.html">Gear</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-bear.html">Gingerbread Cub</a></b>
 </td></tr></tbody></table>
 

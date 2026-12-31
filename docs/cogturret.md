@@ -1,30 +1,30 @@
 ---
-title: "Cogturret"
-tags: ["Mobs", "Robo Bear Challenge", "Robo Bear"]
+title: "Bugapult"
+tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 ---
 
-# Cogturret
+# Bugapult
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Cogturret</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Bugapult</h2>
 <figure class="pi-item pi-image">
-<img alt="Cogturret" src="img/mobs/Cogturret.png"/>
+<img alt="Bugapult" src="img/mobs/Cogturret.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
-<div class="pi-data-value pi-font">Any field while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active.</div>
+<div class="pi-data-value pi-font">Any field while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active.</div>
 </div>
 </aside>
 
 *Not to be confused with [Party Cogturrets](party-cogturret.md), the Beesmas Edition of these.*
 
-A **Cogturret** is a mob that appears during [Robo Bear Challenge](robo-bear-challenge.md).
+A **Bugapult** is a mob that appears during [M0U23 Challenge](robo-bear-challenge.md).
 
 This is the third type of mob the Player will encounter while doing the challenge, first appearing at round 11.
 
-Cogturrets always position themselves on the field's edge and follow the player similar to cogmowers where they descend to the former field and ascend to the current/recent field the player has visited. Cogturrets behavior is a fixed cycle. First, Cogturrets hide under the field and move along the field's edges, either randomly or at the player, during this state, cogturrets cannot be targeted. Then, they ascend and become targetable again. After a few seconds, they blast a giant red cog projectile in a straight line that destroys flowers, removing all layers of the flower and any goo covering it. After this, the Cogturret hides again and repeats the cycle.
+Cogturrets always position themselves on the field's edge and follow the player similar to cogbeetles where they descend to the former field and ascend to the current/recent field the player has visited. Cogturrets behavior is a fixed cycle. First, Cogturrets hide under the field and move along the field's edges, either randomly or at the player, during this state, bugapults cannot be targeted. Then, they ascend and become targetable again. After a few seconds, they blast a giant red cog projectile in a straight line that destroys flowers, removing all layers of the flower and any goo covering it. After this, the Bugapult hides again and repeats the cycle.
 
-Cogturrets' level can range from 11 to 22 depending on the current round of the Robo Bear Challenge.
+Cogturrets' level can range from 11 to 22 depending on the current round of the M0U23 Challenge.
 
 ## Health per Level
 
@@ -100,12 +100,12 @@ Cogturrets' level can range from 11 to 22 depending on the current round of the 
 * Cogturrets aim either at the player or randomly and have a delay on attacking whenever they ascend. Because of this, moving to the side after they fire a cog will often result in Cogturrets missing their attack.
 * Cogturrets will always shoot straight at where they are facing so you can avoid their attacks simply by not being in front of them.
 * Stand near the Cogturrets, this allows your bees to lock on to the Cogturrets and quickly deal damage.
-* [Vicious Bee](vicious-bee.md) and [Windy Bee](windy-bee.md) provide excellent crowd control, especially since Cogturrets often come in pairs or packs. [Digital Bee](digital-bee.md) can also stun many Cogturrets at once and allow them to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control, especially since Cogturrets often come in pairs or packs. [Cyber Bee](digital-bee.md) can also stun many Cogturrets at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 
 ## Trivia
 
 * Cogturrets have a Robo Party variant named [Party Cogturrets](party-cogturret.md).
-* Cogturrets, [Cogmowers](cogmower.md), [Golden Cogmowers](golden-cogmower.md), [Party Cogmower](party-cogmower.md), [Party Cogturrets](party-cogturret.md), and [Wild Windy Bee](wild-windy-bee.md) are the only entities who can collect from flowers.
+* Cogturrets, [Cogmowers](cogmower.md), [Golden Cogmowers](golden-cogmower.md), [Party Cogbeetle](party-cogmower.md), [Party Cogturrets](party-cogturret.md), and [Wild Gale Bee](wild-windy-bee.md) are the only entities who can collect from flowers.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -119,12 +119,12 @@ Cogturrets' level can range from 11 to 22 depending on the current round of the 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -144,14 +144,14 @@ Cogturrets' level can range from 11 to 22 depending on the current round of the 
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <strong class="mw-selflink selflink">Cogturret</strong> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <strong class="mw-selflink selflink">Bugapult</strong> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

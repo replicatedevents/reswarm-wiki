@@ -16,7 +16,7 @@ tags: ["Mobs"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="timer">
 <h3 class="pi-data-label pi-secondary-font">Respawns Every</h3>
-<div class="pi-data-value pi-font">30 minutes (25.5 minutes with Gifted <a href="vicious-bee.html">Vicious Bee</a>)</div>
+<div class="pi-data-value pi-font">30 minutes (25.5 minutes with Blessed <a href="vicious-bee.html">Spiked Bee</a>)</div>
 </div>
 </aside>
 
@@ -24,7 +24,7 @@ tags: ["Mobs"]
 
 The **Spider** is a level 4 [mob](mobs.md) that can only be found in the [Spider Field](spider-field.md).
 
-It takes 30 minutes for the spider to respawn after being defeated (25 minutes 30 seconds with a [Gifted](gifted-bee.md) [Vicious Bee](vicious-bee.md)). Defeating it gives 10 [Battle Points](battle-points.md) and 1,000 [Honey](honey.md) spread across as 5 [Honey](honey.md) tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).
+It takes 30 minutes for the spider to respawn after being defeated (25 minutes 30 seconds with a [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md)). Defeating it gives 10 [Battle Points](battle-points.md) and 1,000 [Honey](honey.md) spread across as 5 [Honey](honey.md) tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).
 
 ## Locations
 
@@ -37,7 +37,7 @@ It takes 30 minutes for the spider to respawn after being defeated (25 minutes 3
 <th>Level
 </th></tr>
 <tr>
-<td>Spider Field and its surrounding area bordering the <a href="strawberry-field.html">Strawberry</a> and <a href="bamboo-field.html">Bamboo Fields</a> and the <a href="basic-bee-gate.html">Basic Bee Gate</a>.
+<td>Spider Field and its surrounding area bordering the <a href="strawberry-field.html">Strawberry</a> and <a href="bamboo-field.html">Bamboo Fields</a> and the <a href="basic-bee-gate.html">Starter Bee Gate</a>.
 </td>
 <td>1
 </td>
@@ -54,32 +54,32 @@ Guaranteed:
 Possible:
 
 * [Tickets](ticket.md) (25% chance, Loot Luck: + drop rate) (Increments of 1, 3, 5, 10, or 25).
-* [Bitterberries](bitterberry.md) (Increments of 1, 3, 5, or 33).
-* [Gumdrops](gumdrops.md) (Loot Luck: + drop rate).
-* [Royal Jellies](royal-jelly.md) (Increments of 1 or 5).
-* [Treats](treat.md) (Increments of 1, 5, or 25).
+* [Sourberries](bitterberry.md) (Increments of 1, 3, 5, or 33).
+* [Fruit Drops](gumdrops.md) (Loot Luck: + drop rate).
+* [Royal Serums](royal-jelly.md) (Increments of 1 or 5).
+* [Sweets](treat.md) (Increments of 1, 5, or 25).
 * [Pineapples](pineapple.md) (Increments of 1, 3, 33, or 333).
 * [Field Dice](field-dice.md) (Increments of 1, or 5).
-* [Glues](glue.md) (Common). (Increments of 1, 3, 5, or 10).
-* [Enzymes](enzymes.md) (Common). (Increments of 1, 3, 5, 10 or 25).
+* [Taffies](glue.md) (Common). (Increments of 1, 3, 5, or 10).
+* [Catalyst](enzymes.md) (Common). (Increments of 1, 3, 5, 10 or 25).
 * [Snowflakes](snowflake.md) (Increments of 3, 33, 333) (Beesmas only).
-* [Magic Bean](magic-bean.md) (Common).
+* [Wonder Bean](magic-bean.md) (Common).
 * [Robo Pass](robo-pass.md) (Rare).
 * [Bubble Light](bubble-light.md) (Rare) (Beesmas only).
 * [Stingers](stinger.md) (Very Rare) (Increments of 1, 3, or 5).
-* [Star Jellies](royal-jelly.md#Star_Jelly) (Very Rare).
+* [Blessed Serums](royal-jelly.md#Star_Jelly) (Very Rare).
 * [Forward Facing Spider Sticker](sticker.md#Sticker_Index) (Extremely Rare)
 * [Snow Tiara](snow-tiara.md) (Extremely rare) (Beesmas only).
-* [Diamond Egg](egg.md#Diamond_Egg) (Unfathomably Rare).
+* [Crystal Egg](egg.md#Diamond_Egg) (Unfathomably Rare).
 * [Gold Egg](egg.md#Gold_Egg) (Unfathomably Rare).
 * [White Balloon](white-balloon.md) (Exceptionally Rare).
 * [Black Balloon](black-balloon.md) (Nearly Impossible).
 
 ## Strategies
 
-* One way to keep idle while defeating the spider is to stay on the first block in the [Bamboo Obby](obstacle-courses.md#Bamboo_Field_Obby) - the spider will try to lunge towards the player, but it will be stopped by the block. The player can also stand near the edge of the [Vicious Bee Claimer](vicious-bee-egg-claim.md).
-* The Frozen Field Defenders Glitch can be used to kill the spider easily, just like any other normal mob.
-* Another method is to charge at the spider, then jump and glide over the spider, though this will require the [Parachute](parachute.md) or [Glider](glider.md).
+* One way to keep idle while defeating the spider is to stay on the first block in the [Bamboo Obby](obstacle-courses.md#Bamboo_Field_Obby) - the spider will try to lunge towards the player, but it will be stopped by the block. The player can also stand near the edge of the [Spiked Bee Claimer](vicious-bee-egg-claim.md).
+* The Frozen Field Defenders Copy Paste can be used to kill the spider easily, just like any other normal mob.
+* Another method is to charge at the spider, then jump and glide over the spider, though this will require the [Leaf Parachute](parachute.md) or [Hang Glider](glider.md).
 
 ## Trivia
 
@@ -102,12 +102,12 @@ Possible:
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -127,14 +127,14 @@ Possible:
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

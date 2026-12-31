@@ -1,19 +1,19 @@
 ---
-title: "Tabby Bee"
+title: "Calico Bee"
 tags: ["Bees", "Colorless", "Event"]
 ---
 
-# Tabby Bee
+# Calico Bee
 
 <div class="bee-infobox bee-rarity-event">
-<div class="bee-infobox-title">Tabby Bee</div>
+<div class="bee-infobox-title">Calico Bee</div>
 <div class="bee-infobox-tabs">
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
-<div class="bee-infobox-image bee-tab-original"><img alt="Tabby Bee" src="img/Tabby_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Tabby Bee" src="img/Gifted_Tabby_Bee.png" width="150"></div>
+<label for="bee-tab-gifted">Blessed</label>
+<div class="bee-infobox-image bee-tab-original"><img alt="Calico Bee" src="img/Tabby_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Calico Bee" src="img/Gifted_Tabby_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"This affectionate bee was raised by cats. It becomes a better worker as it warms up to you."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
@@ -30,35 +30,35 @@ tags: ["Bees", "Colorless", "Event"]
 </div>
 </div>
 
-**Tabby Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Tabby Bee Egg](egg.md#Tabby_Bee_Egg), which is currently available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
+**Calico Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Calico Bee Egg](egg.md#Tabby_Bee_Egg), which is currently available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
-Like all other Event bees, this bee does not have a favorite treat, and the only way to make it gifted is by feeding it a [Star Treat](star-treat.md), [Gingerbread Bears](gingerbread-bear.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](star-treat.md), [Gingerbread Cubs](gingerbread-bear.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Tabby Bee likes the [Spider Field](spider-field.md) and [Clover Field](clover-field.md). It dislikes the [Cactus Field](cactus-field.md).
+Calico Bee likes the [Spider Field](spider-field.md) and [Clover Field](clover-field.md). It dislikes the [Cactus Field](cactus-field.md).
 
 ## Stats
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 160 [Honey](honey.md) in 3 seconds.
 * +40% [Energy](energy.md), +15% [Movespeed](stats.md#Speed), +25% Convert Speed, +3 [Attack](stats.md#Attack), up to +1680 [Convert Amount](system-page.md#Convert_Amount), up to +100 [Gather Amount](stats.md#Gather_Amount).
-* 🌟 [Gifted Hive Bonus](gifted-bee.md): +50% [Critical Power](system-page.md#Critical_Power).
+* 🌟 [Blessed Hive Bonus](gifted-bee.md): +50% [Critical Power](system-page.md#Critical_Power).
 
-Unlike other bees, this bee has a unique perk: its stats increase permanently with the collection of Tabby Love [tokens](ability-tokens.md). At the cap of 1,000 Tabby Love, this bee's maximum stats are:
+Unlike other bees, this bee has a unique perk: its stats increase permanently with the collection of Calico Pride [tokens](ability-tokens.md). At the cap of 1,000 Calico Pride, this bee's maximum stats are:
 
 * Collects 110 Pollen in 4 seconds.
 * Makes 1,760 [Honey](honey.md) in 3 seconds.
-* Collects 88 Pollen from 3 lines of 4 flowers with Scratch (1,056 pollen).
+* Collects 88 Pollen from 3 lines of 4 flowers with Claw Swipe (1,056 pollen).
 
 ### Abilities
 
-* <img alt="Scratch" src="img/Scratch.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Scratch](ability-tokens.md#Scratch)** Collects 7 (+1 per lvl) Pollen from 3 lines of 4 [Flowers](flowers.md). If Gifted, Scratch always does Critical hits.
-* <img alt="Tabby Love" src="img/Tabby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Tabby Love](ability-tokens.md#Tabby_Love)** Permanently grants Tabby Bee +1% Gather Amount, Convert Amount, and pollen from Scratch. Stacks up to 1,000 times.
-  * If at max stacks, Tabby Love grants Tabby Blessing, giving +1% Critical Chance and +25% Critical Power for 20 seconds (+2s per level). If Gifted, it grants Tabby Blessing+, which adds +1% Super-Crit Chance as well.
+* <img alt="Claw Swipe" src="img/Scratch.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Claw Swipe](ability-tokens.md#Scratch)** Collects 7 (+1 per lvl) Pollen from 3 lines of 4 [Flowers](flowers.md). If Blessed, Claw Swipe always does Critical hits.
+* <img alt="Calico Pride" src="img/Tabby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Calico Pride](ability-tokens.md#Tabby_Love)** Permanently grants Calico Bee +1% Gather Amount, Convert Amount, and pollen from Claw Swipe. Stacks up to 1,000 times.
+  * If at max stacks, Calico Pride grants Calico Pride Bonus, giving +1% Critical Chance and +25% Critical Power for 20 seconds (+2s per level). If Blessed, it grants Calico Pride Bonus+, which adds +1% Super-Crit Chance as well.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Tabby Bee has a base pollen collection of <b>10 </b> in <b>4 seconds</b>. 
+<p>Calico Bee has a base pollen collection of <b>10 </b> in <b>4 seconds</b>. 
 </p><p>That's equivalent to 2.5  per second. 
 </p><p>(<b>20 </b> in <b>4 seconds</b> with x2 Bee Pollen gamepass)
 </p>
@@ -74,8 +74,8 @@ Unlike other bees, this bee has a unique perk: its stats increase permanently wi
 </td><td colspan="2">with Critical Hit
 </td></tr>
 <tr>
-<td>without Melody
-</td><td>with Melody
+<td>without Crescendo
+</td><td>with Crescendo
 </td></tr>
 <tr>
 <td>Single
@@ -112,7 +112,7 @@ Unlike other bees, this bee has a unique perk: its stats increase permanently wi
 <table style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #FFB75E, #ED8F03); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Tabby Bee can make <b>160 <span typeof="mw:Error mw:File"></span></b> in <b>3 seconds</b>!
+<p>Calico Bee can make <b>160 <span typeof="mw:Error mw:File"></span></b> in <b>3 seconds</b>!
 </p><p>That's equivalent to <b>53.33333 <span typeof="mw:Error mw:File"></span> per second</b>.
 </p><p>(<b>160 <span typeof="mw:Error mw:File"></span> in 1.5 seconds</b> with x2 Honeymaking Speed)
 </p>
@@ -309,34 +309,34 @@ Unlike other bees, this bee has a unique perk: its stats increase permanently wi
 
 ## Stickers
 
-Tabby Bee has no working sticker drop of its own.
+Calico Bee has no working sticker drop of its own.
 
-<p class="game-bug"><b>Game bug:</b> The Tabby Scratch sticker says it comes from collecting Tabby Love at max stacks while a Stinger is active, but nothing in the game gives it, so it can't be obtained.</p>
+<p class="game-bug"><b>Game bug:</b> The Calico Claw Swipe sticker says it comes from collecting Calico Pride at max stacks while a Stinger is active, but nothing in the game gives it, so it can't be obtained.</p>
 
-<p class="game-bug"><b>Game bug:</b> The Tabby From Behind sticker says it comes from feeding a Moon Charm at max Tabby Love, but the game never rolls stickers when you feed a bee, so this way doesn't work.</p>
+<p class="game-bug"><b>Game bug:</b> The Calico From Behind sticker says it comes from feeding a Moon Cake at max Calico Pride, but the game never rolls stickers when you feed a bee, so this way doesn't work.</p>
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).
 
 ## Trivia
 
-* When Tabby Bee was added, the maximum Tabby Love stack was mistakenly set to 500. This mistake was fixed in a later update.
-* Tabby Bee cost 250 [Tickets](ticket.md) when it was originally released.
-* There used to be an [Easter Egg](easter-eggs.md#Tabby_Bee_Block_(Removed)) behind the hives, which was a block with a distorted photo of Tabby Bee on it. It was removed around 2 June 2018. This was possibly a hint for one of the [codes](codes.md), more specifically, "Meow", which gave five tickets before it expired.
-* Tabby Bee is one of three bees to have an official plush on the [Official Bee Swarm Simulator Website](https://shop.beeswarm.com/), the others being [Basic Bee](basic-bee.md) and [Vicious Bee](vicious-bee.md).
-* Because of a timer glitch that stopped players from buying it early, Tabby Bee returned on sale between June 2 and June 6, 2018.
-* Tabby Bee was the third Event bee to be added to the game, after [Photon Bee](photon-bee.md) and [Bear Bee](bear-bee.md) respectively.
-* This bee, Bear Bee, [Gummy Bee](gummy-bee.md), [Puppy Bee](puppy-bee.md), [Festive Bee](festive-bee.md), [Windy Bee](windy-bee.md), [and Digital Bee](digital-bee.md) are the only Event bees which can be a first edition bee when hatching them during its first release in-game.
-* Tabby Bee, Bear Bee, Gummy Bee, Festive Bee, Photon Bee, [Tadpole Bee](tadpole-bee.md), and [Vicious Bee](vicious-bee.md) are the only bees to have a gifted bonus that affects their signature ability.
-* The player's tabby love stack will not be removed if the player transforms Tabby Bee in any way.
-* Before the May 23, 2024 update, if the player already had max Tabby Love (x1000) and collected another one, it would neither increase the existing buff nor have any effect.
-* Tabby Bee is a reference to Onett's real-life cat named Sam. This is hinted in one of [Onett's](onett.md) dialogues in his star journey [quests](quests.md), and later confirmed on Discord.
-* Tabby Bee, along with Basic Bee and [Rascal Bee](rascal-bee.md), are Onett's favorite bees.
-* Tabby Bee is mentioned in [Panda Bear](panda-bear.md)'s dialogue during his Ultimate Ant Annihilation 1 quest. As Tabby Bee's description says, he states that Tabby Bee was raised by cats.
-* Tabby Bee is one of the few bees based off from animals other than just bees, the others being [Lion Bee](lion-bee.md), [Tadpole Bee](tadpole-bee.md), Puppy Bee, and Bear Bee.
-* Tabby Bee, despite having a 50% energy increase compared to Basic bee listed in its stats, has a base energy of 28, which is only comparable to a 40% energy increase.
-* Tabby Bee can have the highest conversion rate in the game at maximum Tabby Love.
-* This was one of the few bees that could have been summoned from [Onett's Lid Art](onett-s-lid-art.md).
-  * If a Tabby Bee from Onett's Lid Art produced a tabby love token, the buff would not be removed after the Tabby Bee despawns.
+* When Calico Bee was added, the maximum Calico Pride stack was mistakenly set to 500. This mistake was fixed in a later update.
+* Calico Bee cost 250 [Tickets](ticket.md) when it was originally released.
+* There used to be an [Easter Egg](easter-eggs.md#Tabby_Bee_Block_(Removed)) behind the hives, which was a block with a distorted photo of Calico Bee on it. It was removed around 2 June 2018. This was possibly a hint for one of the [codes](codes.md), more specifically, "Meow", which gave five tickets before it expired.
+* Calico Bee is one of three bees to have an official plush on the [Official Bee Swarm Simulator Website](https://shop.beeswarm.com/), the others being [Starter Bee](basic-bee.md) and [Spiked Bee](vicious-bee.md).
+* Because of a timer glitch that stopped players from buying it early, Calico Bee returned on sale between June 2 and June 6, 2018.
+* Calico Bee was the third Event bee to be added to the game, after [Electron Bee](photon-bee.md) and [Cub Bee](bear-bee.md) respectively.
+* This bee, Cub Bee, [Jelly Bee](gummy-bee.md), [Doggy Bee](puppy-bee.md), [Jolly Bee](festive-bee.md), [Gale Bee](windy-bee.md), [and Cyber Bee](digital-bee.md) are the only Event bees which can be a first edition bee when hatching them during its first release in-game.
+* Calico Bee, Cub Bee, Jelly Bee, Jolly Bee, Electron Bee, [Polliwog Bee](tadpole-bee.md), and [Spiked Bee](vicious-bee.md) are the only bees to have a blessed bonus that affects their signature ability.
+* The player's calico pride stack will not be removed if the player transforms Calico Bee in any way.
+* Before the May 23, 2024 update, if the player already had max Calico Pride (x1000) and collected another one, it would neither increase the existing buff nor have any effect.
+* Calico Bee is a reference to Chicken's real-life cat named Sam. This is hinted in one of [Chicken's](onett.md) dialogues in his star journey [quests](quests.md), and later confirmed on Discord.
+* Calico Bee, along with Starter Bee and [Scamp Bee](rascal-bee.md), are Chicken's favorite bees.
+* Calico Bee is mentioned in [Bambo](panda-bear.md)'s dialogue during his Ultimate Ant Annihilation 1 quest. As Calico Bee's description says, he states that Calico Bee was raised by cats.
+* Calico Bee is one of the few bees based off from animals other than just bees, the others being [Lionel Bee](lion-bee.md), [Polliwog Bee](tadpole-bee.md), Doggy Bee, and Cub Bee.
+* Calico Bee, despite having a 50% energy increase compared to Basic bee listed in its stats, has a base energy of 28, which is only comparable to a 40% energy increase.
+* Calico Bee can have the highest conversion rate in the game at maximum Calico Pride.
+* This was one of the few bees that could have been summoned from [Chicken's Lid Art](onett-s-lid-art.md).
+  * If a Calico Bee from Chicken's Lid Art produced a calico pride token, the buff would not be removed after the Calico Bee despawns.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -345,27 +345,27 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 <tr>
 <th class="NavCategory">Common &amp; Rare
 </th>
-<td class="NavLinks NavLinksRare"><b><img alt="Basic Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Basic Bee</a> • <img alt="Bomber Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Bomber Bee</a>  • <img alt="Brave Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Brave Bee</a> • <img alt="Bumble Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Bumble Bee</a> • <img alt="Cool Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Cool Bee</a> • <img alt="Hasty Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Hasty Bee</a> • <img alt="Looker Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Looker Bee</a> • <img alt="Rad Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Rad Bee</a> • <img alt="Rascal Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Rascal Bee</a> • <img alt="Stubborn Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Stubborn Bee</a></b>
+<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Groovy Bee</a> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Epic
 </th>
-<td class="NavLinks NavLinksEpic"><b><img alt="Bubble Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Bubble Bee</a> • <img alt="Bucko Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Bucko Bee</a> • <img alt="Commander Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Commander Bee</a> • <img alt="Demo Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Demo Bee</a> • <img alt="Exhausted Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Exhausted Bee</a> • <img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a> • <img alt="Frosty Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Frosty Bee</a> • <img alt="Honey Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Honey Bee</a> • <img alt="Rage Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Rage Bee</a> • <img alt="Riley Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Riley Bee</a> • <img alt="Shocked Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Shocked Bee</a></b>
+<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Legendary
 </th>
-<td class="NavLinks NavLinksLegend"><b><img alt="Baby Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Baby Bee</a> • <img alt="Carpenter Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Carpenter Bee</a> • <img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a> • <img alt="Diamond Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Diamond Bee</a> • <img alt="Lion Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lion Bee</a> • <img alt="Music Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Music Bee</a> • <img alt="Ninja Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Ninja Bee</a> • <img alt="Shy Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Shy Bee</a></b>
+<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Newborn Bee</a> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Timid Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mythic
 </th>
-<td class="NavLinks NavLinksMythic"><b><img alt="Buoyant Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Buoyant Bee</a> • <img alt="Fuzzy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fuzzy Bee</a> • <img alt="Precise Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Precise Bee</a> • <img alt="Spicy Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Spicy Bee</a> • <img alt="Tadpole Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Tadpole Bee</a> • <img alt="Vector Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Vector Bee</a></b>
+<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fluffy Bee</a> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Prism Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event
 </th>
-<td class="NavLinks NavLinksEvent"><b><img alt="Bear Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Bear Bee</a> • <img alt="Cobalt Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Cobalt Bee</a> • <img alt="Crimson Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Crimson Bee</a> • <img alt="Digital Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Digital Bee</a> • <img alt="Festive Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Festive Bee</a> • <img alt="Gummy Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Gummy Bee</a> • <img alt="Photon Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Photon Bee</a> • <img alt="Puppy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Puppy Bee</a> • <img alt="Tabby Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <strong class="mw-selflink selflink">Tabby Bee</strong> • <img alt="Vicious Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Vicious Bee</a> • <img alt="Windy Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Windy Bee</a></b>
+<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Cub Bee</a> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <strong class="mw-selflink selflink">Calico Bee</strong> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>
 
 ## All bees

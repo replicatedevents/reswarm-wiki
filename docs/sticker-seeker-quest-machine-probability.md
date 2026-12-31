@@ -1904,7 +1904,7 @@ Show/hide table
 <td>6.074%
 </td></tr>
 <tr>
-<td>4-Pronged Vector Bee
+<td>4-Pronged Prism Bee
 </td>
 <td>-
 </td>

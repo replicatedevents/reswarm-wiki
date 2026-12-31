@@ -9,25 +9,25 @@ tags: ["Mobs"]
 
 There are many different kinds of **enemies/creatures/monsters** (colloquially called “**mobs**”) in [Re://:Swarm](re-swarm.md).
 
-The most abundant mob in terms of spawn points is the [rhino beetle](rhino-beetle.md), as there are five spawn points for them in the game, with [Ladybugs](ladybug.md) being the second, with four spawn points. The mob with the longest spawn time is the [Stump Snail](stump-snail.md), respawning in 96 hours.
+The most abundant mob in terms of spawn points is the [rhino beetle](rhino-beetle.md), as there are five spawn points for them in the game, with [Ladybugs](ladybug.md) being the second, with four spawn points. The mob with the longest spawn time is the [Mossback Turtle](stump-snail.md), respawning in 96 hours.
 
-The 8 entities that can attack other mobs are [bees](bees.md), [flames](flame.md), [frogs](frog.md), [Rogue Vicious Bee](rogue-vicious-bee.md), [Wild Windy Bee](wild-windy-bee.md), [abilities](ability-tokens.md), [passives](passive-abilities.md), [coconuts](coconut.md), and the coal summoned from the [Naughty List](naughty-list.md) during Beesmas. One method for defeating mobs that reliably works for any mob that defends a field (everything other than the [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), [cave monsters](cave-monster.md), [Stick Bug](stick-bug.md), [Rogue Vicious Bee](rogue-vicious-bee.md), [Wild Windy Bee](wild-windy-bee.md), and the [Commando Chick](chicks.md#Commando_Chick)), with the exception of the [Coconut Crab](coconut-crab.md) and [Mondo Chick](chicks.md#Mondo_Chick), is to jump continuously. It is one of the glitches where when jumping, mobs will freeze and not attack which leads to the player's bees thinking the mob isn't a threat and not attack it. Players would have to make sure their bees "know" to attack a mob before starting to jump - if the mob has not started attacking them - by waiting for their bees to begin attacking the mob before jumping.
+The 8 entities that can attack other mobs are [bees](bees.md), [flames](flame.md), [frogs](frog.md), [Rogue Spiked Bee](rogue-vicious-bee.md), [Wild Gale Bee](wild-windy-bee.md), [abilities](ability-tokens.md), [passives](passive-abilities.md), [coconuts](coconut.md), and the coal summoned from the [Naughty List](naughty-list.md) during Beesmas. One method for defeating mobs that reliably works for any mob that defends a field (everything other than the [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), [cave monsters](cave-monster.md), [Stick Bug](stick-bug.md), [Rogue Spiked Bee](rogue-vicious-bee.md), [Wild Gale Bee](wild-windy-bee.md), and the [Commando Chick](chicks.md#Commando_Chick)), with the exception of the [Coconut Crab](coconut-crab.md) and [Mondo Chick](chicks.md#Mondo_Chick), is to jump continuously. It is one of the glitches where when jumping, mobs will freeze and not attack which leads to the player's bees thinking the mob isn't a threat and not attack it. Players would have to make sure their bees "know" to attack a mob before starting to jump - if the mob has not started attacking them - by waiting for their bees to begin attacking the mob before jumping.
 
-Before the 2019-02-01 update, rewards from defeating any mob were sent to the player's inventory right after the mob was defeated. After the update, the mobs were altered to drop a ring of tokens around it instead ([battle points](battle-points.md) do not spawn as tokens). Other players cannot collect tokens dropped by the mob if the mob was not spawned by them. The tokens can be collected by a [token link](ability-tokens.md#Token_Link), unless the rewards are from public mobs, meaning other players can collect the drops regardless of whether they attacked it or not.
+Before the 2019-02-01 update, rewards from defeating any mob were sent to the player's inventory right after the mob was defeated. After the update, the mobs were altered to drop a ring of tokens around it instead ([battle points](battle-points.md) do not spawn as tokens). Other players cannot collect tokens dropped by the mob if the mob was not spawned by them. The tokens can be collected by a [token magnet](ability-tokens.md#Token_Link), unless the rewards are from public mobs, meaning other players can collect the drops regardless of whether they attacked it or not.
 
 Mobs have levels that are shown next to their name. If a player's bees are at a lower level than the mob they are attacking, they have a higher chance of missing their attacks depending on how far the level of the bee is from the level of the mob being attacked. This means that the lower the level of the bee, the more likely a mob that has a higher level than the bee attacking will deflect or dodge the bee's attacks.
 
 Some mobs are considered passive. This means that they will not attack the player, nor the player will attack them. These include bean bugs, [frogs](frog.md), [fireflies](fireflies.md), with the exception of [Chicks](chicks.md#Chick), [Spotted Chicks](chicks.md#Spotted_Chick), and [Hostage Chicks](chicks.md#Hostage_Chick).
 
-While some mobs are considered bosses, others do not qualify for this designation. These mobs are called mini bosses, distinct from regular mobs but not qualifying as a boss. Wild Windy Bee, Rogue Vicious Bee, [Snowbear](snowbear.md), Commando Chick, and Stump Snail are all in this category.
+While some mobs are considered bosses, others do not qualify for this designation. These mobs are called mini bosses, distinct from regular mobs but not qualifying as a boss. Wild Gale Bee, Rogue Spiked Bee, [Snowbear](snowbear.md), Commando Chick, and Mossback Turtle are all in this category.
 
-Daylight Saving Time will affect the respawn time of the Stump Snail, King Beetle, and Tunnel Bear.
+Daylight Saving Time will affect the respawn time of the Mossback Turtle, King Beetle, and Tunnel Bear.
 
 [Loot Luck](loot-luck.md) has the ability to directly affect the quantity and quality of the rewards that mobs drop upon defeat but will not affect honey dropped by mobs (that is instead affected by [Honey from Tokens](system-page.md#Honey_From_Tokens).)
 
 When the Mondo Chick and Commando Chick use their egg block ability, it will block almost all bees' attacks, even if the bee is the same level or a higher level than it.
 
-Stump Snail has the highest health out of all mobs and does not intentionally attack the player. Instead, it moves in a circle around the edge of the [Stump Field](stump-field.md). However, it will deal damage if the player stands in the front of the snail or in its head. Standing inside the shell will not deal any damage to the player.
+Mossback Turtle has the highest health out of all mobs and does not intentionally attack the player. Instead, it moves in a circle around the edge of the [Stump Field](stump-field.md). However, it will deal damage if the player stands in the front of the snail or in its head. Standing inside the shell will not deal any damage to the player.
 
 From 2022-07-20 to 2022-07-29, there was a Roblox bug that caused mobs to not function properly.
 
@@ -35,7 +35,7 @@ From 2022-07-20 to 2022-07-29, there was a Roblox bug that caused mobs to not fu
 
 Regular mobs stay in certain fields and will attack the player if they enter that field. Once defeated, they will respawn after a period of time.
 
-Monster Respawn Time can lower the time it takes for these mobs to respawn. For example, the Stump Snail normally takes 96 hours or 4 days to respawn, however, if the player owns a [Gifted](gifted-bee.md) [Vicious Bee](vicious-bee.md), then that time is reduced by 15% to 81 hours and 36 minutes or 3.4 days.
+Monster Respawn Time can lower the time it takes for these mobs to respawn. For example, the Mossback Turtle normally takes 96 hours or 4 days to respawn, however, if the player owns a [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md), then that time is reduced by 15% to 81 hours and 36 minutes or 3.4 days.
 
 <table class="wikitable mw-collapsible mw-collapsed" data-collapsetext="Click or Tap to hide" data-expandtext="Click or Tap to expand" style="text-align:center" width="100%">
 <caption style="background-color:#337800; color:white; font-size:125%;">List of Mobs
@@ -135,21 +135,21 @@ Mini-bosses don't necessarily fit the qualities of a regular boss, but exhibit a
 <th>Respawn Time
 </th></tr>
 <tr>
-<td><a href="stump-snail.html">Stump Snail</a>
+<td><a href="stump-snail.html">Mossback Turtle</a>
 </td>
 <td>6
 </td>
 <td><a href="stump-field.html">Stump Field</a>
 </td>
 <td>Enormous health (30,000,000)<br/>
-<p>Doesn't damage the player unless the player goes to Stump Snail's head.
+<p>Doesn't damage the player unless the player goes to Mossback Turtle's head.
 HP saves.
 </p>
 </td>
 <td>4 days
 </td></tr>
 <tr>
-<td><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a>
+<td><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a>
 </td>
 <td>1-12
 </td>
@@ -162,22 +162,22 @@ HP saves.
 </p>
 </td>
 <td>Two different spike attacks. (Targeted, Random.)<br/>
-<p>Has a stronger <a href="gifted-bee.html">gifted</a> version.
+<p>Has a stronger <a href="gifted-bee.html">blessed</a> version.
 </p>
 </td>
 <td>Every 10–30 minutes.<br/>
 <p>Has a higher chance of spawning during <a href="day-night-cycle.html">Night</a>.<br/>
-Guaranteed to be spawned if a <a href="night-bell.html">Night Bell</a> is used. 
+Guaranteed to be spawned if a <a href="night-bell.html">Dusk Bell</a> is used. 
 </p>
 </td></tr>
 <tr>
-<td><a href="wild-windy-bee.html">Wild Windy Bee</a>
+<td><a href="wild-windy-bee.html">Wild Gale Bee</a>
 </td>
 <td>1-20+
 </td>
-<td>All fields in the main area except <a href="stump-field.html">Stump Field</a> (although Onett can summon one here) and <a href="ant-field.html">Ant Field</a>.
+<td>All fields in the main area except <a href="stump-field.html">Stump Field</a> (although Chicken can summon one here) and <a href="ant-field.html">Ant Field</a>.
 </td>
-<td>Two wind attacks. (Tornado, Wind Gust.)
+<td>Two wind attacks. (Whirlwind, Wind Gust.)
 </td>
 <td>Can spawn naturally every two in-game <a href="day-night-cycle.html">Day/Night Cycles</a> or from an offering to the <a href="wind-shrine.html">Wind Shrine</a>.
 </td></tr>
@@ -332,7 +332,7 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </td>
 <td>No
 </td>
-<td><a href="aphid.html#Rage_Aphid">Rage Aphid</a>: Massive damage<br/>
+<td><a href="aphid.html#Rage_Aphid">Fury Aphid</a>: Massive damage<br/>
 <p><a href="aphid.html#Armored_Aphid">Armored Aphid</a>: Greater defense<br/>
 <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a>: Greater health
 </p>
@@ -357,7 +357,7 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </td>
 <td>Yes
 </td>
-<td>Summons <a href="jelly-beans.html">Jelly Bean</a> tokens
+<td>Summons <a href="jelly-beans.html">Candy Bean</a> tokens
 </td></tr>
 <tr>
 <td><a href="cave-monster.html">Cave Monster</a>
@@ -373,9 +373,9 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </p>
 </td></tr>
 <tr>
-<td><a href="cogmower.html">Cogmower</a>
+<td><a href="cogmower.html">Cogbeetle</a>
 </td>
-<td>Any field in the main area except the <a href="ant-field.html">Ant Field</a> while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active.
+<td>Any field in the main area except the <a href="ant-field.html">Ant Field</a> while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active.
 </td>
 <td>6-22
 </td>
@@ -386,9 +386,9 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </p>
 </td></tr>
 <tr>
-<td><a href="cogturret.html">Cogturret</a>
+<td><a href="cogturret.html">Bugapult</a>
 </td>
-<td>Any field in the main area except the <a href="ant-field.html">Ant Field</a> while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active.
+<td>Any field in the main area except the <a href="ant-field.html">Ant Field</a> while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active.
 </td>
 <td>11–22
 </td>
@@ -475,7 +475,7 @@ Targets the player.
 </td>
 <td>All fields.<br/>
 <p>Can be spawned outside fields.<br/>
-Spawned by <a href="tadpole-bee.html">Tadpole Bee</a> or by using a <a href="box-o-frogs.html">Box-O-Frogs</a>. 
+Spawned by <a href="tadpole-bee.html">Polliwog Bee</a> or by using a <a href="box-o-frogs.html">Box-O-Frogs</a>. 
 </p>
 </td>
 <td>N/A
@@ -485,7 +485,7 @@ Spawned by <a href="tadpole-bee.html">Tadpole Bee</a> or by using a <a href="box
 <td>Creates <a href="bubble.html">bubbles</a>.<br/>
 <p>Can collect tokens.<br/>
 Can attack hostile mobs.<br/>
-Has a stronger gifted version.
+Has a stronger blessed version.
 </p>
 </td></tr>
 <tr>
@@ -502,45 +502,45 @@ Has a stronger gifted version.
 </p>
 </td></tr>
 <tr>
-<td><a href="golden-cogmower.html">Golden Cogmower</a>
+<td><a href="golden-cogmower.html">Golden Cogbeetle</a>
 </td>
-<td><a href="clover-field.html">Clover Field</a>, <a href="pineapple-patch.html">Pineapple Patch</a>, <a href="pumpkin-patch.html">Pumpkin Patch</a> or <a href="mountain-top-field.html">Mountain Top Field</a> while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active. (Has a chance to spawn on Rounds, once on 3, 4, 6; another on 12, 13, 14, 16; and lastly one on 21, 22, 23 or 24)
+<td><a href="clover-field.html">Clover Field</a>, <a href="pineapple-patch.html">Pineapple Patch</a>, <a href="pumpkin-patch.html">Pumpkin Patch</a> or <a href="mountain-top-field.html">Mountain Top Field</a> while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active. (Has a chance to spawn on Rounds, once on 3, 4, 6; another on 12, 13, 14, 16; and lastly one on 21, 22, 23 or 24)
 </td>
 <td>6-22
 </td>
 <td>No
 </td>
-<td>Is a rare mob that appears in the <a href="robo-bear-challenge.html">Robo Bear Challenge</a>.<br/>
-<p>Spawns only 3 times during a Robo Bear Challenge.<br/>
-It is the only mob in the Robo Bear Challenge that can drop loot.<br/>
+<td>Is a rare mob that appears in the <a href="robo-bear-challenge.html">M0U23 Challenge</a>.<br/>
+<p>Spawns only 3 times during a M0U23 Challenge.<br/>
+It is the only mob in the M0U23 Challenge that can drop loot.<br/>
 It passively roams around the field destroying flower patches it passes by.<br/>
-It functions similarly to a normal Cogmower.<br/>
+It functions similarly to a normal Cogbeetle.<br/>
 Takes half as much damage from <a href="critical-hits.html">Critical Hits</a>.
 </p>
 </td></tr>
 <tr>
-<td><a href="mechsquito.html">Mechsquito</a>
+<td><a href="mechsquito.html">Buzzkill</a>
 </td>
-<td>Anywhere (including outside of fields) in the main area while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active.
+<td>Anywhere (including outside of fields) in the main area while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active.
 </td>
 <td>1-24
 </td>
 <td>No
 </td>
-<td>Shoots a barrage of small projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Mechsquito Toxin</a> debuff when hit.<br/>
+<td>Shoots a barrage of small projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
 <p>Deals damage upon contact.
 </p>
 </td></tr>
 <tr>
-<td><a href="mega-mechsquito.html">Mega Mechsquito</a>
+<td><a href="mega-mechsquito.html">Mega Buzzkill</a>
 </td>
-<td>Anywhere (including outside of fields) in the main area while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active.
+<td>Anywhere (including outside of fields) in the main area while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active.
 </td>
 <td>13-23
 </td>
 <td>No
 </td>
-<td>Shoots a barrage of 6 projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Mechsquito Toxin</a> debuff when hit.<br/>
+<td>Shoots a barrage of 6 projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
 <p>Deals damage upon contact.<br/>
 Has a long cooldown between shots.
 </p>
@@ -560,9 +560,9 @@ Rewards and pollen scale up by level and rarity.
 </p>
 </td></tr>
 <tr>
-<td><a href="party-cogmower.html">Party Cogmower</a>
+<td><a href="party-cogmower.html">Party Cogbeetle</a>
 </td>
-<td>All fields in the main area except for <a href="coconut-field.html">Coconut Field</a> and <a href="ant-field.html">Ant Field</a>. Summoned through initiating a Robo Party by a player or Onett.
+<td>All fields in the main area except for <a href="coconut-field.html">Coconut Field</a> and <a href="ant-field.html">Ant Field</a>. Summoned through initiating a Robo Party by a player or Chicken.
 </td>
 <td>1-28
 </td>
@@ -571,9 +571,9 @@ Rewards and pollen scale up by level and rarity.
 <td>Is a version of <a href="cogmower.html">Cogmowers</a> exclusive to the Robo Party.
 </td></tr>
 <tr>
-<td><a href="party-cogturret.html">Party Cogturret</a>
+<td><a href="party-cogturret.html">Party Bugapult</a>
 </td>
-<td>All fields in the main area except for <a href="coconut-field.html">Coconut Field</a> and <a href="ant-field.html">Ant Field</a>. Summoned through initiating a Robo Party by  a player or Onett (Exclusive in Rank 5+).
+<td>All fields in the main area except for <a href="coconut-field.html">Coconut Field</a> and <a href="ant-field.html">Ant Field</a>. Summoned through initiating a Robo Party by  a player or Chicken (Exclusive in Rank 5+).
 </td>
 <td>5-27
 </td>
@@ -584,28 +584,28 @@ Rewards and pollen scale up by level and rarity.
 </p>
 </td></tr>
 <tr>
-<td><a href="party-mechsquito.html">Party Mechsquito</a>
+<td><a href="party-mechsquito.html">Party Buzzkill</a>
 </td>
-<td>All fields in the main area except for <a href="coconut-field.html">Coconut Field</a> and <a href="ant-field.html">Ant Field</a>. Summoned through initiating a Robo Party by a player or Onett.
+<td>All fields in the main area except for <a href="coconut-field.html">Coconut Field</a> and <a href="ant-field.html">Ant Field</a>. Summoned through initiating a Robo Party by a player or Chicken.
 </td>
 <td>1-28
 </td>
 <td>No
 </td>
-<td>Shoots a barrage of small projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Mechsquito Toxin</a> debuff when hit.<br/>
+<td>Shoots a barrage of small projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
 <p>Deals damage upon contact.
 </p>
 </td></tr>
 <tr>
-<td><a href="party-mega-mechsquito.html">Party Mega Mechsquito</a>
+<td><a href="party-mega-mechsquito.html">Party Mega Buzzkill</a>
 </td>
-<td>All fields in the main area except for <a href="coconut-field.html">Coconut Field</a> and <a href="ant-field.html">Ant Field</a>. Summoned through initiating a Robo Party by  a player or Onett (Exclusive in Rank 15+).
+<td>All fields in the main area except for <a href="coconut-field.html">Coconut Field</a> and <a href="ant-field.html">Ant Field</a>. Summoned through initiating a Robo Party by  a player or Chicken (Exclusive in Rank 15+).
 </td>
 <td>11-27
 </td>
 <td>No
 </td>
-<td>Shoots a barrage a barrge of 6 projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Mechsquito Toxin</a> debuff when hit. Deals damage upon contact.<br/>
+<td>Shoots a barrage a barrge of 6 projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Buzzkill Toxin</a> debuff when hit. Deals damage upon contact.<br/>
 <p>Has a long cooldown between shots.
 </p>
 </td></tr>

@@ -1,15 +1,15 @@
 ---
-title: "Swift Atomic Treat"
-tags: ["Items", "Inventory", "Treats", "Re://:Swarm"]
+title: "Speed Mutation Sweet"
+tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 ---
 
-# Swift Atomic Treat
+# Speed Mutation Sweet
 
-![Swift Atomic Treat](img/Swift_Atomic_Treat.png){ align=right width=150 }
+![Speed Mutation Sweet](img/Swift_Atomic_Treat.png){ align=right width=150 }
 
 *"Always gives a bee a Movespeed Mutation."*
 
-The **Swift Atomic Treat** is a [treat](treats.md) that always gives a [bee](bees.md) a **Movespeed** [mutation](mutation.md). It works like an [Atomic Treat](atomic-treat.md), but the mutation is always Movespeed instead of a random one.
+The **Speed Mutation Sweet** is a [sweet](treats.md) that always gives a [bee](bees.md) a **Movespeed** [mutation](mutation.md). It works like an [Mutation Sweet](atomic-treat.md), but the mutation is always Movespeed instead of a random one.
 
 ## Effect
 
@@ -28,6 +28,6 @@ The value is random and leans towards the low end, but 7% of the time it rolls t
 
 ## See also
 
-* [Atomic Treat](atomic-treat.md)
+* [Mutation Sweet](atomic-treat.md)
 * [Mutation](mutation.md)
-* [Treats](treats.md)
+* [Sweets](treats.md)

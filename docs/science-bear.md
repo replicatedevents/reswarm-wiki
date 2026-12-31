@@ -1,15 +1,15 @@
 ---
-title: "Science Bear"
+title: "Professor Buck"
 tags: ["NPC", "Bears", "Quest Giver"]
 ---
 
-# Science Bear
+# Professor Buck
 
-![Science Bear](img/bears/Science_Bear.png){ align=right width=150 }
+![Professor Buck](img/bears/Science_Bear.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>
-<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Science Bear</b>
+<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Professor Buck</b>
 </td></tr>
 <tr>
 <td colspan="2"><center> <span typeof="mw:Error mw:File"></span></center>
@@ -86,15 +86,15 @@ tags: ["NPC", "Bears", "Quest Giver"]
 </tbody></table>
 </td></tr></tbody></table>
 
-**Science Bear** is a [quest giver](quest-givers.md), and one of the eight permanent quest bears that can be accessed in the game, the others being [Black Bear](black-bear.md), [Brown Bear](brown-bear.md), [Mother Bear](mother-bear.md), [Panda Bear](panda-bear.md), [Dapper Bear](dapper-bear.md), [Polar Bear](polar-bear.md), and [Spirit Bear](spirit-bear.md).
+**Professor Buck** is a [quest giver](quest-givers.md), and one of the eight permanent quest bears that can be accessed in the game, the others being [Honey Bear](black-bear.md), [Ted](brown-bear.md), [Miss Buttercup](mother-bear.md), [Bambo](panda-bear.md), [Madame Velvet](dapper-bear.md), [Chef Penny](polar-bear.md), and [Mrs. Petalita](spirit-bear.md).
 
-He is the fifth quest bear to be reached in the game. To reach Science Bear, the player must have a minimum of 10 [bees](bees.md) to pass the [Brave Bee Gate](brave-bee-gate.md).
+He is the fifth quest bear to be reached in the game. To reach Professor Buck, the player must have a minimum of 10 [bees](bees.md) to pass the [Valor Bee Gate](brave-bee-gate.md).
 
-Science Bear is located under the [Red Teleporter](red-teleporter.md) destination, and next to the [Yellow Cannon](yellow-cannon.md) after going up the ramp between the [Instant Converter](instant-converter.md) and the [Magic Bean Shop](magic-bean-shop.md).
+Professor Buck is located under the [Red Teleporter](red-teleporter.md) destination, and next to the [Yellow Cannon](yellow-cannon.md) after going up the ramp between the [Instant Converter](instant-converter.md) and the [Wonder Bean Shop](magic-bean-shop.md).
 
 ## Quests
 
-Science Bear's quests require defeating [Mobs](mobs.md), discovering bees, and collecting [Pollen](pollen.md), [Goo](goo.md), [Ability Tokens](ability-tokens.md), and [Badges](badges.md). In return, he will give [Honey](honey.md) and a stack of *[Science Enhancement](buffs-debuffs.md#From_NPCs)*, which increases the player's bees' honey production rate by 25%. He may also give other items and crafting resources.
+Professor Buck's quests require defeating [Mobs](mobs.md), discovering bees, and collecting [Pollen](pollen.md), [Goo](goo.md), [Ability Tokens](ability-tokens.md), and [Badges](badges.md). In return, he will give [Honey](honey.md) and a stack of *[Science Enhancement](buffs-debuffs.md#From_NPCs)*, which increases the player's bees' honey production rate by 25%. He may also give other items and crafting resources.
 
 There are 16 quests in the initial series and 15 in the [Translator](translator.md) series which is a total of 31 different quests. He gives a translator on the 21st, 26th, and 31st quest.
 
@@ -107,7 +107,7 @@ There are 16 quests in the initial series and 15 in the [Translator](translator.
 <tbody><tr>
 <th><i>Science Enhancement</i>
 </th><th>Production Rate
-</th><th><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Honey per second (Basic Bee)</span>
+</th><th><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Honey per second (Starter Bee)</span>
 </th></tr>
 <tr>
 <td>1
@@ -193,7 +193,7 @@ There are 16 quests in the initial series and 15 in the [Translator](translator.
 <tbody><tr>
 <th><i>Science Enhancement</i>
 </th><th>Production Rate
-</th><th><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Honey per second (Basic Bee)</span>
+</th><th><span style="border-bottom:1px dotted gray;cursor:help;" title="value still varies on other bees">Honey per second (Starter Bee)</span>
 </th></tr>
 <tr>
 <td>17
@@ -279,7 +279,7 @@ The formula for the Production Rate is as follows:
 
 25(*n*+1)%, where *n* is the Level of Science Enhancement.
 
-The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
+The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 
 5(*n*+5)%, where *n* is the Level of Science Enhancement.
 
@@ -455,7 +455,7 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 240,000 Blue Pollen.</li>
 <li>Collect 240,000 Pollen from the Clover Field.</li>
 <li>Collect 100 Red <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
-<li>Collect 100 Blue Boost Tokens.</li></ul>
+<li>Collect 100 Blue Bloom Tokens.</li></ul>
 </td>
 <td>229,558 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
@@ -502,8 +502,8 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 820,020 Blue Pollen.</li>
 <li>Collect 720,020 White Pollen.</li>
 <li>Collect 320,020 Pollen from the Sunflower Field.</li>
-<li>Collect 100 <a href="ability-tokens.html#Haste">Haste Tokens</a>.</li>
-<li>Collect 100 <a href="ability-tokens.html#Focus">Focus Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
 <li>Defeat 3 Spiders.</li></ul>
 </td>
 <td>453,236 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -519,7 +519,7 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 1,818,181 Red Pollen.</li>
 <li>Collect 636,363 Pollen from the Strawberry Field.</li>
 <li>Collect 424,242 Pollen from the Mushroom Field.</li>
-<li>Collect 313 Red Boost Tokens.</li>
+<li>Collect 313 Red Bloom Tokens.</li>
 <li>Defeat 16 Ladybugs.</li>
 <li>Defeat 10 Scorpions.</li></ul>
 </td>
@@ -548,13 +548,13 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Earn 2 Battle Badges.</li>
 <li>Earn 2 Bamboo Badges.</li>
 <li>Collect 2,525,252 Pollen from the Bamboo Field.</li>
-<li>Collect 524 Blue Boost Tokens.</li>
+<li>Collect 524 Blue Bloom Tokens.</li>
 <li>Defeat 24 Rhino Beetles.</li></ul>
 </td>
 <td>700,127 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 6x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-1x <img alt="Enzymes" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+1x <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </p>
 </td></tr>
 <tr>
@@ -566,13 +566,13 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 100 Strawberry Tokens.</li>
 <li>Collect 100 Pineapple Tokens.</li></ul>
 </td>
-<td>1x <a href="magic-bean.html">Magic Bean</a> (Upon receiving quest)
+<td>1x <a href="magic-bean.html">Wonder Bean</a> (Upon receiving quest)
 <hr/>
 <p><br/>
 870,588 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 1x <i>Science Enhancement</i><br/>
 7x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-1x <img alt="Oil" height="35" src="img/Oil.png" width="35"/><a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+1x <img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </p>
 </td></tr>
 <tr>
@@ -588,8 +588,8 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>1,131,988 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 8x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-1x <img alt="Red Extract" height="35" src="img/Red_Extract.png" width="35"/><a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
-1x <img alt="Blue Extract" height="35" src="img/Blue_Extract.png" width="35"/><a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Extracts</span></a>
+1x <img alt="Red Jam" height="35" src="img/Red_Extract.png" width="35"/><a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
+1x <img alt="Blue Jam" height="35" src="img/Blue_Extract.png" width="35"/><a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a>
 </p>
 </td></tr>
 <tr>
@@ -608,7 +608,7 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>1,451,369 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 9x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-1x <img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a>
+1x <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </p>
 </td></tr>
 <tr>
@@ -617,7 +617,7 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>
 <ul><li>Discover 25 Bee Types.</li>
 <li>Earn 10 Hotshot Badges</li>
-<li>Collect 250 Token Link Tokens.</li>
+<li>Collect 250 Token Magnet Tokens.</li>
 <li>Collect 5,000,000 Pollen from the Dandelion Field.</li>
 <li>Craft 50 Ingredients with the Blender.</li>
 <li>Defeat 50 <a href="ants.html">Ants</a>.</li></ul>
@@ -635,14 +635,14 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <ul><li>Discover 26 Bee Types.</li>
 <li>Collect 77 <a href="sparkles.html">Sparkles</a> Tokens.</li>
 <li>Collect 7,777,777 Pollen from the Clover Field.</li>
-<li>Defeat 7 <a href="rogue-vicious-bee.html">Vicious Bees</a>.</li>
+<li>Defeat 7 <a href="rogue-vicious-bee.html">Spiked Bees</a>.</li>
 <li>Craft 7 Ingredients with the Blender.</li>
-<li>Use 7 Royal Jellies.</li></ul>
+<li>Use 7 Royal Serums.</li></ul>
 </td>
 <td>2,685,452 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 11x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-13x <img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jellies</span></a>
+13x <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a>
 </p>
 </td></tr>
 <tr>
@@ -662,8 +662,8 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>3,275,822 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 12x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-5x <img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jellies</span></a><br/>
-1x <img alt="Glue" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+5x <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/>
+1x <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </p>
 </td></tr>
 <tr>
@@ -681,8 +681,8 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>4,669,201 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 13x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-3000x <img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a><br/>
-1x <img alt="Magic Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a>
+3000x <img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
+1x <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </p>
 </td></tr>
 <tr>
@@ -692,8 +692,8 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <ul><li>Discover 29 Bee Types.</li>
 <li>Collect 2,000 Red Ability Tokens.</li>
 <li>Collect 2,000 Blue Ability Tokens.</li>
-<li>Collect 200 Red Boost Tokens.</li>
-<li>Collect 200 Blue Boost Tokens.</li>
+<li>Collect 200 Red Bloom Tokens.</li>
+<li>Collect 200 Blue Bloom Tokens.</li>
 <li>Collect 2,000,000 Pollen from the Clover Field.</li>
 <li>Collect 2,000,000 Pollen from the Spider Field.</li>
 <li>Collect 2,000,000 Pollen from the Bamboo Field.</li>
@@ -713,9 +713,9 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>14,142,135<img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 14x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a> <br/>
-1x <img alt="Oil" height="35" src="img/Oil.png" width="35"/><a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a><br/>
-1x <img alt="Enzymes" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a><br/>
-1x <img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a>
+1x <img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
+1x <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
+1x <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </p>
 </td></tr>
 <tr>
@@ -723,7 +723,7 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 </td>
 <td>
 <ul><li>Discover 30 Bee Types.</li>
-<li>Obtain a Carpenter Bee.</li>
+<li>Obtain a Timber Bee.</li>
 <li>Collect 200 Sunflower Seed Tokens.</li>
 <li>Collect 400 Pineapple Tokens.</li>
 <li>Collect 40,000,000 White Pollen.</li>
@@ -731,13 +731,13 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 800,000 Goo from the Bamboo Field.</li>
 <li>Collect 800,000 Goo from the Pineapple Patch.</li>
 <li>Collect 16,000 Ability Tokens.</li>
-<li>Use 32 Royal Jellies.</li>
+<li>Use 32 Royal Serums.</li>
 <li>Craft 64 Ingredients with the Blender.</li>
-<li>Collect 1,280 Focus Tokens.</li></ul>
+<li>Collect 1,280 Keen Eye Tokens.</li></ul>
 </td>
 <td>25,600,000 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>15x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-1x <img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a><br/>
+1x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 1x <img alt="Translator" height="35" src="img/Translator.png" width="35"/><a href="translator.html"><span class="color-template color-template-translator color-template-background-clip">Translator</span></a><br/>
 1x <i>Science Enhancement</i>
 </p>
@@ -750,11 +750,11 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 44,444,444 Pollen from the Cactus Field.</li>
 <li>Collect 44,444,444 Pollen from the Spider Field.</li>
 <li>Collect 444,444 Pollen from the <a href="ant-field.html">Ant Field</a>.</li>
-<li>Feed 44 Moon Charms to your Bees.</li>
+<li>Feed 44 Moon Cakes to your Bees.</li>
 <li>Use 4 <a href="stinger.html">Stingers</a>.</li>
-<li>Use 1 <a href="enzymes.html">Enzymes</a>.</li>
-<li>Use 1 Oil.</li>
-<li>Collect 44 Inspire Tokens.</li>
+<li>Use 1 <a href="enzymes.html">Catalyst</a>.</li>
+<li>Use 1 Sunflower Oil.</li>
+<li>Collect 44 Rally Tokens.</li>
 <li>Defeat 44 Fire Ants.</li>
 <li>Craft 44 Ingredients with the Blender.</li>
 <li>Defeat 1 <a href="king-beetle.html">King Beetle</a>.</li></ul>
@@ -762,7 +762,7 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>44,444,453 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 16x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-3x <img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a>
+3x <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </p>
 </td></tr>
 <tr>
@@ -775,7 +775,7 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>51,000,041 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 17x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-3x <img alt="Red Extract" height="35" src="img/Red_Extract.png" width="35"/><a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a>
+3x <img alt="Red Jam" height="35" src="img/Red_Extract.png" width="35"/><a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a>
 </p>
 </td></tr>
 <tr>
@@ -786,21 +786,21 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 330,000,000 White Pollen.</li>
 <li>Collect 11,000,000 Goo.</li>
 <li>Defeat 110 <a href="army-ant.html">Army Ants</a>.</li>
-<li>Collect 5,500 Bomb Tokens.</li>
-<li>Collect 3,300 Token Link Tokens.</li>
+<li>Collect 5,500 Blast Tokens.</li>
+<li>Collect 3,300 Token Magnet Tokens.</li>
 <li>Collect 880 Mark Tokens.</li>
 <li>Collect 440 Tokens from Sparkles.</li>
 <li>Use the <a href="strawberry-dispenser.html">Strawberry Dispenser</a> 3 Times.</li>
 <li>Use <a href="blueberry-dispenser.html">Blueberry Dispenser</a> 3 Times.</li>
-<li>Use <a href="glue-dispenser.html">Glue Dispenser</a> 1 Time.</li>
+<li>Use <a href="glue-dispenser.html">Taffy Dispenser</a> 1 Time.</li>
 <li>Craft 22 Ingredients with the Blender.</li>
-<li>Defeat 5 Vicious Bees.</li>
+<li>Defeat 5 Spiked Bees.</li>
 <li>Defeat 1 <a href="tunnel-bear.html">Tunnel Bear</a>.</li></ul>
 </td>
 <td>101,101,111 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 18x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-3x <img alt="Enzymes" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+3x <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </p>
 </td></tr>
 <tr>
@@ -817,7 +817,7 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <td>132,471,795 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <i>Science Enhancement</i><br/>
 19x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-3x <img alt="Magic Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a>
+3x <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </p>
 </td></tr>
 <tr>
@@ -830,13 +830,13 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 268,435,456 Pollen from the Pumpkin Patch.</li>
 <li>Collect 4,096 Honey Tokens.</li>
 <li>Collect 4,096 Boost Tokens.</li>
-<li>Collect 4,096 Focus Tokens.</li>
-<li>Collect 512 Melody Tokens.</li>
-<li>Collect 512 Rage Tokens.</li>
-<li>Feed 101 Moon Charms to your Bees.</li>
-<li>Use 10 Glue.</li>
-<li>Use 10 Blue Extracts.</li>
-<li>Use 10 Red Extracts.</li>
+<li>Collect 4,096 Keen Eye Tokens.</li>
+<li>Collect 512 Crescendo Tokens.</li>
+<li>Collect 512 Fury Tokens.</li>
+<li>Feed 101 Moon Cakes to your Bees.</li>
+<li>Use 10 Taffy.</li>
+<li>Use 10 Blue Jams.</li>
+<li>Use 10 Red Jams.</li>
 <li>Craft 101 Ingredients with the blender.</li>
 <li>Defeat 101 Rhino Beetles.</li>
 <li>Defeat 10 Werewolves.</li>
@@ -846,12 +846,12 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <p>1x <i>Science Enhancement</i><br/>
 20x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 1x <img alt="Translator" height="35" src="img/Translator.png" width="35"/><a href="translator.html"><span class="color-template color-template-translator color-template-background-clip">Translator</span></a><br/>
-10,000x <img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a><br/>
-2x <img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a><br/>
-4x <img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a><br/>
-4x <img alt="Enzymes" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a><br/>
+10,000x <img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
+2x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+4x <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
+4x <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
 <br/>
-4x <img alt="Glue" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+4x <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </p>
 </td></tr>
 <tr>
@@ -864,13 +864,13 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <li>Collect 1,010,101,010 Pollen from the Pumpkin Patch.</li>
 <li>Collect 10,101 Honey Tokens.</li>
 <li>Collect 10,101 Boost Tokens.</li>
-<li>Collect 10,101 Focus Tokens.</li>
-<li>Collect 1,010 Melody Tokens.</li>
-<li>Collect 1,010 Rage Tokens.</li>
-<li>Feed 101 Moon Charms to your Bees.</li>
-<li>Use 10 Glue.</li>
-<li>Use 10 Blue Extracts.</li>
-<li>Use 10 Red Extracts.</li>
+<li>Collect 10,101 Keen Eye Tokens.</li>
+<li>Collect 1,010 Crescendo Tokens.</li>
+<li>Collect 1,010 Fury Tokens.</li>
+<li>Feed 101 Moon Cakes to your Bees.</li>
+<li>Use 10 Taffy.</li>
+<li>Use 10 Blue Jams.</li>
+<li>Use 10 Red Jams.</li>
 <li>Craft 101 Ingredients with the blender.</li>
 <li>Defeat 101 Rhino Beetles.</li>
 <li>Defeat 10 Werewolves.</li>
@@ -880,15 +880,15 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <p>1x <i>Science Enhancement</i><br/>
 20x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 1x <img alt="Translator" height="35" src="img/Translator.png" width="35"/><a href="translator.html"><span class="color-template color-template-translator color-template-background-clip">Translator</span></a><br/>
-10,000x <img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treats</span></a><br/>
-3x <img alt="Star Jelly" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a><br/>
-5x <img alt="Glitter" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Glitter</span></a><br/>
-5x <img alt="Enzymes" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a><br/>
-5x <img alt="Glue" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+10,000x <img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
+3x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+5x <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
+5x <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
+5x <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </p>
 </td></tr></tbody></table>
 
-### Drive Quest List
+### Chip Quest List
 
 <table class="mw-collapsible mw-collapsed article-table">
 <tbody><tr>
@@ -899,97 +899,97 @@ The formula for the [Honey](honey.md) per Second (Basic Bee) is as follows:
 <th>Reward
 </th></tr>
 <tr>
-<td>Repairing The White Drive
-<p>(You need to collect the Broken Drive first in order to receive this quest.)
+<td>Repairing The White Chip
+<p>(You need to collect the Corrupted Chip first in order to receive this quest.)
 </p>
 </td>
 <td>
 <ul><li>Reach 268,435,456 Total White Pollen.</li>
-<li>Collect 16,777,216 Pollen with the Spark Staff.</li>
+<li>Collect 16,777,216 Pollen with the Zip-Zap Staff.</li>
 <li>Collect 512 Mark Tokens.</li>
 <li>Chase 256 Fireflies.</li>
 <li>Use the Field Booster 4 times.</li>
-<li>Obtain 12 Soft Waxes.</li>
-<li>Obtain 4 Micro-Converters.</li>
-<li>Obtain 1 Glue.</li></ul>
+<li>Obtain 12 Soft Resins.</li>
+<li>Obtain 4 Pocket Converters.</li>
+<li>Obtain 1 Taffy.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>67,108,864 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Atomic Treat" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Atomic Treat</span></a><br/>
+<img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a><br/>
 <img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a><br/>
-<img alt="White Drive" height="25" src="img/White_Drive.png" width="25"/>1 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Drive</span></a><br/>
+<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a><br/>
 </p>
 <hr/>
 <p>(Lost upon turning in quest)<br/>
-<span typeof="mw:Error mw:File"></span>−1 <a href="broken-drive.html"><span class="color-template color-template-broken-drive color-template-background-clip">Broken Drives</span></a><br/>
-<span typeof="mw:Error mw:File"></span>−12 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a><br/>
-<span typeof="mw:Error mw:File"></span>−4 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a><br/>
-<span typeof="mw:Error mw:File"></span>−1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+<span typeof="mw:Error mw:File"></span>−1 <a href="broken-drive.html"><span class="color-template color-template-broken-drive color-template-background-clip">Corrupted Chips</span></a><br/>
+<span typeof="mw:Error mw:File"></span>−12 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/>
+<span typeof="mw:Error mw:File"></span>−4 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
+<span typeof="mw:Error mw:File"></span>−1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </p>
 </td></tr>
 <tr>
-<td>Corrupting The Glitched Drive
-<p>(You need to complete all of the other Drives quests first in order to receive this quest.)
-</p><p>(Science Bear will corrupt 1 random field every 10 minutes as you receive this quest)
+<td>Corrupting The Glitched Chip
+<p>(You need to complete all of the other Chips quests first in order to receive this quest.)
+</p><p>(Professor Buck will corrupt 1 random field every 10 minutes as you receive this quest)
 </p>
 </td>
 <td>
 <ul><li>Collect 1,024 Duped Ability Tokens.</li>
-<li>Collect 134,217,728 Pollen with Bombs.</li>
-<li>Collect 67,108,864 Pollen with Porcelain Dipper Beams.</li>
-<li>Collect 33,554,432 Pollen with the Spark Staff.</li>
+<li>Collect 134,217,728 Pollen with Blasts.</li>
+<li>Collect 67,108,864 Pollen with Grandmaster's Dipper Beams.</li>
+<li>Collect 33,554,432 Pollen with the Zip-Zap Staff.</li>
 <li>Craft 128 Ingredients with the Blender.</li>
 <li>Defeat 2 Tunnel Bears.</li>
-<li>Obtain 12 Hard Waxes.</li>
-<li>Obtain 8 Micro-Converters.</li>
-<li>Obtain 4 Glue.</li></ul>
+<li>Obtain 12 Hard Resins.</li>
+<li>Obtain 8 Pocket Converters.</li>
+<li>Obtain 4 Taffy.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>268,435,459 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>50 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a><br/>
-<img alt="Caustic Wax" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Caustic Wax</span></a><br/>
-<img alt="Super Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Super Smoothie</span></a><br/>
-<img alt="Glitched Drive" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Drive</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a><br/>
+<img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a><br/>
+<img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a><br/>
 </p>
 <hr/>
 <p>(Lost upon turning in quest)<br/>
-<span typeof="mw:Error mw:File"></span>−12 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a><br/>
-<span typeof="mw:Error mw:File"></span>−8 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a><br/>
-<span typeof="mw:Error mw:File"></span>−4 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+<span typeof="mw:Error mw:File"></span>−12 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
+<span typeof="mw:Error mw:File"></span>−8 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
+<span typeof="mw:Error mw:File"></span>−4 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </p>
 </td></tr>
 <tr>
-<td>Corrupting The Glitched Drive (before nerf, not available)
+<td>Corrupting The Glitched Chip (before nerf, not available)
 </td>
 <td>
 <ul><li>Collect 2,048 Duped Ability Tokens.</li>
-<li>Collect 134,217,728 Pollen with Bombs.</li>
-<li>Collect 67,108,864 Pollen with Porcelain Dipper Beams.</li>
-<li>Collect 33,554,432 Pollen with the Spark Staff.</li>
+<li>Collect 134,217,728 Pollen with Blasts.</li>
+<li>Collect 67,108,864 Pollen with Grandmaster's Dipper Beams.</li>
+<li>Collect 33,554,432 Pollen with the Zip-Zap Staff.</li>
 <li>Craft 128 Ingredients with the Blender.</li>
 <li>Defeat 2 Tunnel Bears.</li>
-<li>Obtain 12 Hard Waxes.</li>
-<li>Obtain 8 Micro-Converters.</li>
-<li>Obtain 4 Glue.</li></ul>
+<li>Obtain 12 Hard Resins.</li>
+<li>Obtain 8 Pocket Converters.</li>
+<li>Obtain 4 Taffy.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>268,435,459 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>50 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a><br/>
-<img alt="Caustic Wax" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Caustic Wax</span></a><br/>
-<img alt="Super Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Super Smoothie</span></a><br/>
-<img alt="Glitched Drive" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Drive</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a><br/>
+<img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a><br/>
+<img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a><br/>
 </p>
 <hr/>
 <p>(Lost upon turning in quest)<br/>
-<span typeof="mw:Error mw:File"></span>−12 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a><br/>
-<span typeof="mw:Error mw:File"></span>−8 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a><br/>
-<span typeof="mw:Error mw:File"></span>−4 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+<span typeof="mw:Error mw:File"></span>−12 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
+<span typeof="mw:Error mw:File"></span>−8 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
+<span typeof="mw:Error mw:File"></span>−4 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </p>
 </td></tr></tbody></table>
 
 ## Dialogue
 
-Science Bear gives lots of information in his quest dialogues, so much that some of the information cannot be found anywhere else in-game! This is the info.
+Professor Buck gives lots of information in his quest dialogues, so much that some of the information cannot be found anywhere else in-game! This is the info.
 
 ### Initial Series
 
@@ -1004,7 +1004,7 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 </td>
 <td>Science. What's so great about science? Science gives us technology. Technology leads to efficiency. And efficiency means more honey faster! By studying different types of bees... I believe we can gain insights into how they work, and use those insights to increase their productivity! If you help me by doing some research, I'll enhance your bee swarm! Here's what you'll need to do: Collect 20,000 White pollen... Collect 10,000 pollen from the Strawberry Field... Collect 10,000 pollen from the Bamboo Field... And, most importantly... Discover 5 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>There are two ways to discover new bees: 1) Hatching eggs. Basic Eggs have a small chance of hatching into special types. But Silver, Gold, and Diamond Eggs ALWAYS hatch into special types. 2) Royal Jelly. Jelly <i>[sic]</i> transforms your existing bees into different Rare, Epic, or Legendary types. Here's what I'll need to enhance your bees: Collect 20,000 White Pollen... Collect 10,000 Pollen from the Strawberry Field... Collect 10,000 Pollen from the Bamboo Field... And discover 5 types of bees!
+</p><p>There are two ways to discover new bees: 1) Hatching eggs. Basic Eggs have a small chance of hatching into special types. But Silver, Gold, and Diamond Eggs ALWAYS hatch into special types. 2) Royal Serum. Jelly <i>[sic]</i> transforms your existing bees into different Rare, Epic, or Legendary types. Here's what I'll need to enhance your bees: Collect 20,000 White Pollen... Collect 10,000 Pollen from the Strawberry Field... Collect 10,000 Pollen from the Bamboo Field... And discover 5 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 5 types of bees! And each one seems to work and behave a bit differently. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the conversion efficiency bonus to 25%! Report back to me when you're ready to do more research.
 </p>
@@ -1113,9 +1113,9 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <tr>
 <td>Red / Blue Duality
 </td>
-<td>Many things on this mountain are divided into groups, one red and one blue. They may look different, but they're actually quite similar. There are red and blue flowers, red and blue bees, and red and blue varieties of both "Bomb" and "Boost" Ability Tokens. What could have led to this parallelism? Are red and blue diametrically opposed? Perhaps they depend on each other? Let's tackle these questions with our experiment: Collect 240,000 Red Pollen, 240,000 Blue Pollen, Collect 240,000 Pollen from the Clover Field, Collect 100 Red Boost Tokens, Collect 100 Blue Boost Tokens, and most importantly, Discover 16 types of bees! Report back when your research is complete.
+<td>Many things on this mountain are divided into groups, one red and one blue. They may look different, but they're actually quite similar. There are red and blue flowers, red and blue bees, and red and blue varieties of both "Blast" and "Boost" Ability Tokens. What could have led to this parallelism? Are red and blue diametrically opposed? Perhaps they depend on each other? Let's tackle these questions with our experiment: Collect 240,000 Red Pollen, 240,000 Blue Pollen, Collect 240,000 Pollen from the Clover Field, Collect 100 Red Bloom Tokens, Collect 100 Blue Bloom Tokens, and most importantly, Discover 16 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 240,000 Red Pollen... Collect 240,000 Blue Pollen... Collect 240,000 Pollen from the Clover Field... Collect 100 Red Boost Tokens... Collect 100 Blue Boost Tokens... And discover 16 types of bees!
+</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 240,000 Red Pollen... Collect 240,000 Blue Pollen... Collect 240,000 Pollen from the Clover Field... Collect 100 Red Bloom Tokens... Collect 100 Blue Bloom Tokens... And discover 16 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 16 types of bees! Ah, and some intriguing notes comparing and contrasting red and blue specimens. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 300%! Report back to me when you're ready to do more research.
 </p>
@@ -1143,9 +1143,9 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <tr>
 <td>Optimizing Abilities
 </td>
-<td>A successful hive typically contains a variety of bees that play different roles. The bees on the mountain can be categorized into different groups based on the abilities they produce. Bees that produce "Haste" Ability Tokens help you move faster. Bees that produce "Focus" Ability Tokens help you collect more pollen by enabling critical hits! To best determine the optimal ratio of each type of bee, we'll need to employ a scientific method. Let's give it a shot: Collect 820,020 Blue Pollen... Collect 720,020 White Pollen... Collect 320,020 Pollen from the Sunflower Field... Collect 100 Haste Tokens... Collect 100 Focus Tokens... Defeat 3 Spiders... And most importantly... Discover 19 types of bees! Report back when your research is complete.
+<td>A successful hive typically contains a variety of bees that play different roles. The bees on the mountain can be categorized into different groups based on the abilities they produce. Bees that produce "Swiftness" Ability Tokens help you move faster. Bees that produce "Keen Eye" Ability Tokens help you collect more pollen by enabling critical hits! To best determine the optimal ratio of each type of bee, we'll need to employ a scientific method. Let's give it a shot: Collect 820,020 Blue Pollen... Collect 720,020 White Pollen... Collect 320,020 Pollen from the Sunflower Field... Collect 100 Swiftness Tokens... Collect 100 Keen Eye Tokens... Defeat 3 Spiders... And most importantly... Discover 19 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>Each new experiment I do become more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 820,020 Blue Pollen... Collect 720,020 White Pollen... Collect 320,020 Pollen from the Sunflower Field... Collect 100 Haste Tokens... Collect 100 Focus Tokens... Defeat 3 Spiders... And discover 19 types of bees!
+</p><p>Each new experiment I do become more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 820,020 Blue Pollen... Collect 720,020 White Pollen... Collect 320,020 Pollen from the Sunflower Field... Collect 100 Swiftness Tokens... Collect 100 Keen Eye Tokens... Defeat 3 Spiders... And discover 19 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 19 types of bees! Ah, and some revealing notes on the optimal ratio of different Ability Token producing bees. By studying these, I believe I can unlock some potential in your swarm! Hmm....(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% honey to pollen at a time. That brings an efficiency multiplier of 375%! Report back to me when you're ready to do more research.
 </p>
@@ -1153,9 +1153,9 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <tr>
 <td>Ready For Infrared
 </td>
-<td>The colors we see are determined by the frequency and wavelength of electromagnetic radiation. Red has the longest wavelength and lowest frequency of all colors on the visible spectrum. If the wavelength were any longer, it would become infrared radiation, and we wouldn't be able to see at all! But I suspect there are some flowers and bees out there that would look brilliant if we could. Why don't we investigate red a bit further: Collect 1,818,181 Red Pollen... Collect 636,363 Pollen from the Strawberry Field... Collect 424,242 Pollen from the Mushroom Field... Collect 313 Red Boost Tokens... Defeat 16 Ladybugs... Defeat 10 Scorpions... And most importantly... discover 20 types of bees! Report back when your research is complete.
+<td>The colors we see are determined by the frequency and wavelength of electromagnetic radiation. Red has the longest wavelength and lowest frequency of all colors on the visible spectrum. If the wavelength were any longer, it would become infrared radiation, and we wouldn't be able to see at all! But I suspect there are some flowers and bees out there that would look brilliant if we could. Why don't we investigate red a bit further: Collect 1,818,181 Red Pollen... Collect 636,363 Pollen from the Strawberry Field... Collect 424,242 Pollen from the Mushroom Field... Collect 313 Red Bloom Tokens... Defeat 16 Ladybugs... Defeat 10 Scorpions... And most importantly... discover 20 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 1,818,181 Red Pollen... Collect 636,363 Pollen from the Strawberry Field... Collect 424,242 Pollen from the Mushroom Field... Collect 313 Red Boost Tokens... Defeat 16 Ladybugs... Defeat 10 Scorpions... And discover 20 types of bees!
+</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 1,818,181 Red Pollen... Collect 636,363 Pollen from the Strawberry Field... Collect 424,242 Pollen from the Mushroom Field... Collect 313 Red Bloom Tokens... Defeat 16 Ladybugs... Defeat 10 Scorpions... And discover 20 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 20 types of bees! Ah, and some enlightening measurements on the reflection of infrared radiation by visibly red objects. By studying these, I believe I can unlock some potential in your swarm! Hmm...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 400%! Report back when you're ready to do more research.
 </p>
@@ -1172,31 +1172,31 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <tr>
 <td>Breaking Down Badges
 </td>
-<td>The math behind honeymaking becomes increasingly complex as you become a more proficient beekeeper. As you progress, you gain a wide variety of multipliers that combine to speed up the grind! For example, consider the "Honey Per Pollen" statistic. It determines how much honey you get for each pollen you convert into honey. It starts at 100%, which equates to 1 honey per pollen but can be increased... Through equipment, Gifted Bee-hive bonuses, and Badges. Badges are awarded to beekeepers who reach a certain milestone. Each one provides a permanent stat boost. For example, obtaining the Sunflower Cadet Badge increases you Honey Per Pollen by 5%! As you obtain more Sunflower Badges, that bonus gets higher. You can see all the obtainable Badges and the bonuses they grant you in the Badge Menu. For our next experiment, let's take a closer look at Badges. Earn 1 Sunflower Badge. Earn 2 Battle Badges. Earn 2 Bamboo Badges. Collect 2,525,252 Pollen from the Bamboo Field... Collect 524 Blue Boost Tokens... Defeat 24 Rhino Beetles... And, most importantly... Discover 21 types of bees! Report back when your research is complete.
+<td>The math behind honeymaking becomes increasingly complex as you become a more proficient beekeeper. As you progress, you gain a wide variety of multipliers that combine to speed up the grind! For example, consider the "Honey Per Pollen" statistic. It determines how much honey you get for each pollen you convert into honey. It starts at 100%, which equates to 1 honey per pollen but can be increased... Through equipment, Blessed Bee-hive bonuses, and Badges. Badges are awarded to beekeepers who reach a certain milestone. Each one provides a permanent stat boost. For example, obtaining the Sunflower Cadet Badge increases you Honey Per Pollen by 5%! As you obtain more Sunflower Badges, that bonus gets higher. You can see all the obtainable Badges and the bonuses they grant you in the Badge Menu. For our next experiment, let's take a closer look at Badges. Earn 1 Sunflower Badge. Earn 2 Battle Badges. Earn 2 Bamboo Badges. Collect 2,525,252 Pollen from the Bamboo Field... Collect 524 Blue Bloom Tokens... Defeat 24 Rhino Beetles... And, most importantly... Discover 21 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Earn 1 Sunflower Badge... Earn 2 Battle Badges... Earn 2 Bamboo Badges. Collect 2,525,252 Pollen from the Bamboo Field... Collect 524 Blue Boost Tokens... Defeat 24 Rhino Beetle... And discover 21 types of bees!
+</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Earn 1 Sunflower Badge... Earn 2 Battle Badges... Earn 2 Bamboo Badges. Collect 2,525,252 Pollen from the Bamboo Field... Collect 524 Blue Bloom Tokens... Defeat 24 Rhino Beetle... And discover 21 types of bees!
 </p><p><i>-Completion-</i>
-</p><p>Fascinating! So there are at least 21 types of bees! Ah, and some insightful statistics on the gains yielded from Badge Bonuses. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 425%! As a bonus, I'd like you to have this: some [Enzymes]. Using those will allow you to instantly convert 10% of pollen to honey for 10 minutes. It also speeds up the conversion rate by x1.25! Report back to me when you're ready to do more research.
+</p><p>Fascinating! So there are at least 21 types of bees! Ah, and some insightful statistics on the gains yielded from Badge Bonuses. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 425%! As a bonus, I'd like you to have this: some [Catalyst]. Using those will allow you to instantly convert 10% of pollen to honey for 10 minutes. It also speeds up the conversion rate by x1.25! Report back to me when you're ready to do more research.
 </p>
 </td></tr>
 <tr>
 <td>Subsidized Agriculture
 </td>
-<td>I may be a technologically savvy bear… But I’m no stranger to working the land. Here on the mountain, we live in a predominantly agrarian society. Our primary export is honey, but we’re also known for the quality of our fruits and seeds. While it’s certainly possible to harvest berries and seeds from fields with old fashioned gathering… It’s much faster to tend to the magical Sprouts that sometimes pop up. Collecting pollen from fields containing Sprouts will cause the Sprouts to grow. When they reach their maximum size, they pop - scattering treats and other rewards all around the field. Working with others is essential to growing Sprouts, especially the rarer ones. Be sure to split up when the Sprouts pop so you can most optimally share the rewards. For our next experiment, I want to investigate the Sprout's growth more closely. To start you off, I’m giving you a [Magic Bean]. Activate the [Magic Bean] while standing in a field, and a Sprout will immediately grow. I’m aware of the irony of a Science Bear dealing with magical items, by the way. They’re not really magic, you know. Here’s the full list of what I’ll need: Collect 150 Sprout Tokens… Collect 100 Strawberry Tokens… Collect 100 Pineapple Tokens… And, most importantly… Discover 22 types of bees! Report back when your research is complete.
+<td>I may be a technologically savvy bear… But I’m no stranger to working the land. Here on the mountain, we live in a predominantly agrarian society. Our primary export is honey, but we’re also known for the quality of our fruits and seeds. While it’s certainly possible to harvest berries and seeds from fields with old fashioned gathering… It’s much faster to tend to the magical Sprouts that sometimes pop up. Collecting pollen from fields containing Sprouts will cause the Sprouts to grow. When they reach their maximum size, they pop - scattering sweets and other rewards all around the field. Working with others is essential to growing Sprouts, especially the rarer ones. Be sure to split up when the Sprouts pop so you can most optimally share the rewards. For our next experiment, I want to investigate the Sprout's growth more closely. To start you off, I’m giving you a [Wonder Bean]. Activate the [Wonder Bean] while standing in a field, and a Sprout will immediately grow. I’m aware of the irony of a Professor Buck dealing with magical items, by the way. They’re not really magic, you know. Here’s the full list of what I’ll need: Collect 150 Sprout Tokens… Collect 100 Strawberry Tokens… Collect 100 Pineapple Tokens… And, most importantly… Discover 22 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>Sprouts spawn naturally fairly frequently, about once every 20 minutes. Also, you can obtain [Magic Beans] as rare drops from monsters, or as rare rewards from quests. To complete this experiment faster, it may be wise to team up with others. Here's the list of everything I'll <i>[sic]</i> to complete the experiment: Collect 150 Sprout Tokens... Collect 100 Strawberry Tokens... Collect 100 Pineapple Tokens... And discover 22 types of bees!
+</p><p>Sprouts spawn naturally fairly frequently, about once every 20 minutes. Also, you can obtain [Wonder Beans] as rare drops from monsters, or as rare rewards from quests. To complete this experiment faster, it may be wise to team up with others. Here's the list of everything I'll <i>[sic]</i> to complete the experiment: Collect 150 Sprout Tokens... Collect 100 Strawberry Tokens... Collect 100 Pineapple Tokens... And discover 22 types of bees!
 </p><p><i>-Completion-</i>
-</p><p>Fascinating! So there are at least 22 types of bees! Ah, and a finely detailed breakdown of the mechanics behind Sprout growth! By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 450%! As an extra reward, I'd like you to have <i>[sic]</i> one of these: a bottle of [Oil]. Using this will reduce friction on you and your bees... Allowing both you and your swarm to move 25% faster for 10 minutes! Report back to me when you're ready to do more research.
+</p><p>Fascinating! So there are at least 22 types of bees! Ah, and a finely detailed breakdown of the mechanics behind Sprout growth! By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 450%! As an extra reward, I'd like you to have <i>[sic]</i> one of these: a bottle of [Sunflower Oil]. Using this will reduce friction on you and your bees... Allowing both you and your swarm to move 25% faster for 10 minutes! Report back to me when you're ready to do more research.
 </p>
 </td></tr>
 <tr>
 <td>Meticulously Crafted
 </td>
-<td>Did you know that the device you're playing this game on... Is actually nothing more than a clever combination of plastics, metals, and rock? By precisely arranging simple materials in certain ways... We can create amazing tools that seem to work like magic! That process is similar to the crafting we do on this mountain. By combining ingredients we harvest from the fields and monsters... We're capable of creating more advanced and helpful items and tools. Inside the Badge Bearer's Guild beyond 15 Bee Gate, you'll find a large blender. Using that, you can combine items like [Royal Jelly] and [Treats]... Into more advanced items like [Extracts], [Oil], [Enzymes] and [Glue]! [Extracts] increase pollen gathered of a certain color by 25%... [Oil] increases the movement speed of your collector and bees by 25%... [Enzymes] increases <i>[sic]</i> instant conversion by 10%, and conversion rate by 25%... [Glue] increases the pollen gathered by you and your bees by 25%... And they all last 10 minutes. Perhaps the easiest ingredient to craft is [Gumdrops]. Each one requires just 3 [Strawberries], 3 [Blueberries], and 3 [Pineapples]. Let's experiment with crafting. Earn 15 Badges... Craft 10 Ingredients with the Blender... Collect 3,333,333 Pollen from the Pumpkin Patch... Collect 3,333,333 Pollen from the Cactus Field... And, most importantly... Discover 23 types of bees! Report back when your research is complete.
+<td>Did you know that the device you're playing this game on... Is actually nothing more than a clever combination of plastics, metals, and rock? By precisely arranging simple materials in certain ways... We can create amazing tools that seem to work like magic! That process is similar to the crafting we do on this mountain. By combining ingredients we harvest from the fields and monsters... We're capable of creating more advanced and helpful items and tools. Inside the Badge Bearer's Guild beyond 15 Bee Gate, you'll find a large blender. Using that, you can combine items like [Royal Serum] and [Sweets]... Into more advanced items like [Jams], [Sunflower Oil], [Catalyst] and [Taffy]! [Jams] increase pollen gathered of a certain color by 25%... [Sunflower Oil] increases the movement speed of your collector and bees by 25%... [Catalyst] increases <i>[sic]</i> instant conversion by 10%, and conversion rate by 25%... [Taffy] increases the pollen gathered by you and your bees by 25%... And they all last 10 minutes. Perhaps the easiest ingredient to craft is [Fruit Drops]. Each one requires just 3 [Strawberries], 3 [Blueberries], and 3 [Pineapples]. Let's experiment with crafting. Earn 15 Badges... Craft 10 Ingredients with the Blender... Collect 3,333,333 Pollen from the Pumpkin Patch... Collect 3,333,333 Pollen from the Cactus Field... And, most importantly... Discover 23 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>To get inside the Badge Bearer's Guild, you'll need to obtain 15 Badges. You can see all the obtainable badges in the Badge Menu. Once you're in there, you're free to use the Blender... Which allows you combine <i>[sic]</i> ingredients into valuable items like [Extracts], [Oil], [Enzymes], and [Glue]! The cheapest items to craft, however, are [Gumdrops]. I'd suggest crafting those for the purpose of this experiment<i>[sic]</i>. Here's a rundown of what I need: Earn 15 Badges. Craft 10 Ingredients with the Blender... Collect 3,333,333 Pollen from the Pumpkin Patch... Collect 3,333,333 Pollen from the Cactus Field... And discover 23 types of bees
+</p><p>To get inside the Badge Bearer's Guild, you'll need to obtain 15 Badges. You can see all the obtainable badges in the Badge Menu. Once you're in there, you're free to use the Blender... Which allows you combine <i>[sic]</i> ingredients into valuable items like [Jams], [Sunflower Oil], [Catalyst], and [Taffy]! The cheapest items to craft, however, are [Fruit Drops]. I'd suggest crafting those for the purpose of this experiment<i>[sic]</i>. Here's a rundown of what I need: Earn 15 Badges. Craft 10 Ingredients with the Blender... Collect 3,333,333 Pollen from the Pumpkin Patch... Collect 3,333,333 Pollen from the Cactus Field... And discover 23 types of bees
 </p><p><i>-Completion-</i>
-</p><p>Fascinating! So there are at least 23 types of bees! Ah, and some tell-tale signs of some down-and-dirty crafting all over you and your bees! By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 475%! As a bonus, I'd like you to take these: a [Red Extract] and a [Blue Extract]. Using those will boost pollen of the matching color by 25% for 10 minutes! They're also used as materials for crafting certain accessories, like [Red and Blue Guards]. Report back to me when you're ready to do more research.
+</p><p>Fascinating! So there are at least 23 types of bees! Ah, and some tell-tale signs of some down-and-dirty crafting all over you and your bees! By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 475%! As a bonus, I'd like you to take these: a [Red Jam] and a [Blue Jam]. Using those will boost pollen of the matching color by 25% for 10 minutes! They're also used as materials for crafting certain accessories, like [Red and Blue Guards]. Report back to me when you're ready to do more research.
 </p>
 </td></tr>
 <tr>
@@ -1207,16 +1207,16 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 </p><p><i>-During-</i>
 </p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Use the Field Booster 1 Time... Use the Red Field Booster 1 Time... Use the Blue Field Booster 1 Time... Craft 14 Ingredients from the Blender... Collect 4,444,444 White Pollen... Collect 4,444,444 Blue Pollen... Collect 4,444,444 Red Pollen... And discover 24 types of bees!
 </p><p><i>-Completion-</i>
-</p><p>Fascinating! So there are at least 24 types of bees! Ah, and some revealing notes on the inner workings of Field Boosters. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 500%! I'd also like you to have one of these: a pouch of [Glitter]. This substance is a potent fertilizer <i>[sic]</i>. By sprinkling it on a field of your choice, you can instantly give it a boost! It's also used as a material for crafting various accessories. Report back to me when you're ready to do more research.
+</p><p>Fascinating! So there are at least 24 types of bees! Ah, and some revealing notes on the inner workings of Field Boosters. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 500%! I'd also like you to have one of these: a pouch of [Moon Dust]. This substance is a potent fertilizer <i>[sic]</i>. By sprinkling it on a field of your choice, you can instantly give it a boost! It's also used as a material for crafting various accessories. Report back to me when you're ready to do more research.
 </p>
 </td></tr>
 <tr>
 <td>Limits of Language
 </td>
 <td>
-<p>Understanding people is way more complicated than understanding machines. For one thing, different people speak different languages... And even among those who speak the same language, words can have different meanings! As a scientist, this poses a fascinating problem. Could it be possible to create a device that could eliminate this barrier once and for all? I'm talking about a universal [Translator]! Working to create such a device has been a private hobby of mine for years... And recently I believe I've made a breakthrough! If you help me finish this experiment, I'll be able to finish an early prototype. With that [Translator], you may be able to communicate with someone new. Here's what I'll need to make this device a reality: Earn 10 Hotshot Badges... Collect 250 Token Link Tokens... Collect 5,000,000 Pollen from the Dandelion Field... Craft 50 Ingredients with the Blender... Defeat 50 Ants... And, most importantly... Discover 25 types of bees! Report back when your research is complete.
+<p>Understanding people is way more complicated than understanding machines. For one thing, different people speak different languages... And even among those who speak the same language, words can have different meanings! As a scientist, this poses a fascinating problem. Could it be possible to create a device that could eliminate this barrier once and for all? I'm talking about a universal [Translator]! Working to create such a device has been a private hobby of mine for years... And recently I believe I've made a breakthrough! If you help me finish this experiment, I'll be able to finish an early prototype. With that [Translator], you may be able to communicate with someone new. Here's what I'll need to make this device a reality: Earn 10 Hotshot Badges... Collect 250 Token Magnet Tokens... Collect 5,000,000 Pollen from the Dandelion Field... Craft 50 Ingredients with the Blender... Defeat 50 Ants... And, most importantly... Discover 25 types of bees! Report back when your research is complete.
 </p><p><i>-During-</i>
-</p><p>There is structure to all languages. It differs between them all, but the function of each structure the same: It allows what we say to have meant that we can express to others. I believe it may be possible to illuminate the structure <i>[sic] </i>beneath those structures... And use that to create a device capable of translating every language imaginable! Here's the list of what I'll need to help make this a reality: Earn 10 Hotshot Badges... Collect 250 Token Link Tokens... Collect 5,000,000 Pollen from the Dandelion Field... Craft 50 Ingredients with the Blender... Defeat 50 Ants... And discover 25 types of bees!
+</p><p>There is structure to all languages. It differs between them all, but the function of each structure the same: It allows what we say to have meant that we can express to others. I believe it may be possible to illuminate the structure <i>[sic] </i>beneath those structures... And use that to create a device capable of translating every language imaginable! Here's the list of what I'll need to help make this a reality: Earn 10 Hotshot Badges... Collect 250 Token Magnet Tokens... Collect 5,000,000 Pollen from the Dandelion Field... Craft 50 Ingredients with the Blender... Defeat 50 Ants... And discover 25 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 25 types of bees! Ah, and an insightful breakdown of the non-verbal communication methods of ants. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 525%! And, most importantly, I believe I now know just what I need to complete this... My first working [Translator]! With this device, you may be able to communicate with new creatures! But keep in mind, once you give it to someone, the decision is permanent. If you complete 5 more quests, I may be able to complete another. Please give it a test! I'm anxious to see how it performs.
 </p>
@@ -1225,9 +1225,9 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <td>Patterns and Probability
 </td>
 <td>
-<p>How often do bees transform into Legendary types? When's the next time we can expect Vicious Bee to attack? Many things in the world seem random at first... But over time a pattern can reveal the order behind almost all seemingly random occurrences. For example, you may have noticed that certain objects on the mountain seem to come to life... And blow bubbles at the fields every once in a while. The bubbles they blow create Sparkles on flowers and collecting from those flowers... Can give you Sparkle Tokens containing honey, treats, and other special rewards. It may seem like they do it completely at random, but the truth is they're somewhat predictable. After one appears, they will never appear again for at least 10 minutes. And the odds of them not appearing at all within a single hour is incredibly small. The same can be said for Vicious Bee's attacks. Measuring the frequency of these events helps up predict when they'll occur again in the future. And recording the results of things like [Royal Jelly] transformations and monster drops... Help us create a clear picture of their probabilities <i>[sic]</i>. For my next experiment, I'd like you to track statistics on some seemingly random events. Collect 77 Sparkles Tokens... Collect 7,777,777 Pollen from the Clover Field... Defeat 7 Vicious Bees... Craft 7 Ingredients with the Blender... Use 7 Royal Jellies... And, most importantly... Discover 26 types of bees! Report back when you're research is complete.
+<p>How often do bees transform into Legendary types? When's the next time we can expect Spiked Bee to attack? Many things in the world seem random at first... But over time a pattern can reveal the order behind almost all seemingly random occurrences. For example, you may have noticed that certain objects on the mountain seem to come to life... And blow bubbles at the fields every once in a while. The bubbles they blow create Sparkles on flowers and collecting from those flowers... Can give you Sparkle Tokens containing honey, sweets, and other special rewards. It may seem like they do it completely at random, but the truth is they're somewhat predictable. After one appears, they will never appear again for at least 10 minutes. And the odds of them not appearing at all within a single hour is incredibly small. The same can be said for Spiked Bee's attacks. Measuring the frequency of these events helps up predict when they'll occur again in the future. And recording the results of things like [Royal Serum] transformations and monster drops... Help us create a clear picture of their probabilities <i>[sic]</i>. For my next experiment, I'd like you to track statistics on some seemingly random events. Collect 77 Sparkles Tokens... Collect 7,777,777 Pollen from the Clover Field... Defeat 7 Spiked Bees... Craft 7 Ingredients with the Blender... Use 7 Royal Serums... And, most importantly... Discover 26 types of bees! Report back when you're research is complete.
 </p><p><i>-During-</i>
-</p><p>If you see dark <i>[sic]</i> patch of flowers that seems to shine... Be sure to collect from those flowers. You'll likely find something special <i>[sic] </i>That phenomenon is known as Sparkles, and it can be produced in 2 ways. First, various plants and objects on this map, such as the Bubble Blower to my right <i>[sic, left]... </i>And the Pineapple to my left <i>[sic, right],</i> sometimes reveal their face. When they do, they'll blow bubbles towards the flowers, covering them in Sparkles. Second, when night falls, a swarm of Fireflies roams the map. When they land on flowers, they cause them to Sparkle as well. You'll need to collect tokens from Sparkles for this experiment. Here's the full rundown: Collect 77 Sparkles Tokens... Collect 7,777,777 Pollen from the Clover Field... Defeat 7 Vicious Bees... Craft 7 Ingredients with the Blender... Use 7 Royal Jellies... And discover 26 types of bees!
+</p><p>If you see dark <i>[sic]</i> patch of flowers that seems to shine... Be sure to collect from those flowers. You'll likely find something special <i>[sic] </i>That phenomenon is known as Sparkles, and it can be produced in 2 ways. First, various plants and objects on this map, such as the Bubble Blower to my right <i>[sic, left]... </i>And the Pineapple to my left <i>[sic, right],</i> sometimes reveal their face. When they do, they'll blow bubbles towards the flowers, covering them in Sparkles. Second, when night falls, a swarm of Fireflies roams the map. When they land on flowers, they cause them to Sparkle as well. You'll need to collect tokens from Sparkles for this experiment. Here's the full rundown: Collect 77 Sparkles Tokens... Collect 7,777,777 Pollen from the Clover Field... Defeat 7 Spiked Bees... Craft 7 Ingredients with the Blender... Use 7 Royal Serums... And discover 26 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 26 types of bees! Ah, and some informative graphs on the frequency of natural events. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 550%! Report back to me when you're ready to do more research.
 </p>
@@ -1236,17 +1236,17 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <td>Chemical Analysis
 </td>
 <td>
-<p>Through years of diligent experimentation... We've made countless advancements in honeymaking technology. But the discovery that's most surprising, and least well understood... Is the use of [Gumdrops] to immediately gain honey from the flowers themselves! Scatter [Gumdrops] on a field, and it will become covered in puddles. Collect from those puddles to gain a bonus, it's honey. We call the honey gained in this way "Goo", and it has some seemingly other-worldly properties... For my next experiment, I want to demystify goo and better understand how it works. Using that knowledge, I believe I'll be able to unlock even more potential in your swarm! Take these [Gumdrops] and share them with others to complete these tasks. Using them on boosted fields will yield <i>[sic]</i> much more Goo per [Gumdrop]. Here's what I'll need: Collect 270,000 Goo from White Flowers... Collect 270,000 Goo from Red Flowers... Collect 270,000 Goo from Blue Flowers... Collect 270,000 Goo from the Sunflower Field... Collect 2,700,000 Pollen from the Sunflower Field... Collect 2,700,000 Pollen from the Blue Flower Field... Craft 27 Ingredients from the Blender... Defeat 27 Ladybugs... And, most importantly... Discover 27 types of bees! Report back when you're research is complete
+<p>Through years of diligent experimentation... We've made countless advancements in honeymaking technology. But the discovery that's most surprising, and least well understood... Is the use of [Fruit Drops] to immediately gain honey from the flowers themselves! Scatter [Fruit Drops] on a field, and it will become covered in puddles. Collect from those puddles to gain a bonus, it's honey. We call the honey gained in this way "Goo", and it has some seemingly other-worldly properties... For my next experiment, I want to demystify goo and better understand how it works. Using that knowledge, I believe I'll be able to unlock even more potential in your swarm! Take these [Fruit Drops] and share them with others to complete these tasks. Using them on boosted fields will yield <i>[sic]</i> much more Goo per [Fruit Drop]. Here's what I'll need: Collect 270,000 Goo from White Flowers... Collect 270,000 Goo from Red Flowers... Collect 270,000 Goo from Blue Flowers... Collect 270,000 Goo from the Sunflower Field... Collect 2,700,000 Pollen from the Sunflower Field... Collect 2,700,000 Pollen from the Blue Flower Field... Craft 27 Ingredients from the Blender... Defeat 27 Ladybugs... And, most importantly... Discover 27 types of bees! Report back when you're research is complete
 </p><p><i>-During-</i>
-</p><p>[Gumdrops] were introduced to this mountain by Gummy Bear. Ever since we've continued to use [Gumdrops] to increase our honey yields <i>[sic]</i>. As an alien technology, we don't yet understand the mechanism behind how it works... I'm hoping to demystify them once and for all, but I'll need your help. Collect 270,000 Goo from White Flowers... Collect 270,000 Goo from Red Flowers... Collect 270,000 Goo from Blue Flowers... Collect 270,000 Goo from the Sunflower Field... Collect 2,700,000 Pollen from the Sunflower Field... Collect 2,700,000 Pollen from the Blue Flower Field... Craft 27 Ingredients from the Blender... Defeat 27 Ladybugs... And discover 27 types of bees!
+</p><p>[Fruit Drops] were introduced to this mountain by Jelly Ant Queen. Ever since we've continued to use [Fruit Drops] to increase our honey yields <i>[sic]</i>. As an alien technology, we don't yet understand the mechanism behind how it works... I'm hoping to demystify them once and for all, but I'll need your help. Collect 270,000 Goo from White Flowers... Collect 270,000 Goo from Red Flowers... Collect 270,000 Goo from Blue Flowers... Collect 270,000 Goo from the Sunflower Field... Collect 2,700,000 Pollen from the Sunflower Field... Collect 2,700,000 Pollen from the Blue Flower Field... Craft 27 Ingredients from the Blender... Defeat 27 Ladybugs... And discover 27 types of bees!
 </p><p><i>-Completion-</i>
-</p><p>Fascinating! So there are at least 27 types of bees! Ah, and an illuminating breakdown of the chemical composition of Goo. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 575%! As a bonus, I'd like you to have this bottle of [Glue]. It's created out of [Gumdrops], and using it increases bee gather pollen and tools by 25% for 10 minutes! Report back to me when you're ready to do more research.
+</p><p>Fascinating! So there are at least 27 types of bees! Ah, and an illuminating breakdown of the chemical composition of Goo. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 575%! As a bonus, I'd like you to have this bottle of [Taffy]. It's created out of [Fruit Drops], and using it increases bee gather pollen and tools by 25% for 10 minutes! Report back to me when you're ready to do more research.
 </p>
 </td></tr>
 <tr>
 <td>Mark Mechanics
 </td>
-<td>Bee and many other creatures use a chemical called pheromones... To communicate with each other <i>[sic] </i>chemically, through scent. They release a certain pheromone to alert other bees about threats... Another to keep track of where they've been, another to tell others where to go... And many more for all sorts of situations! Pheromones are simulated in this game through the "Mark" bee abilities. These produce signs on random areas of the field that grant boosts when you stand in their proximity. It's the visual representation of a bee using pheromones to tell you where to go. If the circles surrounding two Marks overlap, you gain the boosts of both by standing near either. Having many Marks active and overlapping the field increase their effectiveness. And makes it much easier to activate many of them at a time. As of right now, only Stubborn Bee, Carpenter Bee and Festive Bee produce Marks. Let's take a closer look at pheromone and Mark's abilities. By better understanding how bees communicate. I believe I'll be able to enhance your swarm <i>[sic]</i> Collect 282 Mark Tokens... Collect 28,282,828 Pollen from the Pine Tree Forest... Collect 2,828,282 Pollen from the Mushroom Field... Defeat 28 Fire Ants... Craft 28 Ingredients with the Blender... Defeat 2 Werewolfs <i>[sic]... </i>And, most importantly... Discover 28 types of bees! Report back when you're research is complete.
+<td>Bee and many other creatures use a chemical called pheromones... To communicate with each other <i>[sic] </i>chemically, through scent. They release a certain pheromone to alert other bees about threats... Another to keep track of where they've been, another to tell others where to go... And many more for all sorts of situations! Pheromones are simulated in this game through the "Mark" bee abilities. These produce signs on random areas of the field that grant boosts when you stand in their proximity. It's the visual representation of a bee using pheromones to tell you where to go. If the circles surrounding two Zones overlap, you gain the boosts of both by standing near either. Having many Zones active and overlapping the field increase their effectiveness. And makes it much easier to activate many of them at a time. As of right now, only Grumpy Bee, Timber Bee and Jolly Bee produce Zones. Let's take a closer look at pheromone and Mark's abilities. By better understanding how bees communicate. I believe I'll be able to enhance your swarm <i>[sic]</i> Collect 282 Mark Tokens... Collect 28,282,828 Pollen from the Pine Tree Forest... Collect 2,828,282 Pollen from the Mushroom Field... Defeat 28 Fire Ants... Craft 28 Ingredients with the Blender... Defeat 2 Werewolfs <i>[sic]... </i>And, most importantly... Discover 28 types of bees! Report back when you're research is complete.
 <p><i>-During-</i>
 </p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 282 Mark Tokens... Collect 28,282,828 Pollen from the Pine Tree Forest... Collect 2,828,282 Pollen from the Mushroom Field... Defeat 28 Fire Ants... Craft 28 Ingredients with the Blender... Defeat 2 Werewolfs <i>[sic]... </i>And discover 28 types of bees!
 </p><p><i>-Completion-</i>
@@ -1256,9 +1256,9 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <tr>
 <td>Meditating On Phenomenon
 </td>
-<td>Many things appear different, but when you take a closer look, they're actually the same. Or at least, very closely related. Some examples of this are obvious, like ice and water. And others are harder to understand, like space and time. It may seem crazy to suggest that space and time are the same things... But there's evidence supporting this, although it's difficult to grasp. The theory unifying space and time can predict some things more accurately <i>[sic]</i>... Than theories that suggest they're separate. For that practical reason, we disregard our intuition and seemingly strange things to be true. But there's something to be said about our intuitions and impressions. Things that, by all scientific accounts, are the same... It can produce distinctly different feelings in our minds when we experience them. We can understand feelings, to a certain degree, using neuroscience... But from a more holistic standpoint, they seem to escape scientific explanation. This starts to seem like a philosophical problem, rather than scientific. But, as a bear of science, that won't stop me from trying to understand them methodically! Preform these seemingly similar tasks, and reflect on both the distinct feeling you experience... And the ways in which they are essentially the same. Report back what you find, and I believe I'll be able to use those observations... To greater understand the nature of conscious experience - perhaps existence itself... And, most importantly, enhance the honeymaking <i>[sic] </i>efficiency of your bees. Collect 2,000 Red Ability Tokens... Collect 2,000 Blue Ability Tokens... Collect 200 Red Boost Tokens... Collect 200 Blue Boost Tokens... Collect 2,000,000 Pollen from the Clover Field... Collect 2,000,000 Pollen from the Spider Field... Collect 2,000,000 Pollen from the Bamboo Field... Collect 2,000,000 Pollen from the Strawberry Field... Collect 2,000,000 Pollen from the Pineapple Patch... Collect 2,000,000 Pollen from the Pumpkin Patch... Collect 2,000,000 Pollen from the Cactus Field... Collect 2,000,000 Pollen from the Rose Field... Collect 2,000,000 Pollen from the Pine Tree Forest... Collect 2,000,000 Pollen from the Mountain Top Field... Collect 20,000,000 Red Pollen... Collect 20,000,000 Blue Pollen... Craft 20 Ingredients from the Blender... Defeat 20 Rhino Beetles... Defeat 20 Ladybugs... And, most importantly... Discover 29 types of bees! Report back when your research is complete.
+<td>Many things appear different, but when you take a closer look, they're actually the same. Or at least, very closely related. Some examples of this are obvious, like ice and water. And others are harder to understand, like space and time. It may seem crazy to suggest that space and time are the same things... But there's evidence supporting this, although it's difficult to grasp. The theory unifying space and time can predict some things more accurately <i>[sic]</i>... Than theories that suggest they're separate. For that practical reason, we disregard our intuition and seemingly strange things to be true. But there's something to be said about our intuitions and impressions. Things that, by all scientific accounts, are the same... It can produce distinctly different feelings in our minds when we experience them. We can understand feelings, to a certain degree, using neuroscience... But from a more holistic standpoint, they seem to escape scientific explanation. This starts to seem like a philosophical problem, rather than scientific. But, as a bear of science, that won't stop me from trying to understand them methodically! Preform these seemingly similar tasks, and reflect on both the distinct feeling you experience... And the ways in which they are essentially the same. Report back what you find, and I believe I'll be able to use those observations... To greater understand the nature of conscious experience - perhaps existence itself... And, most importantly, enhance the honeymaking <i>[sic] </i>efficiency of your bees. Collect 2,000 Red Ability Tokens... Collect 2,000 Blue Ability Tokens... Collect 200 Red Bloom Tokens... Collect 200 Blue Bloom Tokens... Collect 2,000,000 Pollen from the Clover Field... Collect 2,000,000 Pollen from the Spider Field... Collect 2,000,000 Pollen from the Bamboo Field... Collect 2,000,000 Pollen from the Strawberry Field... Collect 2,000,000 Pollen from the Pineapple Patch... Collect 2,000,000 Pollen from the Pumpkin Patch... Collect 2,000,000 Pollen from the Cactus Field... Collect 2,000,000 Pollen from the Rose Field... Collect 2,000,000 Pollen from the Pine Tree Forest... Collect 2,000,000 Pollen from the Mountain Top Field... Collect 20,000,000 Red Pollen... Collect 20,000,000 Blue Pollen... Craft 20 Ingredients from the Blender... Defeat 20 Rhino Beetles... Defeat 20 Ladybugs... And, most importantly... Discover 29 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 2,000 Red Ability Tokens... Collect 2,000 Blue Ability Tokens... Collect 200 Red Boost Tokens... Collect 200 Blue Boost Tokens... Collect 2,000,000 Pollen from the Clover Field... Collect 2,000,000 Pollen from the Spider Field... Collect 2,000,000 Pollen from the Bamboo Field... Collect 2,000,000 Pollen from the Strawberry Field... Collect 2,000,000 Pollen from the Pineapple Patch... Collect 2,000,000 Pollen from the Pumpkin Patch... Collect 2,000,000 Pollen from the Cactus Field... Collect 2,000,000 Pollen from the Rose Field... Collect 2,000,000 Pollen from the Pine Tree Forest... Collect 2,000,000 Pollen from the Mountain Top Field... Collect 20,000,000 Red Pollen... Collect 20,000,000 Blue Pollen... Craft 20 Ingredients from the Blender... Defeat 20 Rhino Beetles... Defeat 20 Ladybugs... And discover 29 types of bees!
+</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 2,000 Red Ability Tokens... Collect 2,000 Blue Ability Tokens... Collect 200 Red Bloom Tokens... Collect 200 Blue Bloom Tokens... Collect 2,000,000 Pollen from the Clover Field... Collect 2,000,000 Pollen from the Spider Field... Collect 2,000,000 Pollen from the Bamboo Field... Collect 2,000,000 Pollen from the Strawberry Field... Collect 2,000,000 Pollen from the Pineapple Patch... Collect 2,000,000 Pollen from the Pumpkin Patch... Collect 2,000,000 Pollen from the Cactus Field... Collect 2,000,000 Pollen from the Rose Field... Collect 2,000,000 Pollen from the Pine Tree Forest... Collect 2,000,000 Pollen from the Mountain Top Field... Collect 20,000,000 Red Pollen... Collect 20,000,000 Blue Pollen... Craft 20 Ingredients from the Blender... Defeat 20 Rhino Beetles... Defeat 20 Ladybugs... And discover 29 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 29 types of bees! Ah, and some frustrating notes on the elusive measurability <i>[sic] </i>of human experience. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 625%! Report back to me when you're ready to do more research.
 </p>
@@ -1266,19 +1266,19 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <tr>
 <td>Beesperanto
 </td>
-<td>I'm making further progress in my quest to answer the problem of language once and for all! And the implications of my findings will make shockwaves<i> [sic]</i> in all fields imaginable. Without the barrier of language... We'll be able to directly communicate our exact demands to the bees... And the bees may even have secrets of their own that could help us in return! The economy of the mountain will likely grow astronomically... Once we're able to better communicate honey export deals with bears far and wide. Perhaps one day there may even be peace between the bear, monsters, and bugs... If we're able to talk with each other <i>[sic]</i> and understand each other <i>[sic] </i>motivations! This is yet another example of the benefits of science and technology. Every seemingly impossible struggle can be overcome with the use of our minds. Help me complete this experiment, and I'll be able to finish my second [Translator]. Our findings may shape the course of history: Obtain a Carpenter Bee... Collect 200 Sunflower Seed Tokens... Collect 400 Pineapple Tokens... Collect 40,000,000 White Pollen... Collect 800,000 Goo from the Strawberry Field... Collect 800,000 Goo from the Bamboo Field... Collect 800,000 Goo from the Pineapple Patch... Collect 16,000 Ability Tokens... Use 32 Royal Jellies... Craft 64 Ingredients with the Blender... Collect 1,280 Focus Tokens... And, most importantly... Discover 30 types of bees! Report back when your research is complete.
+<td>I'm making further progress in my quest to answer the problem of language once and for all! And the implications of my findings will make shockwaves<i> [sic]</i> in all fields imaginable. Without the barrier of language... We'll be able to directly communicate our exact demands to the bees... And the bees may even have secrets of their own that could help us in return! The economy of the mountain will likely grow astronomically... Once we're able to better communicate honey export deals with bears far and wide. Perhaps one day there may even be peace between the bear, monsters, and bugs... If we're able to talk with each other <i>[sic]</i> and understand each other <i>[sic] </i>motivations! This is yet another example of the benefits of science and technology. Every seemingly impossible struggle can be overcome with the use of our minds. Help me complete this experiment, and I'll be able to finish my second [Translator]. Our findings may shape the course of history: Obtain a Timber Bee... Collect 200 Sunflower Seed Tokens... Collect 400 Pineapple Tokens... Collect 40,000,000 White Pollen... Collect 800,000 Goo from the Strawberry Field... Collect 800,000 Goo from the Bamboo Field... Collect 800,000 Goo from the Pineapple Patch... Collect 16,000 Ability Tokens... Use 32 Royal Serums... Craft 64 Ingredients with the Blender... Collect 1,280 Keen Eye Tokens... And, most importantly... Discover 30 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>The importance of language can't be overstated. There's some evidence to suggest that thought itself... Is completely reliant on language. That means that we may all experience the world in different ways... Depending on the structure and emphasis of the language we use. There's arguably some good that comes from that difference. It allows us to have different perspectives... Which helps us reveal and teach each other <i>[sic] </i>new things. But it arguably leads to more problems. Especially regarding maintaining peace and communicate efficiently. That's why I'm passionate about my [Translator] project! Here's what I need from you to progress: Obtain a Carpenter Bee... Collect 200 Sunflower Seed Tokens... Collect 400 Pineapple Tokens... Collect 40,000,000 White Pollen... Collect 800,000 Goo from the Strawberry Field... Collect 800,000 Goo from the Bamboo Field... Collect 800,000 Goo from the Pineapple Patch... Collect 16,000 Ability Tokens... Use 32 Royal Jellies... Craft 64 Ingredients with the Blender... Collect 1,280 Focus Tokens... And discover 30 types of bees!
+</p><p>The importance of language can't be overstated. There's some evidence to suggest that thought itself... Is completely reliant on language. That means that we may all experience the world in different ways... Depending on the structure and emphasis of the language we use. There's arguably some good that comes from that difference. It allows us to have different perspectives... Which helps us reveal and teach each other <i>[sic] </i>new things. But it arguably leads to more problems. Especially regarding maintaining peace and communicate efficiently. That's why I'm passionate about my [Translator] project! Here's what I need from you to progress: Obtain a Timber Bee... Collect 200 Sunflower Seed Tokens... Collect 400 Pineapple Tokens... Collect 40,000,000 White Pollen... Collect 800,000 Goo from the Strawberry Field... Collect 800,000 Goo from the Bamboo Field... Collect 800,000 Goo from the Pineapple Patch... Collect 16,000 Ability Tokens... Use 32 Royal Serums... Craft 64 Ingredients with the Blender... Collect 1,280 Keen Eye Tokens... And discover 30 types of bees!
 </p><p><i>-Completion-</i>
-</p><p>Fascinating! So there are at least 30 types of bees. Ah, and some clever construction methods learned from Carpenter Bee. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 650%! And, more importantly, I believe I now know just what I need to complete this... A second [Translator]! With this device, you may be able to communicate with new creatures! But keep in mind, once you give it to someone, the decision is permanent. Next week, I'll have 5 more quests that may allow me to create another.
+</p><p>Fascinating! So there are at least 30 types of bees. Ah, and some clever construction methods learned from Timber Bee. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the efficiency multiplier to a total of 650%! And, more importantly, I believe I now know just what I need to complete this... A second [Translator]! With this device, you may be able to communicate with new creatures! But keep in mind, once you give it to someone, the decision is permanent. Next week, I'll have 5 more quests that may allow me to create another.
 </p>
 </td></tr>
 <tr>
 <td>Hive Minded Bias
 </td>
-<td>Did you know that not all bees live in hives? In fact, most species of bees live solitary lives! Instead of communal hives, some bees live alone in hollow sticks. Others <i>[sic] </i>live in holes burrowed into trees, and others even live in the ground! Often, we become so used to seeing the same type of specimens... And we forget just how varied life on this planet is! By fixating on just what's directly in front of us... We tend to make false assumptions about the whole picture. That's why it's important to expose yourself to new ideas, sights, and places. It's our only defense against preconceptions that are biased and misguided. For our next experiment, let's get out of our element. Collect 44,444,444 Pollen from the Cactus Field... Collect 44,444,444 Pollen from the Spider Field... Collect 444,444 from the Ant Field... Feed 44 Moon Charms to your Bees... Use 4 Stingers... Use 1 Enzymes <i>[sic]</i>... Use 1 Oils <i>[sic]</i>... Collect 44 Inspire Tokens... Defeat 44 Fire Ants... Craft 44 Ingredients with the Blender... Defeat 1 King Beetle... And, most importantly... Discover 31 types of bees! Report back when your research is complete.
+<td>Did you know that not all bees live in hives? In fact, most species of bees live solitary lives! Instead of communal hives, some bees live alone in hollow sticks. Others <i>[sic] </i>live in holes burrowed into trees, and others even live in the ground! Often, we become so used to seeing the same type of specimens... And we forget just how varied life on this planet is! By fixating on just what's directly in front of us... We tend to make false assumptions about the whole picture. That's why it's important to expose yourself to new ideas, sights, and places. It's our only defense against preconceptions that are biased and misguided. For our next experiment, let's get out of our element. Collect 44,444,444 Pollen from the Cactus Field... Collect 44,444,444 Pollen from the Spider Field... Collect 444,444 from the Ant Field... Feed 44 Moon Cakes to your Bees... Use 4 Stingers... Use 1 Catalyst <i>[sic]</i>... Use 1 Sunflower Oils <i>[sic]</i>... Collect 44 Rally Tokens... Defeat 44 Fire Ants... Craft 44 Ingredients with the Blender... Defeat 1 King Beetle... And, most importantly... Discover 31 types of bees! Report back when your research is complete.
 <p><i>-During-</i>
-</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 44,444,444 Pollen from the Cactus Field... Collect 44,444,444 Pollen from the Spider Field... Collect 444,444 from the Ant Field... Feed 44 Moon Charms to your Bees... Use 4 Stingers... Use 1 Enzymes <i>[sic]</i>... Use 1 Oils <i>[sic]</i>... Collect 44 Inspire Tokens... Defeat 44 Fire Ants... Craft 44 Ingredients with the Blender... Defeat 1 King Beetle... And discover 31 types of bees!
+</p><p>Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 44,444,444 Pollen from the Cactus Field... Collect 44,444,444 Pollen from the Spider Field... Collect 444,444 from the Ant Field... Feed 44 Moon Cakes to your Bees... Use 4 Stingers... Use 1 Catalyst <i>[sic]</i>... Use 1 Sunflower Oils <i>[sic]</i>... Collect 44 Rally Tokens... Defeat 44 Fire Ants... Craft 44 Ingredients with the Blender... Defeat 1 King Beetle... And discover 31 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 31 types of bees! Ah, and some inspiring journal entries on the stimulation resulting from new experiences! By studying these, I believe I can unlock some potential in your swarm! Hmm... ...thinking... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the conversion efficiency to 675%! Report back to me when you're ready to do more research.
 </p>
@@ -1296,9 +1296,9 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 <tr>
 <td>The Power of Information
 </td>
-<td>Information is power. When you're more informed, you're better capable of making accurate predictions. The implications of that fact spread across all aspects of our lives. Complex tools are only made possible by the sum of information regarding the mechanics behind how they work, Collected and passed down through time in books and documents, from teacher to student. Advertisers who have amassed huge quantities of data on the habits of potential consumers Are much more likely to successfully tune and target their products to the masses, resulting in more sales. More sales result in more money, and we all know money is power! In times of conflict, spies and informants quite literally seek information regarding their enemies, which can be used to undermine their plans, and change the tides of war. All great movements throughout the history of civilization can be traced back... To the accumulation of information, and it's <i>[sic]</i> employment in making accurate predictions. Let's amass heaps of information to help power your hive into the next epoch of honeymaking efficiency! Collect 330,000,000 White Pollen... Collect 11,000,000 Goo... Defeat 110 Army Ants... Collect 5,500 Bomb Tokens... Collect 3,300 Token Link Tokens... Collect 880 Mark Tokens... Collect 440 Tokens from Sparkles... Use the Strawberry Dispenser 3 Times... Use the Blueberry Dispenser 3 Times... Use the Glue Dispenser 1 Time... Craft 22 Ingredients with the Blender... Defeat 5 Vicious Bees... Defeat 1 Tunnel Bear... And, most importantly... Discover 33 types of bees! Report back when your research is complete.<br/>
+<td>Information is power. When you're more informed, you're better capable of making accurate predictions. The implications of that fact spread across all aspects of our lives. Complex tools are only made possible by the sum of information regarding the mechanics behind how they work, Collected and passed down through time in books and documents, from teacher to student. Advertisers who have amassed huge quantities of data on the habits of potential consumers Are much more likely to successfully tune and target their products to the masses, resulting in more sales. More sales result in more money, and we all know money is power! In times of conflict, spies and informants quite literally seek information regarding their enemies, which can be used to undermine their plans, and change the tides of war. All great movements throughout the history of civilization can be traced back... To the accumulation of information, and it's <i>[sic]</i> employment in making accurate predictions. Let's amass heaps of information to help power your hive into the next epoch of honeymaking efficiency! Collect 330,000,000 White Pollen... Collect 11,000,000 Goo... Defeat 110 Army Ants... Collect 5,500 Blast Tokens... Collect 3,300 Token Magnet Tokens... Collect 880 Mark Tokens... Collect 440 Tokens from Sparkles... Use the Strawberry Dispenser 3 Times... Use the Blueberry Dispenser 3 Times... Use the Taffy Dispenser 1 Time... Craft 22 Ingredients with the Blender... Defeat 5 Spiked Bees... Defeat 1 Tunnel Bear... And, most importantly... Discover 33 types of bees! Report back when your research is complete.<br/>
 <p><i>-During-</i><br/>
-Many large companies deal with information as to their primary product. Even seemingly insignificant collections of data regarding the mundane behaviors and habits of people like <i>[text cut off?]</i> It can be worth millions of dollars! Why? Because there's nearly an infinite number of ways to obtain useful information from that data when its collected in large enough quantities! Trends in tastes, attitudes, and behaviors... It can be tracked and spotted early using statistics to analyze that pool of data. For anyone who seeks to influence other people, being able to predict and understand them is key. And information is what makes accurate predictions possible! Let's collect collect <i>[sic]</i> some now: Collect 330,000,000 White Pollen... Collect 11,000,000 Goo... Defeat 110 Army Ants... Collect 5,500 Bomb Tokens... Collect 3,300 Token Link Tokens... Collect 880 Mark Tokens... Collect 440 Tokens from Sparkles... Use the Strawberry Dispenser 3 Times... Use the Blueberry Dispenser 3 Times... Use the Glue Dispenser 1 Time... Craft 22 Ingredients with the Blender... Defeat 5 Vicious Bees... Defeat 1 Tunnel Bear... And discover 33 types of bees!
+Many large companies deal with information as to their primary product. Even seemingly insignificant collections of data regarding the mundane behaviors and habits of people like <i>[text cut off?]</i> It can be worth millions of dollars! Why? Because there's nearly an infinite number of ways to obtain useful information from that data when its collected in large enough quantities! Trends in tastes, attitudes, and behaviors... It can be tracked and spotted early using statistics to analyze that pool of data. For anyone who seeks to influence other people, being able to predict and understand them is key. And information is what makes accurate predictions possible! Let's collect collect <i>[sic]</i> some now: Collect 330,000,000 White Pollen... Collect 11,000,000 Goo... Defeat 110 Army Ants... Collect 5,500 Blast Tokens... Collect 3,300 Token Magnet Tokens... Collect 880 Mark Tokens... Collect 440 Tokens from Sparkles... Use the Strawberry Dispenser 3 Times... Use the Blueberry Dispenser 3 Times... Use the Taffy Dispenser 1 Time... Craft 22 Ingredients with the Blender... Defeat 5 Spiked Bees... Defeat 1 Tunnel Bear... And discover 33 types of bees!
 <i>-Completion-</i>
 </p><p>Fascinating! So there are at least 33 types of bees! Ah, and over 800 gigabytes of ambiguously powerful data. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the conversion efficiency bonus to 725%! Report back to me when you're ready to do more research.
 </p>
@@ -1306,9 +1306,9 @@ Many large companies deal with information as to their primary product. Even see
 <tr>
 <td>Testing Teamwork
 </td>
-<td>Each member of your bee swarm wouldn't be able to accomplish much on its own... But when combined with the rest of your bees, they're capable of making millions of honey a day! People aren't so different from bees in that way. Alone, we'd be constantly working just to keep alive. Together, we're able to shape the entire world! Just think of all we've been able to accomplish so far... By pairing my intelligence with the diligent work ethic of you and your bees. Well, this next experiment will require more coordination and teamwork than any we've attempted yet! You'll need to share [Magic Beans] and [Gumdrops] with your fellow beekeepers, And to seek out those with Festive Bees for Festive Gifts. By analyzing the mechanics behind teamwork and collective work efforts, I believe I'll be able to unlock even more potential in your swarm: Collect 50,000,000 Goo from the Clover Field... Collect 500 Sprout Tokens... Collect 500 Tokens from Stick Nymphs... Collect 50 Tokens from Stick Bug Defense Totems... Collect 500 Tokens from Festive Gifts... And, most importantly... Discover 34 types of bees! Report back when your research is complete.<br/>
+<td>Each member of your bee swarm wouldn't be able to accomplish much on its own... But when combined with the rest of your bees, they're capable of making millions of honey a day! People aren't so different from bees in that way. Alone, we'd be constantly working just to keep alive. Together, we're able to shape the entire world! Just think of all we've been able to accomplish so far... By pairing my intelligence with the diligent work ethic of you and your bees. Well, this next experiment will require more coordination and teamwork than any we've attempted yet! You'll need to share [Wonder Beans] and [Fruit Drops] with your fellow beekeepers, And to seek out those with Jolly Bees for Festive Gifts. By analyzing the mechanics behind teamwork and collective work efforts, I believe I'll be able to unlock even more potential in your swarm: Collect 50,000,000 Goo from the Clover Field... Collect 500 Sprout Tokens... Collect 500 Tokens from Stick Nymphs... Collect 50 Tokens from Stick Bug Defense Totems... Collect 500 Tokens from Festive Gifts... And, most importantly... Discover 34 types of bees! Report back when your research is complete.<br/>
 <p><i>-During-</i><br/>
-Goo spread on a field by one beekeeper benefits others as well. To get the most effect from [Gumdrops], Try sharing them with other players, in fields equipped with sprinklers. You can use the code "GumdropsForScience" to help you get started. Collect 50,000,000 Goo from the Clover Field... Collect 500 Sprout Tokens... Collect 500 Tokens from Stick Nymphs... Collect 50 Tokens from Stick Bug Defense Totems... Collect 500 Tokens from Festive Gifts... And discover 34 types of bees!
+Goo spread on a field by one beekeeper benefits others as well. To get the most effect from [Fruit Drops], Try sharing them with other players, in fields equipped with sprinklers. You can use the code "GumdropsForScience" to help you get started. Collect 50,000,000 Goo from the Clover Field... Collect 500 Sprout Tokens... Collect 500 Tokens from Stick Nymphs... Collect 50 Tokens from Stick Bug Defense Totems... Collect 500 Tokens from Festive Gifts... And discover 34 types of bees!
 <i>-Completion-</i>
 </p><p>Fascinating! So there are at least 34 types of bees! Ah, and even more evidence demonstrating the efficiency gains offered by teamwork. By studying these, I believe I can unlock some potential in your swarm! Hmm... ...(thinking)... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the conversion efficiency bonus to 750%! Report back to me when you're ready to do more research.
 </p>
@@ -1316,9 +1316,9 @@ Goo spread on a field by one beekeeper benefits others as well. To get the most 
 <tr>
 <td>Epistemological Endeavor
 </td>
-<td>What does it mean for something to have meaning? Does the word "bee" only have meaning insofar as it evokes the image of an actual bee in the mind Of the one who reads or hears it? Are the emotions that words evoke also part of the meaning? When I hear "bee", I feel happy, since they make me honey. But others may associate the word "bee" with panic - the fear of being stung! And what happens when, over time, a word begins to refer to something other than what was originally intended? The bees you see in this game only loosely reflect the bees that exist in the real world, but there may be children around the world who, due to their familiarity with Bee Swarm Simulator, May first picture Basic Bee in their mind before an actual, living bee! These ambiguities surrounding language make it difficult to comprehend through traditional scientific <i>[sic]</i> means. It seems that those ambiguities may arise... ...from language underlying and supporting the structure of knowledge itself. Is it even possible to comprehend, let alone measure, something that seems to lie "beneath" comprehension? It is for me! That's why I've been able to make so much progress on my third [Translator]! All I need now is for you to complete the following tasks: Collect 268,435,456 Pollen from the Sunflower Field... Collect 268,435,456 Pollen from the Pineapple Patch... Collect 268,435,456 Pollen from the Pumpkin Patch... Collect 4,096 Honey Tokens... Collect 4,096 Boost Tokens... Collect 4,096 Focus Tokens... Collect 512 Melody Tokens... Collect 512 Rage Tokens... Feed 101 Moon Charms to your Bees... Use 10 Drops of glue... Use 10 Blue Extracts... Use 10 Red Extracts... Craft 101 Ingredients with the Blender... Defeat 101 Rhino Beetles... Defeat 10 Werewolves... Defeat 1 Tunnel Bear... And, most importantly... Discover 35 types of bees! Report back when your research is complete.<br/>
+<td>What does it mean for something to have meaning? Does the word "bee" only have meaning insofar as it evokes the image of an actual bee in the mind Of the one who reads or hears it? Are the emotions that words evoke also part of the meaning? When I hear "bee", I feel happy, since they make me honey. But others may associate the word "bee" with panic - the fear of being stung! And what happens when, over time, a word begins to refer to something other than what was originally intended? The bees you see in this game only loosely reflect the bees that exist in the real world, but there may be children around the world who, due to their familiarity with Bee Swarm Simulator, May first picture Starter Bee in their mind before an actual, living bee! These ambiguities surrounding language make it difficult to comprehend through traditional scientific <i>[sic]</i> means. It seems that those ambiguities may arise... ...from language underlying and supporting the structure of knowledge itself. Is it even possible to comprehend, let alone measure, something that seems to lie "beneath" comprehension? It is for me! That's why I've been able to make so much progress on my third [Translator]! All I need now is for you to complete the following tasks: Collect 268,435,456 Pollen from the Sunflower Field... Collect 268,435,456 Pollen from the Pineapple Patch... Collect 268,435,456 Pollen from the Pumpkin Patch... Collect 4,096 Honey Tokens... Collect 4,096 Boost Tokens... Collect 4,096 Keen Eye Tokens... Collect 512 Crescendo Tokens... Collect 512 Fury Tokens... Feed 101 Moon Cakes to your Bees... Use 10 Drops of glue... Use 10 Blue Jams... Use 10 Red Jams... Craft 101 Ingredients with the Blender... Defeat 101 Rhino Beetles... Defeat 10 Werewolves... Defeat 1 Tunnel Bear... And, most importantly... Discover 35 types of bees! Report back when your research is complete.<br/>
 <p><i>-During-</i><br/>
-Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 268,435,456 Pollen from the Sunflower Field... Collect 268,435,456 Pollen from the Pineapple Patch... Collect 268,435,456 Pollen from the Pumpkin Patch... Collect 4,096 Honey Tokens... Collect 4,096 Boost Tokens... Collect 4,096 Focus Tokens... Collect 512 Melody Tokens... Collect 512 Rage Tokens... Feed 101 Moon Charms to your Bees... Use 10 Drops of glue... Use 10 Blue Extracts... Use 10 Red Extracts... Craft 101 Ingredients with the Blender... Defeat 101 Rhino Beetles... Defeat 10 Werewolves... Defeat 1 Tunnel Bear... And discover 35 types of bees!
+Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 268,435,456 Pollen from the Sunflower Field... Collect 268,435,456 Pollen from the Pineapple Patch... Collect 268,435,456 Pollen from the Pumpkin Patch... Collect 4,096 Honey Tokens... Collect 4,096 Boost Tokens... Collect 4,096 Keen Eye Tokens... Collect 512 Crescendo Tokens... Collect 512 Fury Tokens... Feed 101 Moon Cakes to your Bees... Use 10 Drops of glue... Use 10 Blue Jams... Use 10 Red Jams... Craft 101 Ingredients with the Blender... Defeat 101 Rhino Beetles... Defeat 10 Werewolves... Defeat 1 Tunnel Bear... And discover 35 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 35 types of bees! Ah, and the truth behind truth itself - the key to a universal language! By studying these, I believe I can unlock some potential in your swarm! Hmm... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the conversion efficiency bonus to 775%! And, more importantly, that was all I needed to finally complete this... A third [translator]!
 </p><p>With this device, you may be able to communicate with new creatures! But keep in mind, once you give it to someone, the decision is permanent.
@@ -1329,9 +1329,9 @@ Each new experiment I do becomes more complex. As a result, they'll require more
 <p>(before nerf)
 </p>
 </td>
-<td>What does it mean for something to have meaning? Does the word "bee" only have meaning insofar as it evokes the image of an actual bee in the mind Of the one who reads or hears it? Are the emotions that words evoke also part of the meaning? When I hear "bee", I feel happy, since they make me honey. But others may associate the word "bee" with panic - the fear of being stung! And what happens when, over time, a word begins to refer to something other than what was originally intended? The bees you see in this game only loosely reflect the bees that exist in the real world, but there may be children around the world who, due to their familiarity with Bee Swarm Simulator, May first picture Basic Bee in their mind before an actual, living bee! These ambiguities surrounding language make it difficult to comprehend through traditional scientific <i>[sic]</i> means. It seems that those ambiguities may arise... ...from language underlying and supporting the structure of knowledge itself. Is it even possible to comprehend, let alone measure, something that seems to lie "beneath" comprehension? It is for me! That's why I've been able to make so much progress on my third [Translator]! All I need now is for you to complete the following tasks: Collect 1,010,101,010 Pollen from the Sunflower Field... Collect 1,010,101,010 Pollen from the Pineapple Patch... Collect 1,010,101,010 Pollen from the Pumpkin Patch... Collect 10,101 Honey Tokens... Collect 10,101 Boost Tokens... Collect 10,101 Focus Tokens... Collect 1,010 Melody Tokens... Collect 1,010 Rage Tokens... Feed 101 Moon Charms to your Bees... Use 10 Drops of glue... Use 10 Blue Extracts... Use 10 Red Extracts... Craft 101 Ingredients with the Blender... Defeat 101 Rhino Beetles... Defeat 10 Werewolves... Defeat 1 Tunnel Bear... And, most importantly... Discover 35 types of bees! Report back when your research is complete.<br/>
+<td>What does it mean for something to have meaning? Does the word "bee" only have meaning insofar as it evokes the image of an actual bee in the mind Of the one who reads or hears it? Are the emotions that words evoke also part of the meaning? When I hear "bee", I feel happy, since they make me honey. But others may associate the word "bee" with panic - the fear of being stung! And what happens when, over time, a word begins to refer to something other than what was originally intended? The bees you see in this game only loosely reflect the bees that exist in the real world, but there may be children around the world who, due to their familiarity with Bee Swarm Simulator, May first picture Starter Bee in their mind before an actual, living bee! These ambiguities surrounding language make it difficult to comprehend through traditional scientific <i>[sic]</i> means. It seems that those ambiguities may arise... ...from language underlying and supporting the structure of knowledge itself. Is it even possible to comprehend, let alone measure, something that seems to lie "beneath" comprehension? It is for me! That's why I've been able to make so much progress on my third [Translator]! All I need now is for you to complete the following tasks: Collect 1,010,101,010 Pollen from the Sunflower Field... Collect 1,010,101,010 Pollen from the Pineapple Patch... Collect 1,010,101,010 Pollen from the Pumpkin Patch... Collect 10,101 Honey Tokens... Collect 10,101 Boost Tokens... Collect 10,101 Keen Eye Tokens... Collect 1,010 Crescendo Tokens... Collect 1,010 Fury Tokens... Feed 101 Moon Cakes to your Bees... Use 10 Drops of glue... Use 10 Blue Jams... Use 10 Red Jams... Craft 101 Ingredients with the Blender... Defeat 101 Rhino Beetles... Defeat 10 Werewolves... Defeat 1 Tunnel Bear... And, most importantly... Discover 35 types of bees! Report back when your research is complete.<br/>
 <p><i>-During-</i><br/>
-Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 1,010,101,010 Pollen from the Sunflower Field... Collect 1,010,101,010 Pollen from the Pineapple Patch... Collect 1,010,101,010 Pollen from the Pumpkin Patch... Collect 10,101 Honey Tokens... Collect 10,101 Boost Tokens... Collect 10,101 Focus Tokens... Collect 1,010 Melody Tokens... Collect 1,010 Rage Tokens... Feed 101 Moon Charms to your Bees... Use 10 Drops of glue... Use 10 Blue Extracts... Use 10 Red Extracts... Craft 101 Ingredients with the Blender... Defeat 101 Rhino Beetles... Defeat 10 Werewolves... Defeat 1 Tunnel Bear... And discover 35 types of bees!
+Each new experiment I do becomes more complex. As a result, they'll require more research from you! Here's the research I need from you this time: Collect 1,010,101,010 Pollen from the Sunflower Field... Collect 1,010,101,010 Pollen from the Pineapple Patch... Collect 1,010,101,010 Pollen from the Pumpkin Patch... Collect 10,101 Honey Tokens... Collect 10,101 Boost Tokens... Collect 10,101 Keen Eye Tokens... Collect 1,010 Crescendo Tokens... Collect 1,010 Fury Tokens... Feed 101 Moon Cakes to your Bees... Use 10 Drops of glue... Use 10 Blue Jams... Use 10 Red Jams... Craft 101 Ingredients with the Blender... Defeat 101 Rhino Beetles... Defeat 10 Werewolves... Defeat 1 Tunnel Bear... And discover 35 types of bees!
 </p><p><i>-Completion-</i>
 </p><p>Fascinating! So there are at least 35 types of bees! Ah, and the truth behind truth itself - the key to a universal language! By studying these, I believe I can unlock some potential in your swarm! Hmm... AH HA! There we go! From here on out, your bees will be able to convert 25% more pollen to honey at a time. That brings the conversion efficiency bonus to 755%! And, more importantly, that was all I needed to finally complete this... A third [translator]!
 </p><p>With this device, you may be able to communicate with new creatures! But keep in mind, once you give it to someone, the decision is permanent. Report back to me when you're ready to do more research.
@@ -1340,7 +1340,7 @@ Each new experiment I do becomes more complex. As a result, they'll require more
 <tr>
 <td>Exclusive Beesmas 2018 Dialogue
 </td>
-<td>Enjoying the lights I strung up? <i>You are given a choice to give Science Bear a present or continue talking like normal. You give him a present.</i>Ah yes, a Beesmas Gift! I'll have you know I'm hard to impress. Let's see... Oh! A textbook documenting rare, peculiar, and endangered languages! Oh, look, unspoken language too: smoke signals, sign language, Silbo Gomero... This may offer some valuable insights that'll help forward my <a href="translator.html">Translator</a> project! Thank you very much. And here's something for you too, of course!
+<td>Enjoying the lights I strung up? <i>You are given a choice to give Professor Buck a present or continue talking like normal. You give him a present.</i>Ah yes, a Beesmas Gift! I'll have you know I'm hard to impress. Let's see... Oh! A textbook documenting rare, peculiar, and endangered languages! Oh, look, unspoken language too: smoke signals, sign language, Silbo Gomero... This may offer some valuable insights that'll help forward my <a href="translator.html">Translator</a> project! Thank you very much. And here's something for you too, of course!
 </td></tr>
 <tr>
 <td>Conclusion (before last 5 translator quests were added)
@@ -1355,10 +1355,10 @@ Each new experiment I do becomes more complex. As a result, they'll require more
 <tr>
 <td>Exclusive Beesmas 2020 Dialogue
 </td>
-<td>Beesmas is amazing! But it sure keeps us busy. <b>You are given a choice to give a present to Science Bear or continue talking like normal. You choose to give him a present.</b> Of, of course! Time to exchange our gifts. Let's see what you've brought me... Fascinating! A BI-84 scientific calculator! These reliable devices are the standard for universities. Despite being unchanged for over 15 years, they still sell for their original price! Anyways, now for your gifts! Some [Gumdrops], [Neonberries]... And the [Conical Flask] Ornament! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Pineapple Patch And +25% Convert Rate at the Hive! That ought to help make this Beesmas productive. Thanks again for all your help. Happy Honeydays!
+<td>Beesmas is amazing! But it sure keeps us busy. <b>You are given a choice to give a present to Professor Buck or continue talking like normal. You choose to give him a present.</b> Of, of course! Time to exchange our gifts. Let's see what you've brought me... Fascinating! A BI-84 scientific calculator! These reliable devices are the standard for universities. Despite being unchanged for over 15 years, they still sell for their original price! Anyways, now for your gifts! Some [Fruit Drops], [Glowberries]... And the [Conical Flask] Ornament! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Pineapple Patch And +25% Convert Rate at the Hive! That ought to help make this Beesmas productive. Thanks again for all your help. Happy Honeydays!
 </td></tr></tbody></table>
 
-### Drive Series
+### Chip Series
 
 <table class="mw-collapsible mw-collapsed article-table">
 <tbody><tr>
@@ -1367,35 +1367,35 @@ Each new experiment I do becomes more complex. As a result, they'll require more
 <th>Dialogue
 </th></tr>
 <tr>
-<td>Repairing The White Drive
+<td>Repairing The White Chip
 </td>
-<td>A [Broken Drive]? Peculiar... I've been doing research on the strange Robo Bear near the Rose Field. It seems to be a machine designed to challenge beekeepers with advanced challenges. If my findings are correct, that [Broken Drive] might be essential for its operation! And with your help, I think I can repair the drive into a [White Drive]! I'll need you to gather some resources, and charge it up with a few activities. If we fix the [White Drive], we'll be one step closer to activating the Robo Bear! I'm curious to see what kind of intelligence an artificial Bear could possess...
+<td>A [Corrupted Chip]? Peculiar... I've been doing research on the strange M0U23 near the Rose Field. It seems to be a machine designed to challenge beekeepers with advanced challenges. If my findings are correct, that [Corrupted Chip] might be essential for its operation! And with your help, I think I can repair the drive into a [White Chip]! I'll need you to gather some resources, and charge it up with a few activities. If we fix the [White Chip], we'll be one step closer to activating the M0U23! I'm curious to see what kind of intelligence an artificial Bear could possess...
 <p><i>-During-</i>
 </p><p>N/A
 </p><p><i>-Completion-</i>
-</p><p>This is everything I need to repair the [Broken Drive]! Just a moment... ...(clink clank)... Success! We've restored the [Broken Drive] into a [White Drive]! With this, we're one step closer to repairing the Robo Bear. But there are 3 other Drives necessary for its operation... And unfortunately, I don't have any leads. Perhaps try talking to the other bears? They may have clues regarding the location of the other Drives. Imagine: a mechanical bear with all the capabilities of a biological one. A robot that can think... Could such a thing really be possible? If so, the limits of technology are pushing beyond our wildest imagination.
+</p><p>This is everything I need to repair the [Corrupted Chip]! Just a moment... ...(clink clank)... Success! We've restored the [Corrupted Chip] into a [White Chip]! With this, we're one step closer to repairing the M0U23. But there are 3 other Chips necessary for its operation... And unfortunately, I don't have any leads. Perhaps try talking to the other bears? They may have clues regarding the location of the other Chips. Imagine: a mechanical bear with all the capabilities of a biological one. A robot that can think... Could such a thing really be possible? If so, the limits of technology are pushing beyond our wildest imagination.
 </p>
 </td></tr>
 <tr>
-<td>Corrupting The Glitched Drive
+<td>Corrupting The Glitched Chip
 </td>
-<td>Ah, I see you've aquired the [Red Drive] and [Blue Drive]! With these, we're almost ready to repair the Robo Bear. But if my calculations are correct, there's still one more drive to go: The [Glitched Drive]! While you were busy, I've been researching how we might be able to construct one. I've rigged together a device that produces strange effects on random flower fields... It seems to corrupt their data somehow, in a way that could be very beneficial to honeymaking. You see, when you collect an ability token on a field that's glitching out or corrupting... There is a chance that the token might duplicate! The duplicated tokens will hover over the field. Unlike regular ability tokens, these must be collected by standing beneath them for 1 second. For this quest, I'll try to glitch out and corrupt the fields. When I do, I'll let you know which field has been affected. It'll be your job to collect duplicated ability tokens on those fields. With enough duped tokens and a few other materials, I believe I'll be able to construct a [Glitched Drive]! Let's get to work.
+<td>Ah, I see you've aquired the [Red Chip] and [Blue Chip]! With these, we're almost ready to repair the M0U23. But if my calculations are correct, there's still one more drive to go: The [Glitched Chip]! While you were busy, I've been researching how we might be able to construct one. I've rigged together a device that produces strange effects on random flower fields... It seems to corrupt their data somehow, in a way that could be very beneficial to honeymaking. You see, when you collect an ability token on a field that's glitching out or corrupting... There is a chance that the token might duplicate! The duplicated tokens will hover over the field. Unlike regular ability tokens, these must be collected by standing beneath them for 1 second. For this quest, I'll try to glitch out and corrupt the fields. When I do, I'll let you know which field has been affected. It'll be your job to collect duplicated ability tokens on those fields. With enough duped tokens and a few other materials, I believe I'll be able to construct a [Glitched Chip]! Let's get to work.
 <p><i>-During-</i>
 </p><p>N/A<br/>
-<i>When corrupting a field, Science Bear chooses 1 of these monologues to announce:</i>
+<i>When corrupting a field, Professor Buck chooses 1 of these monologues to announce:</i>
 <br/>
 
-<span class="notificationTemplateBase notificationTemplate-honey" style="font-size: 20px">Science Bear: "Ah ha! My device is glitching out the {FieldName}!"</span><br/>
+<span class="notificationTemplateBase notificationTemplate-honey" style="font-size: 20px">Professor Buck: "Ah ha! My device is glitching out the {FieldName}!"</span><br/>
 <link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<span class="notificationTemplateBase notificationTemplate-honey" style="font-size: 20px">Science Bear: "It seems I was able to corrupt the {FieldName}!"</span><br/>
+<span class="notificationTemplateBase notificationTemplate-honey" style="font-size: 20px">Professor Buck: "It seems I was able to corrupt the {FieldName}!"</span><br/>
 <link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<span class="notificationTemplateBase notificationTemplate-honey" style="font-size: 20px">Science Bear: "I've managed to corrupt the {FieldName}!"</span><br/>
+<span class="notificationTemplateBase notificationTemplate-honey" style="font-size: 20px">Professor Buck: "I've managed to corrupt the {FieldName}!"</span><br/>
 <i>-Completion-</i>
-</p><p>Fantastic! This is all I need to construct the [Glitched Drive]. And just in time too, my field corrupting device seems to be giving out... Let me solder this all together. Just a moment. ...(zzzzip zap)... ...(clink clank)... Success! The [Glitched Drive] is complete! And with that, we've obtained all 4 drives necessary to repair Robo Bear. I'm incredibly curious to see what such a seemingly sophisticated device has in store for us. Is it a new virtual companion? An automated quest line generator? Maybe even an artificial general intelligence! Take these drives to Robo Bear and lets find out. The assembly process shouldn't be too complicated.
+</p><p>Fantastic! This is all I need to construct the [Glitched Chip]. And just in time too, my field corrupting device seems to be giving out... Let me solder this all together. Just a moment. ...(zzzzip zap)... ...(clink clank)... Success! The [Glitched Chip] is complete! And with that, we've obtained all 4 drives necessary to repair M0U23. I'm incredibly curious to see what such a seemingly sophisticated device has in store for us. Is it a new virtual companion? An automated quest line generator? Maybe even an artificial general intelligence! Take these drives to M0U23 and lets find out. The assembly process shouldn't be too complicated.
 </p>
 </td></tr></tbody></table>
 
-## Beesmas Quest - Science Bear's Beesmas Lights
+## Beesmas Quest - Professor Buck's Twinkle Lights
 
 ### 2025
 
@@ -1408,21 +1408,21 @@ Each new experiment I do becomes more complex. As a result, they'll require more
 <tr>
 <td>
 <ul><li>Collect 2,120,120 Pollen from the <a href="pineapple-patch.html">Pineapple Patch</a>.</li>
-<li>Collect 400,000 Pollen with the <a href="pulsar.html">Pulsar</a>.</li>
-<li>Collect 150,000 Pollen with the <a href="electro-magnet.html">Electro-Magnet</a>.</li>
-<li>Collect 60,000 Pollen with the <a href="magnet.html">Magnet</a>.</li>
+<li>Collect 400,000 Pollen with the <a href="pulsar.html">Lick-O-Pop</a>.</li>
+<li>Collect 150,000 Pollen with the <a href="electro-magnet.html">Whirly Whacker</a>.</li>
+<li>Collect 60,000 Pollen with the <a href="magnet.html">Big Ol' Spoon</a>.</li>
 <li>Catch 11 <a href="bloom.html">Grey Bloom</a> Petals.</li>
 <li>Chase 211 Fireflies.</li>
-<li>Use 25 <a href="micro-converter.html">Micro-Converters</a>.</li>
-<li>Collect 4 <a href="neonberry.html">Neonberries</a>.</li>
+<li>Use 25 <a href="micro-converter.html">Pocket Converters</a>.</li>
+<li>Collect 4 <a href="neonberry.html">Glowberries</a>.</li>
 <li>Earn 1 <a href="sticker-stack.html">Sticker Stack</a> Badge.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,759,599 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Loaded Dice" height="25" src="img/Loaded_Dice.png" width="25"/>1 <a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a><br/>
-<img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>5 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a><br/>
+<img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>5 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
 <img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>25 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
-Activates <a href="beesmas-lights.html">Beesmas Lights</a>
+Activates <a href="beesmas-lights.html">Twinkle Lights</a>
 </p>
 </td></tr></tbody></table>
 
@@ -1432,11 +1432,11 @@ Activates <a href="beesmas-lights.html">Beesmas Lights</a>
 </th></tr>
 <tr>
 <td>
-<p>If you're not too busy, I really could use a hand. It's my job every year to wire up and hang the Beesmas Lights on the mountain! But I just can't seem to debug this... Nothing will make them turn on! However, I've got a hypothesis, and with your help, I think we can figure this out. Let's experiment, and see if we can't light up the night sky! Here's what I'll need from you and your bees: Collect 2,120,120 pollen from the Pineapple Patch... Collect 400,000 Pollen with the Pulsar tool... Collect 150,000 Pollen with the Electro-Magnet tool... Collect 60,000 Pollen with the regular Magnet tool (the one in the starter shop)... Catch 11 Grey Bloom Petals... Use 25 [Micro-Converters]... Collect 4 [Neonberries]... And obtain the first Sticker Stack Badge! To do that, you'll need to stack 25 different Stickers to the machine in the 15 Bee Zone.
+<p>If you're not too busy, I really could use a hand. It's my job every year to wire up and hang the Twinkle Lights on the mountain! But I just can't seem to debug this... Nothing will make them turn on! However, I've got a hypothesis, and with your help, I think we can figure this out. Let's experiment, and see if we can't light up the night sky! Here's what I'll need from you and your bees: Collect 2,120,120 pollen from the Pineapple Patch... Collect 400,000 Pollen with the Lick-O-Pop tool... Collect 150,000 Pollen with the Whirly Whacker tool... Collect 60,000 Pollen with the regular Big Ol' Spoon tool (the one in the starter shop)... Catch 11 Grey Bloom Petals... Use 25 [Pocket Converters]... Collect 4 [Glowberries]... And obtain the first Sticker Stack Badge! To do that, you'll need to stack 25 different Stickers to the machine in the 15 Bee Zone.
 </p><p><i>-During-</i>
 </p><p>N/A
 </p><p><i>-Completion-</i>
-Fantastic! With these, I believe I should be able to get the lights working. Just a moment ...(twist twist)...(click clack)... There they go! With the Beesmas Lights working, they can occasioanlly spawn 🌟 Falling Beesmas Lights 🌟 as you gather! You can see where they're going to fall marked as glowing green disks. If you catch them, they'll convert pollen in your bag to honey, and give you a short x2 pollen boost! See, decorations aren't just for looks - they're great for productivity as well. Oh, and you may even need to catch Falling Beesmas Lights in certain quests. So start practicing! Anyways, thank you for the help. Happy Honeydays!
+Fantastic! With these, I believe I should be able to get the lights working. Just a moment ...(twist twist)...(click clack)... There they go! With the Twinkle Lights working, they can occasioanlly spawn 🌟 Falling Twinkle Lights 🌟 as you gather! You can see where they're going to fall marked as glowing green disks. If you catch them, they'll convert pollen in your bag to honey, and give you a short x2 pollen bloom! See, decorations aren't just for looks - they're great for productivity as well. Oh, and you may even need to catch Falling Twinkle Lights in certain quests. So start practicing! Anyways, thank you for the help. Happy Honeydays!
 </p>
 </td></tr></tbody></table>
 
@@ -1444,43 +1444,43 @@ Fantastic! With these, I believe I should be able to get the lights working. Jus
 
 ## Trivia
 
-* Science Bear uses the [Superhero Animation Pack](https://www.roblox.com/catalog/619533495/Superhero-Animation-Pack).
+* Professor Buck uses the [Superhero Animation Pack](https://www.roblox.com/catalog/619533495/Superhero-Animation-Pack).
 * He had the fewest number of quests out of the permanent bears before the 2018-07-11 update.
 * He is the only bear to have "discovering bee types" as a requirement for completing his quests.
-* Science Bear is the only bear to give a quest that requires to obtain a certain bee. The quest "Beesperanto" requires you to obtain a Carpenter Bee.
-* Science Bear, [Bee Bear](bee-bear.md), [Spirit Bear](spirit-bear.md), [Black Bear](black-bear.md), and [Brown Bear](brown-bear.md) are the only bears to require pollen from the [Mountain Top Field](mountain-top-field.md).
-* Science Bear is the 3rd to last quest bear on the map, the second being [Polar Bear](polar-bear.md) and the last being [Spirit Bear](spirit-bear.md).
-* Just like [Panda Bear](panda-bear.md), [Mother Bear](mother-bear.md), [Black Bear](black-bear.md), and [Bee Bear](bee-bear.md), he is self-aware that he is in the game; during the 'Costs of Computation' quest, he remarks that actual beehives contain thousands of [bees](bees.md), but simulating *that* would crash the servers; and if the player talks to him after finishing all of his quests, he tells them to wait for more updates. In 'Mark Mechanics', he states that Pheromones are 'simulated in this game' through Mark abilities. Also, in 'Meticulously Crafted', he says “the device that you’re playing this game on”.
-* Science Bear is based on the [spectacled bear](https://en.wikipedia.org/wiki/Spectacled_Bear).
-  * Additionally, Science Bear wears goggles. Another word for goggles is "spectacles".
-* He's one of the two bears to give a unique ability after every quest, the other being [Polar Bear](polar-bear.md).
-* He's one of the three quest givers to activate a buff after every quest; the other two being Polar Bear and [Honey Bee](honey-bee-npc.md).
-* Science Bear is Onett's least favorite bear to write dialogue for because of his long script, as indirectly referenced during the Star Journey 2 quest.
-* Science Bear is the only bear to give [translators](translator.md).
-* Science Bear originally had 11 quests, which was increased to 16 in the 2018-04-27 update. This was bumped up to 26 in the 2018-11-25 update. Subsequently, it rose to 31 in the 2018-12-19 update.
+* Professor Buck is the only bear to give a quest that requires to obtain a certain bee. The quest "Beesperanto" requires you to obtain a Timber Bee.
+* Professor Buck, [Santa Claws](bee-bear.md), [Mrs. Petalita](spirit-bear.md), [Honey Bear](black-bear.md), and [Ted](brown-bear.md) are the only bears to require pollen from the [Mountain Top Field](mountain-top-field.md).
+* Professor Buck is the 3rd to last quest bear on the map, the second being [Chef Penny](polar-bear.md) and the last being [Mrs. Petalita](spirit-bear.md).
+* Just like [Bambo](panda-bear.md), [Miss Buttercup](mother-bear.md), [Honey Bear](black-bear.md), and [Santa Claws](bee-bear.md), he is self-aware that he is in the game; during the 'Costs of Computation' quest, he remarks that actual beehives contain thousands of [bees](bees.md), but simulating *that* would crash the servers; and if the player talks to him after finishing all of his quests, he tells them to wait for more updates. In 'Mark Mechanics', he states that Pheromones are 'simulated in this game' through Mark abilities. Also, in 'Meticulously Crafted', he says “the device that you’re playing this game on”.
+* Professor Buck is based on the [spectacled bear](https://en.wikipedia.org/wiki/Spectacled_Bear).
+  * Additionally, Professor Buck wears goggles. Another word for goggles is "spectacles".
+* He's one of the two bears to give a unique ability after every quest, the other being [Chef Penny](polar-bear.md).
+* He's one of the three quest givers to activate a buff after every quest; the other two being Chef Penny and [Nectar Bee](honey-bee-npc.md).
+* Professor Buck is Chicken's least favorite bear to write dialogue for because of his long script, as indirectly referenced during the Star Journey 2 quest.
+* Professor Buck is the only bear to give [translators](translator.md).
+* Professor Buck originally had 11 quests, which was increased to 16 in the 2018-04-27 update. This was bumped up to 26 in the 2018-11-25 update. Subsequently, it rose to 31 in the 2018-12-19 update.
 
 
 
 * A few of his quests have gotten nerfs over the game's lifespan.
   * The quest "Epistemological Endeavor" was nerfed in the 2019-04-05 update.
-    * If the player completed the "Epistemological Endeavor" quest before its nerf, upon entering the game, they would receive a message rewarding them with 100 [tickets](ticket.md) and 10 [magic beans](magic-bean.md).
-  * The quest "Corrupting the Glitched Drive" used to require collecting 2,048 duped ability tokens. This was nerfed to 1,024 duped tokens in the 2024-01-12 update.
+    * If the player completed the "Epistemological Endeavor" quest before its nerf, upon entering the game, they would receive a message rewarding them with 100 [tickets](ticket.md) and 10 [wonder beans](magic-bean.md).
+  * The quest "Corrupting the Glitched Chip" used to require collecting 2,048 duped ability tokens. This was nerfed to 1,024 duped tokens in the 2024-01-12 update.
     * Players who collected more than 1,024 duped tokens before the nerf were compensated with ~33 Million Honey and 25 Tickets upon joining the game after the update.
-* In one of his quests, Science Bear gives a [code](codes.md) "GumdropsForScience", which gives 15 [gumdrops](gumdrops.md).
-* He is the third [quest giver](quest-givers.md) that requires players to defeat [Tunnel Bear](tunnel-bear.md), the first being [Panda Bear](panda-bear.md), the second being [Onett](onett.md) and the fourth being [Bubble Bee Man](bubble-bee-man.md).
-* Many of the [honey](honey.md) rewards for Science Bear's quests are based around important mathematical constants, such as pi (quests 1 & 31), e (quest 13), powers of 2 (quest 26), the square root of 2 (quests 7 & 25), phi (quest 10) and the square root of 3 (quest 11).
-* He is the first bear to require the player to collect pollen from the [Ant Field](ant-field.md), the second being Black Bear.
+* In one of his quests, Professor Buck gives a [code](codes.md) "GumdropsForScience", which gives 15 [fruit drops](gumdrops.md).
+* He is the third [quest giver](quest-givers.md) that requires players to defeat [Tunnel Bear](tunnel-bear.md), the first being [Bambo](panda-bear.md), the second being [Chicken](onett.md) and the fourth being [Silly Bee](bubble-bee-man.md).
+* Many of the [honey](honey.md) rewards for Professor Buck's quests are based around important mathematical constants, such as pi (quests 1 & 31), e (quest 13), powers of 2 (quest 26), the square root of 2 (quests 7 & 25), phi (quest 10) and the square root of 3 (quest 11).
+* He is the first bear to require the player to collect pollen from the [Ant Field](ant-field.md), the second being Honey Bear.
 * 'Beesperanto' (quest) is a portmanteau of the words *bee* and *Esperanto*, which is a language made in the 19th century with the intention of being easy to learn and a way for people of different cultures to communicate easily.
-* In the quest "Breaking Down Badges", Science Bear says that [Sunflower Field Badges](badges.md#Sunflower_Badge) give more [Honey Per Pollen](honey-per-pollen.md). However, as of the 2019-04-17 Update, Sunflower Field badges grant capacity bonuses.
-* He is the first bear to wear accessories, with his glasses and lab coat. Other bears that also do this include [Sun Bear](sun-bear.md) with his sunglasses, his [Mondo Belt Bag](mondo-belt-bag.md), and his [Beekeeper Boots](beekeeper-s-boots.md), and [Spirit Bear](spirit-bear.md), with her [Petal Wand](petal-wand.md) and her [Petal Belt](petal-belt.md).
-* He, Panda Bear, Black Bear and [Spirit Bear](spirit-bear.md) are the only bears to mention/have a code.
+* In the quest "Breaking Down Badges", Professor Buck says that [Sunflower Field Badges](badges.md#Sunflower_Badge) give more [Honey Per Pollen](honey-per-pollen.md). However, as of the 2019-04-17 Update, Sunflower Field badges grant capacity bonuses.
+* He is the first bear to wear accessories, with his glasses and lab coat. Other bears that also do this include [Leon](sun-bear.md) with his sunglasses, his [Grand Explorer's Pack](mondo-belt-bag.md), and his [Beekeeper Boots](beekeeper-s-boots.md), and [Mrs. Petalita](spirit-bear.md), with her [Petal Parasol](petal-wand.md) and her [Blossom Weaver's Sash](petal-belt.md).
+* He, Bambo, Honey Bear and [Mrs. Petalita](spirit-bear.md) are the only bears to mention/have a code.
 * In total, he gives 210 [Tickets](ticket.md) in his quests.
 * His quests often require blending with the blender, collecting goo, collecting pollen from a number of fields, and defeating mobs.
-* In the quest "Subsidised Agriculture", Science Bear says that oil increases bee and player movespeed by 25%, but it has been changed to x1.2 bee and player movespeed.
-* Science Bear's Beesmas 2020 gift, the BI-84 calculator, is a reference to the TI-84 calculator produced by Texas Instruments.
-* After starting Science Bear's Corrupting The Glitched Drive quest, as long as the 'Collect 1024 Duped Tokens' part is incomplete, Science Bear will indefinitely corrupt fields. After that part is finished, Science Bear will stop corrupting fields.
-* Science Bear is the first and only bear that requires you to collect pollen with specific tools, being the [Spark Staff](spark-staff.md), and the [Porcelain Dipper](porcelain-dipper.md).
-* In "The Power Of Information", Science Bear requires you to use the strawberry and blueberry dispensers in the Red and Blue HQ. However, using either of these dispensers requires the player to join the "Bee Swarm Simulator Club" community on Roblox, making it impossible to get the third translator without first joining the group.
+* In the quest "Subsidised Agriculture", Professor Buck says that oil increases bee and player movespeed by 25%, but it has been changed to x1.2 bee and player movespeed.
+* Professor Buck's Beesmas 2020 gift, the BI-84 calculator, is a reference to the TI-84 calculator produced by Texas Instruments.
+* After starting Professor Buck's Corrupting The Glitched Chip quest, as long as the 'Collect 1024 Duped Tokens' part is incomplete, Professor Buck will indefinitely corrupt fields. After that part is finished, Professor Buck will stop corrupting fields.
+* Professor Buck is the first and only bear that requires you to collect pollen with specific tools, being the [Zip-Zap Staff](spark-staff.md), and the [Grandmaster's Dipper](porcelain-dipper.md).
+* In "The Power Of Information", Professor Buck requires you to use the strawberry and blueberry dispensers in the Red and Blue HQ. However, using either of these dispensers requires the player to join the "Bee Swarm Simulator Club" community on Roblox, making it impossible to get the third translator without first joining the group.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -1489,19 +1489,19 @@ Fantastic! With these, I believe I should be able to get the lights working. Jus
 <tr>
 <th class="NavCategory">Permanent Bears
 </th>
-<td class="NavLinks NavLinksBasicOdd"><img alt="Black Bear" height="35" src="img/Black_Bear.png" width="44"/> <b><a href="black-bear.html">Black Bear</a></b> • <img alt="Mother Bear" height="35" src="img/bears/Mother_Bear.png" width="44"/> <b><a href="mother-bear.html">Mother Bear</a></b> • <img alt="Brown Bear" height="35" src="img/bears/Brown_Bear.png" width="44"/> <b><a href="brown-bear.html">Brown Bear</a></b> • <img alt="Panda Bear" height="35" src="img/Panda_Bear.png" width="44"/> <b><a href="panda-bear.html">Panda Bear</a></b> • <span typeof="mw:Error mw:File"></span> <b><strong class="mw-selflink selflink">Science Bear</strong></b>
-<p><img alt="Dapper Bear" height="35" src="img/Dapper_Bear.png" width="35"/> <b><a href="dapper-bear.html">Dapper Bear</a></b> • <img alt="Polar Bear" height="35" src="img/bears/Polar_Bear.png" width="44"/> <b><a href="polar-bear.html">Polar Bear</a></b> • <img alt="Robo Bear" height="35" src="img/bears/Robo_Bear.png" width="44"/> <b><a href="robo-bear.html">Robo Bear</a></b> •<img alt="Spirit Bear" height="35" src="img/bears/Spirit_Bear.png" width="44"/> <b><a href="spirit-bear.html">Spirit Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><img alt="Honey Bear" height="35" src="img/Black_Bear.png" width="44"/> <b><a href="black-bear.html">Honey Bear</a></b> • <img alt="Miss Buttercup" height="35" src="img/bears/Mother_Bear.png" width="44"/> <b><a href="mother-bear.html">Miss Buttercup</a></b> • <img alt="Ted" height="35" src="img/bears/Brown_Bear.png" width="44"/> <b><a href="brown-bear.html">Ted</a></b> • <img alt="Bambo" height="35" src="img/Panda_Bear.png" width="44"/> <b><a href="panda-bear.html">Bambo</a></b> • <span typeof="mw:Error mw:File"></span> <b><strong class="mw-selflink selflink">Professor Buck</strong></b>
+<p><img alt="Madame Velvet" height="35" src="img/Dapper_Bear.png" width="35"/> <b><a href="dapper-bear.html">Madame Velvet</a></b> • <img alt="Chef Penny" height="35" src="img/bears/Polar_Bear.png" width="44"/> <b><a href="polar-bear.html">Chef Penny</a></b> • <img alt="M0U23" height="35" src="img/bears/Robo_Bear.png" width="44"/> <b><a href="robo-bear.html">M0U23</a></b> •<img alt="Mrs. Petalita" height="35" src="img/bears/Spirit_Bear.png" width="44"/> <b><a href="spirit-bear.html">Mrs. Petalita</a></b>
 </p>
 </td></tr>
 <tr>
 <th class="NavCategory">Traveling Bears
 </th>
-<td class="NavLinks NavLinksBasicEven"><img alt="Sun Bear" height="35" src="img/bears/Sun_Bear.png" width="44"/> <b><a href="sun-bear.html">Sun Bear</a></b> • <img alt="Gummy Bear" height="35" src="img/bears/Gummy_Bear.png" width="44"/> <b><a href="gummy-bear.html">Gummy Bear</a></b> • <img alt="Bee Bear" height="35" src="img/bears/Bee_Bear.png" width="44"/> <b><a href="bee-bear.html">Bee Bear</a></b>
+<td class="NavLinks NavLinksBasicEven"><img alt="Leon" height="35" src="img/bears/Sun_Bear.png" width="44"/> <b><a href="sun-bear.html">Leon</a></b> • <img alt="Jelly Ant Queen" height="35" src="img/bears/Gummy_Bear.png" width="44"/> <b><a href="gummy-bear.html">Jelly Ant Queen</a></b> • <img alt="Santa Claws" height="35" src="img/bears/Bee_Bear.png" width="44"/> <b><a href="bee-bear.html">Santa Claws</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other
 </th>
-<td class="NavLinks NavLinksBasicOdd"><img alt="Gifted Bucko Bee" height="35" src="img/Gifted_Bucko_Bee.png" width="35"/> <b><a href="gifted-bucko-bee.html">Gifted Bucko Bee</a></b> • <img alt="Gifted Riley Bee" height="35" src="img/Gifted_Riley_Bee.png" width="35"/> <b><a href="gifted-riley-bee.html">Gifted Riley Bee</a></b> • <img alt="Honey Bee" height="35" src="img/Honey_Bee_(NPC).png" width="35"/> <b><a href="honey-bee-npc.html">Honey Bee</a></b>
-<p><span typeof="mw:File"><a href="onett.html"><img alt="Beekeeper's Mask" data-image-key="Beekeeper%27s_Mask.png" data-image-name="Beekeeper's Mask.png" data-relevant="1" height="35" src="img/Beekeeper's_Mask.png" width="35"/></a></span> <b><a href="onett.html">Onett</a></b> • <img alt="Bubble Bee Man" height="35" src="img/Bubble_Bee_Man.png" width="35"/> <b><a href="bubble-bee-man.html">Bubble Bee Man</a></b>
+<td class="NavLinks NavLinksBasicOdd"><img alt="Blessed Cobalt Captain Bee" height="35" src="img/Gifted_Bucko_Bee.png" width="35"/> <b><a href="gifted-bucko-bee.html">Blessed Cobalt Captain Bee</a></b> • <img alt="Blessed Crimson Captain Bee" height="35" src="img/Gifted_Riley_Bee.png" width="35"/> <b><a href="gifted-riley-bee.html">Blessed Crimson Captain Bee</a></b> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee_(NPC).png" width="35"/> <b><a href="honey-bee-npc.html">Nectar Bee</a></b>
+<p><span typeof="mw:File"><a href="onett.html"><img alt="Apiarist's Veil" data-image-key="Beekeeper%27s_Mask.png" data-image-name="Beekeeper's Mask.png" data-relevant="1" height="35" src="img/Beekeeper's_Mask.png" width="35"/></a></span> <b><a href="onett.html">Chicken</a></b> • <img alt="Silly Bee" height="35" src="img/Bubble_Bee_Man.png" width="35"/> <b><a href="bubble-bee-man.html">Silly Bee</a></b>
 </p>
 </td></tr></tbody></table>

@@ -163,36 +163,36 @@ Rewards can include:
 * [Festive Nymph Blessing](buffs-debuffs.md#From_Other) (Guaranteed)
 * [Honey](honey.md)
 * [Snowflakes](snowflake.md)
-* [Gumdrops](gumdrops.md)
+* [Fruit Drops](gumdrops.md)
 * [Pineapples](pineapple.md)
 * [Sunflower Seeds](sunflower-seed.md)
-* [Jelly Beans](jelly-beans.md)
-* [Magic Beans](magic-bean.md) (Rare)
-* [Glitter](glitter.md) (Rare)
-* [Enzymes](enzymes.md) (Rare)
-* [Oils](oil.md) (Rare)
-* [Neonberries](neonberry.md) (Rare)
-* [Glues](glue.md) (Rare)
-* [Micro-Converters](micro-converter.md) (Rare)
+* [Candy Beans](jelly-beans.md)
+* [Wonder Beans](magic-bean.md) (Rare)
+* [Moon Dust](glitter.md) (Rare)
+* [Catalyst](enzymes.md) (Rare)
+* [Sunflower Oils](oil.md) (Rare)
+* [Glowberries](neonberry.md) (Rare)
+* [Taffies](glue.md) (Rare)
+* [Pocket Converters](micro-converter.md) (Rare)
 * [Field Dice](field-dice.md) (Rare)
-* [Gingerbread Bears](gingerbread-bear.md) (Rare)
-* [Star Jellies](royal-jelly.md#Star_Jelly) (Rare)
+* [Gingerbread Cubs](gingerbread-bear.md) (Rare)
+* [Blessed Serums](royal-jelly.md#Star_Jelly) (Rare)
 * [Paper Angels](paper-angel.md) (Rare)
 * [Pinecones](pinecone.md) (Rare)
 * [Gold Eggs](egg.md#Gold_Egg) (Rare)
-* [Night Bells](night-bell.md) (Very rare)
+* [Dusk Bells](night-bell.md) (Very rare)
 * [Diamond Eggs](egg.md#Diamond_Egg) (Very rare)
-* [Festive Beans](festive-bean.md) (Extremely rare)
-* [Star Treats](star-treat.md) (Extremely rare)
+* [Jolly Beans](festive-bean.md) (Extremely rare)
+* [Blessing Sweets](star-treat.md) (Extremely rare)
 
 ## Trivia
 
 * Like Stick Nymphs, Festive Nymphs can follow players out of the [field](fields.md) they were in and can either be gone through or be obstructed by some objects. They can also go into certain locations such as the [King Beetle's Lair](king-beetle-s-lair.md) and get into spots where they couldn't reach the player. This allowed the player to exploit them and deal damage from afar.
 * Just like [Mondo Chick](chicks.md#Mondo_Chick) and the stick nymphs, they lose health every second; Mondo Chick always loses 333 health per second, but Festive Nymph and Stick Nymph's health depletes faster when their level is higher. It is possible for them to be defeated naturally unlike Mondo Chick who would have 300 health left after 15 minutes. They would drop rewards regardless if they have been attacked or not.
-* Onett has also summoned the Stick Bug Challenge with Festive Nymphs.
+* Chicken has also summoned the Stick Bug Challenge with Festive Nymphs.
 * Festive Nymphs are unable to jump, so if the player got higher than the Festive Nymph's hitbox, they would not be able to damage them.
 * Festive Nymphs and Stick Nymphs are the only [mobs](mobs.md) that can be summoned by another mob.
-  * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Stick Bug, the five [Robo Bear Challenge](robo-bear-challenge.md) Mobs, and the four Robo Party mobs.
+  * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Stick Bug, the five [M0U23 Challenge](robo-bear-challenge.md) Mobs, and the four Robo Party mobs.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -206,12 +206,12 @@ Rewards can include:
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -231,14 +231,14 @@ Rewards can include:
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <strong class="mw-selflink selflink">Festive Nymph</strong></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

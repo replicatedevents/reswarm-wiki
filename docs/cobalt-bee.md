@@ -1,21 +1,21 @@
 ---
-title: "Cobalt Bee"
+title: "Azure Bee"
 tags: ["Bees", "Event", "Blue"]
 ---
 
-# Cobalt Bee
+# Azure Bee
 
 <div class="bee-infobox bee-rarity-event">
-<div class="bee-infobox-title">Cobalt Bee</div>
+<div class="bee-infobox-title">Azure Bee</div>
 <div class="bee-infobox-tabs">
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
-<div class="bee-infobox-image bee-tab-original"><img alt="Cobalt Bee" src="img/Cobalt_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Cobalt Bee" src="img/Gifted_Cobalt_Bee.png" width="150"></div>
+<label for="bee-tab-gifted">Blessed</label>
+<div class="bee-infobox-image bee-tab-original"><img alt="Azure Bee" src="img/Cobalt_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Azure Bee" src="img/Gifted_Cobalt_Bee.png" width="150"></div>
 </div>
-<div class="bee-infobox-quote"><i>"A superhero and defender of all things Blue! Together with <a href="crimson-bee.html">Crimson Bee</a> it works to unite bees of all colors."</i></div>
+<div class="bee-infobox-quote"><i>"A superhero and defender of all things Blue! Together with <a href="crimson-bee.html">Scarlet Bee</a> it works to unite bees of all colors."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
 <div class="bee-infobox-row"><b>Color</b><span>Blue</span></div>
 <div class="bee-infobox-stats">
@@ -30,31 +30,31 @@ tags: ["Bees", "Event", "Blue"]
 </div>
 </div>
 
-**Cobalt Bee** is a Blue [Event bee](bees-event.md). It can be obtained by purchasing a [Cobalt Bee Egg](egg.md#Cobalt_Bee_Egg) in the [Ticket Tent](ticket-tent.md) for 250 [Tickets](ticket.md).
+**Azure Bee** is a Blue [Event bee](bees-event.md). It can be obtained by purchasing a [Azure Bee Egg](egg.md#Cobalt_Bee_Egg) in the [Ticket Tent](ticket-tent.md) for 250 [Tickets](ticket.md).
 
-Its abilities are enhanced when [Crimson Bee](crimson-bee.md) is also in the hive.
+Its abilities are enhanced when [Scarlet Bee](crimson-bee.md) is also in the hive.
 
-Like all other Event bees, this bee does not have a favorite treat, and the only way to make it gifted is by feeding it a [Star Treat](star-treat.md), [Gingerbread Bears](gingerbread-bear.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](star-treat.md), [Gingerbread Cubs](gingerbread-bear.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Cobalt Bee likes the [Clover Field](clover-field.md) and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
+Azure Bee likes the [Clover Field](clover-field.md) and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
 
 ## Stats
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 140 [Honey](honey.md) in 3 seconds.
 * +75% [Energy](energy.md), +30% [Movespeed](stats.md#Speed), +25% Convert Speed, +60 [Convert Amount](system-page.md#Convert_Amount), 10% [Instant Conversion](instant-conversion.md), +6 [Attack](stats.md#Attack), 5% [Critical Chance](critical-hits.md).
-* 🌟 [Gifted Hive Bonus](gifted-bee.md): x1.25 [Blue Pollen](system-page.md#Blue_Pollen).
+* 🌟 [Blessed Hive Bonus](gifted-bee.md): x1.25 [Blue Pollen](system-page.md#Blue_Pollen).
 
 ### Abilities
 
-* <img alt="Blue Pulse" src="img/Blue_Pulse.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Pulse](ability-tokens.md#Pulse)** Fires a pulse that hops between your blue bees, collecting pollen around them (+10% per Level). Power increases with each hop. If you own a Crimson Bee, fires a [Red Pulse](ability-tokens.md#Pulse) as well.
-  * If Gifted, the pulse also causes bees to instantly convert pollen equal to 25% of the bee's Convert Amount (+25% per Field Boost stack).
-* <img alt="Blue Bomb Sync" src="img/Blue_Bomb_Sync.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Bomb Sync](ability-tokens.md#Bomb_Sync)** Grants 10% Blue Pollen and Instant Blue Conversion allows [Blue Bombs](ability-tokens.md#Bomb) to collect from white [Flowers](flowers.md) for 30 sec. If red bomb sync is active, this applies to red flowers as well.
+* <img alt="Blue Chain" src="img/Blue_Pulse.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Chain](ability-tokens.md#Pulse)** Fires a pulse that hops between your blue bees, collecting pollen around them (+10% per Level). Power increases with each hop. If you own a Scarlet Bee, fires a [Red Chain](ability-tokens.md#Pulse) as well.
+  * If Blessed, the pulse also causes bees to instantly convert pollen equal to 25% of the bee's Convert Amount (+25% per Field Boost stack).
+* <img alt="Blue Blast Sync" src="img/Blue_Bomb_Sync.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast Sync](ability-tokens.md#Bomb_Sync)** Grants 10% Blue Pollen and Instant Blue Conversion allows [Blue Blasts](ability-tokens.md#Bomb) to collect from white [Flowers](flowers.md) for 30 sec. If red blast sync is active, this applies to red flowers as well.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Cobalt Bee has a base pollen collection of <b>10 <span typeof="mw:Error mw:File"></span></b> in <b>4 seconds</b>. 
+<p>Azure Bee has a base pollen collection of <b>10 <span typeof="mw:Error mw:File"></span></b> in <b>4 seconds</b>. 
 </p><p>That's equivalent to 2.5 <span typeof="mw:Error mw:File"></span> per second. 
 </p><p>(<b>20 <span typeof="mw:Error mw:File"></span></b> in <b>4 seconds</b> with x2 Bee Pollen gamepass)
 </p>
@@ -72,8 +72,8 @@ Cobalt Bee likes the [Clover Field](clover-field.md) and the [Pine Tree Forest](
 <tr>
 <td>Base Value
 </td><td>Blue Flower
-</td><td>without Melody
-</td><td>with Melody
+</td><td>without Crescendo
+</td><td>with Crescendo
 </td></tr>
 <tr>
 <td>Single
@@ -176,7 +176,7 @@ Cobalt Bee likes the [Clover Field](clover-field.md) and the [Pine Tree Forest](
 <table style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #FFB75E, #ED8F03); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Cobalt Bee can make <b>140 <span typeof="mw:Error mw:File"></span></b> in <b>3 seconds</b>!
+<p>Azure Bee can make <b>140 <span typeof="mw:Error mw:File"></span></b> in <b>3 seconds</b>!
 </p><p>That's equivalent to <b>46.66667 <span typeof="mw:Error mw:File"></span> per second</b>.
 </p><p>(<b>140 <span typeof="mw:Error mw:File"></span> in 1.5 seconds</b> with x2 Honeymaking Speed)
 </p>
@@ -373,28 +373,28 @@ Cobalt Bee likes the [Clover Field](clover-field.md) and the [Pine Tree Forest](
 
 ## Stickers
 
-Cobalt Bee has no sticker of its own.
+Azure Bee has no sticker of its own.
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).
 
 ## Trivia
 
-* The only difference between Cobalt Bee and Crimson Bee's [field](fields.md) preferences is that the Cobalt Bee likes the Pine Tree Forest, whereas Crimson Bee prefers the [Rose Field](rose-field.md).
-* Cobalt Bee and Crimson Bee have the same [stats](stats.md).
-* Cobalt Bee and Crimson Bee are the first colored Event bees, followed by [Vicious Bee](vicious-bee.md) and [Festive Bee](festive-bee.md).
-* Cobalt Bee and Crimson Bee are the only [bees](bees.md) that can activate another [ability](ability-tokens.md) apart from their own.
-* When Crimson and Cobalt Bee are both in the same hive, the player will get the following bonuses from these ability tokens:
-  * Blue pulse additionally fires a red pulse to collect from red bees.
-  * If both Red Bomb Sync and Blue Bomb Sync are activated simultaneously, blue bombs can collect from red and white flowers.
-* This is one of the Event bees who have different color faces on the hive rather than the bee itself, the others being Crimson Bee, Festive Bee, and Vicious Bee.
-* This was the first Blue Event bee, with Vicious Bee being the second.
-* Cobalt Bee and Crimson Bee are currently the only event bees to cost 250 tickets.
-  * The [first edition](first-edition-bee.md) [Tabby Bee](tabby-bee.md) and [Puppy Bee](puppy-bee.md) could once be purchased with 250 tickets as well.
-* This bee, Crimson Bee, [Precise Bee](precise-bee.md), [Photon Bee](photon-bee.md), [Windy Bee](windy-bee.md), [Shy Bee](shy-bee.md), [Tadpole Bee](tadpole-bee.md), and [Ninja Bee](ninja-bee.md) are the only bees that leave a trail.
-* The [Cobalt Guard](cobalt-guard.md), which can be crafted in the [Badge Bearer's Guild](badge-bearer-s-guild.md), has a special design, name, and stats dedicated to Cobalt Bee.
-  * The Cobalt Guard has a [Passive Ability](passive-abilities.md#Haste_Pulser) that looks similar to Cobalt Bee's blue pulse ability.
-* This bee, Crimson Bee, Puppy Bee, and Windy Bee are the only Event bees that don't have an 'enhanced' ability if gifted.
-* Cobalt Bee's original face decal had a mouth that strongly resembled that of the [Cool Bee](cool-bee.md). The decal was scrapped before the release of the bee.
+* The only difference between Azure Bee and Scarlet Bee's [field](fields.md) preferences is that the Azure Bee likes the Pine Tree Forest, whereas Scarlet Bee prefers the [Rose Field](rose-field.md).
+* Azure Bee and Scarlet Bee have the same [stats](stats.md).
+* Azure Bee and Scarlet Bee are the first colored Event bees, followed by [Spiked Bee](vicious-bee.md) and [Jolly Bee](festive-bee.md).
+* Azure Bee and Scarlet Bee are the only [bees](bees.md) that can activate another [ability](ability-tokens.md) apart from their own.
+* When Crimson and Azure Bee are both in the same hive, the player will get the following bonuses from these ability tokens:
+  * Blue pulse additionally fires a red chain to collect from red bees.
+  * If both Red Blast Sync and Blue Blast Sync are activated simultaneously, blue blasts can collect from red and white flowers.
+* This is one of the Event bees who have different color faces on the hive rather than the bee itself, the others being Scarlet Bee, Jolly Bee, and Spiked Bee.
+* This was the first Blue Event bee, with Spiked Bee being the second.
+* Azure Bee and Scarlet Bee are currently the only event bees to cost 250 tickets.
+  * The [first edition](first-edition-bee.md) [Calico Bee](tabby-bee.md) and [Doggy Bee](puppy-bee.md) could once be purchased with 250 tickets as well.
+* This bee, Scarlet Bee, [Sniper Bee](precise-bee.md), [Electron Bee](photon-bee.md), [Gale Bee](windy-bee.md), [Timid Bee](shy-bee.md), [Polliwog Bee](tadpole-bee.md), and [Shinobi Bee](ninja-bee.md) are the only bees that leave a trail.
+* The [Supreme Azure Pauldron](cobalt-guard.md), which can be crafted in the [Badge Bearer's Guild](badge-bearer-s-guild.md), has a special design, name, and stats dedicated to Azure Bee.
+  * The Supreme Azure Pauldron has a [Passive Ability](passive-abilities.md#Haste_Pulser) that looks similar to Azure Bee's blue chain ability.
+* This bee, Scarlet Bee, Doggy Bee, and Gale Bee are the only Event bees that don't have an 'enhanced' ability if blessed.
+* Azure Bee's original face decal had a mouth that strongly resembled that of the [Chill Bee](cool-bee.md). The decal was scrapped before the release of the bee.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -403,27 +403,27 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 <tr>
 <th class="NavCategory">Common &amp; Rare
 </th>
-<td class="NavLinks NavLinksRare"><b><img alt="Basic Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Basic Bee</a> • <img alt="Bomber Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Bomber Bee</a>  • <img alt="Brave Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Brave Bee</a> • <img alt="Bumble Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Bumble Bee</a> • <img alt="Cool Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Cool Bee</a> • <img alt="Hasty Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Hasty Bee</a> • <img alt="Looker Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Looker Bee</a> • <img alt="Rad Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Rad Bee</a> • <img alt="Rascal Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Rascal Bee</a> • <img alt="Stubborn Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Stubborn Bee</a></b>
+<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Groovy Bee</a> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Epic
 </th>
-<td class="NavLinks NavLinksEpic"><b><img alt="Bubble Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Bubble Bee</a> • <img alt="Bucko Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Bucko Bee</a> • <img alt="Commander Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Commander Bee</a> • <img alt="Demo Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Demo Bee</a> • <img alt="Exhausted Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Exhausted Bee</a> • <img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a> • <img alt="Frosty Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Frosty Bee</a> • <img alt="Honey Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Honey Bee</a> • <img alt="Rage Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Rage Bee</a> • <img alt="Riley Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Riley Bee</a> • <img alt="Shocked Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Shocked Bee</a></b>
+<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Legendary
 </th>
-<td class="NavLinks NavLinksLegend"><b><img alt="Baby Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Baby Bee</a> • <img alt="Carpenter Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Carpenter Bee</a> • <img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a> • <img alt="Diamond Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Diamond Bee</a> • <img alt="Lion Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lion Bee</a> • <img alt="Music Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Music Bee</a> • <img alt="Ninja Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Ninja Bee</a> • <img alt="Shy Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Shy Bee</a></b>
+<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Newborn Bee</a> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Timid Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mythic
 </th>
-<td class="NavLinks NavLinksMythic"><b><img alt="Buoyant Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Buoyant Bee</a> • <img alt="Fuzzy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fuzzy Bee</a> • <img alt="Precise Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Precise Bee</a> • <img alt="Spicy Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Spicy Bee</a> • <img alt="Tadpole Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Tadpole Bee</a> • <img alt="Vector Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Vector Bee</a></b>
+<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fluffy Bee</a> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Prism Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event
 </th>
-<td class="NavLinks NavLinksEvent"><b><img alt="Bear Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Bear Bee</a> • <img alt="Cobalt Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <strong class="mw-selflink selflink">Cobalt Bee</strong> • <img alt="Crimson Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Crimson Bee</a> • <img alt="Digital Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Digital Bee</a> • <img alt="Festive Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Festive Bee</a> • <img alt="Gummy Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Gummy Bee</a> • <img alt="Photon Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Photon Bee</a> • <img alt="Puppy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Puppy Bee</a> • <img alt="Tabby Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Tabby Bee</a> • <img alt="Vicious Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Vicious Bee</a> • <img alt="Windy Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Windy Bee</a></b>
+<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Cub Bee</a> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <strong class="mw-selflink selflink">Azure Bee</strong> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>
 
 ## All bees

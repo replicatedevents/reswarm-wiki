@@ -173,30 +173,30 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td>Brown Cub Skin
 </td>
-<td>"A slightly chubby cub that got into the Royal Jelly."
+<td>"A slightly chubby cub that got into the Royal Serum."
 </td>
 <td>​+1% Pollen
 </td>
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Rewarded after completing 300 Brown Bear Quests</li></ul>
+<ul><li>Rewarded after completing 300 Ted Quests</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Robo Cub Skin" src="img/Robo_Cub_Skin.png" width="70"/>
 </td>
 <td>Robo Cub Skin
 </td>
-<td>"They forgot a few drives when constructing this Robo Bear."
+<td>"They forgot a few drives when constructing this M0U23."
 </td>
 <td>​+1% Duped Ability Pollen
 </td>
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Reward from finishing in the top 10 of the Daily Robo Bear Challenge Leaderboard</li>
-<li>Reward for winning round 25 of Robo Bear's Challenge for the first time...</li>
-<li>Or: Rewarded after collecting 250,000 Cogs</li></ul>
+<ul><li>Reward from finishing in the top 10 of the Daily M0U23 Challenge Leaderboard</li>
+<li>Reward for winning round 25 of M0U23's Challenge for the first time...</li>
+<li>Or: Rewarded after collecting 250,000 Gears</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Stick Cub Skin" src="img/Stick_Cub_Skin.png" width="70"/>
@@ -221,14 +221,14 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td>"A cosmic cub visiting from another galaxy."
 </td>
-<td>​+1% Gifted Bee Pollen
+<td>​+1% Blessed Bee Pollen
 </td>
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Awarded after sticking all 12 Star Signs to the Sticker Stack</li>
 <li>Using the Diamond Star Amulet Generator (1 in a million chance)</li>
-<li>Sticker Printer (Star Egg, All Gifted Eggs)</li></ul>
+<li>Sticker Printer (Blessed Egg, All Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Noob Cub Skin" src="img/Noob_Cub_Skin.png" width="70"/>
@@ -256,7 +256,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>This was the final reward of Bee Bear's 2019 quests</li></ul>
+<ul><li>This was the final reward of Santa Claws's 2019 quests</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Gingerbread Cub Skin" src="img/Gingerbread_Cub_Skin.png" width="70"/>
@@ -270,7 +270,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Purchased in Bee Bear's 2020 Catalog for 250 Gingerbread Bears</li></ul>
+<ul><li>Purchased in Santa Claws's 2020 Catalog for 250 Gingerbread Cubs</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Snow Cub Skin" src="img/Snow_Cub_Skin.png" width="70"/>
@@ -284,7 +284,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>This was the final reward of Bee Bear's March 2022 quests</li></ul>
+<ul><li>This was the final reward of Santa Claws's March 2022 quests</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Peppermint Robo Cub Skin" src="img/Peppermint_Robo_Cub_Skin.png" width="70"/>
@@ -298,7 +298,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>This was the final reward of Bee Bear's April 2023 quests</li></ul>
+<ul><li>This was the final reward of Santa Claws's April 2023 quests</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Doodle Cub Skin" src="img/Doodle_Cub_Skin.png" width="70"/>
@@ -312,7 +312,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>This was the final reward of Bee Bear's Summer 2024 quests</li></ul>
+<ul><li>This was the final reward of Santa Claws's Summer 2024 quests</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Gloomy Cub Skin" src="img/Gloomy_Cub_Skin.png" width="70"/>
@@ -326,7 +326,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>This was the final reward of Bee Bear's March 2025 quests</li></ul>
+<ul><li>This was the final reward of Santa Claws's March 2025 quests</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Petal Cub Skin" src="img/Petal_Cub_Skin.png" width="70"/>
@@ -340,7 +340,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>This is the final reward of Bee Bear's April 2026 quests</li></ul>
+<ul><li>This is the final reward of Santa Claws's April 2026 quests</li></ul>
 </div></td></tr></tbody></table>
 
 ### Hive Skins
@@ -373,11 +373,11 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Completing 64 Riley Bee Quests</li>
+<ul><li>Completing 64 Crimson Captain Bee Quests</li>
 <li>Dropped by King Beetle (Unbelievably Rare)</li>
 <li>Sticker-Seeker Quest Reward (Very Rare)</li>
-<li>Sticker Planter in the Rose Field or Pepper Patch (Extremely Rare)</li>
-<li>Sticker Printer (Basic, Silver, Gold, and Diamond Egg)</li></ul>
+<li>Sticker Stash in the Rose Field or Pepper Patch (Extremely Rare)</li>
+<li>Sticker Printer (Basic, Silver, Gold, and Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Basic Blue Hive Skin" src="img/Basic_Blue_Hive_Skin.png" width="70"/>
@@ -391,11 +391,11 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Completing 64 Bucko Bee Quests</li>
+<ul><li>Completing 64 Cobalt Captain Bee Quests</li>
 <li>Dropped by King Beetle (Unbelievably Rare)</li>
 <li>Sticker-Seeker Quest Reward (Very Rare)</li>
-<li>Sticker Planter in the Blue Flower Field or Bamboo Field (Extremely Rare)</li>
-<li>Sticker Printer (Basic, Silver, Gold, and Diamond Egg)</li></ul>
+<li>Sticker Stash in the Blue Flower Field or Bamboo Field (Extremely Rare)</li>
+<li>Sticker Printer (Basic, Silver, Gold, and Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Basic Pink Hive Skin" src="img/Basic_Pink_Hive_Skin.png" width="70"/>
@@ -409,11 +409,11 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Reward for finishing in the top 100 of the Daily Haste Tokens Leaderboard</li>
+<ul><li>Reward for finishing in the top 100 of the Daily Swiftness Tokens Leaderboard</li>
 <li>Dropped by Mondo Chick (Extremely Rare)</li>
 <li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
-<li>Sticker Planter in the Strawberry Field or Pineapple Patch (Extremely Rare)</li>
-<li>Sticker Printer (Basic, Silver, Gold, and Diamond Egg)</li></ul>
+<li>Sticker Stash in the Strawberry Field or Pineapple Patch (Extremely Rare)</li>
+<li>Sticker Printer (Basic, Silver, Gold, and Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Basic Green Hive Skin" src="img/Basic_Green_Hive_Skin.png" width="70"/>
@@ -428,10 +428,10 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Reward for finishing in the top 100 of the Daily Sprout Tokens Leaderboard</li>
-<li>Dropped by Stump Snail (Extremely Rare)</li>
+<li>Dropped by Mossback Turtle (Extremely Rare)</li>
 <li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
-<li>Sticker Planter in the Clover Field or Cactus Field (Extremely Rare)</li>
-<li>Sticker Printer (Basic, Silver, Gold, and Diamond Egg)</li></ul>
+<li>Sticker Stash in the Clover Field or Cactus Field (Extremely Rare)</li>
+<li>Sticker Printer (Basic, Silver, Gold, and Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Basic White Hive Skin" src="img/Basic_White_Hive_Skin.png" width="70"/>
@@ -448,8 +448,8 @@ Main article: [Cub Buddy](cub-buddy.md)
 <ul><li>Reward for finishing in the top 25 of the Daily White Pollen Leaderboard</li>
 <li>Dropped by Coconut Crab (Extremely Rare)</li>
 <li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
-<li>Sticker Planter in the Dandelion Field or Coconut Field (Unbelievably Rare)</li>
-<li>Sticker Printer (Basic, Gold, Diamond, Star, Gifted Silver, and Gifted Diamond Eggs)</li></ul>
+<li>Sticker Stash in the Dandelion Field or Coconut Field (Unbelievably Rare)</li>
+<li>Sticker Printer (Basic, Gold, Diamond, Star, Blessed Silver, and Blessed Diamond Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Basic Black Hive Skin" src="img/Basic_Black_Hive_Skin.png" width="70"/>
@@ -463,11 +463,11 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Reward for finishing in the top 25 of the Daily Buzz Bomb Pollen Leaderboard</li>
+<ul><li>Reward for finishing in the top 25 of the Daily Pollen Blast Pollen Leaderboard</li>
 <li>Dropped by Tunnel Bear (Extremely Rare)</li>
 <li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
-<li>Sticker Planter in the Sunflower Field or Stump Field (Unbelievably Rare)</li>
-<li>Sticker Printer (Basic, Gold, Diamond, Mythic, Gifted Gold, Gifted Mythic)</li></ul>
+<li>Sticker Stash in the Sunflower Field or Stump Field (Unbelievably Rare)</li>
+<li>Sticker Printer (Basic, Gold, Diamond, Mythic, Blessed Gold, Blessed Mythic)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Wavy Yellow Hive Skin" src="img/Wavy_Yellow_Hive_Skin.png" width="70"/>
@@ -481,9 +481,9 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Dropped by Golden Cogmower (Unbelievably Rare)</li>
+<ul><li>Dropped by Golden Cogbeetle (Unbelievably Rare)</li>
 <li>Epic Puffshrooms+ in the Sunflower Field or Pineapple Path (Unfathomably Rare)</li>
-<li>Sticker Printer (Gold Egg, Gifted Gold Egg)</li></ul>
+<li>Sticker Printer (Gold Egg, Blessed Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Wavy Cyan Hive Skin" src="img/Wavy_Cyan_Hive_Skin.png" width="70"/>
@@ -500,7 +500,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <ul><li>Dropped by Diamond Aphid (Unbelievably Rare)</li>
 <li>Reward for finishing in the top 5 of the Daily Aphid Exterminators Leaderboard</li>
 <li>Legendary+ Puffshrooms in Blue fields (Unfathomably Rare)</li>
-<li>Sticker Printer (Diamond Egg, Gifted Diamond Egg)</li></ul>
+<li>Sticker Printer (Crystal Egg, Blessed Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Wavy Purple Hive Skin" src="img/Wavy_Purple_Hive_Skin.png" width="70"/>
@@ -515,22 +515,22 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Mythic Puffshrooms (Unfathomably Rare)</li>
-<li>Sticker Printer (Mythic Egg, Gifted Mythic Egg)</li></ul>
+<li>Sticker Printer (Mythic Egg, Blessed Mythic Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Wavy Festive Hive Skin" src="img/Wavy_Festive_Hive_Skin.png" width="70"/>
 </td>
 <td>Wavy Festive Hive Skin
 </td>
-<td>"A hive with undulating edges in the color scheme of Festive Bee."
+<td>"A hive with undulating edges in the color scheme of Jolly Bee."
 </td>
 <td>​+1% Honey At Hive
 </td>
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Purchased in Bee Bear's Catalog</li>
-<li>Was a reward for completing Bee Bear's 10th quest of Summer 2024</li></ul>
+<ul><li>Purchased in Santa Claws's Catalog</li>
+<li>Was a reward for completing Santa Claws's 10th quest of Summer 2024</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Wavy Doodle Hive Skin" src="img/Wavy_Doodle_Hive_Skin.png" width="70"/>
@@ -580,11 +580,11 @@ Main article: [Cub Buddy](cub-buddy.md)
 <th class="unsortable">Where it's from:
 </th></tr>
 <tr>
-<td><img alt="Bear Bee Voucher" src="img/Bear_Bee_Voucher.png" width="70"/>
+<td><img alt="Cub Bee Voucher" src="img/Bear_Bee_Voucher.png" width="70"/>
 </td>
-<td>Bear Bee Voucher
+<td>Cub Bee Voucher
 </td>
-<td>"Can be redeemed for a Bear Bee Egg (once per account)."
+<td>"Can be redeemed for a Cub Bee Egg (once per account)."
 </td>
 <td>​+0.5% Pollen
 </td>
@@ -603,12 +603,12 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td>​+2% Honey From Tokens
 </td>
-<td>3 Micro-Converters
+<td>3 Pocket Converters
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Rewarded from Bee Bear's 15th Quest (if you already own a Cub Buddy)</li>
+<ul><li>Rewarded from Santa Claws's 15th Quest (if you already own a Cub Buddy)</li>
 <li>Purchased for 600 Robux (if you already own a Cub Buddy)</li>
-<li>Reward from Robo Bear Challenge (Unfathomably Rare)</li></ul>
+<li>Reward from M0U23 Challenge (Unfathomably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="x2 Bee Gather Voucher" src="img/x2_Bee_Gather_Voucher.png" width="70"/>
@@ -619,11 +619,11 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td>​+2% Bee Gather Pollen
 </td>
-<td>1 Glue
+<td>1 Taffy
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Purchased for 400 Robux</li>
-<li>Dropped by Wild Windy Bee (Nearly Impossible)</li></ul>
+<li>Dropped by Wild Gale Bee (Nearly Impossible)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="x2 Convert Speed Voucher" src="img/x2_Convert_Speed_Voucher.png" width="70"/>
@@ -634,12 +634,12 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td>​+10% Convert Rate
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Purchased for 250 Robux</li>
 <li>Reward from Ant Challenge (Nearly Impossible)</li>
-<li>(Not listed) Reward for completing Bubble Bee Man's Beesmas 2024 quest</li></ul>
+<li>(Not listed) Reward for completing Silly Bee's Beesmas 2024 quest</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Offline Voucher" src="img/Offline_Voucher.png" width="70"/>
@@ -650,14 +650,14 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td>​+5% Epic Bee Pollen
 </td>
-<td>1 Nectar Shower Vial
+<td>1 Syrup Shower
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Included in the Seasonal Slumber Special</li>
 <li>Included in the Restful Gift Box</li>
 <li>Reward from Stick Bug Challenge (Unfathomably Rare)</li>
-<li>Reward from Robo Bear Challenge (Unfathomably Rare)</li>
-<li>Sticker Planter (Unfathomably Rare)</li></ul>
+<li>Reward from M0U23 Challenge (Unfathomably Rare)</li>
+<li>Sticker Stash (Unfathomably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Ticket Voucher" src="img/Ticket_Voucher.png" width="70"/>
@@ -668,14 +668,14 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td>​+1% Ticket Chance
 </td>
-<td>1 Ticket Planter
+<td>1 Ticket Tumbler
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Purchased for 400 Robux</li>
 <li>Included in various Beemsas bundles and quest rewards</li>
 <li>Reward for completing 250 Sticker-Seeker quests</li>
-<li>Reward for finishing in the top 100 of the following Daily Leaderboards: Ant Challenge, Stick Bug Challenge, Robo Bear Challenge, Damage to a Single Puffshroom</li>
-<li>Ticket Planter (Unfathomably Rare)</li></ul>
+<li>Reward for finishing in the top 100 of the following Daily Leaderboards: Ant Challenge, Stick Bug Challenge, M0U23 Challenge, Damage to a Single Puffshroom</li>
+<li>Ticket Tumbler (Unfathomably Rare)</li></ul>
 </div></td></tr></tbody></table>
 
 ### Stickers
@@ -727,43 +727,43 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Can be given out by official Bee Swarm Simulator Discord staff</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Flying Rad Bee" src="img/Flying_Rad_Bee.png" width="70"/>
+<td><img alt="Flying Groovy Bee" src="img/Flying_Rad_Bee.png" width="70"/>
 </td>
-<td>Flying Rad Bee
+<td>Flying Groovy Bee
 </td>
 <td>"The sun can't stop this bee from soaring."
 </td>
 <td>​+2% Red Pollen
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Rad Bee when gathering while very happy (Extremely Rare)</li>
+<ul><li>Found by Groovy Bee when gathering while very happy (Extremely Rare)</li>
 <li>Sticker Printer (Silver Egg)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Sprout (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Flying Ninja Bee" src="img/Flying_Ninja_Bee.png" width="70"/>
+<td><img alt="Flying Shinobi Bee" src="img/Flying_Ninja_Bee.png" width="70"/>
 </td>
-<td>Flying Ninja Bee
+<td>Flying Shinobi Bee
 </td>
-<td>"A rare sight. Ninja Bee sticks to the shadows."
+<td>"A rare sight. Shinobi Bee sticks to the shadows."
 </td>
 <td>​+0.25% Bee Movespeed
 </td>
-<td>1 Blue Extract
+<td>1 Blue Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Ninja Bee when gathering while very happy (Extremely Rare)</li>
-<li>Sticker Printer (Diamond Egg)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<ul><li>Found by Shinobi Bee when gathering while very happy (Extremely Rare)</li>
+<li>Sticker Printer (Crystal Egg)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Sprout (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Flying Brave Bee" src="img/Flying_Brave_Bee.png" width="70"/>
+<td><img alt="Flying Valor Bee" src="img/Flying_Brave_Bee.png" width="70"/>
 </td>
-<td>Flying Brave Bee
+<td>Flying Valor Bee
 </td>
 <td>"What monsters see before they go away forever."
 </td>
@@ -772,114 +772,114 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Stingers
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Brave Bee when gathering while very happy (Extremely Rare)</li>
+<ul><li>Found by Valor Bee when gathering while very happy (Extremely Rare)</li>
 <li>Sticker Printer (Silver Egg)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Sprout (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Flying Photon Bee" src="img/Flying_Photon_Bee.png" width="70"/>
+<td><img alt="Flying Electron Bee" src="img/Flying_Photon_Bee.png" width="70"/>
 </td>
-<td>Flying Photon Bee
+<td>Flying Electron Bee
 </td>
 <td>"Doing what it does best."
 </td>
 <td>​+5% Instant Event Bee Conversion
 </td>
-<td>1 Oil
+<td>1 Sunflower Oil
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Photon Bee when gathering while very happy (Extremely Rare)</li>
+<ul><li>Found by Electron Bee when gathering while very happy (Extremely Rare)</li>
 <li>Sticker Sprout (Unbelievably Rare)</li>
-<li>Sticker Planter (Unbelievably Rare)</li></ul>
+<li>Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Drooping Stubborn Bee" src="img/Drooping_Stubborn_Bee.png" width="70"/>
+<td><img alt="Drooping Grumpy Bee" src="img/Drooping_Stubborn_Bee.png" width="70"/>
 </td>
-<td>Drooping Stubborn Bee
+<td>Drooping Grumpy Bee
 </td>
 <td>"It was forced to go where it didn't want to go."
 </td>
 <td>​+1% Ability Token Lifespan
 </td>
-<td>1 Oil
+<td>1 Sunflower Oil
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Stubborn Bee when gathering while upset (Extremely Rare)</li>
-<li>Feeding a Neonberry to a Stubborn Bee (1 in 1,000 chance)</li>
-<li>Sticker Planter (Extremely Rare)</li></ul>
+<ul><li>Found by Grumpy Bee when gathering while upset (Extremely Rare)</li>
+<li>Feeding a Glowberry to a Grumpy Bee (1 in 1,000 chance)</li>
+<li>Sticker Stash (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Wobbly Looker Bee" src="img/Wobbly_Looker_Bee.png" width="70"/>
+<td><img alt="Wobbly Observant Bee" src="img/Wobbly_Looker_Bee.png" width="70"/>
 </td>
-<td>Wobbly Looker Bee
+<td>Wobbly Observant Bee
 </td>
 <td>"It looked a little too closely."
 </td>
 <td>​+1% Critical Power
 </td>
-<td>3 Neonberry
+<td>3 Glowberry
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Looker Bee when gathering while very happy (Extremely Rare)</li>
-<li>Feeding a Neonberry to a Looker Bee (1 in 1,000 chance)</li></ul>
+<ul><li>Found by Observant Bee when gathering while very happy (Extremely Rare)</li>
+<li>Feeding a Glowberry to a Observant Bee (1 in 1,000 chance)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Blob Bumble Bee" src="img/Blob_Bumble_Bee.png" width="70"/>
+<td><img alt="Blob Buzzy Bee" src="img/Blob_Bumble_Bee.png" width="70"/>
 </td>
-<td>Blob Bumble Bee
+<td>Blob Buzzy Bee
 </td>
 <td>"This fellow is getting a little too mellow."
 </td>
-<td>​+5% Blue Bomb Pollen
+<td>​+5% Blue Blast Pollen
 </td>
-<td>1 Blue Extract
+<td>1 Blue Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Mutated Bumble Bees in the Sunflower Field (Very Rare)</li>
-<li>Feeding a Neonberry to a Bumble Bee (1 in 1,000 chance)</li>
-<li>Sticker Printer (Silver Egg, Gifted Silver Egg)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
-<li>Purchased in Bee Bear's Catalog for 2500 Snowflakes</li></ul>
+<ul><li>Found by Mutated Buzzy Bees in the Sunflower Field (Very Rare)</li>
+<li>Feeding a Glowberry to a Buzzy Bee (1 in 1,000 chance)</li>
+<li>Sticker Printer (Silver Egg, Blessed Silver Egg)</li>
+<li>Sticker Stash (Unbelievably Rare)</li>
+<li>Purchased in Santa Claws's Catalog for 2500 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Round Rascal Bee" src="img/Round_Rascal_Bee.png" width="70"/>
+<td><img alt="Round Scamp Bee" src="img/Round_Rascal_Bee.png" width="70"/>
 </td>
-<td>Round Rascal Bee
+<td>Round Scamp Bee
 </td>
 <td>"Built for rolling in laughter."
 </td>
-<td>​+5% Red Bomb Pollen
+<td>​+5% Red Blast Pollen
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Mutated Rascal Bees in the Sunflower Field (Very Rare)</li>
-<li>Feeding a Neonberry to a Rascal Bee (1 in 1,000 chance)</li>
-<li>Sticker Printer (Silver Egg, Gifted Silver Egg)</li>
-<li>Sticker Planter (Unbelievably Rare)</li></ul>
+<ul><li>Found by Mutated Scamp Bees in the Sunflower Field (Very Rare)</li>
+<li>Feeding a Glowberry to a Scamp Bee (1 in 1,000 chance)</li>
+<li>Sticker Printer (Silver Egg, Blessed Silver Egg)</li>
+<li>Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Round Basic Bee" src="img/Round_Basic_Bee.png" width="70"/>
+<td><img alt="Round Starter Bee" src="img/Round_Basic_Bee.png" width="70"/>
 </td>
-<td>Round Basic Bee
+<td>Round Starter Bee
 </td>
 <td>"An unnaturally rotund sight."
 </td>
 <td>x3 Common Bee Pollen
 </td>
-<td>1 Basic Egg
+<td>1 Starter Egg
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Mutated Basic Bee in the Pumpkin Patch (Nearly Impossible)</li>
-<li>Feeding a Neonberry to a Basic Bee (Odds increase with level from 1 in 250,000 to 1 in 25,000)</li>
-<li>Sticker Planter (Unfathomably Rare)</li>
-<li>Sticker Printer (Basic Egg)</li></ul>
+<ul><li>Found by Mutated Starter Bee in the Pumpkin Patch (Nearly Impossible)</li>
+<li>Feeding a Glowberry to a Starter Bee (Odds increase with level from 1 in 250,000 to 1 in 25,000)</li>
+<li>Sticker Stash (Unfathomably Rare)</li>
+<li>Sticker Printer (Starter Egg)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Diamond Diamond Bee" src="img/Diamond_Diamond_Bee.png" width="70"/>
+<td><img alt="Diamond Crystal Bee" src="img/Diamond_Diamond_Bee.png" width="70"/>
 </td>
-<td>Diamond Diamond Bee
+<td>Diamond Crystal Bee
 </td>
 <td>"It took its name too literally."
 </td>
@@ -888,15 +888,15 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Gifted Diamond Bee on the Mountain Top Field (Unbelievably Rare)</li>
-<li>Feeding a Neonberry to a Diamond Bee (1 in 2,500 chance)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
-<li>Sticker Printer (Gifted Diamond Egg)</li></ul>
+<ul><li>Found by Blessed Crystal Bee on the Mountain Top Field (Unbelievably Rare)</li>
+<li>Feeding a Glowberry to a Crystal Bee (1 in 2,500 chance)</li>
+<li>Sticker Stash (Unbelievably Rare)</li>
+<li>Sticker Printer (Blessed Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="4-Pronged Vector Bee" src="img/4-Pronged_Vector_Bee.png" width="70"/>
+<td><img alt="4-Pronged Prism Bee" src="img/4-Pronged_Vector_Bee.png" width="70"/>
 </td>
-<td>4-Pronged Vector Bee
+<td>4-Pronged Prism Bee
 </td>
 <td>"When the Mythic Egg gets the math wrong."
 </td>
@@ -906,8 +906,8 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
-<li>Feeding a Neonberry to a Vector Bee (1 in 2,500 chance)</li>
-<li>Sticker Printer (Mythic Egg, Gifted Mythic Egg)</li>
+<li>Feeding a Glowberry to a Prism Bee (1 in 2,500 chance)</li>
+<li>Sticker Printer (Mythic Egg, Blessed Mythic Egg)</li>
 <li>(Not listed) Potential reward from the Mythic Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -922,14 +922,14 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>50 Pineapples
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Shocked Bee in the Mushroom Field (Very Rare)</li>
-<li>Feeding a Neonberry to a Shocked Bee (1 in 1,000 chance)</li>
-<li>Sticker Planter (Extremely Rare)</li></ul>
+<ul><li>Found by Jolted Bee in the Mushroom Field (Very Rare)</li>
+<li>Feeding a Glowberry to a Jolted Bee (1 in 1,000 chance)</li>
+<li>Sticker Stash (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Bear Bee Offer" src="img/Bear_Bee_Offer.png" width="70"/>
+<td><img alt="Cub Bee Offer" src="img/Bear_Bee_Offer.png" width="70"/>
 </td>
-<td>Bear Bee Offer
+<td>Cub Bee Offer
 </td>
 <td>"Only available for a limited time! (your lifespan)."
 </td>
@@ -938,29 +938,29 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Gifted Bear Bee in the Pineapple Patch (Extremely Rare)</li>
-<li>Feeding a Star Treat to an already Gifted Bear Bee (1 in 3 chance)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
+<ul><li>Found by Blessed Cub Bee in the Pineapple Patch (Extremely Rare)</li>
+<li>Feeding a Blessing Sweet to an already Blessed Cub Bee (1 in 3 chance)</li>
+<li>Sticker Stash (Unbelievably Rare)</li>
 <li>Sticker Sprout (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Tabby Scratch" src="img/Tabby_Scratch.png" width="70"/>
+<td><img alt="Calico Claw Swipe" src="img/Tabby_Scratch.png" width="70"/>
 </td>
-<td>Tabby Scratch
+<td>Calico Claw Swipe
 </td>
 <td>"A demonstration of feline ferocity."
 </td>
-<td>​+10% Scratch Pollen
+<td>​+10% Claw Swipe Pollen
 </td>
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Collecting Tabby Love after max stacks while a Stinger is active (Extremely Rare). The chance increases with Tabby Bee's level (From 1 in 10,000 to 1 in 100).</li></ul>
+<ul><li>Collecting Calico Pride after max stacks while a Stinger is active (Extremely Rare). The chance increases with Calico Bee's level (From 1 in 10,000 to 1 in 100).</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Tabby From Behind" src="img/Tabby_From_Behind.png" width="70"/>
+<td><img alt="Calico From Behind" src="img/Tabby_From_Behind.png" width="70"/>
 </td>
-<td>Tabby From Behind
+<td>Calico From Behind
 </td>
 <td>"The first thing you see when you wake up."
 </td>
@@ -969,39 +969,39 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Feeding a Moon Charm to a Tabby Bee at max Tabby Love. Odds increase with Tabby Bee's level (from 1 in 100,000 to 1 in 10,000).</li>
-<li>Sticker Printer (Gold Egg, Gifted Gold Egg)</li>
-<li>Sticker Planter (Unbelievably Rare)</li></ul>
+<ul><li>Feeding a Moon Cake to a Calico Bee at max Calico Pride. Odds increase with Calico Bee's level (from 1 in 100,000 to 1 in 10,000).</li>
+<li>Sticker Printer (Gold Egg, Blessed Gold Egg)</li>
+<li>Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Fuzz Bomb" src="img/Fuzz_Bomb.png" width="70"/>
+<td><img alt="Fuzz Blast" src="img/Fuzz_Bomb.png" width="70"/>
 </td>
-<td>Fuzz Bomb
+<td>Fuzz Blast
 </td>
 <td>"They look sharp and spikey, but it's just an illusion."
 </td>
-<td>​+5% Buzz Bomb Pollen
+<td>​+5% Pollen Blast Pollen
 </td>
-<td>1 Oil
+<td>1 Sunflower Oil
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Fuzzy Bee in the Bamboo Field (Extremely Rare)</li>
-<li>Popping Fuzz Bombs on the Bamboo Field (1 in 10,000 chance)</li>
+<ul><li>Found by Fluffy Bee in the Bamboo Field (Extremely Rare)</li>
+<li>Popping Fluff Balls on the Bamboo Field (1 in 10,000 chance)</li>
 <li>Sticker Printer (Mythic Egg)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Precise Eye" src="img/Precise_Eye.png" width="70"/>
+<td><img alt="Sniper Eye" src="img/Precise_Eye.png" width="70"/>
 </td>
-<td>Precise Eye
+<td>Sniper Eye
 </td>
 <td>"An extremely judgemental glare."
 </td>
 <td>​+1% Super Crit Power
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Spawned after activating all 3 Target Practice targets on the Clover Field (1 in 3,333 chance)</li>
+<ul><li>Spawned after activating all 3 Shooting Range targets on the Clover Field (1 in 3,333 chance)</li>
 <li>Sticker Printer (Mythic Egg)</li>
 <li>(Not listed) Potential reward from the Mythic Gift Box</li></ul>
 </div></td></tr>
@@ -1017,7 +1017,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Reward from Polar Bear Quests (1 in 100 chance)</li></ul>
+<ul><li>Reward from Chef Penny Quests (1 in 100 chance)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Honey Bee Bear" src="img/Honey_Bee_Bear.png" width="70"/>
@@ -1028,12 +1028,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Honey From Tokens
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Honey Bee in the Mountain Top Field (Extremely Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
-<li>Sticker Printer (Gold Egg, Gifted Gold Egg)</li></ul>
+<ul><li>Found by Nectar Bee in the Mountain Top Field (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
+<li>Sticker Printer (Gold Egg, Blessed Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Bomber Bee Bear" src="img/Bomber_Bee_Bear.png" width="70"/>
@@ -1042,13 +1042,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"The Hero Bakudan Kuma."
 </td>
-<td>​+5% Buzz Bomb Pollen
+<td>​+5% Pollen Blast Pollen
 </td>
 <td>1 Loaded Dice
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Bomber Bee in the Mountain Top Field (Extremely Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<ul><li>Found by Demolition Bee in the Mountain Top Field (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Printer (Silver Egg)</li></ul>
 </div></td></tr>
 <tr>
@@ -1079,8 +1079,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Bubble Bee in the Clover Field (Uncommon)</li>
-<li>Tacky Planter in the Clover Field (Very Rare)</li>
+<ul><li>Found by Suds Bee in the Clover Field (Uncommon)</li>
+<li>Toadstool Trunk in the Clover Field (Very Rare)</li>
 <li>Sticker Printer (Gold Egg)</li>
 <li>Sticker Sprout (Extremely Rare)</li></ul>
 </div></td></tr>
@@ -1093,10 +1093,10 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+0.25% Bee Ability Pollen
 </td>
-<td>5 Royal Jellies
+<td>5 Royal Serums
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Completing 123 Brown Bear Quests</li>
+<ul><li>Completing 123 Ted Quests</li>
 <li>Sticker Printer (Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
@@ -1106,13 +1106,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"She needs a rest from all that parenting."
 </td>
-<td>​+0.5% Gifted Bee Pollen
+<td>​+0.5% Blessed Bee Pollen
 </td>
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in the Sunflower Field (Extremely Rare)</li>
-<li>Hydroponic Planter in the Sunflower Field (Extremely Rare)</li>
+<li>Mother-O-Pearl in the Sunflower Field (Extremely Rare)</li>
 <li>Sticker Printer (Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
@@ -1124,12 +1124,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Super Critical Power
 </td>
-<td>25 Bitterberries
+<td>25 Sourberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Mythic Meteors (Extremely Rare)</li>
 <li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Using the Sticker-Seeker in any field (Nearly Impossible)</li></ul>
 </div></td></tr>
 <tr>
@@ -1137,16 +1137,16 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>Stretched Head Bear
 </td>
-<td>"Its head was nearly blown off by a Windy Bee. It'll never be the same."
+<td>"Its head was nearly blown off by a Gale Bee. It'll never be the same."
 </td>
 <td>​+1% Super Crit Power
 </td>
-<td>25 Bitterberries
+<td>25 Sourberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Dropped by Wild Windy Bee (Extremely Rare)</li>
+<ul><li>Dropped by Wild Gale Bee (Extremely Rare)</li>
 <li>Sticker-Seeker Quest Reward (Extremely rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Using the Sticker-Seeker in any field (Nearly Impossible)</li></ul>
 </div></td></tr>
 <tr>
@@ -1158,11 +1158,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5% Mutated Bee Convert Rate
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Found by Radioactive Bees in the Pineapple Patch</li>
-<li>Using a Micro-Converter in the Hive Hub (1 in 500 chance)</li>
+<li>Using a Pocket Converter in the Hive Hub (1 in 500 chance)</li>
 <li>Sticker Sprout (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -1174,10 +1174,10 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+0.5% Pollen
 </td>
-<td>1 Ticket Planter
+<td>1 Ticket Tumbler
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Achievement: Tacky Planter chain involving 5 different fields... (Clover → Coconut → Stump → Pepper → Mountain Top, in that order, must be at 100% harvest)</li>
+<ul><li>Achievement: Toadstool Trunk chain involving 5 different fields... (Clover → Coconut → Stump → Pepper → Mountain Top, in that order, must be at 100% harvest)</li>
 <li>Awarded to the daily top 5 Nectar Collectors</li>
 <li>Sticker-Seeker Quest Reward (Unbelievably Rare)</li></ul>
 </div></td></tr>
@@ -1190,27 +1190,27 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Instant Tool Conversion
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Extreme Memory Match (Extremely Rare)</li>
-<li>Using the Petal Wand in the Hub Field (Unbelievably Rare)</li>
-<li>Using a Glitter on the Hub Field (1 in 500 chance)</li></ul>
+<li>Using the Petal Parasol in the Hub Field (Unbelievably Rare)</li>
+<li>Using a Moon Dust on the Hub Field (1 in 500 chance)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Glowering Gummy Bear" src="img/Glowering_Gummy_Bear.png" width="70"/>
+<td><img alt="Glowering Jelly Bear" src="img/Glowering_Gummy_Bear.png" width="70"/>
 </td>
-<td>Glowering Gummy Bear
+<td>Glowering Jelly Bear
 </td>
 <td>"He oozes an aura of pure determination for conquest."
 </td>
 <td>​+1% Honey Per Goo
 </td>
-<td>1 Glue
+<td>1 Taffy
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Awarded to the #1 Daily Top Gummy Soldier</li>
-<li>Was rewarded for completing Gummy Bear's Beesmas Quest of Summer 2024 (Not rewarded during Beesmas Winter 2024)</li></ul>
+<ul><li>Awarded to the #1 Daily Top Jelly Soldier</li>
+<li>Was rewarded for completing Jelly Ant Queen's Beesmas Quest of Summer 2024 (Not rewarded during Beesmas Winter 2024)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Stranded Sun Bear" src="img/Stranded_Sun_Bear.png" width="70"/>
@@ -1221,10 +1221,10 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10,000 Capacity
 </td>
-<td>10 Jelly Beans
+<td>10 Candy Beans
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Reward for completing all 6 "Waiting With Sun Bear" quests of Fall 2024</li></ul>
+<ul><li>Reward for completing all 6 "Waiting With Leon" quests of Fall 2024</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Menacing Mantis" src="img/Menacing_Mantis.png" width="70"/>
@@ -1235,11 +1235,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5% Pineapple Patch Pollen
 </td>
-<td>1 Blue Extract
+<td>1 Blue Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Dropped by Mantis (Extremely Rare)</li>
-<li>Found by Rage Bee in the Pine Tree Forest (Very Rare)</li></ul>
+<li>Found by Fury Bee in the Pine Tree Forest (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Little Scorpion" src="img/Little_Scorpion.png" width="70"/>
@@ -1250,11 +1250,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5% Rose Field Pollen
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Dropped by Scorpion (Extremely Rare)</li>
-<li>Found by Basic Bee in the Rose Field (Very Rare)</li></ul>
+<li>Found by Starter Bee in the Rose Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Left Facing Ant" src="img/Left_Facing_Ant.png" width="70"/>
@@ -1269,7 +1269,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Rewarded from Ant Challenge (Very Rare)</li>
-<li>Found by Lion Bee in the Ant Field</li></ul>
+<li>Found by Lionel Bee in the Ant Field</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Walking Stick Nymph" src="img/Walking_Stick_Nymph.png" width="70"/>
@@ -1294,12 +1294,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Spider Field Capacity
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Dropped from Spider (Extremely Rare)</li>
 <li>Using the Sticker-Seeker in the Spider Field (Extremely Rare)</li>
-<li>Found by Demon Bee when gathering in the Spider Field (Very Rare)</li></ul>
+<li>Found by Fiend Bee when gathering in the Spider Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Forward Facing Aphid" src="img/Forward_Facing_Aphid.png" width="70"/>
@@ -1310,24 +1310,24 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Bee Attack
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Dropped by Aphids (Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Right Facing Stump Snail" src="img/Right_Facing_Stump_Snail.png" width="70"/>
+<td><img alt="Right Facing Mossback Turtle" src="img/Right_Facing_Stump_Snail.png" width="70"/>
 </td>
-<td>Right Facing Stump Snail
+<td>Right Facing Mossback Turtle
 </td>
 <td>"It scoots clockwise forever."
 </td>
 <td>​+5% Stump Field Pollen
 </td>
-<td>1 Glue
+<td>1 Taffy
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Dropped by Stump Snail (Rare)</li></ul>
+<ul><li>Dropped by Mossback Turtle (Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Standing Bean Bug" src="img/Standing_Bean_Bug.png" width="70"/>
@@ -1338,7 +1338,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>5 Jelly Beans
+<td>5 Candy Beans
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Bean Bugs (Very Rare)</li>
@@ -1353,27 +1353,27 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Blue Pollen
 </td>
-<td>1 Blue Extract
+<td>1 Blue Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Dropped from Mondo Chick (Very Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Printer (Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Tadpole" src="img/Tadpole.png" width="70"/>
+<td><img alt="Polliwog" src="img/Tadpole.png" width="70"/>
 </td>
-<td>Tadpole
+<td>Polliwog
 </td>
-<td>"A strange Tadpole Bee without wings."
+<td>"A strange Polliwog Bee without wings."
 </td>
 <td>​+3% Bubble Pollen
 </td>
-<td>1 Blue Extract
+<td>1 Blue Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>1 in a million chance to spawn when a bubble is popped</li>
-<li>Found by Tadpole Bee in the Mushroom Field (Very Rare)</li></ul>
+<li>Found by Polliwog Bee in the Mushroom Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Happy Fish" src="img/Happy_Fish.png" width="70"/>
@@ -1388,7 +1388,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in any field (Very Rare)</li>
-<li>Sticker Planter (Very Rare)</li>
+<li>Sticker Stash (Very Rare)</li>
 <li>Sticker Sprout</li>
 <li>Sticker Printer (Gold Egg)</li></ul>
 </div></td></tr>
@@ -1405,7 +1405,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Rare)</li>
-<li>Sticker Planter (Very Rare)</li>
+<li>Sticker Stash (Very Rare)</li>
 <li>Sticker Sprout (Uncommon)</li>
 <li>(Not listed) Potential reward from the Sweet-n-Sour Gift Box</li></ul>
 </div></td></tr>
@@ -1418,11 +1418,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Rare Bee Pollen
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using Super-Scooper in the Pineapple Patch (Uncommon)</li>
-<li>Sticker Planter on the Pineapple Patch</li>
+<ul><li>Using Super Spade in the Pineapple Patch (Uncommon)</li>
+<li>Sticker Stash on the Pineapple Patch</li>
 <li>Hidden Sticker</li>
 <li>(Not listed) Potential reward from the Sweet-n-Sour Gift Box</li></ul>
 </div></td></tr>
@@ -1435,7 +1435,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Bee Gathering Pollen
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sprouts in the Clover Field (Very Rare)</li>
@@ -1451,7 +1451,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Bee Gathering Pollen
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sprouts in the Dandelion Field (Very Rare)</li>
@@ -1467,7 +1467,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Bee Gathering Pollen
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sprouts in the Blue Flower Field (Very Rare)</li>
@@ -1483,7 +1483,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Bee Gathering Pollen
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sprouts in the Cactus Field (Very Rare)</li>
@@ -1499,7 +1499,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Bee Gathering Pollen
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sprouts in the Pumpkin Patch (Very Rare)</li>
@@ -1520,10 +1520,10 @@ They can be placed on your hive or added to the Sticker Stack.
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in any field</li>
 <li>Sticker-Seeker Quest Reward</li>
-<li>Sticker Planter</li>
+<li>Sticker Stash</li>
 <li>Hidden Sticker</li>
 <li>Sticker Sprout</li>
-<li>Sticker Printer (Basic Egg)</li>
+<li>Sticker Printer (Starter Egg)</li>
 <li>(Not listed) Potential reward from the Chartreuse Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -1540,10 +1540,10 @@ They can be placed on your hive or added to the Sticker Stack.
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in any field</li>
 <li>Sticker-Seeker Quest Reward</li>
-<li>Sticker Planter</li>
+<li>Sticker Stash</li>
 <li>Hidden Sticker</li>
 <li>Sticker Sprout</li>
-<li>Sticker Printer (Basic Egg)</li>
+<li>Sticker Printer (Starter Egg)</li>
 <li>(Not listed) Potential reward from the Chartreuse Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -1555,13 +1555,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Convert Rate
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker on any field (Uncommon)</li>
-<li>Sticker Planter (Rare)</li>
+<li>Sticker Stash (Rare)</li>
 <li>Hidden Sticker (Uncommon)</li>
-<li>Sticker Printer (Basic Egg)</li></ul>
+<li>Sticker Printer (Starter Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Alert Icon" src="img/Alert_Icon.png" width="70"/>
@@ -1570,13 +1570,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"Let's[sic] you know something's up."
 </td>
-<td>​+5% Red Bomb Pollen
+<td>​+5% Red Blast Pollen
 </td>
-<td>3 Micro-Converters
+<td>3 Pocket Converters
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in any field (Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Sprout (Very Rare)</li>
 <li>Sticker Printer (Gold Egg)</li></ul>
 </div></td></tr>
@@ -1626,9 +1626,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in any field</li>
 <li>Hidden Sticker</li>
-<li>Sticker Planter</li>
-<li>Sticker Printer (Basic Egg, Gold Egg)</li>
-<li>Purchased in Bee Bear's Catalog for 100 Snowflakes</li>
+<li>Sticker Stash</li>
+<li>Sticker Printer (Starter Egg, Gold Egg)</li>
+<li>Purchased in Santa Claws's Catalog for 100 Snowflakes</li>
 <li>(Not listed) Potential reward from the Marigold Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -1643,11 +1643,11 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>50 Strawberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Gifted Stubborn Bee in the Strawberry Field (Rare)</li>
+<ul><li>Found by Blessed Grumpy Bee in the Strawberry Field (Rare)</li>
 <li>Using the Sticker-Seeker in the Strawberry Field (Extremely Rare)</li>
-<li>Candy Planter in the Strawberry Field (Extremely Rare)</li>
+<li>Bonbon Bowl in the Strawberry Field (Extremely Rare)</li>
 <li>Sticker Printer (Gold Egg)</li>
-<li>Purchases in Bee Bear's Catalog for 600 Snowflakes</li>
+<li>Purchases in Santa Claws's Catalog for 600 Snowflakes</li>
 <li>(Not listed) Potential reward from the Sweet-n-Sour Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -1664,9 +1664,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in any field</li>
 <li>Hidden Sticker</li>
-<li>Sticker Planter</li>
-<li>Sticker Printer (Basic Egg)</li>
-<li>Purchased in Bee Bear's Catalog for 30 Snowflakes</li>
+<li>Sticker Stash</li>
+<li>Sticker Printer (Starter Egg)</li>
+<li>Purchased in Santa Claws's Catalog for 30 Snowflakes</li>
 <li>(Not listed) Potential reward from the Marigold Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -1678,13 +1678,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>5 Jelly Beans
+<td>5 Candy Beans
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker on fields in the starter zone (Uncommon)</li>
-<li>Sticker Planter</li>
+<li>Sticker Stash</li>
 <li>Sticker Sprout (Uncommon)</li>
-<li>Sticker Printer (Basic Egg)</li>
+<li>Sticker Printer (Starter Egg)</li>
 <li>(Not listed) Potential reward from the Marigold Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -1696,13 +1696,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Convert Rate
 </td>
-<td>1 Oil
+<td>1 Sunflower Oil
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in any field</li>
 <li>Hidden Sticker</li>
-<li>Sticker Planter</li>
-<li>Sticker Printer (Basic Egg)</li></ul>
+<li>Sticker Stash</li>
+<li>Sticker Printer (Starter Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Launching Rocket" src="img/Launching_Rocket.png" width="70"/>
@@ -1713,14 +1713,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+15,000 Capacity
 </td>
-<td>10 Whirligigs
+<td>10 Pinwheels
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Gummy Bee in the Clover Field</li>
-<li>Sticker Planter</li>
+<ul><li>Found by Jelly Bee in the Clover Field</li>
+<li>Sticker Stash</li>
 <li>Hidden Sticker (Uncommon)</li>
 <li>Sticker Sprout (Uncommon)</li>
-<li>Sticker Printer (Basic Egg)</li></ul>
+<li>Sticker Printer (Starter Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Thumbs Up Hand" src="img/Thumbs_Up_Hand.png" width="70"/>
@@ -1735,7 +1735,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward</li>
-<li>Found by Gifted Cool Bee in the Stump Field (Rare)</li>
+<li>Found by Blessed Chill Bee in the Stump Field (Rare)</li>
 <li>Sticker Sprout (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -1751,7 +1751,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward</li>
-<li>Found by Gifted Cool Bee in the Pepper Patch (Rare)</li>
+<li>Found by Blessed Chill Bee in the Pepper Patch (Rare)</li>
 <li>Sticker Sprout (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -1763,12 +1763,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10,000 Capacity
 </td>
-<td>3 Neonberries
+<td>3 Glowberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Shocked Bee while gathering when very happy</li>
+<ul><li>Found by Jolted Bee while gathering when very happy</li>
 <li>Sticker Sprout (Uncommon)</li>
-<li>Purchased in Bee Bear's Catalog for 300 Snowflakes</li></ul>
+<li>Purchased in Santa Claws's Catalog for 300 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Window" src="img/Window.png" width="70"/>
@@ -1779,11 +1779,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Honey At Hive
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Sticker Planter (Uncommon)</li>
-<li>Sticker Printer (Basic Egg, Gold Egg)</li>
+<ul><li>Sticker Stash (Uncommon)</li>
+<li>Sticker Printer (Starter Egg, Gold Egg)</li>
 <li>Sticker Sprout (Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -1795,12 +1795,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Honey At Hive
 </td>
-<td>3 Micro-Converters
+<td>3 Pocket Converters
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker on the Mountain Top Field (Rare)</li>
-<li>Sticker Planter (Uncommon)</li>
-<li>Sticker Printer (Basic Egg)</li>
+<li>Sticker Stash (Uncommon)</li>
+<li>Sticker Printer (Starter Egg)</li>
 <li>Sticker Sprout (Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -1812,14 +1812,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+19% Mountain Top Field Capacity (Listed as 10% in-game)
 </td>
-<td>10 Whirligigs
+<td>10 Pinwheels
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Basic Bee in the Mountain Top Field (Rare)</li>
+<ul><li>Found by Starter Bee in the Mountain Top Field (Rare)</li>
 <li>Puffshrooms on the Mountain Top Field (Rare)</li>
-<li>Sticker Planter on the Mountain Top Field (Rare)</li>
+<li>Sticker Stash on the Mountain Top Field (Rare)</li>
 <li>Using the Sticker-Seeker on the Mountain Top Field (Rare)</li>
-<li>Purchased in Bee Bear's Catalog for 250 Snowflakes</li></ul>
+<li>Purchased in Santa Claws's Catalog for 250 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Pale Heart" src="img/Pale_Heart.png" width="70"/>
@@ -1833,10 +1833,10 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>50 Strawberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Gifted Baby Bee when gathering while very happy (Very Rare)</li>
-<li>Found by Puppy Bee when gathering while very happy (Uncommon)</li>
-<li>Petal Planter in the Strawberry Field (Very Rare)</li>
-<li>Purchased in Bee Bear's Catalog for 300 Snowflakes</li></ul>
+<ul><li>Found by Blessed Newborn Bee when gathering while very happy (Very Rare)</li>
+<li>Found by Doggy Bee when gathering while very happy (Uncommon)</li>
+<li>Petal Pedestal in the Strawberry Field (Very Rare)</li>
+<li>Purchased in Santa Claws's Catalog for 300 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Colorful Buttons" src="img/Colorful_Buttons.png" width="70"/>
@@ -1847,13 +1847,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Convert Rate
 </td>
-<td>5 Jelly Beans
+<td>5 Candy Beans
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Sticker Planter</li>
-<li>Tacky Planter (Rare)</li>
+<ul><li>Sticker Stash</li>
+<li>Toadstool Trunk (Rare)</li>
 <li>Hidden Sticker (Uncommon)</li>
-<li>Sticker Printer (Basic Egg)</li></ul>
+<li>Sticker Printer (Starter Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Giraffe" src="img/Giraffe.png" width="70"/>
@@ -1869,8 +1869,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in the 15 Bee Zone</li>
 <li>Hidden Sticker (Uncommon)</li>
-<li>Sticker Planter (Uncommon)</li>
-<li>Sticker Printer (Basic Egg, Gold Egg)</li>
+<li>Sticker Stash (Uncommon)</li>
+<li>Sticker Printer (Starter Egg, Gold Egg)</li>
 <li>Sticker Sprout</li></ul>
 </div></td></tr>
 <tr>
@@ -1882,11 +1882,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Honey From Tokens
 </td>
-<td>25 Gumdrops
+<td>25 Fruit Drops
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Rascal Bee in the Pineapple Patch (Uncommon)</li>
-<li>Candy Planter in the Pineapple Patch (Very Rare)</li>
+<ul><li>Found by Scamp Bee in the Pineapple Patch (Uncommon)</li>
+<li>Bonbon Bowl in the Pineapple Patch (Very Rare)</li>
 <li>(Not listed) Potential reward from the Sweet-n-Sour Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -1898,11 +1898,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% White Pollen
 </td>
-<td>1 Oil
+<td>1 Sunflower Oil
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Rake in the Spider Field (Rare)</li>
-<li>Sticker Planter on the Spider Field (Rare)</li>
+<ul><li>Using the Prickly Pitchfork in the Spider Field (Rare)</li>
+<li>Sticker Stash on the Spider Field (Rare)</li>
 <li>Hidden Sticker</li></ul>
 </div></td></tr>
 <tr>
@@ -1917,7 +1917,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Lion Bee in the Cactus Field (Rare)</li>
+<ul><li>Found by Lionel Bee in the Cactus Field (Rare)</li>
 <li>Hidden Sticker (Very Rare)</li>
 <li>Sticker Printer (Gold Egg)</li></ul>
 </div></td></tr>
@@ -1943,12 +1943,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"Trinitrotoluene."
 </td>
-<td>​+2% Bomb Pollen
+<td>​+2% Blast Pollen
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Demo Bee when gathering while very happy (Uncommon)</li>
+<ul><li>Found by Sapper Bee when gathering while very happy (Uncommon)</li>
 <li>Using any Cannon (1 in 25,000 chance)</li></ul>
 </div></td></tr>
 <tr>
@@ -1963,10 +1963,10 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>5 Field Dice
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Scythe in the Cactus Field (Very Rare)</li>
+<ul><li>Using the Crimson Cutter in the Cactus Field (Very Rare)</li>
 <li>Hidden Sticker (Uncommon)</li>
-<li>Sticker Planter (Uncommon)</li>
-<li>Sticker Printer (Basic Egg)</li></ul>
+<li>Sticker Stash (Uncommon)</li>
+<li>Sticker Printer (Starter Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Yellow Umbrella" src="img/Yellow_Umbrella.png" width="70"/>
@@ -1977,12 +1977,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Instant Rare Bee Conversion
 </td>
-<td>1 Cloud Vial
+<td>1 Cloud Jar
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward</li>
 <li>Sticker Sprout</li>
-<li>Sticker Planter</li></ul>
+<li>Sticker Stash</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Red Palm Hand" src="img/Red_Palm_Hand.png" width="70"/>
@@ -1993,13 +1993,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Red Field Capacity
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Rage Bee on the Stump Field (Uncommon)</li>
+<ul><li>Found by Fury Bee on the Stump Field (Uncommon)</li>
 <li>Using the Sticker-Seeker in any field (Extremely Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
-<li>Sticker Printer (Basic Egg, Gifted Gold Egg)</li></ul>
+<li>Sticker Stash (Extremely Rare)</li>
+<li>Sticker Printer (Starter Egg, Blessed Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Yellow Sticky Hand" src="img/Yellow_Sticky_Hand.png" width="70"/>
@@ -2010,14 +2010,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+0.5 Honey Per Goo
 </td>
-<td>1 Glue
+<td>1 Taffy
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Gummy Bee in the Sunflower Field (Very Rare)</li>
-<li>Using Glue in the Hive Hub (1 in 100 chance)</li>
+<ul><li>Found by Jelly Bee in the Sunflower Field (Very Rare)</li>
+<li>Using Taffy in the Hive Hub (1 in 100 chance)</li>
 <li>Sticker Sprout (Extremely Rare)</li>
 <li>Using the Sticker-Seeker in any field (Unbelievably Rare)</li>
-<li>Sticker Printer (Basic Egg, Gold Egg)</li></ul>
+<li>Sticker Printer (Starter Egg, Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Yellow Walking Wiggly Person" src="img/Yellow_Walking_Wiggly_Person.png" width="70"/>
@@ -2028,10 +2028,10 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5% Movement Collection Pollen
 </td>
-<td>25 Gumdrops
+<td>25 Fruit Drops
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Achievement: Walk on a specific flower in the Starter Zone (except the Mushroom Field), 5 Bee Zone, or 10 Bee Zone with the Basic Boots (different flower for each player)</li></ul>
+<ul><li>Achievement: Walk on a specific flower in the Starter Zone (except the Mushroom Field), 5 Bee Zone, or 10 Bee Zone with the Novice Field Treads (different flower for each player)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Green SELL" src="img/Green_SELL.png" width="70"/>
@@ -2046,8 +2046,8 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in the starter zone or Hub Field (Rare)</li>
-<li>Sticker Planter (Very Rare)</li>
-<li>Sticker Printer (Basic Egg)</li>
+<li>Sticker Stash (Very Rare)</li>
+<li>Sticker Printer (Starter Egg)</li>
 <li>(Not listed) Potential reward from the Chartreuse Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -2059,14 +2059,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Convert Rate
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker on any field (Uncommon)</li>
 <li>Hidden Sticker (Rare)</li>
-<li>Sticker Planter (Rare)</li>
-<li>Sticker Printer (Basic Egg)</li>
-<li>(Not listed) Reward for completing Bubble Bee Man's Beesmas 2024 quest</li></ul>
+<li>Sticker Stash (Rare)</li>
+<li>Sticker Printer (Starter Egg)</li>
+<li>(Not listed) Reward for completing Silly Bee's Beesmas 2024 quest</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="AFK" src="img/AFK.png" width="70"/>
@@ -2077,12 +2077,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Convert Rate At Hive
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Awarded after every 24 hours spent in the Hive Hub</li>
 <li>Sticker Sprout (Extremely Rare)</li>
-<li>Sticker Planter (Unbelievably Rare)</li></ul>
+<li>Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Auryn" src="img/Auryn.png" width="70"/>
@@ -2093,12 +2093,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+3% Capacity
 </td>
-<td>1 Swirled Wax
+<td>1 Marbled Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Achievement: Remain in game for 7 days straight (15 minute grace period between sessions)</li>
 <li>Sticker-Seeker Quest Reward (Unbelievably Rare)</li>
-<li>Sticker Planter (Unfathomably Rare)</li></ul>
+<li>Sticker Stash (Unfathomably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Pink Chair" src="img/Pink_Chair.png" width="70"/>
@@ -2113,9 +2113,9 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
-<li>Found by Shy Bee when gathering while very happy (Extremely Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
-<li>Sticker Printer (Basic Egg, Silver Egg)</li></ul>
+<li>Found by Timid Bee when gathering while very happy (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
+<li>Sticker Printer (Starter Egg, Silver Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Doodle S" src="img/Doodle_S.png" width="70"/>
@@ -2146,7 +2146,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Rolling the same field 3 times in a row with Field Dice</li>
-<li>Sticker Planter (Unbelievably Rare)</li></ul>
+<li>Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Eighth Note" src="img/Eighth_Note.png" width="70"/>
@@ -2160,9 +2160,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Music Bee when gathering while very happy (Very Rare)</li>
-<li>Sticker Printer (Basic Egg)</li>
-<li>Sticker Planter (Unbelievably Rare)</li></ul>
+<ul><li>Found by Melody Bee when gathering while very happy (Very Rare)</li>
+<li>Sticker Printer (Starter Egg)</li>
+<li>Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Eviction" src="img/Eviction.png" width="70"/>
@@ -2173,7 +2173,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+20,000 Capacity
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Discarding a Sticker (1 in 5,000 Chance)</li>
@@ -2188,10 +2188,10 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% White Field Capacity
 </td>
-<td>500 Treats
+<td>500 Sweets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Rewarded from Polar Bear Quests (1 in 500 Chance)</li>
+<ul><li>Rewarded from Chef Penny Quests (1 in 500 Chance)</li>
 <li>Sticker Printer (Silver Egg)</li></ul>
 </div></td></tr>
 <tr>
@@ -2203,11 +2203,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+0.5% Pollen
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Sprout (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -2222,9 +2222,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>50 Pineapples
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Petal Wand in Pineapple Patch (Rare)</li>
+<ul><li>Using the Petal Parasol in Pineapple Patch (Rare)</li>
 <li>Gathering Leaves in the Pineapple Patch (Extremely Rare)</li>
-<li>Sticker Printer (Basic Egg, Gold Egg)</li>
+<li>Sticker Printer (Starter Egg, Gold Egg)</li>
 <li>(Not listed) Potential reward from the Sweet-n-Sour Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -2236,7 +2236,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Capacity
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sprout (Very Rare)</li>
@@ -2256,7 +2256,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in the Coconut Field (Very Rare)</li>
 <li>Planters in the Coconut Field (Very Rare)</li>
-<li>Included in the Tropical Bundle in Bee Bear's Catalog</li></ul>
+<li>Included in the Tropical Bundle in Santa Claws's Catalog</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Jack-O-Lantern" src="img/Jack-O-Lantern.png" width="70"/>
@@ -2267,12 +2267,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+19% Pumpkin Patch Capacity (listed as 10% in-game)
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Rascal Bee in the Pumpkin Patch (Extremely Rare)</li>
+<ul><li>Found by Scamp Bee in the Pumpkin Patch (Extremely Rare)</li>
 <li>Using the Sticker-Seeker in the Pumpkin Patch (Very Rare)</li>
-<li>Heat-Treated Planter in the Pumpkin Patch (Rare)</li></ul>
+<li>Molten Melting Pot in the Pumpkin Patch (Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Lightning" src="img/Lightning.png" width="70"/>
@@ -2283,12 +2283,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Tool Swing Speed
 </td>
-<td>3 Micro-Converters
+<td>3 Pocket Converters
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward</li>
-<li>Using the Spark Staff in any field (Rare)</li>
-<li>Sticker Planter (Very Rare)</li></ul>
+<li>Using the Zip-Zap Staff in any field (Rare)</li>
+<li>Sticker Stash (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Simple Cloud" src="img/Simple_Cloud.png" width="70"/>
@@ -2299,12 +2299,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% White Pollen
 </td>
-<td>1 Cloud Vial
+<td>1 Cloud Jar
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward</li>
-<li>Dropped by Wild Windy Bee</li>
-<li>Sticker Printer (Basic Egg)</li></ul>
+<li>Dropped by Wild Gale Bee</li>
+<li>Sticker Printer (Starter Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Grey Raining Cloud" src="img/Grey_Raining_Cloud.png" width="70"/>
@@ -2315,26 +2315,26 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Blue Pollen
 </td>
-<td>3 Cloud Vials
+<td>3 Cloud Jars
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using a Cloud Vial on the Clover Field (1 in 250 Chance)</li>
-<li>Dropped by Wild Windy Bee (Very Rare)</li></ul>
+<ul><li>Using a Cloud Jar on the Clover Field (1 in 250 Chance)</li>
+<li>Dropped by Wild Gale Bee (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Tornado" src="img/Tornado.png" width="70"/>
+<td><img alt="Whirlwind" src="img/Tornado.png" width="70"/>
 </td>
-<td>Tornado
+<td>Whirlwind
 </td>
 <td>"A destructive force of nature."
 </td>
-<td>​+10% Tornado Pollen
+<td>​+10% Whirlwind Pollen
 </td>
-<td>3 Cloud Vials
+<td>3 Cloud Jars
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Dropped by Wild Windy Bee (Extremely Rare)</li>
-<li>(Not listed) Reward for finishing in the top 5 of the Daily Top Wild Windy Token Collectors Leaderboard</li></ul>
+<ul><li>Dropped by Wild Gale Bee (Extremely Rare)</li>
+<li>(Not listed) Reward for finishing in the top 5 of the Daily Top Wild Gale Token Collectors Leaderboard</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Small Flame" src="img/Small_Flame.png" width="70"/>
@@ -2345,11 +2345,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+3% Flame Pollen
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Fire Bee when gathering while upset (Uncommon)</li>
-<li>Using the Scythe in the Blue Flower Field (Very Rare)</li></ul>
+<ul><li>Found by Ember Bee when gathering while upset (Uncommon)</li>
+<li>Using the Crimson Cutter in the Blue Flower Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Dark Flame" src="img/Dark_Flame.png" width="70"/>
@@ -2363,8 +2363,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>5 Stingers
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Demon Bee when gathering while upset (Extremely Rare)</li>
-<li>Heat-Treated Planter in the Pine Tree Forest (Rare)</li>
+<ul><li>Found by Fiend Bee when gathering while upset (Extremely Rare)</li>
+<li>Molten Melting Pot in the Pine Tree Forest (Rare)</li>
 <li>(Not listed) Heat-Treater Planter in any field (Exceptionally Rare)</li>
 <li>(Not listed) Potential reward from the Mythic Gift Box</li></ul>
 </div></td></tr>
@@ -2377,11 +2377,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+0.5% Dodge Chance
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Dropped by Armored Aphid (Extremely Rare)</li>
-<li>Reward from Robo Bear Challenge (Very Rare)</li></ul>
+<li>Reward from M0U23 Challenge (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Robot Head" src="img/Robot_Head.png" width="70"/>
@@ -2395,8 +2395,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>1 Robo Pass
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Reward from Robo Bear Challenge (Extremely Rare)</li>
-<li>Using a Micro-Converter in the Hive Hub (1 in 2500 chance)</li>
+<ul><li>Reward from M0U23 Challenge (Extremely Rare)</li>
+<li>Using a Pocket Converter in the Hive Hub (1 in 2500 chance)</li>
 <li>Sticker Sprout (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -2423,11 +2423,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Capacity
 </td>
-<td>1 Blue Extract
+<td>1 Blue Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Mythic Meteors (Extremely Rare)</li>
-<li>Blue Clay Planter in the Mountain Top Field (Extremely Rare)</li></ul>
+<li>Cobalt Cachepot in the Mountain Top Field (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Standing Beekeeper" src="img/Standing_Beekeeper.png" width="70"/>
@@ -2438,11 +2438,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% White Pollen
 </td>
-<td>1 Oil
+<td>1 Sunflower Oil
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Achievement: Equip certain gear from Top Bear's Shop, then wait a while</li>
-<li>Sticker Planter (Unbelievably Rare)</li></ul>
+<ul><li>Achievement: Equip certain gear from Hazel's Shop, then wait a while</li>
+<li>Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Red Wailing Cry" src="img/Red_Wailing_Cry.png" width="70"/>
@@ -2456,8 +2456,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Stingers
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Achievement: Use 100,000 Royal Jellies in a row without getting a Mythic Bee</li>
-<li>Dropped by Rage Aphid (Extremely Rare)</li></ul>
+<ul><li>Achievement: Use 100,000 Royal Serums in a row without getting a Mythic Bee</li>
+<li>Dropped by Fury Aphid (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Hourglass" src="img/Hourglass.png" width="70"/>
@@ -2472,7 +2472,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Wealth Clock a (1 in 250 chance)</li>
-<li>The Planter Of Plenty in the Clover Field (Very Rare)</li>
+<li>The Planter O' Time in the Clover Field (Very Rare)</li>
 <li>Sticker Printer (Gold Egg)</li>
 <li>(Not listed) Potential reward from the Glass Gift Box</li></ul>
 </div></td></tr>
@@ -2483,15 +2483,15 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"Electrons orbiting a nucleus."
 </td>
-<td>​+5% Instant Bomb Conversion
+<td>​+5% Instant Blast Conversion
 </td>
-<td>5 Neonberries
+<td>5 Glowberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Pulsar in any field (Extremely Rare)</li>
+<ul><li>Using the Lick-O-Pop in any field (Extremely Rare)</li>
 <li>Found by Radioactive Bees (Very Rare)</li>
-<li>Pesticide Planter (Unbelievably Rare)</li>
-<li>Sticker Printer (Gifted Silver Egg)</li></ul>
+<li>Venom Vat (Unbelievably Rare)</li>
+<li>Sticker Printer (Blessed Silver Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Barcode" src="img/Barcode.png" width="70"/>
@@ -2502,10 +2502,10 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Convert Rate
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Digital Bee when gathering while very happy (Rare)</li>
+<ul><li>Found by Cyber Bee when gathering while very happy (Rare)</li>
 <li>Using the Sticker-Seeker on fields in the 5 Bee Zone (Rare)</li>
 <li>Hidden Sticker (Very Rare)</li>
 <li>Sticker Printer (Silver Egg)</li></ul>
@@ -2524,7 +2524,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
 <li>Hidden Sticker (Unbelievably Rare)</li>
-<li>Sticker Printer (Basic Egg)</li></ul>
+<li>Sticker Printer (Starter Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Green Circle" src="img/Green_Circle.png" width="70"/>
@@ -2538,10 +2538,10 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Commander Bee when gathering while very happy (Uncommon)</li>
+<ul><li>Found by Marshal Bee when gathering while very happy (Uncommon)</li>
 <li>Sticker Sprout (Uncommon)</li>
-<li>Sticker Planter (Rare)</li>
-<li>Sticker Printer (Basic Egg, Silver Egg, Gold Egg)</li>
+<li>Sticker Stash (Rare)</li>
+<li>Sticker Printer (Starter Egg, Silver Egg, Gold Egg)</li>
 <li>(Not listed) Hidden Sticker</li>
 <li>(Not listed) Potential reward from the Chartreuse Gift Box</li></ul>
 </div></td></tr>
@@ -2557,8 +2557,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Bumble Bee when gathering while very happy (Rare)</li>
-<li>Sticker Planter (Very Rare)</li>
+<ul><li>Found by Buzzy Bee when gathering while very happy (Rare)</li>
+<li>Sticker Stash (Very Rare)</li>
 <li>Sticker Printer (Basic, Silver, and Gold Egg)</li>
 <li>(Not listed) Hidden Sticker</li></ul>
 </div></td></tr>
@@ -2571,12 +2571,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+3% Critical Power
 </td>
-<td>1 Caustic Wax
+<td>1 Corrosive Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Dropped by Tunnel Bear (Unbelievably Rare)</li>
-<li>Found by Diamond Bee when gathering while upset (Extremely Rare)</li>
-<li>Sticker Planter (Unbelievably Rare)</li></ul>
+<li>Found by Crystal Bee when gathering while upset (Extremely Rare)</li>
+<li>Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Waxing Crescent Moon" src="img/Waxing_Crescent_Moon.png" width="70"/>
@@ -2587,11 +2587,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Capacity
 </td>
-<td>10 Moon Charms
+<td>10 Moon Cakes
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies</li>
-<li>Purchased in Bee Bear's Catalog for 400 Snowflakes</li></ul>
+<li>Purchased in Santa Claws's Catalog for 400 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Glowing Smile" src="img/Glowing_Smile.png" width="70"/>
@@ -2602,7 +2602,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Reward for finishing in the top 25 of the Daily Firefly Chasers Leaderboard</li>
@@ -2620,7 +2620,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>5 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Achievement: Connect 10 Marks at once</li>
+<ul><li>Achievement: Connect 10 Zones at once</li>
 <li>Sticker Sprout (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -2630,7 +2630,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"From a village in Norway."
 </td>
-<td>​+3% Bomb Pollen
+<td>​+3% Blast Pollen
 </td>
 <td>1 Black Balloon
 </td>
@@ -2638,8 +2638,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Dropped by Tunnel Bear (Unbelievably Rare)</li>
 <li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
 <li>Using the Bronze Star Amulet Generator (1 in 100.000 chance)</li>
-<li>Sticker Printer (Gifted Silver Egg)</li>
-<li>Purchased in Bee Bear's Catalog for 10,000 Snowflakes</li></ul>
+<li>Sticker Printer (Blessed Silver Egg)</li>
+<li>Purchased in Santa Claws's Catalog for 10,000 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Cyan Star" src="img/Cyan_Star.png" width="70"/>
@@ -2648,15 +2648,15 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"Twinkle in teal."
 </td>
-<td>​+3% Instant Gifted Bee Conversion
+<td>​+3% Instant Blessed Bee Conversion
 </td>
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies (Nearly Impossible)</li>
 <li>Using the Diamond Star Amulet Generator (1 in 10,000 Chance)</li>
-<li>Sticker Printer (Star Egg, Gifted Silver Egg, Gifted Gold Egg, Gifted Diamond Egg)</li>
-<li>Purchased in Bee Bear's Catalog for 10,000 Snowflakes</li></ul>
+<li>Sticker Printer (Blessed Egg, Blessed Silver Egg, Blessed Gold Egg, Blessed Crystal Egg)</li>
+<li>Purchased in Santa Claws's Catalog for 10,000 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Shining Star" src="img/Shining_Star.png" width="70"/>
@@ -2665,16 +2665,16 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"Slowly losing mass."
 </td>
-<td>​+0.5% Gifted Bee Pollen
+<td>​+0.5% Blessed Bee Pollen
 </td>
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Gifted Bees when very happy (Nearly Impossible)</li>
+<ul><li>Found by Blessed Bees when very happy (Nearly Impossible)</li>
 <li>Chasing Fireflies (Nearly Impossible)</li>
 <li>Using the Gold Star Amulet Generator (1 in 100,000 chance)</li>
-<li>Sticker Printer (Star Egg, Gifted Silver Egg, Gifted Gold Egg, Gifted Diamond Egg)</li>
-<li>Purchased in Bee Bear's Catalog for 10,000 Snowflakes</li></ul>
+<li>Sticker Printer (Blessed Egg, Blessed Silver Egg, Blessed Gold Egg, Blessed Crystal Egg)</li>
+<li>Purchased in Santa Claws's Catalog for 10,000 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Grey Diamond Logo" src="img/Grey_Diamond_Logo.png" width="70"/>
@@ -2685,7 +2685,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Event Bee Pollen
 </td>
-<td>3 Micro-Converters
+<td>3 Pocket Converters
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Rare)</li>
@@ -2880,7 +2880,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in the Cactus Field (Very Rare)</li>
-<li>Sticker Planter on the Cactus Field (Uncommon)</li>
+<li>Sticker Stash on the Cactus Field (Uncommon)</li>
 <li>Hidden Sticker</li></ul>
 </div></td></tr>
 <tr>
@@ -2892,7 +2892,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Red Pollen
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in the Rose Field (Very Rare)</li>
@@ -2935,7 +2935,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Critical Power
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
@@ -2952,14 +2952,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+20% Convert Rate
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
 <li>Using the Sticker-Seeker in the 35 Bee Zone (Very Rare)</li>
-<li>Sticker Planter in the 35 Bee Zone (Very Rare)</li>
+<li>Sticker Stash in the 35 Bee Zone (Very Rare)</li>
 <li>Hidden Sticker (Extremely Rare)</li>
-<li>Sticker Printer (Gifted Gold Egg)</li></ul>
+<li>Sticker Printer (Blessed Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Prehistoric Boar" src="img/Prehistoric_Boar.png" width="70"/>
@@ -2970,14 +2970,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
 <li>Using the Sticker-Seeker in the 35 Bee Zone (Very Rare)</li>
-<li>Sticker Planter in the 35 Bee Zone (Very Rare)</li>
+<li>Sticker Stash in the 35 Bee Zone (Very Rare)</li>
 <li>Hidden Sticker (Extremely Rare)</li>
-<li>Sticker Printer (Gifted Gold Egg)</li></ul>
+<li>Sticker Printer (Blessed Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Red Doodle Person" src="img/Red_Doodle_Person.png" width="70"/>
@@ -2988,11 +2988,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Red Field Capacity
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Red Clay Planter (Unbelievably Rare)</li>
-<li>Using a Red Extract in the Hive Hub (1 in 1,000 chance)</li>
+<ul><li>Crimson Crackpot (Unbelievably Rare)</li>
+<li>Using a Red Jam in the Hive Hub (1 in 1,000 chance)</li>
 <li>Hidden Sticker (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -3004,13 +3004,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% White Field Capacity
 </td>
-<td>1 Swirled Wax
+<td>1 Marbled Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
+<li>Sticker Stash (Unbelievably Rare)</li>
 <li>Sticker Sprout (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Egg)</li></ul>
+<li>Sticker Printer (Blessed Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Abstract Color Painting" src="img/Abstract_Color_Painting.png" width="70"/>
@@ -3021,12 +3021,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+20,000 Capacity
 </td>
-<td>1 Purple Potion
+<td>1 Purple Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
 <li>Using the Sticker-Seeker in the Hub Field (Unbelievably Rare)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
+<li>Sticker Stash (Unbelievably Rare)</li>
 <li>Sticker Sprout (Unfathomably Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -3071,9 +3071,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Exhausted Bee when gathering while very happy (Unbelievably Rare)</li>
+<ul><li>Found by Drowsy Bee when gathering while very happy (Unbelievably Rare)</li>
 <li>Hidden Sticker (Unbelievably Rare)</li>
-<li>Sticker Printer (Silver Egg, Gifted Silver Egg)</li></ul>
+<li>Sticker Printer (Silver Egg, Blessed Silver Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Nessie" src="img/Nessie.png" width="70"/>
@@ -3099,11 +3099,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+20,000 Capacity
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
-<li>Sticker Planter in the 15 Bee Zone (Unbelievably Rare)</li></ul>
+<li>Sticker Stash in the 15 Bee Zone (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Ionic Column Middle" src="img/Ionic_Column_Middle.png" width="70"/>
@@ -3114,11 +3114,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+20,000 Capacity
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Rare)</li>
-<li>Sticker Planter in the 5 Bee Zone (Extremely Rare)</li></ul>
+<li>Sticker Stash in the 5 Bee Zone (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Ionic Column Base" src="img/Ionic_Column_Base.png" width="70"/>
@@ -3129,11 +3129,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+20,000 Capacity
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
-<li>Sticker Planter in the Starter Zone (Unbelievably Rare)</li></ul>
+<li>Sticker Stash in the Starter Zone (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Orange Step Array" src="img/Orange_Step_Array.png" width="70"/>
@@ -3144,13 +3144,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5 Convert Amount
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
-<li>Found by Hasty Bee when gathering while very happy (Very Rare)</li>
+<li>Found by Swift Bee when gathering while very happy (Very Rare)</li>
 <li>Using the Sticker-Seeker in the Sunflower Field or Pumpkin Patch (Extremely Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Printer (Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
@@ -3162,13 +3162,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5 Convert Amount
 </td>
-<td>1 Enzymes
+<td>1 Catalyst
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
 <li>Using the Sticker-Seeker in the Dandelion Field or Pumpkin Patch (Extremely Rare)</li>
 <li>Puffshrooms on the Pumpkin Patch (Extremely Rare)</li>
-<li>Sticker Planter (Extremely Rare)</li>
+<li>Sticker Stash (Extremely Rare)</li>
 <li>Sticker Printer (Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
@@ -3186,8 +3186,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
 <li>Using the Sticker-Seeker in any field (Unbelievably Rare)</li>
 <li>Using the Sticker-Seeker in the Hub Field (Extremely Rare)</li>
-<li>Sticker Printer (Silver Egg, Diamond Egg)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
+<li>Sticker Printer (Silver Egg, Crystal Egg)</li>
+<li>Sticker Stash (Unbelievably Rare)</li>
 <li>(Not listed) Potential reward from the Glass Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -3205,8 +3205,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
 <li>Using the Sticker-Seeker in any field (Unbelievably Rare)</li>
 <li>Using the Sticker-Seeker in the Hub Field (Extremely Rare)</li>
-<li>Sticker Printer (Silver Egg, Diamond Egg)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
+<li>Sticker Printer (Silver Egg, Crystal Egg)</li>
+<li>Sticker Stash (Unbelievably Rare)</li>
 <li>(Not listed) Potential reward from the Glass Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -3224,9 +3224,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Sticker-Seeker Quest Reward (Very Rare)</li>
 <li>Using the Sticker-Seeker in any field (Unbelievably Rare)</li>
 <li>Using the Sticker-Seeker in the Hub Field (Extremely Rare)</li>
-<li>Sticker Printer (Silver Egg, Diamond Egg)</li>
+<li>Sticker Printer (Silver Egg, Crystal Egg)</li>
 <li>(Not listed) Potential reward from the Glass Gift Box</li>
-<li>(Not listed) Sticker Planter (Unbelievably Rare)</li></ul>
+<li>(Not listed) Sticker Stash (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Diamond Cluster" src="img/Diamond_Cluster.png" width="70"/>
@@ -3240,10 +3240,10 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Found by Diamond Bee in the Mountain Top Field (Extremely Rare)</li>
-<li>Found by Gifted Diamond Bee in any field (Unbelievably Rare)</li>
+<ul><li>Found by Crystal Bee in the Mountain Top Field (Extremely Rare)</li>
+<li>Found by Blessed Crystal Bee in any field (Unbelievably Rare)</li>
 <li>Dropped by Diamond Aphid (Very Rare)</li>
-<li>Sticker Printer (Diamond Egg, Gifted Diamond Egg)</li>
+<li>Sticker Printer (Crystal Egg, Blessed Crystal Egg)</li>
 <li>(Not listed) Hidden Sticker</li>
 <li>(Not listed) Potential reward from the Glass Gift Box</li></ul>
 </div></td></tr>
@@ -3260,7 +3260,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Dropped by Diamond Aphid (Uncommon)</li>
-<li>Sticker Printer (Diamond Egg, Gifted Diamond Egg)</li>
+<li>Sticker Printer (Crystal Egg, Blessed Crystal Egg)</li>
 <li>(Not listed) Potential reward from the Glass Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -3276,8 +3276,8 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Mega Memory Match (Extremely Rare)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
-<li>Sticker Printer (Diamond Egg, Gifted Silver Egg, Gifted Diamond Egg)</li></ul>
+<li>Sticker Stash (Unbelievably Rare)</li>
+<li>Sticker Printer (Crystal Egg, Blessed Silver Egg, Blessed Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Left Gold Swirl Fleuron" src="img/Left_Gold_Swirl_Fleuron.png" width="70"/>
@@ -3292,8 +3292,8 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Possible reward for finishing in the top 100 of Daily Top Honeymaker Leaderboard</li>
-<li>Dropped by Stump Snail (Unfathomably Rare)</li>
-<li>Sticker Printer (Gold Egg, Gifted Gold Egg)</li></ul>
+<li>Dropped by Mossback Turtle (Unfathomably Rare)</li>
+<li>Sticker Printer (Gold Egg, Blessed Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Right Gold Swirl Fleuron" src="img/Right_Gold_Swirl_Fleuron.png" width="70"/>
@@ -3308,8 +3308,8 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Possible reward for finishing in the top 100 of Daily Top Honeymaker Leaderboard</li>
-<li>Dropped by Stump Snail (Unfathomably Rare)</li>
-<li>Sticker Printer (Gold Egg, Gifted Gold Egg)</li></ul>
+<li>Dropped by Mossback Turtle (Unfathomably Rare)</li>
+<li>Sticker Printer (Gold Egg, Blessed Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Left Shining Diamond Fleuron" src="img/Left_Shining_Diamond_Fleuron.png" width="70"/>
@@ -3324,7 +3324,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Possible reward for finishing in the top 100 of Daily Blue Pollen Leaderboard</li>
-<li>Sticker Printer (Diamond Egg, Gifted Diamond Egg)</li></ul>
+<li>Sticker Printer (Crystal Egg, Blessed Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Right Shining Diamond Fleuron" src="img/Right_Shining_Diamond_Fleuron.png" width="70"/>
@@ -3339,7 +3339,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Possible reward for finishing in the top 100 of Daily Blue Pollen Leaderboard</li>
-<li>Sticker Printer (Diamond Egg, Gifted Diamond Egg)</li></ul>
+<li>Sticker Printer (Crystal Egg, Blessed Crystal Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Left Mythic Gem Fleuron" src="img/Left_Mythic_Gem_Fleuron.png" width="70"/>
@@ -3354,7 +3354,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Possible reward for finishing in the top 100 of Daily Red Pollen Leaderboard</li>
-<li>Sticker Printer (Mythic Egg, Gifted Mythic Egg)</li></ul>
+<li>Sticker Printer (Mythic Egg, Blessed Mythic Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Right Mythic Gem Fleuron" src="img/Right_Mythic_Gem_Fleuron.png" width="70"/>
@@ -3369,7 +3369,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Possible reward for finishing in the top 100 of Daily Red Pollen Leaderboard</li>
-<li>Sticker Printer (Mythic Egg, Gifted Mythic Egg)</li></ul>
+<li>Sticker Printer (Mythic Egg, Blessed Mythic Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Purple Fleuron" src="img/Purple_Fleuron.png" width="70"/>
@@ -3380,11 +3380,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Super Crit Power
 </td>
-<td>1 Purple Potion
+<td>1 Purple Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Sticker Printer (Mythic Egg, Gifted Mythic Egg)</li>
-<li>Sticker Planter (Unbelievably Rare)</li>
+<ul><li>Sticker Printer (Mythic Egg, Blessed Mythic Egg)</li>
+<li>Sticker Stash (Unbelievably Rare)</li>
 <li>(Not listed) Potential reward from the Mythic Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -3396,11 +3396,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Super Crit Power
 </td>
-<td>1 Purple Potion
+<td>1 Purple Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Mythic Meteors (Unbelievably Rare)</li>
-<li>Sticker Printer (Gifted Mythic Egg)</li></ul>
+<li>Sticker Printer (Blessed Mythic Egg)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Royal Bear" src="img/Royal_Bear.png" width="70"/>
@@ -3411,11 +3411,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Super Crit Power
 </td>
-<td>1 Purple Potion
+<td>1 Purple Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
-<li>Sticker Printer (Mythic Egg, Gifted Mythic Egg)</li>
+<li>Sticker Printer (Mythic Egg, Blessed Mythic Egg)</li>
 <li>(Not listed) Potential reward from the Mythic Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -3431,7 +3431,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Reward for finishing in the top 25 of the Daily Mythic Bee Pollen Leaderboard</li>
-<li>Sticker Printer (Mythic Egg, Gifted Mythic Egg)</li>
+<li>Sticker Printer (Mythic Egg, Blessed Mythic Egg)</li>
 <li>(Not listed) Potential reward from the Mythic Gift Box</li></ul>
 </div></td></tr>
 <tr>
@@ -3443,7 +3443,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% White Pollen
 </td>
-<td>1 Satisfying Vial
+<td>1 Rich Syrup
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Condensing Satisfying Nectar with the Nectar Condenser (1 in 25 chance)</li></ul>
@@ -3457,7 +3457,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Unique Instant Conversion
 </td>
-<td>1 Refreshing Vial
+<td>1 Restorative Syrup
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Condensing Refreshing Nectar with the Nectar Condenser (1 in 25 chance)</li></ul>
@@ -3471,7 +3471,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+0.25% Bee Ability Rate
 </td>
-<td>1 Motivating Vial
+<td>1 Energizing Syrup
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Condensing Motivating Nectar with the Nectar Condenser (1 in 25 chance)</li></ul>
@@ -3485,7 +3485,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Red Pollen
 </td>
-<td>1 Invigorating Vial
+<td>1 Fierce Syrup
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Condensing Invigorating Nectar with the Nectar Condenser (1 in 25 chance)</li></ul>
@@ -3499,7 +3499,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Blue Pollen
 </td>
-<td>1 Comforting Vial
+<td>1 Soothing Syrup
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Condensing Comforting Nectar with the Nectar Condenser (1 in 25 chance)</li></ul>
@@ -3516,8 +3516,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Honeysuckles
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using Clippers or Scissors in the Sunflower Field or Pumpkin Patch (Rare)</li>
-<li>Found by Bucko Bee in the Sunflower Field or Pumpkin Patch (Uncommon)</li>
+<ul><li>Using Snip-Snips or Super Snip-Snips in the Sunflower Field or Pumpkin Patch (Rare)</li>
+<li>Found by Cobalt Captain Bee in the Sunflower Field or Pumpkin Patch (Uncommon)</li>
 <li>Planters in the Sunflower Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -3532,8 +3532,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Honeysuckles
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using Clippers or Scissors in the Spider Field or Pineapple Patch (Rare)</li>
-<li>Found by Hasty Bee in the Spider Field or Pineapple Patch (Uncommon)</li>
+<ul><li>Using Snip-Snips or Super Snip-Snips in the Spider Field or Pineapple Patch (Rare)</li>
+<li>Found by Swift Bee in the Spider Field or Pineapple Patch (Uncommon)</li>
 <li>Planters in the Spider Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -3548,8 +3548,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Honeysuckles
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using Clippers or Scissors in the Mushroom Field or Strawberry Field (Rare)</li>
-<li>Found by Riley Bee in the Mushroom Field or Strawberry Field (Uncommon)</li>
+<ul><li>Using Snip-Snips or Super Snip-Snips in the Mushroom Field or Strawberry Field (Rare)</li>
+<li>Found by Crimson Captain Bee in the Mushroom Field or Strawberry Field (Uncommon)</li>
 <li>Planters in the Strawberry Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -3564,8 +3564,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Honeysuckles
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using Clippers or Scissors in the Dandelion Field or Clover Field (Rare)</li>
-<li>Found by Frosty Bee in the Dandelion Field or Clover Field (Uncommon)</li>
+<ul><li>Using Snip-Snips or Super Snip-Snips in the Dandelion Field or Clover Field (Rare)</li>
+<li>Found by Glacier Bee in the Dandelion Field or Clover Field (Uncommon)</li>
 <li>Planters in the Dandelion Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
@@ -3580,8 +3580,8 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using Clippers or Scissors in the Hub Field (Unbelievably Rare)</li>
-<li>Using a Purple Potion in the Hive Hub (1 in 250 chance)</li>
+<ul><li>Using Snip-Snips or Super Snip-Snips in the Hub Field (Unbelievably Rare)</li>
+<li>Using a Purple Jam in the Hive Hub (1 in 250 chance)</li>
 <li>Sticker Printer (Mythic Egg)</li>
 <li>(Not listed) Potential reward from the Mythic Gift Box</li></ul>
 </div></td></tr>
@@ -3590,15 +3590,15 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>Spore Covered Puffshroom
 </td>
-<td>"Dapper Bear's favorite fungus."
+<td>"Madame Velvet's favorite fungus."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Puffshrooms</li>
-<li>Purchased in Bee Bear's Catalog for 1,200 Snowflakes</li></ul>
+<li>Purchased in Santa Claws's Catalog for 1,200 Snowflakes</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="White Button Mushroom" src="img/White_Button_Mushroom.png" width="70"/>
@@ -3609,11 +3609,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+25% Common Bee Pollen
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Puffshrooms in the 5 Bee Zone</li>
-<li>Sticker Planter in the 5 Bee Zone (Very Rare)</li></ul>
+<li>Sticker Stash in the 5 Bee Zone (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Fly Agaric Mushroom" src="img/Fly_Agaric_Mushroom.png" width="70"/>
@@ -3624,11 +3624,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Rare Bee Pollen
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Puffshrooms in the Starter Zone</li>
-<li>Sticker Planter in the Starter Zone (Very Rare)</li></ul>
+<li>Sticker Stash in the Starter Zone (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Porcini Mushroom" src="img/Porcini_Mushroom.png" width="70"/>
@@ -3639,11 +3639,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5% Epic Bee Pollen
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Puffshrooms in the 15 Bee Zone</li>
-<li>Sticker Planter in the 15 Bee Zone (Very Rare)</li></ul>
+<li>Sticker Stash in the 15 Bee Zone (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Oiler Mushroom" src="img/Oiler_Mushroom.png" width="70"/>
@@ -3654,11 +3654,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5% Epic Bee Pollen
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Puffshrooms in the 10 Bee Zone</li>
-<li>Sticker Planter in the 10 Bee Zone (Very Rare)</li></ul>
+<li>Sticker Stash in the 10 Bee Zone (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Morel Mushroom" src="img/Morel_Mushroom.png" width="70"/>
@@ -3669,11 +3669,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Rare Bee Pollen
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Puffshrooms in the Mountain Top Field</li>
-<li>Sticker Planter in the Mountain Top Field (Extremely Rare)</li></ul>
+<li>Sticker Stash in the Mountain Top Field (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Chanterelle Mushroom" src="img/Chanterelle_Mushroom.png" width="70"/>
@@ -3684,11 +3684,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5% Epic Bee Pollen
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Puffshrooms in the 35 Bee Zone</li>
-<li>Sticker Planter in the 35 Bee Zone (Very Rare)</li></ul>
+<li>Sticker Stash in the 35 Bee Zone (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Shiitake Mushroom" src="img/Shiitake_Mushroom.png" width="70"/>
@@ -3699,11 +3699,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Event Bee Pollen
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Puffshrooms in the Starter Zone or 10 Bee Zone (Very Rare)</li>
-<li>Sticker Planter in the Starter Zone or 10 Bee Zone (Extremely Rare)</li></ul>
+<li>Sticker Stash in the Starter Zone or 10 Bee Zone (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Black Truffle Mushroom" src="img/Black_Truffle_Mushroom.png" width="70"/>
@@ -3714,7 +3714,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+5% Legendary Bee Pollen
 </td>
-<td>1 Hard Wax
+<td>1 Hard Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Reward for finishing in the top 10 of the Daily Top Damage to A Single Puffshroom Leaderboard</li>
@@ -3729,7 +3729,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Mythic Bee Pollen
 </td>
-<td>1 Caustic Wax
+<td>1 Corrosive Resin
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Awarded after sticking all other mushrooms to the Sticker Stack</li>
@@ -3744,11 +3744,11 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% White Pollen
 </td>
-<td>3 Cloud Vials
+<td>3 Cloud Jars
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in any field (Extremely Rare)</li>
-<li>Dropped by Wild Windy Bee (Rare)</li></ul>
+<li>Dropped by Wild Gale Bee (Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Cordate Leaf" src="img/Cordate_Leaf.png" width="70"/>
@@ -3763,7 +3763,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Sunflower Field or Rose Field</li>
-<li>Sticker Planter in the Sunflower Field or Rose Field (Very Rare)</li></ul>
+<li>Sticker Stash in the Sunflower Field or Rose Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Cunate Leaf" src="img/Cunate_Leaf.png" width="70"/>
@@ -3778,7 +3778,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Strawberry Field or Pumpkin Patch</li>
-<li>Sticker Planter in the Strawberry Field or Pumpkin Patch (Very Rare)</li></ul>
+<li>Sticker Stash in the Strawberry Field or Pumpkin Patch (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Elliptic Leaf" src="img/Elliptic_Leaf.png" width="70"/>
@@ -3793,7 +3793,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Blue Flower Field or Pine Tree Forest</li>
-<li>Sticker Planter in the Blue Flower Field or Pine Tree Forest (Very Rare)</li></ul>
+<li>Sticker Stash in the Blue Flower Field or Pine Tree Forest (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Hastate Leaf" src="img/Hastate_Leaf.png" width="70"/>
@@ -3808,7 +3808,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Spider Field or Pepper Patch</li>
-<li>Sticker Planter in the Spider Field or Pepper Patch (Very Rare)</li></ul>
+<li>Sticker Stash in the Spider Field or Pepper Patch (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Lanceolate Leaf" src="img/Lanceolate_Leaf.png" width="70"/>
@@ -3823,7 +3823,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Dandelion Field or Bamboo Field</li>
-<li>Sticker Planter in the Dandelion Field or Bamboo Field (Very Rare)</li></ul>
+<li>Sticker Stash in the Dandelion Field or Bamboo Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Lyrate Leaf" src="img/Lyrate_Leaf.png" width="70"/>
@@ -3838,7 +3838,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Clover Field or Mountain Top Field</li>
-<li>Sticker Planter in the Clover Field or Mountain Top Field (Very Rare)</li></ul>
+<li>Sticker Stash in the Clover Field or Mountain Top Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Oblique Leaf" src="img/Oblique_Leaf.png" width="70"/>
@@ -3853,7 +3853,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Hub Field or Coconut Field</li>
-<li>Sticker Planter in the Coconut Field (Very Rare)</li></ul>
+<li>Sticker Stash in the Coconut Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Rhomboid Leaf" src="img/Rhomboid_Leaf.png" width="70"/>
@@ -3868,7 +3868,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Cactus Field or Stump Field</li>
-<li>Sticker Planter in the Cactus Field or Stump Field (Very Rare)</li></ul>
+<li>Sticker Stash in the Cactus Field or Stump Field (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Reniform Leaf" src="img/Reniform_Leaf.png" width="70"/>
@@ -3883,7 +3883,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Mushroom Field or Stump Forest</li>
-<li>Sticker Planter in the Mushroom Field or Stump Forest (Very Rare)</li></ul>
+<li>Sticker Stash in the Mushroom Field or Stump Forest (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Spatulate Leaf" src="img/Spatulate_Leaf.png" width="70"/>
@@ -3898,12 +3898,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Gathering Leaves in the Pineapple Patch, Pine Tree Forest, or Pumpkin Patch</li>
-<li>Sticker Planter in the Pineapple Patch or Pine Tree Forest (Very Rare)</li></ul>
+<li>Sticker Stash in the Pineapple Patch or Pine Tree Forest (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Scooper" src="img/Scooper.png" width="70"/>
+<td><img alt="Starter Spade" src="img/Scooper.png" width="70"/>
 </td>
-<td>Scooper
+<td>Starter Spade
 </td>
 <td>"A tool from out humble beginnings."
 </td>
@@ -3912,12 +3912,12 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Scooper in any field (Extremely Rare). Higher chances in the Mountain Top Field or Hub Field.</li></ul>
+<ul><li>Using the Starter Spade in any field (Extremely Rare). Higher chances in the Mountain Top Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Rake" src="img/Rake.png" width="70"/>
+<td><img alt="Prickly Pitchfork" src="img/Rake.png" width="70"/>
 </td>
-<td>Rake
+<td>Prickly Pitchfork
 </td>
 <td>"Gently scrapes pollen from flowers without harming their stems."
 </td>
@@ -3926,12 +3926,12 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Rake in any field (Extremely Rare). Higher chances in the Coconut Field or Hub Field.</li></ul>
+<ul><li>Using the Prickly Pitchfork in any field (Extremely Rare). Higher chances in the Coconut Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Clippers" src="img/Clippers.png" width="70"/>
+<td><img alt="Snip-Snips" src="img/Clippers.png" width="70"/>
 </td>
-<td>Clippers
+<td>Snip-Snips
 </td>
 <td>"Don't run with these."
 </td>
@@ -3940,12 +3940,12 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Clippers in any field (Extremely Rare). Higher chances in the Pine Tree Forest or Hub Field.</li></ul>
+<ul><li>Using the Snip-Snips in any field (Extremely Rare). Higher chances in the Pine Tree Forest or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Magnet" src="img/Magnet.png" width="70"/>
+<td><img alt="Big Ol' Spoon" src="img/Magnet.png" width="70"/>
 </td>
-<td>Magnet
+<td>Big Ol' Spoon
 </td>
 <td>"Exaggerated Electromagnetism."
 </td>
@@ -3954,12 +3954,12 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Magnet in any field (Extremely Rare). Higher chances in the Pineapple Patch or Hub Field.</li></ul>
+<ul><li>Using the Big Ol' Spoon in any field (Extremely Rare). Higher chances in the Pineapple Patch or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Vacuum" src="img/Vacuum.png" width="70"/>
+<td><img alt="Pollen Buster" src="img/Vacuum.png" width="70"/>
 </td>
-<td>Vacuum
+<td>Pollen Buster
 </td>
 <td>"It doesn't suck at sucking."
 </td>
@@ -3968,12 +3968,12 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Vacuum in any field (Extremely Rare). Higher chances in the Rose Field or Hub Field.</li></ul>
+<ul><li>Using the Pollen Buster in any field (Extremely Rare). Higher chances in the Rose Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Super-Scooper" src="img/Super-Scooper.png" width="70"/>
+<td><img alt="Super Spade" src="img/Super-Scooper.png" width="70"/>
 </td>
-<td>Super-Scooper
+<td>Super Spade
 </td>
 <td>"The blue and yellow paint job makes it more aerodynamic."
 </td>
@@ -3982,26 +3982,26 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Super-Scooper in any field (Extremely Rare). Higher chances in the Clover Field or Hub Field.</li></ul>
+<ul><li>Using the Super Spade in any field (Extremely Rare). Higher chances in the Clover Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Pulsar" src="img/Pulsar.png" width="70"/>
+<td><img alt="Lick-O-Pop" src="img/Pulsar.png" width="70"/>
 </td>
-<td>Pulsar
+<td>Lick-O-Pop
 </td>
 <td>"Might be radioactive."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>3 Neonberries
+<td>3 Glowberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Pulsar in any field (Extremely Rare). Higher chances in the Spider Field or Hub Field.</li></ul>
+<ul><li>Using the Lick-O-Pop in any field (Extremely Rare). Higher chances in the Spider Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Electro-Magnet" src="img/Electro-Magnet.png" width="70"/>
+<td><img alt="Whirly Whacker" src="img/Electro-Magnet.png" width="70"/>
 </td>
-<td>Electro-Magnet
+<td>Whirly Whacker
 </td>
 <td>"Two magnets in one for twice the pollen."
 </td>
@@ -4010,12 +4010,12 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Electro-Magnet in any field (Extremely Rare). Higher chances in the Stump Field or Hub Field.</li></ul>
+<ul><li>Using the Whirly Whacker in any field (Extremely Rare). Higher chances in the Stump Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Scissors" src="img/Scissors.png" width="70"/>
+<td><img alt="Super Snip-Snips" src="img/Scissors.png" width="70"/>
 </td>
-<td>Scissors
+<td>Super Snip-Snips
 </td>
 <td>"Snips and snaps."
 </td>
@@ -4024,7 +4024,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Scissors in any field (Extremely Rare). Higher chances in the Pumpkin Patch or Hub Field.</li></ul>
+<ul><li>Using the Super Snip-Snips in any field (Extremely Rare). Higher chances in the Pumpkin Patch or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Honey Dipper" src="img/Honey_Dipper.png" width="70"/>
@@ -4041,37 +4041,37 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Honey Dipper in any field (Extremely Rare). Higher chances in the Pepper Patch or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Bubble Wand" src="img/Bubble_Wand.png" width="70"/>
+<td><img alt="Triple Bubble Blower" src="img/Bubble_Wand.png" width="70"/>
 </td>
-<td>Bubble Wand
+<td>Triple Bubble Blower
 </td>
 <td>"For covering flowers in soapy water."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>1 Blue Extract
+<td>1 Blue Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Bubble Wand in any field (Extremely Rare). Higher chances in the Strawberry Field or Hub Field.</li></ul>
+<ul><li>Using the Triple Bubble Blower in any field (Extremely Rare). Higher chances in the Strawberry Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Scythe" src="img/Scythe.png" width="70"/>
+<td><img alt="Crimson Cutter" src="img/Scythe.png" width="70"/>
 </td>
-<td>Scythe
+<td>Crimson Cutter
 </td>
 <td>"Slices and burns."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Scythe in any field (Extremely Rare). Higher chances in the Bamboo Field or Hub Field.</li></ul>
+<ul><li>Using the Crimson Cutter in any field (Extremely Rare). Higher chances in the Bamboo Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Golden Rake" src="img/Golden_Rake.png" width="70"/>
+<td><img alt="Diamond Rake" src="img/Golden_Rake.png" width="70"/>
 </td>
-<td>Golden Rake
+<td>Diamond Rake
 </td>
 <td>"A superflous piece of yard work equipment."
 </td>
@@ -4080,91 +4080,91 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Golden Rake in any field (Extremely Rare). Higher chances in the Cactus Field or Hub Field.</li></ul>
+<ul><li>Using the Diamond Rake in any field (Extremely Rare). Higher chances in the Cactus Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Spark Staff" src="img/Spark_Staff.png" width="70"/>
+<td><img alt="Zip-Zap Staff" src="img/Spark_Staff.png" width="70"/>
 </td>
-<td>Spark Staff
+<td>Zip-Zap Staff
 </td>
 <td>"Zap zap zap."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>3 Micro-Converters
+<td>3 Pocket Converters
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Spark Staff in any field (Extremely Rare). Higher chances in the Mountain Top Field or Hub Field.</li></ul>
+<ul><li>Using the Zip-Zap Staff in any field (Extremely Rare). Higher chances in the Mountain Top Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Porcelain Dipper" src="img/Porcelain_Dipper.png" width="70"/>
+<td><img alt="Grandmaster's Dipper" src="img/Porcelain_Dipper.png" width="70"/>
 </td>
-<td>Porcelain Dipper
+<td>Grandmaster's Dipper
 </td>
 <td>"A tool wielded by those still in the so called early-mid game."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>3 Soft Waxes
+<td>3 Soft Resins
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Porcelain Dipper in any field (Extremely Rare). Higher chances in the Sunflower Field or Hub Field.</li></ul>
+<ul><li>Using the Grandmaster's Dipper in any field (Extremely Rare). Higher chances in the Sunflower Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Petal Wand" src="img/Petal_Wand.png" width="70"/>
+<td><img alt="Petal Parasol" src="img/Petal_Wand.png" width="70"/>
 </td>
-<td>Petal Wand
+<td>Petal Parasol
 </td>
-<td>"Spirit Bear's sun shade."
+<td>"Mrs. Petalita's sun shade."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>10 Moon Charms
+<td>10 Moon Cakes
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Petal Wand in any field (Extremely Rare). Higher chances in the Dandelion Field or Hub Field.</li></ul>
+<ul><li>Using the Petal Parasol in any field (Extremely Rare). Higher chances in the Dandelion Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Tide Popper" src="img/Tide_Popper.png" width="70"/>
+<td><img alt="Bubble Breaker" src="img/Tide_Popper.png" width="70"/>
 </td>
-<td>Tide Popper
+<td>Bubble Breaker
 </td>
 <td>"Waving it around creates waves."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>1 Blue Extract
+<td>1 Blue Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Tide Popper in any field (Unfathomably Rare). Higher chances in the Mushroom Field or Hub Field.</li></ul>
+<ul><li>Using the Bubble Breaker in any field (Unfathomably Rare). Higher chances in the Mushroom Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Dark Scythe" src="img/Dark_Scythe.png" width="70"/>
+<td><img alt="Scorching Hot Scythe" src="img/Dark_Scythe.png" width="70"/>
 </td>
-<td>Dark Scythe
+<td>Scorching Hot Scythe
 </td>
 <td>"For flame reaping."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Dark Scythe in any field (Unfathomably Rare). Higher chances in the Blue Flower Field or Hub Field.</li></ul>
+<ul><li>Using the Scorching Hot Scythe in any field (Unfathomably Rare). Higher chances in the Blue Flower Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Gummyballer" src="img/Gummyballer.png" width="70"/>
+<td><img alt="Jelly Impactor" src="img/Gummyballer.png" width="70"/>
 </td>
-<td>Gummyballer
+<td>Jelly Impactor
 </td>
-<td>"A Gummy Soldier's weapon of choice."
+<td>"A Jelly Soldier's weapon of choice."
 </td>
 <td>​+2% Pollen From Tools
 </td>
-<td>25 Gumdrops
+<td>25 Fruit Drops
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Using the Gummyballer in any field (Unfathomably Rare). Higher chances in the Clover Field or Hub Field.</li></ul>
+<ul><li>Using the Jelly Impactor in any field (Unfathomably Rare). Higher chances in the Clover Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Capricorn Star Sign" src="img/Capricorn_Star_Sign.png" width="70"/>
@@ -4175,14 +4175,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between December 22 and January 19 (Unbelievably Rare)</li>
 <li>Mythic Meteors between December 22 and January 19 (Unbelievably Rare)</li>
-<li>Using Star Jelly between December 22 and January 19 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between December 22 and January 19 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Stump Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Aquarius Star Sign" src="img/Aquarius_Star_Sign.png" width="70"/>
@@ -4193,14 +4193,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between January 20 and February 18 (Unbelievably Rare)</li>
 <li>Mythic Meteors between January 20 and February 18 (Unbelievably Rare)</li>
-<li>Using Star Jelly between January 20 and February 18 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between January 20 and February 18 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Mushroom Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Pisces Star Sign" src="img/Pisces_Star_Sign.png" width="70"/>
@@ -4211,14 +4211,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between February 19 and March 20 (Unbelievably Rare)</li>
 <li>Mythic Meteors between February 19 and March 20 (Unbelievably Rare)</li>
-<li>Using Star Jelly between February 19 and March 20 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between February 19 and March 20 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Pineapple Patch during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Aries Star Sign" src="img/Aries_Star_Sign.png" width="70"/>
@@ -4229,14 +4229,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between March 21 and April 19 (Unbelievably Rare)</li>
 <li>Mythic Meteors between March 21 and April 19 (Unbelievably Rare)</li>
-<li>Using Star Jelly between March 21 and April 19 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between March 21 and April 19 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Pepper Patch (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Taurus Star Sign" src="img/Taurus_Star_Sign.png" width="70"/>
@@ -4247,14 +4247,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between April 20 and May 20 (Unbelievably Rare)</li>
 <li>Mythic Meteors between April 20 and May 20 (Unbelievably Rare)</li>
-<li>Using Star Jelly between April 20 and May 20 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between April 20 and May 20 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Rose Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Gemini Star Sign" src="img/Gemini_Star_Sign.png" width="70"/>
@@ -4265,14 +4265,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between May 21 and June 20 (Unbelievably Rare)</li>
 <li>Mythic Meteors between May 21 and June 20 (Unbelievably Rare)</li>
-<li>Using Star Jelly between May 21 and June 20 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between May 21 and June 20 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Dandelion Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Cancer Star Sign" src="img/Cancer_Star_Sign.png" width="70"/>
@@ -4283,14 +4283,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between June 21 and July 22 (Unbelievably Rare)</li>
 <li>Mythic Meteors between June 21 and July 22 (Unbelievably Rare)</li>
-<li>Using Star Jelly between June 21 and July 22 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between June 21 and July 22 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Clover Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Leo Star Sign" src="img/Leo_Star_Sign.png" width="70"/>
@@ -4301,14 +4301,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between July 23 and August 22 (Unbelievably Rare)</li>
 <li>Mythic Meteors between July 23 and August 22 (Unbelievably Rare)</li>
-<li>Using Star Jelly between July 23 and August 22 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between July 23 and August 22 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Sunflower Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Virgo Star Sign" src="img/Virgo_Star_Sign.png" width="70"/>
@@ -4319,14 +4319,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between August 23 and September 22 (Unbelievably Rare)</li>
 <li>Mythic Meteors between August 23 and September 22 (Unbelievably Rare)</li>
-<li>Using Star Jelly between August 23 and September 22 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between August 23 and September 22 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Bamboo Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Libra Star Sign" src="img/Libra_Star_Sign.png" width="70"/>
@@ -4337,14 +4337,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between September 23 and October 22 (Unbelievably Rare)</li>
 <li>Mythic Meteors between September 23 and October 22 (Unbelievably Rare)</li>
-<li>Using Star Jelly between September 23 and October 22 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between September 23 and October 22 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Blue Flower Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Scorpio Star Sign" src="img/Scorpio_Star_Sign.png" width="70"/>
@@ -4355,14 +4355,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between October 23 and November 21 (Unbelievably Rare)</li>
 <li>Mythic Meteors between October 23 and November 21 (Unbelievably Rare)</li>
-<li>Using Star Jelly between October 23 and November 21 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between October 23 and November 21 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Spider Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Sagittarius Star Sign" src="img/Sagittarius_Star_Sign.png" width="70"/>
@@ -4373,14 +4373,14 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Capacity
 </td>
-<td>1 Glitter
+<td>1 Moon Dust
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Chasing Fireflies between November 22 and December 21 (Unbelievably Rare)</li>
 <li>Mythic Meteors between November 22 and December 21 (Unbelievably Rare)</li>
-<li>Using Star Jelly between November 22 and December 21 (1 in 1,000 chance)</li>
+<li>Using Blessed Serum between November 22 and December 21 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Mountain Top Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Gifted Eggs)</li></ul>
+<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Sunflower Field Stamp" src="img/Sunflower_Field_Stamp.png" width="70"/>
@@ -4694,12 +4694,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+1% Critical Power
 </td>
-<td>3 Neonberries
+<td>3 Glowberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Catching a Green Falling Beesmas Light (1 in 10,000 chance)</li>
 <li>Was a potential reward from the Flourescent Gift Box of 2024</li>
-<li>Was potentially included in the Blinding Bundle in Bee Bear's Catalog 2024</li></ul>
+<li>Was potentially included in the Blinding Bundle in Santa Claws's Catalog 2024</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Blue Beesmas Light" src="img/Blue_Beesmas_Light.png" width="70"/>
@@ -4710,12 +4710,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Blue Pollen
 </td>
-<td>3 Neonberries
+<td>3 Glowberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Catching a Blue Falling Beesmas Light (1 in 10,000 chance)</li>
 <li>Was a potential reward from the Flourescent Gift Box of 2024</li>
-<li>Was potentially included in the Blinding Bundle in Bee Bear's Catalog 2024</li></ul>
+<li>Was potentially included in the Blinding Bundle in Santa Claws's Catalog 2024</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Red Beesmas Light" src="img/Red_Beesmas_Light.png" width="70"/>
@@ -4726,12 +4726,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Red Pollen
 </td>
-<td>3 Neonberries
+<td>3 Glowberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Catching a Red Falling Beesmas Light (1 in 10,000 chance)</li>
 <li>Was a potential reward from the Flourescent Gift Box of 2024</li>
-<li>Was potentially included in the Blinding Bundle in Bee Bear's Catalog 2024</li></ul>
+<li>Was potentially included in the Blinding Bundle in Santa Claws's Catalog 2024</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Yellow Beesmas Light" src="img/Yellow_Beesmas_Light.png" width="70"/>
@@ -4742,12 +4742,12 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+10% Convert Rate
 </td>
-<td>3 Neonberries
+<td>3 Glowberries
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Catching a Yellow Falling Beesmas Light (1 in 10,000 chance)</li>
 <li>Was a potential reward from the Flourescent Gift Box of 2024</li>
-<li>Was potentially included in the Blinding Bundle in Bee Bear's Catalog 2024</li></ul>
+<li>Was potentially included in the Blinding Bundle in Santa Claws's Catalog 2024</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Critter In A Stocking" src="img/Critter_In_A_Stocking.png" width="70"/>
@@ -4758,28 +4758,28 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Bee Gathering Pollen
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Brown Bear's Stockings (Extremely Rare)</li>
-<li>Included in the Critter Comforts Pack in Bee Bear's Catalog</li>
+<ul><li>Ted's Stockings (Extremely Rare)</li>
+<li>Included in the Critter Comforts Pack in Santa Claws's Catalog</li>
 <li>Was included in the Purple Planter Pack of 2024</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Flying Festive Bee" src="img/Flying_Festive_Bee.png" width="70"/>
+<td><img alt="Flying Jolly Bee" src="img/Flying_Festive_Bee.png" width="70"/>
 </td>
-<td>Flying Festive Bee
+<td>Flying Jolly Bee
 </td>
 <td>"On its way to give out gifts!"
 </td>
 <td>​+10% Red Bee Convert Rate
 </td>
-<td>1 Red Extract
+<td>1 Red Jam
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Festive Gifts and Festive Wreaths in Red Fields during Beesmas (Unbelivevably Rare, odds increase with level)</li>
-<li>Purchased in Bee Bear's Catalog</li>
-<li>Was included in the Gifted Giga-Bundle of 2024</li></ul>
+<li>Purchased in Santa Claws's Catalog</li>
+<li>Was included in the Blessed Giga-Bundle of 2024</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Flying Bee Bear" src="img/Flying_Bee_Bear.png" width="70"/>
@@ -4794,7 +4794,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Festive Sprouts (Rare)</li>
-<li>Festive Planter (Rare)</li></ul>
+<li>Gingerbread Garden (Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Party Robo Bear" src="img/Party_Robo_Bear.png" width="70"/>
@@ -4809,7 +4809,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Reward for completing rank 32 of the Robo Party Cake</li>
-<li>Dropped by Party Mega Mechsquito (Unbelievably Rare)</li></ul>
+<li>Dropped by Party Mega Buzzkill (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Festive Pufferfish" src="img/Festive_Pufferfish.png" width="70"/>
@@ -4818,13 +4818,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"They call him ol' Saint Puff."
 </td>
-<td>​+2% Bomb Pollen
+<td>​+2% Blast Pollen
 </td>
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Was included in the Pokey Gift Box of 2024</li>
-<li>Reward from Bee Bear's 17th quest of Winter 24/25</li></ul>
+<li>Reward from Santa Claws's 17th quest of Winter 24/25</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Festive Pea" src="img/Festive_Pea.png" width="70"/>
@@ -4833,13 +4833,13 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>"The unassuming VIP of the honeyday arsenal."
 </td>
-<td>​+1% Gifted Bee Attack
+<td>​+1% Blessed Bee Attack
 </td>
-<td>1 Magic Bean
+<td>1 Wonder Bean
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Supreme Sprouts during Beesmas</li>
-<li>Was included in the Pea Power Bundle in Bee Bear's Catalog of Summer 2024</li></ul>
+<li>Was included in the Pea Power Bundle in Santa Claws's Catalog of Summer 2024</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="BBM From Below" src="img/BBM_From_Below.png" width="70"/>
@@ -4864,30 +4864,30 @@ Stickers, hive skins and cub skins added in Re://:Swarm. The Painter Bee set is 
 
 | | Name | Description | Stack boost | Stack reward | Where it's from |
 |---|---|---|---|---|---|
-| ![Eureka!](img/Eureka!.png){ width=40 } | Eureka! | *"Such a shocking discovery!"* | +2.5% Instant Conversion | 5 [Moon Charms](moon-charm.md) | Reaching Rank 21 in Melittology Research (once per account). |
-| ![Joyous Gubbee](img/Joyous_Gubbee.png){ width=40 } | Joyous Gubbee | *"You ask and you won't receive."* | +2.5% Bond From Treats | 2 [Festive Beans](festive-bean.md) | Polar Bear's [Beesmas Feast](beesmas-feast.md): 1 in 20 per serving. |
+| ![Eureka!](img/Eureka!.png){ width=40 } | Eureka! | *"Such a shocking discovery!"* | +2.5% Instant Conversion | 5 [Moon Cakes](moon-charm.md) | Reaching Rank 21 in Melittology Research (once per account). |
+| ![Joyous Gubbee](img/Joyous_Gubbee.png){ width=40 } | Joyous Gubbee | *"You ask and you won't receive."* | +2.5% Bond From Sweets | 2 [Jolly Beans](festive-bean.md) | Chef Penny's [Beesmas Feast](beesmas-feast.md): 1 in 20 per serving. |
 | ![Flying Mortar Bee](img/Flying_Mortar_Bee.png){ width=40 } | Flying Mortar Bee | *"Raining from the Sky."* | +5% Attack | 2 [Invigorating Vials](invigorating-vial.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 750. |
-| ![Menacing Crimbolt Bee](img/Menacing_Crimbolt_Bee.png){ width=40 } | Menacing Crimbolt Bee | *"Three Colors, One Hive."* | +1.5% Red, Blue and White Pollen | 5 [Purple Potions](purple-potion.md) | [Crimbolt Bee](crimbolt-bee.md) rockets landing in a field: 1 in 1,750. |
-| ![Red Pointing Arrow](img/Red_Pointing_Arrow.png){ width=40 } | Red Pointing Arrow | *"Bro look over here."* | +0.5% Red Pollen | 1 [Red Extract](red-extract.md) | [Hidden sticker](#hidden-stickers) (Rare). |
-| ![Honey Hammer](img/Honey_Hammer.png){ width=40 } | Honey Hammer | *"The ultimate collector, earned through total mastery."* | +2% Tool Pollen | 3 [Tickets](ticket.md) | Using the [Honey Hammer](honey-hammer.md) in any field (Unfathomably Rare). Better chances in the [Mountain Top Field](mountain-top-field.md) and [Hub Field](hub-field.md). |
+| ![Menacing Crimbolt Bee](img/Menacing_Crimbolt_Bee.png){ width=40 } | Menacing Crimbolt Bee | *"Three Colors, One Hive."* | +1.5% Red, Blue and White Pollen | 5 [Purple Jams](purple-potion.md) | [Crimbolt Bee](crimbolt-bee.md) rockets landing in a field: 1 in 1,750. |
+| ![Red Pointing Arrow](img/Red_Pointing_Arrow.png){ width=40 } | Red Pointing Arrow | *"Bro look over here."* | +0.5% Red Pollen | 1 [Red Jam](red-extract.md) | [Hidden sticker](#hidden-stickers) (Rare). |
+| ![Nectar Hammer](img/Honey_Hammer.png){ width=40 } | Nectar Hammer | *"The ultimate collector, earned through total mastery."* | +2% Tool Pollen | 3 [Tickets](ticket.md) | Using the [Nectar Hammer](honey-hammer.md) in any field (Unfathomably Rare). Better chances in the [Mountain Top Field](mountain-top-field.md) and [Hub Field](hub-field.md). |
 | ![Chicken Bee](img/Chicken_Bee.png){ width=40 } | Chicken Bee | *"Hatched with a blessing."* | +1% Honey At Hive | 25 [Sunflower Seeds](sunflower-seed.md) | The code **chickenbee**, which also gives x1.5 Capacity and x1.5 Honey At Hive for 15 minutes. |
 | ![Happy Mortar Bee](img/Happy_Mortar_Bee.png){ width=40 } | Happy Mortar Bee | *"Never happier than when the shells are falling."* | +5% Attack | 2 [Invigorating Vials](invigorating-vial.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 3,000. |
-| ![Explosion](img/Explosion.png){ width=40 } | Explosion | *"Everything worth doing ends with a bang."* | +2.5% Bomb Pollen | 2 [Glitter](glitter.md) | Collecting any Bomb token: 1 in 100,000. Mortar Bee or [Crimbolt Bee](crimbolt-bee.md) shells landing in a field: 1 in 10,000. |
+| ![Explosion](img/Explosion.png){ width=40 } | Explosion | *"Everything worth doing ends with a bang."* | +2.5% Blast Pollen | 2 [Moon Dust](glitter.md) | Collecting any Blast token: 1 in 100,000. Mortar Bee or [Crimbolt Bee](crimbolt-bee.md) shells landing in a field: 1 in 10,000. |
 
 ### New hive skins
 
 | | Name | Description | Stack boost | Stack reward | Where it's from |
 |---|---|---|---|---|---|
 | ![Basic Hive Skin](img/Basic_Hive_Skin.png){ width=40 } | Basic Hive Skin |  | +1% Honey At Hive | 5 [Tickets](ticket.md) | The default hive skin. Everyone has it. |
-|  | Veridian Crowned Hive Skin | *"A Crowned hive with a Veridian sheen"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Beating Round 25 of [Robo Bear's Challenge](robo-bear-challenge.md): 1 in 10 every time. |
-| ![Robo Comb Hive Skin](img/Robo_Comb_Hive_Skin.png){ width=40 } | Robo Comb Hive Skin | *"A Hive with petruding cogs"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Dropped by [Cogturrets](cogturret.md) in Robo Bear's Challenge: 1 in 2,000. |
+|  | Veridian Crowned Hive Skin | *"A Crowned hive with a Veridian sheen"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Beating Round 25 of [M0U23's Challenge](robo-bear-challenge.md): 1 in 10 every time. |
+| ![Robo Comb Hive Skin](img/Robo_Comb_Hive_Skin.png){ width=40 } | Robo Comb Hive Skin | *"A Hive with petruding cogs"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Dropped by [Cogturrets](cogturret.md) in M0U23's Challenge: 1 in 2,000. |
 
 ### New cub skins
 
 | | Name | Description | Stack boost | Stack reward | Where it's from |
 |---|---|---|---|---|---|
 | ![Black Cub Skin](img/Black_Cub_Skin.png){ width=40 } | Black Cub Skin | *"A precious baby Black Bear!"* | +10,000 Capacity | 10 [Tickets](ticket.md) | The default skin for every [Cub Buddy](cub-buddy.md) owner. |
-| ![Custom Cub Skin](img/Custom_Cub_Skin.png){ width=40 } | Custom Cub Skin | *"A mini version of you!"* | +10,000 Capacity | 10 [Tickets](ticket.md) | Bubble Bee Man's "BBM isn't sorry" Beesmas quest (limited). |
+| ![Custom Cub Skin](img/Custom_Cub_Skin.png){ width=40 } | Custom Cub Skin | *"A mini version of you!"* | +10,000 Capacity | 10 [Tickets](ticket.md) | Silly Bee's "Silly Bee isn't sorry" Beesmas quest (limited). |
 
 ## Bee sticker drops
 
@@ -4913,19 +4913,19 @@ The rarity word in a sticker's source text sets its odds per flower:
 |---|---|---|---|
 | ![Atom Symbol](img/Atom_Symbol.png){ width=40 } | Atom Symbol | Any bee with a Mutation gathering in any field | 1 in 25,000 per flower |
 | ![Panicked Science Bear](img/Panicked_Science_Bear.png){ width=40 } | Panicked Science Bear | Any bee with a Mutation gathering in the [Pineapple Patch](pineapple-patch.md) | 1 in 25,000 per flower |
-| ![Shining Star](img/Shining_Star.png){ width=40 } | Shining Star | Any Gifted bee gathering in a field it likes | 1 in 25,000,000 per flower |
-| ![Explosion](img/Explosion.png){ width=40 } | Explosion | Collecting any Bomb token | 1 in 100,000 per token |
-| ![Tadpole](img/Tadpole.png){ width=40 } | Tadpole | Popping any Bubble | 1 in 1,000,000 per Bubble |
-| ![Saturn](img/Saturn.png){ width=40 } | Saturn | Having 10 Marks active at once | Guaranteed, once |
-| ![Red Wailing Cry](img/Red_Wailing_Cry.png){ width=40 } | Red Wailing Cry | Using 100,000 Royal Jellies in a row without getting a Mythic bee | Guaranteed, once per streak |
+| ![Shining Star](img/Shining_Star.png){ width=40 } | Shining Star | Any Blessed bee gathering in a field it likes | 1 in 25,000,000 per flower |
+| ![Explosion](img/Explosion.png){ width=40 } | Explosion | Collecting any Blast token | 1 in 100,000 per token |
+| ![Polliwog](img/Tadpole.png){ width=40 } | Polliwog | Popping any Bubble | 1 in 1,000,000 per Bubble |
+| ![Saturn](img/Saturn.png){ width=40 } | Saturn | Having 10 Zones active at once | Guaranteed, once |
+| ![Red Wailing Cry](img/Red_Wailing_Cry.png){ width=40 } | Red Wailing Cry | Using 100,000 Royal Serums in a row without getting a Mythic bee | Guaranteed, once per streak |
 
-Using a Star Jelly has a 1 in 1,000 chance to give the Star Sign sticker for the current date.
+Using a Blessed Serum has a 1 in 1,000 chance to give the Star Sign sticker for the current date.
 
 <p class="game-bug"><b>Game bug:</b> Atom Symbol and Panicked Science Bear say they are found by "Radioactive Bees", but the game actually checks for a bee with a Mutation.</p>
 
-<p class="game-bug"><b>Game bug:</b> Ten stickers say they come from feeding a bee (a Neonberry, Moon Charm or Star Treat), but the game never rolls stickers when you feed a bee. These are Shocked Hive Slot, Wobbly Looker Bee, Drooping Stubborn Bee, Blob Bumble Bee, Round Rascal Bee, 4-Pronged Vector Bee, Diamond Diamond Bee, Round Basic Bee, Tabby From Behind and Bear Bee Offer. Most still have other sources. 4-Pronged Vector Bee only comes from a Sticker-Seeker quest or the Sticker Printer, and Tabby From Behind only from the Sticker Printer or planters.</p>
+<p class="game-bug"><b>Game bug:</b> Ten stickers say they come from feeding a bee (a Glowberry, Moon Cake or Blessing Sweet), but the game never rolls stickers when you feed a bee. These are Shocked Hive Slot, Wobbly Observant Bee, Drooping Grumpy Bee, Blob Buzzy Bee, Round Scamp Bee, 4-Pronged Prism Bee, Diamond Crystal Bee, Round Starter Bee, Calico From Behind and Cub Bee Offer. Most still have other sources. 4-Pronged Prism Bee only comes from a Sticker-Seeker quest or the Sticker Printer, and Calico From Behind only from the Sticker Printer or planters.</p>
 
-<p class="game-bug"><b>Game bug:</b> Tabby Scratch says it comes from collecting Tabby Love at max stacks while a Stinger is active, but nothing in the game gives it, so it can't be obtained.</p>
+<p class="game-bug"><b>Game bug:</b> Calico Claw Swipe says it comes from collecting Calico Pride at max stacks while a Stinger is active, but nothing in the game gives it, so it can't be obtained.</p>
 
 <p class="game-bug"><b>Game bug:</b> Launching Rocket, Left Facing Ant and Traffic Light have no rarity word in their source text. The game uses Rare (1 in 10,000) for them.</p>
 
@@ -4954,7 +4954,7 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 ### Starter Zone
 
 <ul>
-<li>To the right of <a href="royal-jelly-dispenser.html">Royal Jelly Dispenser</a>.</li>
+<li>To the right of <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a>.</li>
 <li>Wall to the left below <a href="ant-gate.html">Ant Gate</a> entrance.</li>
 <li>Over <a href="ticket-tent.html">Ticket Tent</a>.</li>
 <li>Inside <a href="ticket-tent.html">Ticket Tent</a>, left and right walls.</li>
@@ -4964,10 +4964,10 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <li>Inside <a href="blue-hq.html">Blue HQ</a>, roof wedge next to the <a href="blue-field-booster.html">Blue Field Booster</a>.</li>
 <li>In the <a href="obstacle-courses.html#Lava_Obby">Lava Obby</a>, on the path to <a href="shops.html">Noob Shop</a>.</li>
 <li>On the wall below <a href="blue-teleporter.html">Blue Teleporter</a>.</li>
-<li>To the bottom right from <a href="basic-bee-gate.html">Basic Bee Gate</a>.</li>
+<li>To the bottom right from <a href="basic-bee-gate.html">Starter Bee Gate</a>.</li>
 <li>The wall near the <a href="strawberry-dispenser.html">Strawberry Dispenser</a>.</li>
 <li>Inside <a href="blue-hq.html">Blue HQ</a>, on the way up to the second floor.</li>
-<li>To the left of the <a href="treat-shop.html">Treat Shop</a>.</li>
+<li>To the left of the <a href="treat-shop.html">Sweet Shop</a>.</li>
 <li>On the left or right wall of the <a href="blue-flower-field.html">Blue Flower Field</a>.</li>
 <li>On the right outer wall of the <a href="blue-hq.html">Blue HQ</a>, near the <a href="wealth-clock.html">Wealth Clock</a>.</li>
 <li>On the ramp leading into the 5 bee gate.</li>
@@ -4984,27 +4984,27 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <ul>
 <li>Blue wall near <a href="bamboo-field.html">Bamboo Field</a>.</li>
 <li>Blue slope near <a href="strawberry-field.html">Strawberry Field</a>.</li>
-<li>On the left side of the <a href="vicious-bee-egg-claim.html">Vicious Bee Claimer</a> platform.</li>
-<li>At the start of the secret passageway to <a href="royal-jelly.html">Royal Jelly</a> inside the blue slope near <a href="bamboo-field.html">Bamboo Field</a>.</li>
+<li>On the left side of the <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> platform.</li>
+<li>At the start of the secret passageway to <a href="royal-jelly.html">Royal Serum</a> inside the blue slope near <a href="bamboo-field.html">Bamboo Field</a>.</li>
 <li>Behind bamboo in the <a href="bamboo-field.html">Bamboo Field</a>.</li>
-<li>On the <a href="panda-bear.html">Panda Bear</a>'s platform.</li>
-<li>Wall above the red-and-white-striped awning at the far end of <a href="sunflower-field.html">Sunflower Field</a>, under the <a href="royal-jelly-shop.html">Royal Jelly Shop</a>.</li>
+<li>On the <a href="panda-bear.html">Bambo</a>'s platform.</li>
+<li>Wall above the red-and-white-striped awning at the far end of <a href="sunflower-field.html">Sunflower Field</a>, under the <a href="royal-jelly-shop.html">Royal Serum Shop</a>.</li>
 </ul>
 
 ### 10 Bee Zone
 
 <ul>
-<li>Right wall of <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a> building.</li>
+<li>Right wall of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> building.</li>
 <li>Left wall of <a href="pineapple-patch.html">Pineapple Patch</a>.</li>
-<li>Left wall at the start of stairs to <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a>.</li>
-<li>To the left from <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a>.</li>
+<li>Left wall at the start of stairs to <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>To the left from <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>Behind <a href="instant-converter.html">Instant Converter</a>.</li>
-<li>On top of <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a>.</li>
-<li>On the left wall inside of <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a>.</li>
+<li>On top of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>On the left wall inside of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>Inside <a href="mazes.html#Pro_Shop_Maze">Pro Shop Maze</a>.</li>
 <li>At the entrance of the <a href="white-tunnel.html">White Tunnel</a>.</li>
-<li>On the left wall to the entrance of <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a>.</li>
-<li>Undeneath the <a href="magic-bean-shop.html">Magic Bean Shop</a>, front and left walls.</li>
+<li>On the left wall to the entrance of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>Undeneath the <a href="magic-bean-shop.html">Wonder Bean Shop</a>, front and left walls.</li>
 <li>Right wall of the <a href="pro-shop.html">Pro Shop</a>.</li>
 <li>At the front of <a href="blue-hq.html">Blue HQ</a>, left inside the tunnel and then jump to the right.</li>
 </ul>
@@ -5017,19 +5017,19 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <li>Inside <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> behind <a href="memory-match.html">Mega Memory Match</a>.</li>
 <li>Inside <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a>, left wall in accessories room.</li>
 <li>Near <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> summon.</li>
-<li>To the left from <a href="robo-bear.html">Robo Bear</a>.</li>
-<li>Wall in front of <a href="honey-bee.html">Honey Bee</a>.</li>
+<li>To the left from <a href="robo-bear.html">M0U23</a>.</li>
+<li>Wall in front of <a href="honey-bee.html">Nectar Bee</a>.</li>
 <li>Inside <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a>, wall between <a href="blender.html">Blender</a> and <a href="sprinklers.html">Sprinklers</a>.</li>
-<li>On the side of snow platform behind <a href="polar-bear.html">Polar Bear</a>.</li>
-<li>To the right from <a href="robo-bear.html">Robo Bear</a>.</li>
+<li>On the side of snow platform behind <a href="polar-bear.html">Chef Penny</a>.</li>
+<li>To the right from <a href="robo-bear.html">M0U23</a>.</li>
 <li>Side of the brown slope near <a href="rose-field.html">Rose Field</a>.</li>
-<li>On the back side of the Honey Bee Gate, by the cactus.</li>
+<li>On the back side of the Nectar Bee Gate, by the cactus.</li>
 <li>In <a href="red-hq.html">Red HQ</a>, behind ladder.</li>
-<li>Entrance of the Diamond Mask parkour.</li>
+<li>Entrance of the Crystal Scuba Helm parkour.</li>
 <li>Inside the <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a>, behind the Ace Badge Honeycomb shop.</li>
-<li>Next to <a href="honey-bee.html">Honey Bee</a>, hidden behind a pine tree.</li>
+<li>Next to <a href="honey-bee.html">Nectar Bee</a>, hidden behind a pine tree.</li>
 <li>Hidden behind or next to the <a href="red-teleporter.html">Red Teleporter</a> inside <a href="red-hq.html">Red HQ</a>.</li>
-<li>Hidden between the <a href="honey-bee-gate.html">Honey Bee Gate</a> and the small pine tree besides it.</li>
+<li>Hidden between the <a href="honey-bee-gate.html">Nectar Bee Gate</a> and the small pine tree besides it.</li>
 <li>On the left side of <a href="red-hq.html">Red HQ</a>'s roof.</li>
 </ul>
 
@@ -5059,16 +5059,16 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <ul>
 <li>In front of <a href="nectar-pot.html">Nectar Pot</a></li>
 <li>In front of <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a>.</li>
-<li>Wall next to <a href="bubble-bee-man.html">Bubble Bee Man</a>.</li>
-<li>Behind <a href="onett.html">Onett</a>.</li>
+<li>Wall next to <a href="bubble-bee-man.html">Silly Bee</a>.</li>
+<li>Behind <a href="onett.html">Chicken</a>.</li>
 <li>On the side of the floor, near the <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a>.</li>
-<li>On the wall, near the edge of Onett's platform.</li>
+<li>On the wall, near the edge of Chicken's platform.</li>
 </ul>
 
 ### 35 Bee Zone
 
 <ul>
-<li>Left wall right behind <a href="windy-bee-gate.html">Windy Bee Gate</a>.</li>
+<li>Left wall right behind <a href="windy-bee-gate.html">Gale Bee Gate</a>.</li>
 <li>On the side of <a href="pepper-patch.html">Pepper Patch</a> platform.</li>
 <li>On the left side of <a href="wind-shrine.html">Wind Shrine</a> platform.</li>
 <li>On the right wall inside of the coconut cave.</li>
@@ -5138,21 +5138,21 @@ These groups are, as of the time of writing:
 <p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! [Bee Name] found something while gathering.</span>
 </p>
 </td>
-<td>Bee finding a sticker other than Tabby Scratch Sticker or Tabby From Behind Sticker
+<td>Bee finding a sticker other than Calico Claw Swipe Sticker or Calico From Behind Sticker
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Tabby Bee's love spawned something.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Calico Bee's love spawned something.</span>
 </p>
 </td>
-<td>Finding Tabby Scratch Sticker from Tabby Bee
+<td>Finding Calico Claw Swipe Sticker from Calico Bee
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Tabby Bee has something for you.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Calico Bee has something for you.</span>
 </p>
 </td>
-<td>Finding Tabby From Behind Sticker from Tabby Bee
+<td>Finding Calico From Behind Sticker from Calico Bee
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
@@ -5186,63 +5186,63 @@ These groups are, as of the time of writing:
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Royal Jelly had something in it, at least.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Royal Serum had something in it, at least.</span>
 </p>
 </td>
-<td>Obtaining Red Wailing Cry Sticker by using a royal jelly
+<td>Obtaining Red Wailing Cry Sticker by using a royal serum
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Something was in that Star Jelly.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Something was in that Blessed Serum.</span>
 </p>
 </td>
-<td>Receiving one of 12 star sign stickers by using a star jelly
+<td>Receiving one of 12 star sign stickers by using a blessed serum
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Glue had something in it.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Taffy had something in it.</span>
 </p>
 </td>
 <td>Obtaining Yellow Sticky Hand Sticker by using a glue
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Micro-Converter had something on it.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Pocket Converter had something on it.</span>
 </p>
 </td>
-<td>Obtaining Robot Head Sticker by using a micro-converter
+<td>Obtaining Robot Head Sticker by using a pocket converter
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Cloud Vial had something else inside it.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Cloud Jar had something else inside it.</span>
 </p>
 </td>
-<td>Obtaining Grey Raining Cloud Sticker by using a cloud vial
+<td>Obtaining Grey Raining Cloud Sticker by using a cloud jar
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! The Fuzz Bomb had something inside it.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! The Fuzz Blast had something inside it.</span>
 </p>
 </td>
-<td>Obtaining Fuzz Bomb Sticker by popping a Fuzz Bomb
+<td>Obtaining Fuzz Blast Sticker by popping a Fuzz Blast
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
 <p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! A Bubble had something inside it.</span>
 </p>
 </td>
-<td>Obtaining Tadpole Sticker by popping a bubble
+<td>Obtaining Polliwog Sticker by popping a bubble
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
 <p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! That Target had something inside.</span>
 </p>
 </td>
-<td>Obtaining Precise Eye Sticker by activating a target
+<td>Obtaining Sniper Eye Sticker by activating a target
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! The Marks spawned something.</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! The Zones spawned something.</span>
 </p>
 </td>
 <td>Obtaining Saturn Sticker by connecting marks
@@ -5256,10 +5256,10 @@ These groups are, as of the time of writing:
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Polar Bear spawned something in the [Pumpkin Patch / Cactus Field].</span>
+<p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Chef Penny spawned something in the [Pumpkin Patch / Cactus Field].</span>
 </p>
 </td>
-<td>Receiving a sticker from Polar Bear
+<td>Receiving a sticker from Chef Penny
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
@@ -5280,14 +5280,14 @@ These groups are, as of the time of writing:
 <p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! Your boots kicked something up.</span>
 </p>
 </td>
-<td>Obtaining Yellow Walking Wiggly Person Sticker by walking over a specific flower with the Basic Boots
+<td>Obtaining Yellow Walking Wiggly Person Sticker by walking over a specific flower with the Novice Field Treads
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
 <p><span class="notificationTemplateBase notificationTemplate-sticker" style="font-size: 20px">Oh! [Bee Name] has something for you.</span>
 </p>
 </td>
-<td>Receiving a sticker from feeding neonberries to a bee
+<td>Receiving a sticker from feeding glowberries to a bee
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
@@ -5329,7 +5329,7 @@ These groups are, as of the time of writing:
 <p><span class="notificationTemplateBase notificationTemplate-honey" style="font-size: 20px">🎉 [Player Name] earned the Robo Cub Skin!🎉</span>
 </p>
 </td>
-<td>Obtaining the Robo Cub Skin by achieving one's first victory in the Robo Bear Challenge (Round 25) or reaching 250,000 Cogs Collected.
+<td>Obtaining the Robo Cub Skin by achieving one's first victory in the M0U23 Challenge (Round 25) or reaching 250,000 Gears Collected.
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
@@ -5355,8 +5355,8 @@ These groups are, as of the time of writing:
 </p>
 </td>
 <td>Stickers from:
-<ul><li>Bee Bear's Catalog</li>
-<li>Quests other than Polar Bear's</li>
+<ul><li>Santa Claws's Catalog</li>
+<li>Quests other than Chef Penny's</li>
 <li>Trading</li>
 <li>Some achievement stickers</li>
 <li>Hidden stickers</li>
@@ -5372,18 +5372,18 @@ These groups are, as of the time of writing:
 <li>"Fireflies"</li>
 <li>"Leaves"</li>
 <li>"Puffshroom"</li>
-<li>"Polar Bear"</li>
-<li>"Royal Jelly"</li>
-<li>"Star Jelly"</li>
+<li>"Chef Penny"</li>
+<li>"Royal Serum"</li>
+<li>"Blessed Serum"</li>
 <li>"[Bronze / Gold / Diamond] Star Amulet Generator"</li>
-<li>"Glue"</li>
-<li>"Micro-Converter"</li>
-<li>"Fuzz Bomb"</li>
+<li>"Taffy"</li>
+<li>"Pocket Converter"</li>
+<li>"Fuzz Blast"</li>
 <li>"Bubble"</li>
 <li>"Wealth Clock"</li>
 <li>"Meteor"</li>
 <li>"Bean Bug"</li>
-<li>"Sticker Planter"</li>
+<li>"Sticker Stash"</li>
 <li>"Sticker-Seeker"</li>
 <li>"Public Sticker Board"</li>
 <li>"Sticker Stack Combo"</li>
@@ -5392,8 +5392,8 @@ These groups are, as of the time of writing:
 <li>"Your Boots"</li>
 <li>"Being AFK" (for AFK Sticker)</li>
 <li>"Playing Endlessly" (for Auryn Sticker)</li>
-<li>"Activating Marks" (for Saturn Sticker)</li>
-<li>"Target Practice"</li>
+<li>"Activating Zones" (for Saturn Sticker)</li>
+<li>"Shooting Range"</li>
 <li>"Leaderboard Reward"</li>
 <li>"Nectar Consender"</li>
 <li>"Robo Party"</li>
@@ -5414,7 +5414,7 @@ These groups are, as of the time of writing:
 </td></tr>
 <tr>
 <td><link href="mw-data:TemplateStyles:r358" rel="mw-deduplicated-inline-style"/>
-<p><span class="notificationTemplateBase notificationTemplate-default" style="font-size: 20px">+1 [Sticker Name] [Obtainment Method, if Present] (Sent to Sticker Inbox)</span>
+<p><span class="notificationTemplateBase notificationTemplate-default" style="font-size: 20px">+1 [Sticker Name] [Obtainment Method, if Gift Box] (Sent to Sticker Inbox)</span>
 </p>
 </td>
 <td>Stickers directly sent to Sticker Inbox due to insufficient storage
@@ -5474,7 +5474,7 @@ These groups are, as of the time of writing:
      "Redeem the Voucher? This will allow Planters, the Blender, and the Gingerbread House to progress while offline (up to 24 hours at a time)."
   * Upon redeeming this voucher, this message in chat will show up:  
      [Planters, Blender, and Gingerbread House may progress offline!]
-* The existence of a Flying Windy Bee sticker is hinted through Spirit Bear's Beesmas 2024 present dialogue.
+* The existence of a Flying Gale Bee sticker is hinted through Mrs. Petalita's Beesmas 2024 present dialogue.
 * The username of a player will appear in a different font on their hive if that user has the Wavy Festive Hive Skin, Wavy Doodle Hive Skin, or Icy Crowned Hive Skin equipped.
 * Although there are 291 stickable Stickers to stick in the Sticker Stack, only 289 appear in the Sticker Index when stuck; with the two hidden stickers being the Play Button and the Chat Gamer Icon stickers.
 * The Yellow Walking Wiggly Person Sticker can't spawn on the Mushroom Field.
@@ -5484,13 +5484,13 @@ These groups are, as of the time of writing:
 
 
   * This is likely due to the stems possibly obstructing the selected flower.
-* The [Chef Hat Polar Bear] and [Fork and Knife] Stickers are able to be spawned by Polar Bear together, and they will always spawn in separate fields.
+* The [Chef Hat Polar Bear] and [Fork and Knife] Stickers are able to be spawned by Chef Penny together, and they will always spawn in separate fields.
 * The Nectar Icons have pre-determined spawn location, being:
   * Satisfying in Sunflower Field
   * Refreshing in Coconut Field.
   * Motivating in Rose Field.
   * Invigorating in Pepper Patch.
   * Comforting in Dandelion Field.
-* Stickers dropped from Wild Windy Bee does not specify the Wild variant, only showing it as Windy Bee in the notification.
+* Stickers dropped from Wild Gale Bee does not specify the Wild variant, only showing it as Gale Bee in the notification.
 * Stickers like TNT and Triple Exclamation will always spawn at the field relating to the player's most recent and relevant activities (Example: Triple Exclamation will Always spawn at the field that was rolled 3 times in a row).
 

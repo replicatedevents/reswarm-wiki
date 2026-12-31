@@ -9,7 +9,7 @@ tags: ["Currency", "Mechanics"]
 
 **Pollen** is one of the main features in [Re://:Swarm](re-swarm.md). Pollen is collected in order to make [honey](honey.md). It can be obtained by using [tools](tools.md) (via tapping or clicking) on [flowers](flowers.md), from [bees](bees.md) collecting pollen and/or activating their [abilities](ability-tokens.md), from some [passive abilities](passive-abilities.md), from [meteors](mythic-meteor-shower.md), and from [coconuts](coconut.md). Flowers can have different sizes and different colors. Some [quests](quests.md) require pollen to be collected from a specific flower color or field. There are many sources of pollen multipliers, including [amulets](amulet.md), [bags](bags.md), masks, [badges](badges.md), [hive bonuses](gifted-bee.md), abilities, [field boosts](field-boost.md), [field winds](field-wind.md), and certain passive abilities.
 
-Pollen is mainly used to convert it into [honey](honey.md) at the player's [hive](hive.md), through [Instant Converters](instant-converter.md), by using a [Micro-Converter](micro-converter.md), [Honeysuckle](honeysuckle.md), etc. This is one of the most common ways to get honey. Pollen is also used as a counter to track how much a player has farmed from a field in [badges](badges.md).
+Pollen is mainly used to convert it into [honey](honey.md) at the player's [hive](hive.md), through [Instant Converters](instant-converter.md), by using a [Pocket Converter](micro-converter.md), [Honeysuckle](honeysuckle.md), etc. This is one of the most common ways to get honey. Pollen is also used as a counter to track how much a player has farmed from a field in [badges](badges.md).
 
 ## Pollen Amount Per Flower
 
@@ -91,13 +91,13 @@ In order to get more pollen per collection, collect the biggest flowers on the f
 <td style="text-align:center;">90
 </td></tr></tbody></table>
 
-Collection amount and efficiency can be increased by using better tools (either collecting in a large area or multiplying pollen collection. For example, the [Scythe](scythe.md) and the [Bubble Wand](bubble-wand.md) each collect double red and blue pollen, respectively). Collecting [Bear Morph](ability-tokens.md#Bear_Morph), [Inspire](ability-tokens.md#Inspire), [Beesmas Cheer](ability-tokens.md#Beesmas_Cheer), [Baby Love](ability-tokens.md#Baby_Love) ability tokens, [Bear Bee](bear-bee.md) and [Basic Bee](basic-bee.md) [gifted](gifted-bee.md) bonuses, badges, using game [mechanics](mechanics.md), expanding the hive, different [amulets](amulet.md), using [items](items.md), and different [passive abilities](passive-abilities.md) can all lead to better pollen collection.
+Collection amount and efficiency can be increased by using better tools (either collecting in a large area or multiplying pollen collection. For example, the [Crimson Cutter](scythe.md) and the [Triple Bubble Blower](bubble-wand.md) each collect double red and blue pollen, respectively). Collecting [Bear Suit](ability-tokens.md#Bear_Morph), [Rally](ability-tokens.md#Inspire), [Beesmas Cheer](ability-tokens.md#Beesmas_Cheer), [Cuddle](ability-tokens.md#Baby_Love) ability tokens, [Cub Bee](bear-bee.md) and [Starter Bee](basic-bee.md) [blessed](gifted-bee.md) bonuses, badges, using game [mechanics](mechanics.md), expanding the hive, different [amulets](amulet.md), using [items](items.md), and different [passive abilities](passive-abilities.md) can all lead to better pollen collection.
 
 ## Pollination
 
 Main article: [Pollination](pollination.md)
 
-When a flower is pollinated, it upgrades any kind of flower, with star flowers being the exception. Flowers can be pollinated by [Fuzzy Bee](fuzzy-bee.md), The [Diamond Drain](passive-abilities.md#Diamond_Drain) Passive, bees with the [Poinsettia](poinsettia.md) or [Lei](lei.md) beequip, and [Guiding Star](passive-abilities.md#Guiding_Star).
+When a flower is pollinated, it upgrades any kind of flower, with star flowers being the exception. Flowers can be pollinated by [Fluffy Bee](fuzzy-bee.md), The [Crystal Siphon](passive-abilities.md#Diamond_Drain) Passive, bees with the [Poinsettia](poinsettia.md) or [Lei](lei.md) beequip, and [Wander Star](passive-abilities.md#Guiding_Star).
 
 ## Trivia
 
@@ -110,6 +110,6 @@ When a flower is pollinated, it upgrades any kind of flower, with star flowers b
 <th class="NavTitle">Currencies
 </th></tr>
 <tr>
-<td class="NavLinks NavLinksBasicEven"><b><span typeof="mw:Error mw:File"></span> <strong class="mw-selflink selflink">Pollen</strong> • <img alt="Honey" height="35" src="img/Honey.png" width="35"/> <a href="honey.html">Honey</a> • <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/> <a href="ticket.html">Ticket</a> • <img alt="Cog" height="35" src="img/Cog.png" width="35"/> <a href="cog.html">Cog</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Bear" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-bear.html">Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><span typeof="mw:Error mw:File"></span> <strong class="mw-selflink selflink">Pollen</strong> • <img alt="Honey" height="35" src="img/Honey.png" width="35"/> <a href="honey.html">Honey</a> • <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/> <a href="ticket.html">Ticket</a> • <img alt="Gear" height="35" src="img/Cog.png" width="35"/> <a href="cog.html">Gear</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-bear.html">Gingerbread Cub</a></b>
 </td></tr></tbody></table>
 

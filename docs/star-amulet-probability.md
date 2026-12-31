@@ -135,7 +135,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>x1.15
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>1.35%
 </td>
@@ -162,7 +162,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.08
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>1.084%
 </td>
@@ -189,7 +189,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.082
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>0.91%
 </td>
@@ -216,7 +216,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.083
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>0.78%
 </td>
@@ -243,7 +243,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.084
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>0.68%
 </td>
@@ -270,7 +270,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.085
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -297,7 +297,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.086
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.55%
 </td>
@@ -324,7 +324,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.087
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.5%
 </td>
@@ -351,7 +351,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.089
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.46%
 </td>
@@ -378,7 +378,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.089
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -405,7 +405,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.09
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -432,7 +432,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.092
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -459,7 +459,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.093
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.35%
 </td>
@@ -486,7 +486,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.094
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -513,7 +513,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.095
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.31%
 </td>
@@ -540,7 +540,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.096
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -567,7 +567,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.097
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -594,7 +594,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.098
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -621,7 +621,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.25%
 </td>
@@ -648,7 +648,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.24%
 </td>
@@ -675,7 +675,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.23%
 </td>
@@ -702,7 +702,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.22%
 </td>
@@ -729,7 +729,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -756,7 +756,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -783,7 +783,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.2%
 </td>
@@ -810,7 +810,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -837,7 +837,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -864,7 +864,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -891,7 +891,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -918,7 +918,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -945,7 +945,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -972,7 +972,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -999,7 +999,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -1026,7 +1026,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -1053,7 +1053,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -1080,7 +1080,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -1107,7 +1107,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -1134,7 +1134,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -1161,7 +1161,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -1188,7 +1188,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -1215,7 +1215,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -1276,7 +1276,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+15%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>1.35%
 </td>
@@ -1303,7 +1303,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8%
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>1.084%
 </td>
@@ -1330,7 +1330,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.2%
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>0.91%
 </td>
@@ -1357,7 +1357,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.3%
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>0.78%
 </td>
@@ -1384,7 +1384,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.4%
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>0.68%
 </td>
@@ -1411,7 +1411,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.5%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -1438,7 +1438,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.6%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.55%
 </td>
@@ -1465,7 +1465,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.7%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.5%
 </td>
@@ -1492,7 +1492,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.9%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.46%
 </td>
@@ -1519,7 +1519,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.9%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -1546,7 +1546,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -1573,7 +1573,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.2%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -1600,7 +1600,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.3%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.35%
 </td>
@@ -1627,7 +1627,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.4%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -1654,7 +1654,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.5%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.31%
 </td>
@@ -1681,7 +1681,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.6%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -1708,7 +1708,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.7%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -1735,7 +1735,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.8%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -1762,7 +1762,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.25%
 </td>
@@ -1789,7 +1789,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.24%
 </td>
@@ -1816,7 +1816,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.23%
 </td>
@@ -1843,7 +1843,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.22%
 </td>
@@ -1870,7 +1870,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -1897,7 +1897,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -1924,7 +1924,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.2%
 </td>
@@ -1951,7 +1951,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -1978,7 +1978,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -2005,7 +2005,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -2032,7 +2032,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -2059,7 +2059,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -2086,7 +2086,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -2113,7 +2113,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -2140,7 +2140,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -2167,7 +2167,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -2194,7 +2194,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -2221,7 +2221,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -2248,7 +2248,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -2275,7 +2275,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -2302,7 +2302,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -2329,7 +2329,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -2356,7 +2356,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -2467,7 +2467,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>0.096%
 </td>
@@ -2544,7 +2544,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>0.079%
 </td>
@@ -2621,7 +2621,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>0.068%
 </td>
@@ -2698,7 +2698,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>0.059%
 </td>
@@ -2775,7 +2775,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+27%
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>0.052%
 </td>
@@ -2852,7 +2852,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+27%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.047%
 </td>
@@ -2929,7 +2929,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.043%
 </td>
@@ -3006,7 +3006,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -3083,7 +3083,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -3160,7 +3160,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -3237,7 +3237,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.031%
 </td>
@@ -3314,7 +3314,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.029%
 </td>
@@ -3391,7 +3391,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.027%
 </td>
@@ -3468,7 +3468,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.026%
 </td>
@@ -3545,7 +3545,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.024%
 </td>
@@ -3622,7 +3622,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -3699,7 +3699,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -3776,7 +3776,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -3853,7 +3853,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -3930,7 +3930,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -4007,7 +4007,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -4084,7 +4084,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -4161,7 +4161,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -4238,7 +4238,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -4315,7 +4315,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -4392,7 +4392,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -4469,7 +4469,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -4546,7 +4546,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -4623,7 +4623,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -4700,7 +4700,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -4777,7 +4777,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -4854,7 +4854,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -4931,7 +4931,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -5008,7 +5008,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -5085,7 +5085,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -5162,7 +5162,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -5239,7 +5239,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -5316,7 +5316,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -5393,7 +5393,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -5470,7 +5470,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -5547,7 +5547,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -5708,7 +5708,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>0.096%
 </td>
@@ -5785,7 +5785,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>0.079%
 </td>
@@ -5862,7 +5862,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>0.068%
 </td>
@@ -5939,7 +5939,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>0.059%
 </td>
@@ -6016,7 +6016,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+27%
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>0.052%
 </td>
@@ -6093,7 +6093,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+27%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.047%
 </td>
@@ -6170,7 +6170,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.043%
 </td>
@@ -6247,7 +6247,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -6324,7 +6324,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -6401,7 +6401,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -6478,7 +6478,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.031%
 </td>
@@ -6555,7 +6555,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.029%
 </td>
@@ -6632,7 +6632,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.027%
 </td>
@@ -6709,7 +6709,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.026%
 </td>
@@ -6786,7 +6786,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.024%
 </td>
@@ -6863,7 +6863,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -6940,7 +6940,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -7017,7 +7017,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -7094,7 +7094,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -7171,7 +7171,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -7248,7 +7248,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -7325,7 +7325,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -7402,7 +7402,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -7479,7 +7479,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -7556,7 +7556,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -7633,7 +7633,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -7710,7 +7710,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -7787,7 +7787,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -7864,7 +7864,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -7941,7 +7941,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -8018,7 +8018,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -8095,7 +8095,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -8172,7 +8172,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -8249,7 +8249,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -8326,7 +8326,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -8403,7 +8403,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -8480,7 +8480,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -8557,7 +8557,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -8634,7 +8634,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -8711,7 +8711,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -8788,7 +8788,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -8949,7 +8949,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>0.096%
 </td>
@@ -9026,7 +9026,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>0.079%
 </td>
@@ -9103,7 +9103,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>0.068%
 </td>
@@ -9180,7 +9180,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>0.059%
 </td>
@@ -9257,7 +9257,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+27%
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>0.052%
 </td>
@@ -9334,7 +9334,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+27%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.047%
 </td>
@@ -9411,7 +9411,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.043%
 </td>
@@ -9488,7 +9488,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -9565,7 +9565,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -9642,7 +9642,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -9719,7 +9719,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.031%
 </td>
@@ -9796,7 +9796,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.029%
 </td>
@@ -9873,7 +9873,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.027%
 </td>
@@ -9950,7 +9950,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.026%
 </td>
@@ -10027,7 +10027,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.024%
 </td>
@@ -10104,7 +10104,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -10181,7 +10181,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -10258,7 +10258,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -10335,7 +10335,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -10412,7 +10412,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -10489,7 +10489,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -10566,7 +10566,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -10643,7 +10643,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -10720,7 +10720,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -10797,7 +10797,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -10874,7 +10874,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -10951,7 +10951,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -11028,7 +11028,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -11105,7 +11105,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -11182,7 +11182,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -11259,7 +11259,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -11336,7 +11336,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -11413,7 +11413,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -11490,7 +11490,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -11567,7 +11567,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -11644,7 +11644,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -11721,7 +11721,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -11798,7 +11798,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -11875,7 +11875,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -11952,7 +11952,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -12029,7 +12029,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -12128,7 +12128,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>18.28%
 </td>
@@ -12143,7 +12143,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.2%
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>10.2%
 </td>
@@ -12158,7 +12158,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.3%
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>7.52%
 </td>
@@ -12173,7 +12173,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.4%
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>6.089%
 </td>
@@ -12188,7 +12188,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.4%
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>5.14%
 </td>
@@ -12203,7 +12203,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.4%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>4.46%
 </td>
@@ -12218,7 +12218,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>3.95%
 </td>
@@ -12233,7 +12233,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>3.54%
 </td>
@@ -12248,7 +12248,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>3.21%
 </td>
@@ -12263,7 +12263,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>2.94%
 </td>
@@ -12278,7 +12278,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>2.71%
 </td>
@@ -12293,7 +12293,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>2.51%
 </td>
@@ -12308,7 +12308,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.7%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>2.34%
 </td>
@@ -12323,7 +12323,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.8%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>2.2%
 </td>
@@ -12338,7 +12338,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.8%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>2.066%
 </td>
@@ -12353,7 +12353,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -12368,7 +12368,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>1.85%
 </td>
@@ -12383,7 +12383,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>1.75%
 </td>
@@ -12398,7 +12398,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>1.67%
 </td>
@@ -12413,7 +12413,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>1.6%
 </td>
@@ -12428,7 +12428,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -12443,7 +12443,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>1.46%
 </td>
@@ -12458,7 +12458,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>1.4%
 </td>
@@ -12473,7 +12473,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>1.35%
 </td>
@@ -12488,7 +12488,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -12503,7 +12503,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.3%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -12518,7 +12518,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>1.21%
 </td>
@@ -12533,7 +12533,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>1.17%
 </td>
@@ -12548,7 +12548,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -12563,7 +12563,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>1.096%
 </td>
@@ -12578,7 +12578,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -12593,7 +12593,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -12608,7 +12608,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>1.0024%
 </td>
@@ -12623,7 +12623,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -12638,7 +12638,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -12653,7 +12653,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -12668,7 +12668,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.9%
 </td>
@@ -12683,7 +12683,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -12698,7 +12698,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.86%
 </td>
@@ -12713,7 +12713,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.84%
 </td>
@@ -12728,7 +12728,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -12765,7 +12765,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>18.28%
 </td>
@@ -12780,7 +12780,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.2%
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>10.2%
 </td>
@@ -12795,7 +12795,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.3%
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>7.52%
 </td>
@@ -12810,7 +12810,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.4%
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>6.089%
 </td>
@@ -12825,7 +12825,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.4%
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>5.14%
 </td>
@@ -12840,7 +12840,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.4%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>4.46%
 </td>
@@ -12855,7 +12855,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>3.95%
 </td>
@@ -12870,7 +12870,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>3.54%
 </td>
@@ -12885,7 +12885,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>3.21%
 </td>
@@ -12900,7 +12900,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>2.94%
 </td>
@@ -12915,7 +12915,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>2.71%
 </td>
@@ -12930,7 +12930,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>2.51%
 </td>
@@ -12945,7 +12945,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.7%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>2.34%
 </td>
@@ -12960,7 +12960,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.8%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>2.2%
 </td>
@@ -12975,7 +12975,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.8%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>2.066%
 </td>
@@ -12990,7 +12990,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -13005,7 +13005,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>1.85%
 </td>
@@ -13020,7 +13020,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>1.75%
 </td>
@@ -13035,7 +13035,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>1.67%
 </td>
@@ -13050,7 +13050,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>1.6%
 </td>
@@ -13065,7 +13065,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -13080,7 +13080,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>1.46%
 </td>
@@ -13095,7 +13095,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>1.4%
 </td>
@@ -13110,7 +13110,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>1.35%
 </td>
@@ -13125,7 +13125,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -13140,7 +13140,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.3%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -13155,7 +13155,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>1.21%
 </td>
@@ -13170,7 +13170,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>1.17%
 </td>
@@ -13185,7 +13185,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -13200,7 +13200,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>1.096%
 </td>
@@ -13215,7 +13215,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -13230,7 +13230,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -13245,7 +13245,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>1.0024%
 </td>
@@ -13260,7 +13260,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -13275,7 +13275,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -13290,7 +13290,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -13305,7 +13305,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.9%
 </td>
@@ -13320,7 +13320,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -13335,7 +13335,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.86%
 </td>
@@ -13350,7 +13350,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.84%
 </td>
@@ -13365,7 +13365,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -13464,7 +13464,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>0.096%
 </td>
@@ -13541,7 +13541,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>0.079%
 </td>
@@ -13618,7 +13618,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>0.068%
 </td>
@@ -13695,7 +13695,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+26%
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>0.059%
 </td>
@@ -13772,7 +13772,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+27%
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>0.052%
 </td>
@@ -13849,7 +13849,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+27%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.047%
 </td>
@@ -13926,7 +13926,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.043%
 </td>
@@ -14003,7 +14003,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -14080,7 +14080,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -14157,7 +14157,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -14234,7 +14234,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.031%
 </td>
@@ -14311,7 +14311,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.029%
 </td>
@@ -14388,7 +14388,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.027%
 </td>
@@ -14465,7 +14465,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.026%
 </td>
@@ -14542,7 +14542,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.024%
 </td>
@@ -14619,7 +14619,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -14696,7 +14696,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -14773,7 +14773,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -14850,7 +14850,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -14927,7 +14927,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -15004,7 +15004,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -15081,7 +15081,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -15158,7 +15158,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -15235,7 +15235,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -15312,7 +15312,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -15389,7 +15389,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -15466,7 +15466,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -15543,7 +15543,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -15620,7 +15620,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -15697,7 +15697,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -15774,7 +15774,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -15851,7 +15851,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -15928,7 +15928,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -16005,7 +16005,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -16082,7 +16082,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -16159,7 +16159,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -16236,7 +16236,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -16313,7 +16313,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -16390,7 +16390,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -16467,7 +16467,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -16544,7 +16544,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -16649,7 +16649,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+10%
 </th></tr>
 <tr>
-<td><b>0.1111</b> (5 gifted bee types)
+<td><b>0.1111</b> (5 blessed bee types)
 </td>
 <td>3.057%
 </td>
@@ -16670,7 +16670,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.1333</b> (6 gifted bee types)
+<td><b>0.1333</b> (6 blessed bee types)
 </td>
 <td>2.39%
 </td>
@@ -16691,7 +16691,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.1556</b> (7 gifted bee types)
+<td><b>0.1556</b> (7 blessed bee types)
 </td>
 <td>1.97%
 </td>
@@ -16712,7 +16712,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.3%
 </td></tr>
 <tr>
-<td><b>0.1778</b> (8 gifted bee types)
+<td><b>0.1778</b> (8 blessed bee types)
 </td>
 <td>1.68%
 </td>
@@ -16733,7 +16733,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.3%
 </td></tr>
 <tr>
-<td><b>0.2</b> (9 gifted bee types)
+<td><b>0.2</b> (9 blessed bee types)
 </td>
 <td>1.46%
 </td>
@@ -16754,7 +16754,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.4%
 </td></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -16775,7 +16775,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.6%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>1.16%
 </td>
@@ -16796,7 +16796,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.6%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>1.056%
 </td>
@@ -16817,7 +16817,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.7%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -16838,7 +16838,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.8%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.89%
 </td>
@@ -16859,7 +16859,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.8%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.83%
 </td>
@@ -16880,7 +16880,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.9%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.77%
 </td>
@@ -16901,7 +16901,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.72%
 </td>
@@ -16922,7 +16922,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.1%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.68%
 </td>
@@ -16943,7 +16943,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.2%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.64%
 </td>
@@ -16964,7 +16964,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.2%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -16985,7 +16985,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.3%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.58%
 </td>
@@ -17006,7 +17006,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.4%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.55%
 </td>
@@ -17027,7 +17027,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.4%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.52%
 </td>
@@ -17048,7 +17048,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.6%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.5%
 </td>
@@ -17069,7 +17069,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.6%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.48%
 </td>
@@ -17090,7 +17090,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.7%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.46%
 </td>
@@ -17111,7 +17111,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.8%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.44%
 </td>
@@ -17132,7 +17132,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.8%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -17153,7 +17153,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.9%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.41%
 </td>
@@ -17174,7 +17174,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -17195,7 +17195,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.1%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.38%
 </td>
@@ -17216,7 +17216,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.2%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -17237,7 +17237,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.2%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -17258,7 +17258,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.3%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.35%
 </td>
@@ -17279,7 +17279,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.34%
 </td>
@@ -17300,7 +17300,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -17321,7 +17321,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.32%
 </td>
@@ -17342,7 +17342,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.7%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.31%
 </td>
@@ -17363,7 +17363,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.7%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.3%
 </td>
@@ -17384,7 +17384,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -17405,7 +17405,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -17426,7 +17426,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.9%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -17447,7 +17447,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.27%
 </td>
@@ -17468,7 +17468,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.1%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.27%
 </td>
@@ -17489,7 +17489,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.2%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -17640,7 +17640,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>x1.15
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -17667,7 +17667,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.086
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.55%
 </td>
@@ -17694,7 +17694,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.087
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.5%
 </td>
@@ -17721,7 +17721,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.089
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.46%
 </td>
@@ -17748,7 +17748,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.089
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -17775,7 +17775,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.09
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -17802,7 +17802,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.092
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -17829,7 +17829,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.093
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.35%
 </td>
@@ -17856,7 +17856,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.094
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -17883,7 +17883,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.095
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.31%
 </td>
@@ -17910,7 +17910,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.096
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -17937,7 +17937,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.097
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -17964,7 +17964,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.098
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -17991,7 +17991,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.25%
 </td>
@@ -18018,7 +18018,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.24%
 </td>
@@ -18045,7 +18045,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.23%
 </td>
@@ -18072,7 +18072,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.22%
 </td>
@@ -18099,7 +18099,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -18126,7 +18126,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -18153,7 +18153,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.2%
 </td>
@@ -18180,7 +18180,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -18207,7 +18207,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -18234,7 +18234,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -18261,7 +18261,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -18288,7 +18288,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -18315,7 +18315,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -18342,7 +18342,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -18369,7 +18369,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -18396,7 +18396,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -18423,7 +18423,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -18450,7 +18450,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -18477,7 +18477,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -18504,7 +18504,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -18531,7 +18531,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -18558,7 +18558,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -18585,7 +18585,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -18646,7 +18646,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+15%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -18673,7 +18673,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.6%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.55%
 </td>
@@ -18700,7 +18700,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.7%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.5%
 </td>
@@ -18727,7 +18727,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.9%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.46%
 </td>
@@ -18754,7 +18754,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.9%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -18781,7 +18781,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -18808,7 +18808,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.2%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -18835,7 +18835,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.3%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.35%
 </td>
@@ -18862,7 +18862,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.4%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -18889,7 +18889,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.5%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.31%
 </td>
@@ -18916,7 +18916,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.6%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -18943,7 +18943,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.7%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -18970,7 +18970,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.8%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -18997,7 +18997,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.25%
 </td>
@@ -19024,7 +19024,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.24%
 </td>
@@ -19051,7 +19051,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.23%
 </td>
@@ -19078,7 +19078,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.22%
 </td>
@@ -19105,7 +19105,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -19132,7 +19132,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -19159,7 +19159,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.2%
 </td>
@@ -19186,7 +19186,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -19213,7 +19213,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -19240,7 +19240,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -19267,7 +19267,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -19294,7 +19294,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -19321,7 +19321,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -19348,7 +19348,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -19375,7 +19375,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -19402,7 +19402,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -19429,7 +19429,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -19456,7 +19456,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -19483,7 +19483,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -19510,7 +19510,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -19537,7 +19537,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -19564,7 +19564,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -19591,7 +19591,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -19702,7 +19702,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.047%
 </td>
@@ -19779,7 +19779,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.043%
 </td>
@@ -19856,7 +19856,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -19933,7 +19933,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -20010,7 +20010,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -20087,7 +20087,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.031%
 </td>
@@ -20164,7 +20164,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.029%
 </td>
@@ -20241,7 +20241,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.027%
 </td>
@@ -20318,7 +20318,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.026%
 </td>
@@ -20395,7 +20395,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.024%
 </td>
@@ -20472,7 +20472,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -20549,7 +20549,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -20626,7 +20626,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -20703,7 +20703,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -20780,7 +20780,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -20857,7 +20857,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -20934,7 +20934,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -21011,7 +21011,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -21088,7 +21088,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -21165,7 +21165,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -21242,7 +21242,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -21319,7 +21319,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -21396,7 +21396,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -21473,7 +21473,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -21550,7 +21550,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -21627,7 +21627,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -21704,7 +21704,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -21781,7 +21781,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -21858,7 +21858,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -21935,7 +21935,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -22012,7 +22012,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -22089,7 +22089,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -22166,7 +22166,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -22243,7 +22243,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -22320,7 +22320,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -22397,7 +22397,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -22558,7 +22558,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.047%
 </td>
@@ -22635,7 +22635,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.043%
 </td>
@@ -22712,7 +22712,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -22789,7 +22789,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -22866,7 +22866,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -22943,7 +22943,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.031%
 </td>
@@ -23020,7 +23020,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.029%
 </td>
@@ -23097,7 +23097,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.027%
 </td>
@@ -23174,7 +23174,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.026%
 </td>
@@ -23251,7 +23251,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.024%
 </td>
@@ -23328,7 +23328,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -23405,7 +23405,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -23482,7 +23482,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -23559,7 +23559,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -23636,7 +23636,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -23713,7 +23713,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -23790,7 +23790,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -23867,7 +23867,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -23944,7 +23944,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -24021,7 +24021,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -24098,7 +24098,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -24175,7 +24175,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -24252,7 +24252,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -24329,7 +24329,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -24406,7 +24406,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -24483,7 +24483,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -24560,7 +24560,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -24637,7 +24637,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -24714,7 +24714,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -24791,7 +24791,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -24868,7 +24868,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -24945,7 +24945,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -25022,7 +25022,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -25099,7 +25099,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -25176,7 +25176,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -25253,7 +25253,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -25414,7 +25414,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.047%
 </td>
@@ -25491,7 +25491,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.043%
 </td>
@@ -25568,7 +25568,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -25645,7 +25645,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -25722,7 +25722,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -25799,7 +25799,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.031%
 </td>
@@ -25876,7 +25876,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.029%
 </td>
@@ -25953,7 +25953,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.027%
 </td>
@@ -26030,7 +26030,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.026%
 </td>
@@ -26107,7 +26107,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.024%
 </td>
@@ -26184,7 +26184,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -26261,7 +26261,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -26338,7 +26338,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -26415,7 +26415,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -26492,7 +26492,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -26569,7 +26569,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -26646,7 +26646,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -26723,7 +26723,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -26800,7 +26800,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -26877,7 +26877,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -26954,7 +26954,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -27031,7 +27031,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -27108,7 +27108,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -27185,7 +27185,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -27262,7 +27262,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -27339,7 +27339,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -27416,7 +27416,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -27493,7 +27493,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -27570,7 +27570,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -27647,7 +27647,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -27724,7 +27724,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -27801,7 +27801,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -27878,7 +27878,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -27955,7 +27955,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -28032,7 +28032,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -28109,7 +28109,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -28208,7 +28208,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>4.46%
 </td>
@@ -28223,7 +28223,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>3.95%
 </td>
@@ -28238,7 +28238,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>3.54%
 </td>
@@ -28253,7 +28253,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>3.21%
 </td>
@@ -28268,7 +28268,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>2.94%
 </td>
@@ -28283,7 +28283,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>2.71%
 </td>
@@ -28298,7 +28298,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>2.51%
 </td>
@@ -28313,7 +28313,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.7%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>2.34%
 </td>
@@ -28328,7 +28328,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.8%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>2.2%
 </td>
@@ -28343,7 +28343,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.8%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>2.066%
 </td>
@@ -28358,7 +28358,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -28373,7 +28373,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>1.85%
 </td>
@@ -28388,7 +28388,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>1.75%
 </td>
@@ -28403,7 +28403,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>1.67%
 </td>
@@ -28418,7 +28418,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>1.6%
 </td>
@@ -28433,7 +28433,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -28448,7 +28448,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>1.46%
 </td>
@@ -28463,7 +28463,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>1.4%
 </td>
@@ -28478,7 +28478,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>1.35%
 </td>
@@ -28493,7 +28493,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -28508,7 +28508,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.3%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -28523,7 +28523,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>1.21%
 </td>
@@ -28538,7 +28538,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>1.17%
 </td>
@@ -28553,7 +28553,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -28568,7 +28568,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>1.096%
 </td>
@@ -28583,7 +28583,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -28598,7 +28598,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -28613,7 +28613,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>1.0024%
 </td>
@@ -28628,7 +28628,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -28643,7 +28643,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -28658,7 +28658,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -28673,7 +28673,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.9%
 </td>
@@ -28688,7 +28688,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -28703,7 +28703,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.86%
 </td>
@@ -28718,7 +28718,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.84%
 </td>
@@ -28733,7 +28733,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -28770,7 +28770,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>4.46%
 </td>
@@ -28785,7 +28785,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>3.95%
 </td>
@@ -28800,7 +28800,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>3.54%
 </td>
@@ -28815,7 +28815,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>3.21%
 </td>
@@ -28830,7 +28830,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.5%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>2.94%
 </td>
@@ -28845,7 +28845,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>2.71%
 </td>
@@ -28860,7 +28860,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.6%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>2.51%
 </td>
@@ -28875,7 +28875,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.7%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>2.34%
 </td>
@@ -28890,7 +28890,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.8%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>2.2%
 </td>
@@ -28905,7 +28905,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.8%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>2.066%
 </td>
@@ -28920,7 +28920,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -28935,7 +28935,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>1.85%
 </td>
@@ -28950,7 +28950,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>1.75%
 </td>
@@ -28965,7 +28965,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>1.67%
 </td>
@@ -28980,7 +28980,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>1.6%
 </td>
@@ -28995,7 +28995,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -29010,7 +29010,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>1.46%
 </td>
@@ -29025,7 +29025,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>1.4%
 </td>
@@ -29040,7 +29040,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>1.35%
 </td>
@@ -29055,7 +29055,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -29070,7 +29070,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.3%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -29085,7 +29085,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>1.21%
 </td>
@@ -29100,7 +29100,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>1.17%
 </td>
@@ -29115,7 +29115,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -29130,7 +29130,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>1.096%
 </td>
@@ -29145,7 +29145,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -29160,7 +29160,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -29175,7 +29175,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>1.0024%
 </td>
@@ -29190,7 +29190,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -29205,7 +29205,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -29220,7 +29220,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -29235,7 +29235,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.9%
 </td>
@@ -29250,7 +29250,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -29265,7 +29265,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.86%
 </td>
@@ -29280,7 +29280,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.84%
 </td>
@@ -29295,7 +29295,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -29394,7 +29394,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>0.047%
 </td>
@@ -29471,7 +29471,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>0.043%
 </td>
@@ -29548,7 +29548,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -29625,7 +29625,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+28%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -29702,7 +29702,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -29779,7 +29779,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.031%
 </td>
@@ -29856,7 +29856,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.029%
 </td>
@@ -29933,7 +29933,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.027%
 </td>
@@ -30010,7 +30010,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+30%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.026%
 </td>
@@ -30087,7 +30087,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.024%
 </td>
@@ -30164,7 +30164,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+31%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -30241,7 +30241,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -30318,7 +30318,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -30395,7 +30395,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -30472,7 +30472,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -30549,7 +30549,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -30626,7 +30626,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -30703,7 +30703,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -30780,7 +30780,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -30857,7 +30857,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -30934,7 +30934,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -31011,7 +31011,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -31088,7 +31088,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -31165,7 +31165,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -31242,7 +31242,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -31319,7 +31319,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -31396,7 +31396,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -31473,7 +31473,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -31550,7 +31550,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -31627,7 +31627,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -31704,7 +31704,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -31781,7 +31781,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -31858,7 +31858,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -31935,7 +31935,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -32012,7 +32012,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -32089,7 +32089,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -32194,7 +32194,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+10%
 </th></tr>
 <tr>
-<td><b>0.2222</b> (10 gifted bee types)
+<td><b>0.2222</b> (10 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -32215,7 +32215,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.6%
 </td></tr>
 <tr>
-<td><b>0.2444</b> (11 gifted bee types)
+<td><b>0.2444</b> (11 blessed bee types)
 </td>
 <td>1.16%
 </td>
@@ -32236,7 +32236,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.6%
 </td></tr>
 <tr>
-<td><b>0.2667</b> (12 gifted bee types)
+<td><b>0.2667</b> (12 blessed bee types)
 </td>
 <td>1.056%
 </td>
@@ -32257,7 +32257,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.7%
 </td></tr>
 <tr>
-<td><b>0.2889</b> (13 gifted bee types)
+<td><b>0.2889</b> (13 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -32278,7 +32278,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.8%
 </td></tr>
 <tr>
-<td><b>0.3111</b> (14 gifted bee types)
+<td><b>0.3111</b> (14 blessed bee types)
 </td>
 <td>0.89%
 </td>
@@ -32299,7 +32299,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.8%
 </td></tr>
 <tr>
-<td><b>0.3333</b> (15 gifted bee types)
+<td><b>0.3333</b> (15 blessed bee types)
 </td>
 <td>0.83%
 </td>
@@ -32320,7 +32320,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.9%
 </td></tr>
 <tr>
-<td><b>0.3556</b> (16 gifted bee types)
+<td><b>0.3556</b> (16 blessed bee types)
 </td>
 <td>0.77%
 </td>
@@ -32341,7 +32341,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6%
 </td></tr>
 <tr>
-<td><b>0.3778</b> (17 gifted bee types)
+<td><b>0.3778</b> (17 blessed bee types)
 </td>
 <td>0.72%
 </td>
@@ -32362,7 +32362,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.1%
 </td></tr>
 <tr>
-<td><b>0.4</b> (18 gifted bee types)
+<td><b>0.4</b> (18 blessed bee types)
 </td>
 <td>0.68%
 </td>
@@ -32383,7 +32383,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.2%
 </td></tr>
 <tr>
-<td><b>0.4222</b> (19 gifted bee types)
+<td><b>0.4222</b> (19 blessed bee types)
 </td>
 <td>0.64%
 </td>
@@ -32404,7 +32404,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.2%
 </td></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -32425,7 +32425,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.3%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.58%
 </td>
@@ -32446,7 +32446,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.4%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.55%
 </td>
@@ -32467,7 +32467,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.4%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.52%
 </td>
@@ -32488,7 +32488,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.6%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.5%
 </td>
@@ -32509,7 +32509,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.6%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.48%
 </td>
@@ -32530,7 +32530,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.7%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.46%
 </td>
@@ -32551,7 +32551,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.8%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.44%
 </td>
@@ -32572,7 +32572,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.8%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -32593,7 +32593,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.9%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.41%
 </td>
@@ -32614,7 +32614,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -32635,7 +32635,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.1%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.38%
 </td>
@@ -32656,7 +32656,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.2%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -32677,7 +32677,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.2%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -32698,7 +32698,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.3%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.35%
 </td>
@@ -32719,7 +32719,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.34%
 </td>
@@ -32740,7 +32740,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -32761,7 +32761,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.32%
 </td>
@@ -32782,7 +32782,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.7%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.31%
 </td>
@@ -32803,7 +32803,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.7%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.3%
 </td>
@@ -32824,7 +32824,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -32845,7 +32845,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -32866,7 +32866,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.9%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -32887,7 +32887,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.27%
 </td>
@@ -32908,7 +32908,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.1%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.27%
 </td>
@@ -32929,7 +32929,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.2%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -33080,7 +33080,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>x1.15
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -33107,7 +33107,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.097
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -33134,7 +33134,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.098
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -33161,7 +33161,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.25%
 </td>
@@ -33188,7 +33188,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.24%
 </td>
@@ -33215,7 +33215,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.23%
 </td>
@@ -33242,7 +33242,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.22%
 </td>
@@ -33269,7 +33269,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.1
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -33296,7 +33296,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -33323,7 +33323,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.2%
 </td>
@@ -33350,7 +33350,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -33377,7 +33377,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -33404,7 +33404,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -33431,7 +33431,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -33458,7 +33458,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -33485,7 +33485,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -33512,7 +33512,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -33539,7 +33539,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -33566,7 +33566,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -33593,7 +33593,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -33620,7 +33620,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -33647,7 +33647,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -33674,7 +33674,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -33701,7 +33701,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -33728,7 +33728,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -33755,7 +33755,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -33816,7 +33816,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+15%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -33843,7 +33843,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.7%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -33870,7 +33870,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.8%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -33897,7 +33897,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.25%
 </td>
@@ -33924,7 +33924,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.24%
 </td>
@@ -33951,7 +33951,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.23%
 </td>
@@ -33978,7 +33978,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.22%
 </td>
@@ -34005,7 +34005,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+10%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -34032,7 +34032,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.21%
 </td>
@@ -34059,7 +34059,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.2%
 </td>
@@ -34086,7 +34086,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -34113,7 +34113,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -34140,7 +34140,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -34167,7 +34167,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -34194,7 +34194,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -34221,7 +34221,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -34248,7 +34248,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -34275,7 +34275,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -34302,7 +34302,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -34329,7 +34329,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -34356,7 +34356,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -34383,7 +34383,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -34410,7 +34410,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -34437,7 +34437,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -34464,7 +34464,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -34491,7 +34491,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -34602,7 +34602,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -34679,7 +34679,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -34756,7 +34756,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -34833,7 +34833,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -34910,7 +34910,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -34987,7 +34987,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -35064,7 +35064,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -35141,7 +35141,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -35218,7 +35218,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -35295,7 +35295,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -35372,7 +35372,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -35449,7 +35449,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -35526,7 +35526,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -35603,7 +35603,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -35680,7 +35680,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -35757,7 +35757,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -35834,7 +35834,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -35911,7 +35911,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -35988,7 +35988,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -36065,7 +36065,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -36142,7 +36142,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -36219,7 +36219,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -36296,7 +36296,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -36373,7 +36373,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -36450,7 +36450,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -36527,7 +36527,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -36688,7 +36688,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -36765,7 +36765,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -36842,7 +36842,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -36919,7 +36919,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -36996,7 +36996,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -37073,7 +37073,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -37150,7 +37150,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -37227,7 +37227,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -37304,7 +37304,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -37381,7 +37381,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -37458,7 +37458,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -37535,7 +37535,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -37612,7 +37612,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -37689,7 +37689,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -37766,7 +37766,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -37843,7 +37843,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -37920,7 +37920,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -37997,7 +37997,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -38074,7 +38074,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -38151,7 +38151,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -38228,7 +38228,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -38305,7 +38305,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -38382,7 +38382,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -38459,7 +38459,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -38536,7 +38536,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -38613,7 +38613,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -38774,7 +38774,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -38851,7 +38851,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -38928,7 +38928,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -39005,7 +39005,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -39082,7 +39082,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -39159,7 +39159,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -39236,7 +39236,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -39313,7 +39313,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -39390,7 +39390,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -39467,7 +39467,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -39544,7 +39544,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -39621,7 +39621,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -39698,7 +39698,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -39775,7 +39775,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -39852,7 +39852,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -39929,7 +39929,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -40006,7 +40006,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -40083,7 +40083,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -40160,7 +40160,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -40237,7 +40237,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -40314,7 +40314,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -40391,7 +40391,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -40468,7 +40468,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -40545,7 +40545,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -40622,7 +40622,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -40699,7 +40699,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -40798,7 +40798,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -40813,7 +40813,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>1.85%
 </td>
@@ -40828,7 +40828,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>1.75%
 </td>
@@ -40843,7 +40843,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>1.67%
 </td>
@@ -40858,7 +40858,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>1.6%
 </td>
@@ -40873,7 +40873,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -40888,7 +40888,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>1.46%
 </td>
@@ -40903,7 +40903,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>1.4%
 </td>
@@ -40918,7 +40918,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>1.35%
 </td>
@@ -40933,7 +40933,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -40948,7 +40948,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.3%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -40963,7 +40963,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>1.21%
 </td>
@@ -40978,7 +40978,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>1.17%
 </td>
@@ -40993,7 +40993,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -41008,7 +41008,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>1.096%
 </td>
@@ -41023,7 +41023,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -41038,7 +41038,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -41053,7 +41053,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>1.0024%
 </td>
@@ -41068,7 +41068,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -41083,7 +41083,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -41098,7 +41098,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -41113,7 +41113,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.9%
 </td>
@@ -41128,7 +41128,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -41143,7 +41143,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.86%
 </td>
@@ -41158,7 +41158,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.84%
 </td>
@@ -41173,7 +41173,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -41210,7 +41210,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>1.95%
 </td>
@@ -41225,7 +41225,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+2.9%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>1.85%
 </td>
@@ -41240,7 +41240,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>1.75%
 </td>
@@ -41255,7 +41255,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>1.67%
 </td>
@@ -41270,7 +41270,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>1.6%
 </td>
@@ -41285,7 +41285,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>1.53%
 </td>
@@ -41300,7 +41300,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>1.46%
 </td>
@@ -41315,7 +41315,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.1%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>1.4%
 </td>
@@ -41330,7 +41330,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>1.35%
 </td>
@@ -41345,7 +41345,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.2%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>1.3%
 </td>
@@ -41360,7 +41360,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.3%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -41375,7 +41375,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>1.21%
 </td>
@@ -41390,7 +41390,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>1.17%
 </td>
@@ -41405,7 +41405,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -41420,7 +41420,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>1.096%
 </td>
@@ -41435,7 +41435,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -41450,7 +41450,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -41465,7 +41465,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>1.0024%
 </td>
@@ -41480,7 +41480,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -41495,7 +41495,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -41510,7 +41510,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -41525,7 +41525,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.9%
 </td>
@@ -41540,7 +41540,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -41555,7 +41555,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.86%
 </td>
@@ -41570,7 +41570,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.84%
 </td>
@@ -41585,7 +41585,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -41684,7 +41684,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.023%
 </td>
@@ -41761,7 +41761,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.022%
 </td>
@@ -41838,7 +41838,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.021%
 </td>
@@ -41915,7 +41915,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+32%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.02%
 </td>
@@ -41992,7 +41992,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -42069,7 +42069,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.019%
 </td>
@@ -42146,7 +42146,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+33%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.018%
 </td>
@@ -42223,7 +42223,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -42300,7 +42300,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+34%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.017%
 </td>
@@ -42377,7 +42377,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.016%
 </td>
@@ -42454,7 +42454,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -42531,7 +42531,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -42608,7 +42608,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -42685,7 +42685,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -42762,7 +42762,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -42839,7 +42839,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -42916,7 +42916,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -42993,7 +42993,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -43070,7 +43070,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -43147,7 +43147,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -43224,7 +43224,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -43301,7 +43301,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -43378,7 +43378,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -43455,7 +43455,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -43532,7 +43532,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -43609,7 +43609,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -43714,7 +43714,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+10%
 </th></tr>
 <tr>
-<td><b>0.4444</b> (20 gifted bee types)
+<td><b>0.4444</b> (20 blessed bee types)
 </td>
 <td>0.61%
 </td>
@@ -43735,7 +43735,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.3%
 </td></tr>
 <tr>
-<td><b>0.4667</b> (21 gifted bee types)
+<td><b>0.4667</b> (21 blessed bee types)
 </td>
 <td>0.58%
 </td>
@@ -43756,7 +43756,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.4%
 </td></tr>
 <tr>
-<td><b>0.4889</b> (22 gifted bee types)
+<td><b>0.4889</b> (22 blessed bee types)
 </td>
 <td>0.55%
 </td>
@@ -43777,7 +43777,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.4%
 </td></tr>
 <tr>
-<td><b>0.5111</b> (23 gifted bee types)
+<td><b>0.5111</b> (23 blessed bee types)
 </td>
 <td>0.52%
 </td>
@@ -43798,7 +43798,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.6%
 </td></tr>
 <tr>
-<td><b>0.5333</b> (24 gifted bee types)
+<td><b>0.5333</b> (24 blessed bee types)
 </td>
 <td>0.5%
 </td>
@@ -43819,7 +43819,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.6%
 </td></tr>
 <tr>
-<td><b>0.5556</b> (25 gifted bee types)
+<td><b>0.5556</b> (25 blessed bee types)
 </td>
 <td>0.48%
 </td>
@@ -43840,7 +43840,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.7%
 </td></tr>
 <tr>
-<td><b>0.5778</b> (26 gifted bee types)
+<td><b>0.5778</b> (26 blessed bee types)
 </td>
 <td>0.46%
 </td>
@@ -43861,7 +43861,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.8%
 </td></tr>
 <tr>
-<td><b>0.6</b> (27 gifted bee types)
+<td><b>0.6</b> (27 blessed bee types)
 </td>
 <td>0.44%
 </td>
@@ -43882,7 +43882,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.8%
 </td></tr>
 <tr>
-<td><b>0.6222</b> (28 gifted bee types)
+<td><b>0.6222</b> (28 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -43903,7 +43903,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+6.9%
 </td></tr>
 <tr>
-<td><b>0.6444</b> (29 gifted bee types)
+<td><b>0.6444</b> (29 blessed bee types)
 </td>
 <td>0.41%
 </td>
@@ -43924,7 +43924,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7%
 </td></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -43945,7 +43945,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.1%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.38%
 </td>
@@ -43966,7 +43966,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.2%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -43987,7 +43987,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.2%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -44008,7 +44008,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.3%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.35%
 </td>
@@ -44029,7 +44029,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.34%
 </td>
@@ -44050,7 +44050,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -44071,7 +44071,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.32%
 </td>
@@ -44092,7 +44092,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.7%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.31%
 </td>
@@ -44113,7 +44113,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.7%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.3%
 </td>
@@ -44134,7 +44134,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -44155,7 +44155,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -44176,7 +44176,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.9%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -44197,7 +44197,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.27%
 </td>
@@ -44218,7 +44218,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.1%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.27%
 </td>
@@ -44239,7 +44239,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.2%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -44353,14 +44353,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="2">Select 1
 </td>
-<td><a href="passive-abilities.html#Guiding_Star">Guiding Star</a>
+<td><a href="passive-abilities.html#Guiding_Star">Wander Star</a>
 </td>
 <td>-
 </td>
 <td>0.5% (1% chance roll, then 1 of 2)
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Star_Shower">Star Shower</a>
+<td><a href="passive-abilities.html#Star_Shower">Meteor Shower</a>
 </td>
 <td>-
 </td>
@@ -44406,7 +44406,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>x1.15
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -44433,7 +44433,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -44460,7 +44460,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -44487,7 +44487,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -44514,7 +44514,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -44541,7 +44541,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -44568,7 +44568,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.11
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -44595,7 +44595,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -44622,7 +44622,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -44649,7 +44649,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -44676,7 +44676,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -44703,7 +44703,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -44730,7 +44730,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -44757,7 +44757,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -44784,7 +44784,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -44811,7 +44811,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.12
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -44872,7 +44872,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+15%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -44899,7 +44899,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -44926,7 +44926,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -44953,7 +44953,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -44980,7 +44980,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -45007,7 +45007,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -45034,7 +45034,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -45061,7 +45061,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -45088,7 +45088,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -45115,7 +45115,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.15%
 </td>
@@ -45142,7 +45142,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -45169,7 +45169,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -45196,7 +45196,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.14%
 </td>
@@ -45223,7 +45223,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -45250,7 +45250,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -45277,7 +45277,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+12%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.13%
 </td>
@@ -45388,7 +45388,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -45465,7 +45465,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -45542,7 +45542,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -45619,7 +45619,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -45696,7 +45696,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -45773,7 +45773,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -45850,7 +45850,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -45927,7 +45927,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -46004,7 +46004,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -46081,7 +46081,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -46158,7 +46158,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -46235,7 +46235,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -46312,7 +46312,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -46389,7 +46389,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -46466,7 +46466,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -46543,7 +46543,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -46704,7 +46704,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -46781,7 +46781,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -46858,7 +46858,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -46935,7 +46935,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -47012,7 +47012,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -47089,7 +47089,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -47166,7 +47166,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -47243,7 +47243,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -47320,7 +47320,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -47397,7 +47397,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -47474,7 +47474,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -47551,7 +47551,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -47628,7 +47628,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -47705,7 +47705,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -47782,7 +47782,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -47859,7 +47859,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -48020,7 +48020,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -48097,7 +48097,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -48174,7 +48174,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -48251,7 +48251,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -48328,7 +48328,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -48405,7 +48405,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -48482,7 +48482,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -48559,7 +48559,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -48636,7 +48636,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -48713,7 +48713,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -48790,7 +48790,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -48867,7 +48867,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -48944,7 +48944,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -49021,7 +49021,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -49098,7 +49098,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -49175,7 +49175,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -49274,7 +49274,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -49289,7 +49289,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>1.21%
 </td>
@@ -49304,7 +49304,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>1.17%
 </td>
@@ -49319,7 +49319,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -49334,7 +49334,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>1.096%
 </td>
@@ -49349,7 +49349,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -49364,7 +49364,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -49379,7 +49379,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>1.0024%
 </td>
@@ -49394,7 +49394,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -49409,7 +49409,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -49424,7 +49424,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -49439,7 +49439,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.9%
 </td>
@@ -49454,7 +49454,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -49469,7 +49469,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.86%
 </td>
@@ -49484,7 +49484,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.84%
 </td>
@@ -49499,7 +49499,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -49536,7 +49536,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+5%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>1.25%
 </td>
@@ -49551,7 +49551,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>1.21%
 </td>
@@ -49566,7 +49566,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.4%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>1.17%
 </td>
@@ -49581,7 +49581,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>1.13%
 </td>
@@ -49596,7 +49596,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>1.096%
 </td>
@@ -49611,7 +49611,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>1.063%
 </td>
@@ -49626,7 +49626,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>1.032%
 </td>
@@ -49641,7 +49641,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>1.0024%
 </td>
@@ -49656,7 +49656,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.97%
 </td>
@@ -49671,7 +49671,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.6%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.95%
 </td>
@@ -49686,7 +49686,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.7%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.92%
 </td>
@@ -49701,7 +49701,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.9%
 </td>
@@ -49716,7 +49716,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.8%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.88%
 </td>
@@ -49731,7 +49731,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.9%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.86%
 </td>
@@ -49746,7 +49746,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.84%
 </td>
@@ -49761,7 +49761,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.82%
 </td>
@@ -49860,7 +49860,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+50%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -49937,7 +49937,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+35%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.015%
 </td>
@@ -50014,7 +50014,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -50091,7 +50091,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+36%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -50168,7 +50168,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.014%
 </td>
@@ -50245,7 +50245,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -50322,7 +50322,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+37%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.013%
 </td>
@@ -50399,7 +50399,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -50476,7 +50476,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+38%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -50553,7 +50553,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -50630,7 +50630,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.012%
 </td>
@@ -50707,7 +50707,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+39%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -50784,7 +50784,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -50861,7 +50861,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.011%
 </td>
@@ -50938,7 +50938,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+40%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -51015,7 +51015,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+41%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.01%
 </td>
@@ -51120,7 +51120,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+10%
 </th></tr>
 <tr>
-<td><b>0.6667</b> (30 gifted bee types)
+<td><b>0.6667</b> (30 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -51141,7 +51141,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.1%
 </td></tr>
 <tr>
-<td><b>0.6889</b> (31 gifted bee types)
+<td><b>0.6889</b> (31 blessed bee types)
 </td>
 <td>0.38%
 </td>
@@ -51162,7 +51162,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.2%
 </td></tr>
 <tr>
-<td><b>0.7111</b> (32 gifted bee types)
+<td><b>0.7111</b> (32 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -51183,7 +51183,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.2%
 </td></tr>
 <tr>
-<td><b>0.7333</b> (33 gifted bee types)
+<td><b>0.7333</b> (33 blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -51204,7 +51204,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.3%
 </td></tr>
 <tr>
-<td><b>0.7556</b> (34 gifted bee types)
+<td><b>0.7556</b> (34 blessed bee types)
 </td>
 <td>0.35%
 </td>
@@ -51225,7 +51225,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.7778</b> (35 gifted bee types)
+<td><b>0.7778</b> (35 blessed bee types)
 </td>
 <td>0.34%
 </td>
@@ -51246,7 +51246,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.4%
 </td></tr>
 <tr>
-<td><b>0.8</b> (36 gifted bee types)
+<td><b>0.8</b> (36 blessed bee types)
 </td>
 <td>0.33%
 </td>
@@ -51267,7 +51267,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.6%
 </td></tr>
 <tr>
-<td><b>0.8222</b> (37 gifted bee types)
+<td><b>0.8222</b> (37 blessed bee types)
 </td>
 <td>0.32%
 </td>
@@ -51288,7 +51288,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.7%
 </td></tr>
 <tr>
-<td><b>0.8444</b> (38 gifted bee types)
+<td><b>0.8444</b> (38 blessed bee types)
 </td>
 <td>0.31%
 </td>
@@ -51309,7 +51309,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.7%
 </td></tr>
 <tr>
-<td><b>0.8667</b> (39 gifted bee types)
+<td><b>0.8667</b> (39 blessed bee types)
 </td>
 <td>0.3%
 </td>
@@ -51330,7 +51330,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.8889</b> (40 gifted bee types)
+<td><b>0.8889</b> (40 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -51351,7 +51351,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr>
 <tr>
-<td><b>0.9111</b> (41 gifted bee types)
+<td><b>0.9111</b> (41 blessed bee types)
 </td>
 <td>0.29%
 </td>
@@ -51372,7 +51372,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.9%
 </td></tr>
 <tr>
-<td><b>0.9333</b> (42 gifted bee types)
+<td><b>0.9333</b> (42 blessed bee types)
 </td>
 <td>0.28%
 </td>
@@ -51393,7 +51393,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8%
 </td></tr>
 <tr>
-<td><b>0.9556</b> (43 gifted bee types)
+<td><b>0.9556</b> (43 blessed bee types)
 </td>
 <td>0.27%
 </td>
@@ -51414,7 +51414,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.1%
 </td></tr>
 <tr>
-<td><b>0.9778</b> (44 gifted bee types)
+<td><b>0.9778</b> (44 blessed bee types)
 </td>
 <td>0.27%
 </td>
@@ -51435,7 +51435,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.2%
 </td></tr>
 <tr>
-<td><b>1</b> (45+ gifted bee types)
+<td><b>1</b> (45+ blessed bee types)
 </td>
 <td>0.26%
 </td>
@@ -51549,42 +51549,42 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="6">Select 1<br/>(2% chance of 2)
 </td>
-<td><a href="passive-abilities.html#Guiding_Star">Guiding Star</a>
+<td><a href="passive-abilities.html#Guiding_Star">Wander Star</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Pop_Star">Pop Star</a>
+<td><a href="passive-abilities.html#Pop_Star">Foam Star</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Star_Shower">Star Shower</a>
+<td><a href="passive-abilities.html#Star_Shower">Meteor Shower</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Gummy_Star">Gummy Star</a>
+<td><a href="passive-abilities.html#Gummy_Star">Jelly Star</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Scorching_Star">Scorching Star</a>
+<td><a href="passive-abilities.html#Scorching_Star">Blaze Star</a>
 </td>
 <td>-
 </td>
 <td>About 17%
 </td></tr>
 <tr>
-<td><a href="passive-abilities.html#Star_Saw">Star Saw</a>
+<td><a href="passive-abilities.html#Star_Saw">Star Blade</a>
 </td>
 <td>-
 </td>
@@ -51650,7 +51650,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>x1.25
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -51697,7 +51697,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.18
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.039%
 </td>
@@ -51744,7 +51744,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.18
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.038%
 </td>
@@ -51791,7 +51791,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.18
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.037%
 </td>
@@ -51838,7 +51838,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.036%
 </td>
@@ -51885,7 +51885,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.035%
 </td>
@@ -51932,7 +51932,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.034%
 </td>
@@ -51979,7 +51979,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.034%
 </td>
@@ -52026,7 +52026,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.19
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.033%
 </td>
@@ -52073,7 +52073,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.2
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.032%
 </td>
@@ -52120,7 +52120,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>x1.2
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.032%
 </td>
@@ -52211,7 +52211,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+20%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.07%
 </td>
@@ -52248,7 +52248,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.069%
 </td>
@@ -52285,7 +52285,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.067%
 </td>
@@ -52322,7 +52322,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.065%
 </td>
@@ -52359,7 +52359,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.064%
 </td>
@@ -52396,7 +52396,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.063%
 </td>
@@ -52433,7 +52433,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+15%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.061%
 </td>
@@ -52470,7 +52470,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+16%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.06%
 </td>
@@ -52507,7 +52507,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+16%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.059%
 </td>
@@ -52544,7 +52544,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+16%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.057%
 </td>
@@ -52581,7 +52581,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+16%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.056%
 </td>
@@ -52742,7 +52742,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+70%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.0052%
 </td>
@@ -52859,7 +52859,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.0051%
 </td>
@@ -52976,7 +52976,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.0049%
 </td>
@@ -53093,7 +53093,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.0048%
 </td>
@@ -53210,7 +53210,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.0047%
 </td>
@@ -53327,7 +53327,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.0046%
 </td>
@@ -53444,7 +53444,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.0045%
 </td>
@@ -53561,7 +53561,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+54%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.0044%
 </td>
@@ -53678,7 +53678,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.0043%
 </td>
@@ -53795,7 +53795,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.0042%
 </td>
@@ -53912,7 +53912,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+56%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.0041%
 </td>
@@ -54153,7 +54153,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+70%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.0052%
 </td>
@@ -54270,7 +54270,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.0051%
 </td>
@@ -54387,7 +54387,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.0049%
 </td>
@@ -54504,7 +54504,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.0048%
 </td>
@@ -54621,7 +54621,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.0047%
 </td>
@@ -54738,7 +54738,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.0046%
 </td>
@@ -54855,7 +54855,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.0045%
 </td>
@@ -54972,7 +54972,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+54%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.0044%
 </td>
@@ -55089,7 +55089,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.0043%
 </td>
@@ -55206,7 +55206,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.0042%
 </td>
@@ -55323,7 +55323,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+56%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.0041%
 </td>
@@ -55564,7 +55564,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+70%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.0052%
 </td>
@@ -55681,7 +55681,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.0051%
 </td>
@@ -55798,7 +55798,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.0049%
 </td>
@@ -55915,7 +55915,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.0048%
 </td>
@@ -56032,7 +56032,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.0047%
 </td>
@@ -56149,7 +56149,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.0046%
 </td>
@@ -56266,7 +56266,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.0045%
 </td>
@@ -56383,7 +56383,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+54%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.0044%
 </td>
@@ -56500,7 +56500,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.0043%
 </td>
@@ -56617,7 +56617,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.0042%
 </td>
@@ -56734,7 +56734,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+56%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.0041%
 </td>
@@ -56877,7 +56877,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+7%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.45%
 </td>
@@ -56896,7 +56896,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4.9%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.44%
 </td>
@@ -56915,7 +56915,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -56934,7 +56934,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.42%
 </td>
@@ -56953,7 +56953,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.1%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.41%
 </td>
@@ -56972,7 +56972,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.1%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -56991,7 +56991,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.39%
 </td>
@@ -57010,7 +57010,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.38%
 </td>
@@ -57029,7 +57029,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.3%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -57048,7 +57048,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.4%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -57067,7 +57067,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.5%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -57112,7 +57112,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+7%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.45%
 </td>
@@ -57131,7 +57131,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+4.9%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.44%
 </td>
@@ -57150,7 +57150,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.43%
 </td>
@@ -57169,7 +57169,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.42%
 </td>
@@ -57188,7 +57188,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.1%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.41%
 </td>
@@ -57207,7 +57207,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.1%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.4%
 </td>
@@ -57226,7 +57226,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.39%
 </td>
@@ -57245,7 +57245,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.2%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.38%
 </td>
@@ -57264,7 +57264,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.3%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.37%
 </td>
@@ -57283,7 +57283,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.4%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -57302,7 +57302,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.5%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.36%
 </td>
@@ -57445,7 +57445,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+70%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.0052%
 </td>
@@ -57562,7 +57562,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.0051%
 </td>
@@ -57679,7 +57679,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+51%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.0049%
 </td>
@@ -57796,7 +57796,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.0048%
 </td>
@@ -57913,7 +57913,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+52%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.0047%
 </td>
@@ -58030,7 +58030,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.0046%
 </td>
@@ -58147,7 +58147,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+53%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.0045%
 </td>
@@ -58264,7 +58264,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+54%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.0044%
 </td>
@@ -58381,7 +58381,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.0043%
 </td>
@@ -58498,7 +58498,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+55%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.0042%
 </td>
@@ -58615,7 +58615,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+56%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.0041%
 </td>
@@ -58764,7 +58764,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <th>+12%
 </th></tr>
 <tr>
-<td><b>0.8</b> (40 gifted bee types)
+<td><b>0.8</b> (40 blessed bee types)
 </td>
 <td>0.2%
 </td>
@@ -58789,7 +58789,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.8%
 </td></tr>
 <tr>
-<td><b>0.82</b> (41 gifted bee types)
+<td><b>0.82</b> (41 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -58814,7 +58814,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+8.9%
 </td></tr>
 <tr>
-<td><b>0.84</b> (42 gifted bee types)
+<td><b>0.84</b> (42 blessed bee types)
 </td>
 <td>0.19%
 </td>
@@ -58839,7 +58839,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9%
 </td></tr>
 <tr>
-<td><b>0.86</b> (43 gifted bee types)
+<td><b>0.86</b> (43 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -58864,7 +58864,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.1%
 </td></tr>
 <tr>
-<td><b>0.88</b> (44 gifted bee types)
+<td><b>0.88</b> (44 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -58889,7 +58889,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.2%
 </td></tr>
 <tr>
-<td><b>0.9</b> (45 gifted bee types)
+<td><b>0.9</b> (45 blessed bee types)
 </td>
 <td>0.18%
 </td>
@@ -58914,7 +58914,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.3%
 </td></tr>
 <tr>
-<td><b>0.92</b> (46 gifted bee types)
+<td><b>0.92</b> (46 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -58939,7 +58939,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.4%
 </td></tr>
 <tr>
-<td><b>0.94</b> (47 gifted bee types)
+<td><b>0.94</b> (47 blessed bee types)
 </td>
 <td>0.17%
 </td>
@@ -58964,7 +58964,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.4%
 </td></tr>
 <tr>
-<td><b>0.96</b> (48 gifted bee types)
+<td><b>0.96</b> (48 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -58989,7 +58989,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.6%
 </td></tr>
 <tr>
-<td><b>0.98</b> (49 gifted bee types)
+<td><b>0.98</b> (49 blessed bee types)
 </td>
 <td>0.16%
 </td>
@@ -59014,7 +59014,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.7%
 </td></tr>
 <tr>
-<td><b>1</b> (50+ gifted bee types)
+<td><b>1</b> (50+ blessed bee types)
 </td>
 <td>0.16%
 </td>

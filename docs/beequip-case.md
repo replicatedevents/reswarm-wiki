@@ -13,7 +13,7 @@ The **Beequip Case** is a permanent inventory item that holds your [Beequips](be
 
 ## Ways to obtain
 
-* [Dapper Bear](dapper-bear.md) gives you one if you don't have a case.
+* [Madame Velvet](dapper-bear.md) gives you one if you don't have a case.
 
 ## Beequip Case Slot
 
@@ -21,7 +21,7 @@ The **Beequip Case** is a permanent inventory item that holds your [Beequips](be
 
 *"Expands the capacity of your Beequip Case by 1."*
 
-* [Dapper Bear](dapper-bear.md)'s quests: every even-numbered quest from 2 to 20 gives 1.
+* [Madame Velvet](dapper-bear.md)'s quests: every even-numbered quest from 2 to 20 gives 1.
 
 ## Beequip Storage Slot
 

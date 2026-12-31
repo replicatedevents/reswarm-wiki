@@ -29,13 +29,13 @@ This was removed from the game.
 </div>
 </aside>
 
-Normal **Chicks** were passive mobs that could have appeared in the [Sunflower Field](sunflower-field.md) and would spawn randomly when players were collecting [pollen](pollen.md). The chicks could've spawned with a level range of 1–15. They could only spawn if the player had [Black Bear's Sunflower Corral Quest](black-bear.md#Egg_Hunt_Quest_2020) active.
+Normal **Chicks** were passive mobs that could have appeared in the [Sunflower Field](sunflower-field.md) and would spawn randomly when players were collecting [pollen](pollen.md). The chicks could've spawned with a level range of 1–15. They could only spawn if the player had [Honey Bear's Sunflower Corral Quest](black-bear.md#Egg_Hunt_Quest_2020) active.
 
 ### Drops
 
 * [Honey](honey.md)
 * [Sunflower seeds](sunflower-seed.md)
-* [Treats](treats.md)
+* [Sweets](treats.md)
 
 ## Hostage Chick
 
@@ -60,15 +60,15 @@ The **Hostage Chicks** were passive mobs that had a chance of spawning after def
 ### Drops
 
 * [Honey](honey.md)
-* [Treats](treat.md)
+* [Sweets](treat.md)
 * [Strawberries](strawberry.md)
 * [Blueberries](blueberry.md)
 * [Sunflower Seeds](sunflower-seed.md)
 * [Pineapples](pineapple.md)
-* [Bitterberries](bitterberry.md)
-* [Gumdrops](gumdrops.md)
-* [Micro-Converters](micro-converter.md)
-* [Magic Bean](magic-bean.md)
+* [Sourberries](bitterberry.md)
+* [Fruit Drops](gumdrops.md)
+* [Pocket Converters](micro-converter.md)
+* [Wonder Bean](magic-bean.md)
 
 <table class="article-table">
 <caption>
@@ -137,7 +137,7 @@ Capturing a spotted chick would cause another spotted chick to spawn in a differ
 ### Drops
 
 * [Honey](honey.md).
-* [Treats](treat.md).
+* [Sweets](treat.md).
 * [Strawberries](strawberry.md).
 
 ## Commando Chick
@@ -152,13 +152,13 @@ Main article: [Commando Chick](commando-chick.md)
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="timer">
 <h3 class="pi-data-label pi-secondary-font">Respawns Every</h3>
-<div class="pi-data-value pi-font">30:00 (25:30 with Gifted Vicious Bee)</div>
+<div class="pi-data-value pi-font">30:00 (25:30 with Blessed Spiked Bee)</div>
 </div>
 </aside>
 
-The **Commando Chick** is a mini-boss that spawns in [its hideout](commando-chick-s-hideout.md). Its hideout is located to the left of [Brown Bear](brown-bear.md) and the [Wealth Clock](wealth-clock.md). To cut the vines, the [Clippers](clippers.md), [Scissors](scissors.md), [Scythe](scythe.md), or [Dark Scythe](dark-scythe.md) needs to be equipped. Once the vines are cut, they will never grow back.
+The **Commando Chick** is a mini-boss that spawns in [its hideout](commando-chick-s-hideout.md). Its hideout is located to the left of [Ted](brown-bear.md) and the [Wealth Clock](wealth-clock.md). To cut the vines, the [Snip-Snips](clippers.md), [Super Snip-Snips](scissors.md), [Crimson Cutter](scythe.md), or [Scorching Hot Scythe](dark-scythe.md) needs to be equipped. Once the vines are cut, they will never grow back.
 
-The Commando Chick has a respawn time of 30:00 (25:30 with [Gifted](gifted-bee.md) [Vicious Bee](vicious-bee.md)). When Commando Chick hides in its egg, it throws grenades (1 if it has more than 2/3 of its health, 2 if it has less than 2/3 of its health, 3 if it has less than 1/3 of its health, 4 if less than 1/100). The egg cracks after a few seconds, also causing it to stop moving for a few seconds.
+The Commando Chick has a respawn time of 30:00 (25:30 with [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md)). When Commando Chick hides in its egg, it throws grenades (1 if it has more than 2/3 of its health, 2 if it has less than 2/3 of its health, 3 if it has less than 1/3 of its health, 4 if less than 1/100). The egg cracks after a few seconds, also causing it to stop moving for a few seconds.
 
 The Commando Chick deals 20 damage when colliding with the player and 50 damage if the player is near a grenade when it explodes. Starting at 150 health and level 3, the chick increases in health and level with each successive capture, reaching level 6 by the fifth capture. The chick will grow another level after a progressively higher number of captures per level up.
 
@@ -170,8 +170,8 @@ Main article: [Commando Chick drops](commando-chick.md#drops)
 * Loot Luck will *not* impact any drops from Commando Chick.
 * Many drops will always occur after a certain number of Commando Chick captures.
 * Drops [Mythic Egg](egg.md#Mythic_Egg) upon the 50th capture.
-* Drops [Star Treat](star-treat.md) upon the 100th capture.
-* After 200 captures, Commando Chick drops a [Commander Bee Egg](egg.md#Commander_Bee_Egg).
+* Drops [Blessing Sweet](star-treat.md) upon the 100th capture.
+* After 200 captures, Commando Chick drops a [Marshal Bee Egg](egg.md#Commander_Bee_Egg).
 * For a full list of known drops, see [Commando Chick drops](commando-chick.md#drops).
 
 ## Mondo Chick
@@ -196,7 +196,7 @@ The Mondo Chick will always spawn at level 8 with 300,000 health. It automatical
 
 Sometimes, the Mondo Chick will hide in its egg, allowing it to block some attacks. However, when it is hiding, it stops moving until it comes out again. The egg can be cracked early by dealing 7500 damage to it.
 
-When it runs out of time, it will jump out of the field towards the [Lion Bee Gate](lion-bee-gate.md) entrance.
+When it runs out of time, it will jump out of the field towards the [Lionel Bee Gate](lion-bee-gate.md) entrance.
 
 <table class="article-table">
 <tbody><tr>
@@ -258,15 +258,15 @@ When it runs out of time, it will jump out of the field towards the [Lion Bee Ga
 ### Drops
 
 * [Honey](honey.md)
-* [Treats](treat.md)
-* [Bitterberries](bitterberry.md) (Amount increases the faster it is captured)
-* [Neonberries](neonberry.md) (Up to 2, very common)
+* [Sweets](treat.md)
+* [Sourberries](bitterberry.md) (Amount increases the faster it is captured)
+* [Glowberries](neonberry.md) (Up to 2, very common)
 * [Field Dice](field-dice.md) (Common)
-* [Micro-Converters](micro-converter.md) (Common)
-* [Magic Bean](magic-bean.md) (Common)
-* [Star Jelly](royal-jelly.md#Star_Jelly) (Rare)
+* [Pocket Converters](micro-converter.md) (Common)
+* [Wonder Bean](magic-bean.md) (Common)
+* [Blessed Serum](royal-jelly.md#Star_Jelly) (Rare)
 * [Mythic Egg](egg.md#Mythic_Egg) (Extremely rare)
-* [Star Treat](star-treat.md) (Unfathomably rare)
+* [Blessing Sweet](star-treat.md) (Unfathomably rare)
 * [Snowflakes](snowflake.md) (Amount increases the faster it is captured, Beesmas only)
 * [Snowglobe](snowglobe.md) (Rare, Beesmas only)
 * [Small Blue Chick Sticker](sticker.md#Sticker_Index) (Very Rare)
@@ -275,9 +275,9 @@ When it runs out of time, it will jump out of the field towards the [Lion Bee Ga
 
 ## Trivia
 
-* According to [Sun Bear](sun-bear.md), the chicks are invasive to the Mountain. Their eggs are also considered exotic.
-* According to [Mother Bear](mother-bear.md), the Spotted Chicks dislike the sun.
-* According to [Black Bear](black-bear.md), Bees don't hurt chicks when attacking. They work together to calm them down and capture them as they are "frightened".
+* According to [Leon](sun-bear.md), the chicks are invasive to the Mountain. Their eggs are also considered exotic.
+* According to [Miss Buttercup](mother-bear.md), the Spotted Chicks dislike the sun.
+* According to [Honey Bear](black-bear.md), Bees don't hurt chicks when attacking. They work together to calm them down and capture them as they are "frightened".
 * Although other player's Commando Chicks can't damage the player directly, their grenades can. A player's bees can also damage other players' Commando Chicks.
 * Interestingly, the Commando Chick is considered a mini-boss although every player has their “own” Commando Chick.
 * The Mondo Chick's noise can be heard throughout the entire map.
@@ -285,14 +285,14 @@ When it runs out of time, it will jump out of the field towards the [Lion Bee Ga
 * The Mondo Chick is the only mob that has a fixed spawn point in the Mountain Top Field.
 * The Spotted Chick is the only mob in the game that spawned in [shops](shops.md).
 * During the soft launch of the Egg Hunt 2020 update, the Mondo Chick only had 250,000 health. It was later changed to 300,000 the following day.
-* It is possible for a [Rogue Vicious Bee](rogue-vicious-bee.md) to spawn in the Mountain Top Field and assist in killing the Mondo Chick, as its spikes can deal damage to mobs.
+* It is possible for a [Rogue Spiked Bee](rogue-vicious-bee.md) to spawn in the Mountain Top Field and assist in killing the Mondo Chick, as its spikes can deal damage to mobs.
 * If the player already has the Mondo Chick Blessing buff and defeats another Mondo Chick, the new blessing will override the old buff, resetting its timer and possibly degrading or upgrading the buff depending on the time took to defeat the Mondo Chick.
 * Mondo Chick, Stick Nymphs and Festive Nymphs are the only mobs in the game that take passive damage, meaning it takes damage without any players, mobs, or any other entities actively attacking it.
 * Onett has said on discord that he dislikes Mondo Chick "on a personal level".
 * Based on one of Onett's discord messages, the Hostage Chicks may have been cooked for the 2020 [Beesmas Feast](beesmas-feast.md).
 * If a bee lands a critical hit on a chick that is hiding inside its egg, it will ignore the damage reduction and do the normal amount of critical damage.
 * If the Mondo Chick falls out of the Mountain Top field and into another field, when defeated, the rewards will spawn in that field it was defeated in. However, if it dies outside of a field, their drops will form in a ring.
-* As of the Beesmas 2020 update, the Mondo Chick no longer drops [Marshmallow Bees](marshmallow-bee.md).
+* As of the Beesmas 2020 update, the Mondo Chick no longer drops [Pudding Bees](marshmallow-bee.md).
 * There was a glitch where Commando Chick would stay in its egg and would not go out of its egg, even when it is moving. This can also make some player's bees keep on missing their shots. The easiest way to fix this glitch was to exit Commando Chick's Hideout and re-enter it.
 * Chicks, [Ants](ants.md), [Aphids](aphid.md), [Stick Nymphs](stick-nymph.md), [Mechsquitos](mechsquito.md), [Cogmowers](cogmower.md) and [Cogturrets](cogturret.md) are the only mobs that come in different varieties.
 * Commando Chick is the only chick with red eyes; all other chicks have black eyes.
@@ -309,12 +309,12 @@ When it runs out of time, it will jump out of the field towards the [Lion Bee Ga
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • Commando Chick • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • Commando Chick • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -334,14 +334,14 @@ When it runs out of time, it will jump out of the field towards the [Lion Bee Ga
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

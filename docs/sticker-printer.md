@@ -21,7 +21,7 @@ tags: ["Machines", "Locations"]
 </section>
 </aside>
 
-The **Sticker Printer** is a machine past the [Lion Bee Gate](lion-bee-gate.md). It is located to the right of the Instant Converter next to the [Mountain Top Field](mountain-top-field.md). The Sticker Printer costs [eggs](egg.md) (excluding Bee Specific Eggs) to print [stickers](sticker.md).
+The **Sticker Printer** is a machine past the [Lionel Bee Gate](lion-bee-gate.md). It is located to the right of the Instant Converter next to the [Mountain Top Field](mountain-top-field.md). The Sticker Printer costs [eggs](egg.md) (excluding Bee Specific Eggs) to print [stickers](sticker.md).
 
 ## Mechanics
 
@@ -37,9 +37,9 @@ Different eggs reward different types of stickers when used in the Sticker Print
 
 ### Regular Eggs
 
-### Basic Egg
+### Starter Egg
 
-<img alt="Basic Egg" src="img/Basic_Egg.png" width="180"/>
+<img alt="Starter Egg" src="img/Basic_Egg.png" width="180"/>
 
 * Yellow Coffee Mug, Simple Sun, Green Check Mark, Rubber Duck, Green Plus Sign (11.1486%, or about 1/9)
 * Yellow Hi, Red X, Baseball Bat (6.6892%, or about 1/15)
@@ -50,18 +50,18 @@ Different eggs reward different types of stickers when used in the Sticker Print
 * Basic Red Hive Skin, Basic Blue Hive Skin (0.0178%, or about 1/5,606)
 * Basic Green Hive Skin, Basic Pink Hive Skin (0.0089%, or about 1/11,212)
 * Basic White Hive Skin, Basic Black Hive Skin (0.0044%, or about 1/22,242)
-* Round Basic Bee (0.0008%, or about 1/112,121)
+* Round Starter Bee (0.0008%, or about 1/112,121)
 
 ### Silver Egg
 
 <img alt="Silver Egg" src="img/Silver_Egg.png" width="180"/>
 
-* Flying Rad Bee, Fork and Knife, Barcode, Bomber Bee Bear, Flying Brave Bee, Grey Diamond Logo (10.288%, or about 1/10)
+* Flying Groovy Bee, Fork and Knife, Barcode, Bomber Bee Bear, Flying Valor Bee, Grey Diamond Logo (10.288%, or about 1/10)
 * Basic Blue Hive Skin, Basic Red Hive Skin, Pink Chair, Green Circle (5.144%, or about 1/19)
 * Yellow Swirled Marble, Orange Swirled Marble, Blue and Green Marble (4.1152%, or about 1/24)
 * Blue Square (2.0576%, or about 1/49)
 * Basic Pink Hive Skin, Basic Green Hive Skin, Moai (1.0288%, or about 1/97)
-* Blob Bumble Bee, Round Rascal Bee (0.1028%, or about 1/972)
+* Blob Buzzy Bee, Round Scamp Bee (0.1028%, or about 1/972)
 
 ### Gold Egg
 
@@ -77,14 +77,14 @@ Different eggs reward different types of stickers when used in the Sticker Print
 * Basic White Hive Skin, Basic Black Hive Skin (0.7512%, or about 1/133)
 * Wavy Yellow Hive Skin (0.3794%, or about 1/264)
 * Left Gold Swirl Fleuron, Right Gold Swirl Fleuron (0.0843%, or about 1/1,186)
-* Tabby From Behind (0.0758%, or about 1/1,318)
+* Calico From Behind (0.0758%, or about 1/1,318)
 * Pearl Girl (0.0075%, or about 1/13,177)
 
-### Diamond Egg
+### Crystal Egg
 
-<img alt="Diamond Egg" src="img/Diamond_Egg.png" width="180"/>
+<img alt="Crystal Egg" src="img/Diamond_Egg.png" width="180"/>
 
-* Flying Ninja Bee, Basic Red Hive, Diamond Cluster, Blue and Green Marble, Yellow Swirled Marble, Basic Blue Hive, Orange Swirled Marble (10%, or 1/10)
+* Flying Shinobi Bee, Basic Red Hive, Diamond Cluster, Blue and Green Marble, Yellow Swirled Marble, Basic Blue Hive, Orange Swirled Marble (10%, or 1/10)
 * Basic Green Hive Skin, Basic Pink Hive Skin (6%, or about 1/17)
 * Cyan Decorative Border, Diamond Trim (5%, or 1/20)
 * Basic White Hive Skin, Basic Black Hive Skin (3%, or about 1/33)
@@ -95,63 +95,63 @@ Different eggs reward different types of stickers when used in the Sticker Print
 
 <img alt="Mythic Egg" src="img/Mythic_Egg.png" width="180"/>
 
-* Precise Eye, Purple Fleuron, Purple 4-Point Flower (17.6991%, or about 1/6)
+* Sniper Eye, Purple Fleuron, Purple 4-Point Flower (17.6991%, or about 1/6)
 * Basic Black Hive Skin (12.3893%, or about 1/8)
-* Fuzz Bomb, Royal Bear, Mythic M (8.8495%, or about 1/11)
-* 4-Pronged Vector Bee (3.3598%, or about 1/28)
+* Fuzz Blast, Royal Bear, Mythic M (8.8495%, or about 1/11)
+* 4-Pronged Prism Bee (3.3598%, or about 1/28)
 * Left Mythic Gem Fleuron, Right Mythic Gem Fleuron (1.7699%, or about 1/57)
 * Wavy Purple Hive Skin (0.8849%, or about 1/113)
 
-### Gifted Eggs
+### Blessed Eggs
 
-### Star Egg
+### Blessed Egg
 
-<img alt="Star Egg" src="img/Star_Egg.png" width="180"/>
+<img alt="Blessed Egg" src="img/Star_Egg.png" width="180"/>
 
 * Cyan Star, Shining Star, Pearl Girl (16.0965%, or about 1/6)
 * Basic White Hive Skin (12.8772%, or about 1/8)
 * Sagittarius Star Sign, Scorpio Star Sign, Taurus Star Sign, Leo Star Sign, Virgo Star Sign, Aquarius Star Sign, Capricorn Star Sign, Gemini Star Sign, Pisces Star Sign, Libra Star Sign, Cancer Star Sign, Aries Star Sign (3.2193%, or about 1/31)
 * Star Cub Skin (0.2012%, or about 1/497)
 
-### Gifted Silver Egg
+### Blessed Silver Egg
 
-<img alt="Gifted Silver Egg" src="img/Gifted_Silver_Egg.png" width="180"/>
+<img alt="Blessed Silver Egg" src="img/Gifted_Silver_Egg.png" width="180"/>
 
 * Moai, Cyan Decorative Border, Atom Symbol (11.1098%, or about 1/9)
 * Basic White Hive Skin (8.8879%, or about 1/11)
 * Cyan Star, Shining Star, Black Star (6.6659%, or about 1/15)
-* Blob Bumble Bee, Round Rascal Bee (5.5549%, or about 1/18)
+* Blob Buzzy Bee, Round Scamp Bee (5.5549%, or about 1/18)
 * Sagittarius Star Sign, Scorpio Star Sign, Taurus Star Sign, Leo Star Sign, Virgo Star Sign, Aquarius Star Sign, Capricorn Star Sign, Gemini Star Sign, Pisces Star Sign, Libra Star Sign, Cancer Star Sign, Aries Star Sign (2.2219%, or about 1/45)
 * Star Cub Skin (0.0111%, or about 1/9,001)
 
-### Gifted Gold Egg
+### Blessed Gold Egg
 
-<img alt="Gifted Gold Egg" src="img/Gifted_Gold_Egg.png" width="180"/>
+<img alt="Blessed Gold Egg" src="img/Gifted_Gold_Egg.png" width="180"/>
 
 * Prehistoric Hand, Basic Black Hive Skin, Red Palm Hand, Prehistoric Boar, Honey Bee Bear (13.8768%, or about 1/7)
 * Shining Star, Cyan Star (6.9384%, or about 1/14)
 * Wavy Yellow Hive Skin (5.5507%, or about 1/18)
-* Cancer Star Sign, Taurus Star Sign, Aries Star Sign, Gemini Star Sign, Virgo Star Sign, Leo Star Sign, Tabby From Behind (1.3876%, or about 1/72)
+* Cancer Star Sign, Taurus Star Sign, Aries Star Sign, Gemini Star Sign, Virgo Star Sign, Leo Star Sign, Calico From Behind (1.3876%, or about 1/72)
 * Left Gold Swirled Fleuron, Right Gold Swirled Fleuron (0.6938%, or about 1/144)
 * Star Cub Skin (0.0867%, or about 1/1,153)
 
-### Gifted Diamond Egg
+### Blessed Crystal Egg
 
-<img alt="Gifted Diamond Egg" src="img/Gifted_Diamond_Egg.png" width="180"/>
+<img alt="Blessed Crystal Egg" src="img/Gifted_Diamond_Egg.png" width="180"/>
 
-* Basic Pink Hive Skin, Cyan Star, Diamond Diamond Bee, Diamond Trim, Diamond Cluster, Shining Star, Cyan Decorative Border, Basic White Hive Skin (10.2564%, or about 1/10)
+* Basic Pink Hive Skin, Cyan Star, Diamond Crystal Bee, Diamond Trim, Diamond Cluster, Shining Star, Cyan Decorative Border, Basic White Hive Skin (10.2564%, or about 1/10)
 * Wavy Cyan Hive Skin (3.0769%, or about 1/32)
 * Aquarius Star Sign, Libra Star Sign, Pisces Star Sign, Capricorn Star Sign, Scorpio Star Sign, Sagittarius Star Sign (2.0512%, or about 1/49)
 * Left Shining Diamond Fleuron, Right Shining Diamond Fleuron (1.0256%, or about 1/97)
 * Star Cub Skin (0.5128%, or about 1/195)
 
-### Gifted Mythic Egg
+### Blessed Mythic Egg
 
-<img alt="Gifted Mythic Egg" src="img/Gifted_Mythic_Egg.png" width="180"/>
+<img alt="Blessed Mythic Egg" src="img/Gifted_Mythic_Egg.png" width="180"/>
 
 * Basic Black Hive Skin (25.8064%, or about 1/4)
 * Royal Symbol (12.9032%, or about 1/8)
-* Royal Bear, Purple Fleuron, 4-Pronged Vector Bee, Mythic M (5.1612%, or about 1/19)
+* Royal Bear, Purple Fleuron, 4-Pronged Prism Bee, Mythic M (5.1612%, or about 1/19)
 * Left Mythic Gem Fleuron, Right Mythic Gem Fleuron (3.8709%, or about 1/26)
 * Sagittarius Star Sign, Scorpio Star Sign, Taurus Star Sign, Leo Star Sign, Virgo Star Sign, Aquarius Star Sign, Capricorn Star Sign, Gemini Star Sign, Pisces Star Sign, Libra Star Sign, Cancer Star Sign, Aries Star Sign (2.5806%, or about 1/39)
 * Wavy Purple Hive Skin (1.2903%, or about 1/77)
@@ -173,17 +173,17 @@ Different eggs reward different types of stickers when used in the Sticker Print
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Basic Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Treat Shop</a> • <a href="gumdrop-shop.html">Gumdrop Shop</a> • <a href="royal-jelly-shop.html">Royal Jelly Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Magic Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">Robo Bear's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Basic Bee Gate</a> • <a href="brave-bee-gate.html">Brave Bee Gate</a> • <a href="honey-bee-gate.html">Honey Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lion Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Windy Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Jelly Dispenser</a> • <a href="treat-dispenser.html">Treat Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Extract Dispenser</a> • <a href="red-extract-dispenser.html">Red Extract Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Glue Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <strong class="mw-selflink selflink">Sticker Printer</strong> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <a href="treat-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <strong class="mw-selflink selflink">Sticker Printer</strong> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -193,15 +193,15 @@ Different eggs reward different types of stickers when used in the Sticker Print
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Bucko Bee Helpers • Top Riley Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Brown Bear Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest Robo Bear Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Gummy Bear's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Vicious Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Gummy Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Beesmas Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Onett's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Gummy Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

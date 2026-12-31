@@ -1,15 +1,15 @@
 ---
-title: "IC Atomic Treat"
-tags: ["Items", "Inventory", "Treats", "Re://:Swarm"]
+title: "Instant Conversion Mutation Sweet"
+tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 ---
 
-# IC Atomic Treat
+# Instant Conversion Mutation Sweet
 
-![IC Atomic Treat](img/IC_Atomic_Treat.png){ align=right width=150 }
+![Instant Conversion Mutation Sweet](img/IC_Atomic_Treat.png){ align=right width=150 }
 
 *"Always gives a bee an Instant Conversion Mutation."*
 
-The **IC Atomic Treat** is a [treat](treats.md) that always gives a [bee](bees.md) an **Instant Conversion** [mutation](mutation.md). It works like an [Atomic Treat](atomic-treat.md), but the mutation is always Instant Conversion instead of a random one.
+The **Instant Conversion Mutation Sweet** is a [sweet](treats.md) that always gives a [bee](bees.md) an **Instant Conversion** [mutation](mutation.md). It works like an [Mutation Sweet](atomic-treat.md), but the mutation is always Instant Conversion instead of a random one.
 
 ## Effect
 
@@ -28,6 +28,6 @@ The value is random and leans towards the low end, but 7% of the time it rolls t
 
 ## See also
 
-* [Atomic Treat](atomic-treat.md)
+* [Mutation Sweet](atomic-treat.md)
 * [Mutation](mutation.md)
-* [Treats](treats.md)
+* [Sweets](treats.md)

@@ -1,19 +1,19 @@
 ---
-title: "Baby Bee"
+title: "Newborn Bee"
 tags: ["Bees", "Legendary", "Colorless"]
 ---
 
-# Baby Bee
+# Newborn Bee
 
 <div class="bee-infobox bee-rarity-legendary">
-<div class="bee-infobox-title">Baby Bee</div>
+<div class="bee-infobox-title">Newborn Bee</div>
 <div class="bee-infobox-tabs">
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
-<div class="bee-infobox-image bee-tab-original"><img alt="Baby Bee" src="img/Baby_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Baby Bee" src="img/Gifted_Baby_Bee.png" width="150"></div>
+<label for="bee-tab-gifted">Blessed</label>
+<div class="bee-infobox-image bee-tab-original"><img alt="Newborn Bee" src="img/Baby_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Newborn Bee" src="img/Gifted_Baby_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"This little bee isn't very good at bee tasks yet, but it's guaranteed to bring you joy (and luck)."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Legendary</span></div>
@@ -30,27 +30,27 @@ tags: ["Bees", "Legendary", "Colorless"]
 </div>
 </div>
 
-**Baby Bee** is a Colorless [Legendary bee](bees-legendary.md).
+**Newborn Bee** is a Colorless [Legendary bee](bees-legendary.md).
 
-Baby Bee's favorite treat is [Strawberries](strawberry.md).
+Newborn Bee's favorite sweet is [Strawberries](strawberry.md).
 
-Baby Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Mushroom Field](mushroom-field.md), and the [Blue Flower Field](blue-flower-field.md). It dislikes the [Rose Field](rose-field.md), [Cactus Field](cactus-field.md), [Pine Tree Forest](pine-tree-forest.md), [Spider Field](spider-field.md), [Pepper Patch](pepper-patch.md) and the [Stump Field](stump-field.md).
+Newborn Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Mushroom Field](mushroom-field.md), and the [Blue Flower Field](blue-flower-field.md). It dislikes the [Rose Field](rose-field.md), [Cactus Field](cactus-field.md), [Pine Tree Forest](pine-tree-forest.md), [Spider Field](spider-field.md), [Pepper Patch](pepper-patch.md) and the [Stump Field](stump-field.md).
 
 ## Stats
 
 * Collects 10 [Pollen](pollen.md) in 5 seconds.
 * Makes 80 [Honey](honey.md) in 5 seconds.
 * -25% [Movespeed](stats.md#Speed), [Energy](energy.md), gather speed and convert speed. Can't attack.
-* 🌟 [Gifted Hive Bonus](gifted-bee.md): +25% [Loot Luck](system-page.md#Loot_Luck).
+* 🌟 [Blessed Hive Bonus](gifted-bee.md): +25% [Loot Luck](system-page.md#Loot_Luck).
 
 ### Abilities
 
-* <img alt="Baby Love" src="img/Baby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Baby Love](ability-tokens.md#Baby_Love)** Grants x2 [Pollen](system-page.md#Pollen) and +50% Loot Luck for 30 seconds. Loot Luck increases your chance of obtaining prizes from defeating enemies.
+* <img alt="Cuddle" src="img/Baby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Cuddle](ability-tokens.md#Baby_Love)** Grants x2 [Pollen](system-page.md#Pollen) and +50% Loot Luck for 30 seconds. Loot Luck increases your chance of obtaining prizes from defeating enemies.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Baby Bee has a base pollen collection of <b>10 <span typeof="mw:Error mw:File"></span></b> in <b>5 seconds</b>. 
+<p>Newborn Bee has a base pollen collection of <b>10 <span typeof="mw:Error mw:File"></span></b> in <b>5 seconds</b>. 
 </p><p>That's equivalent to 2 <span typeof="mw:Error mw:File"></span> per second. 
 </p><p>(<b>20 <span typeof="mw:Error mw:File"></span></b> in <b>5 seconds</b> with x2 Bee Pollen gamepass)
 </p>
@@ -68,8 +68,8 @@ Baby Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunf
 <tr>
 <td>Base Value
 </td><td>Blue Flower
-</td><td>without Melody
-</td><td>with Melody
+</td><td>without Crescendo
+</td><td>with Crescendo
 </td></tr>
 <tr>
 <td>Single
@@ -172,7 +172,7 @@ Baby Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunf
 <table style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #FFB75E, #ED8F03); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Baby Bee can make <b>80 <span typeof="mw:Error mw:File"></span></b> in <b>5 seconds</b>!
+<p>Newborn Bee can make <b>80 <span typeof="mw:Error mw:File"></span></b> in <b>5 seconds</b>!
 </p><p>That's equivalent to <b>16 <span typeof="mw:Error mw:File"></span> per second</b>.
 </p><p>(<b>80 <span typeof="mw:Error mw:File"></span> in 2.5 seconds</b> with x2 Honeymaking Speed)
 </p>
@@ -375,7 +375,7 @@ Baby Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunf
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Basic Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Basic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
@@ -387,7 +387,7 @@ Baby Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunf
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Diamond Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Diamond Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
@@ -395,7 +395,7 @@ Baby Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunf
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html">Royal Jelly</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html">Royal Serum</a>
 </td><td>3%
 </td><td>0.375%
 </td></tr>
@@ -403,37 +403,37 @@ Baby Bee likes the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunf
 
 ## Stickers
 
-These are the stickers Baby Bee can find for you. Odds are from the game's code.
+These are the stickers Newborn Bee can find for you. Odds are from the game's code.
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Pale Heart](img/Pale_Heart.png){ width=40 } | [Pale Heart](sticker.md) | Gathering while Gifted in a field it likes ([Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Clover Field](clover-field.md), [Mushroom Field](mushroom-field.md), [Blue Flower Field](blue-flower-field.md)) | 1 in 25,000 per flower gathered |
+| ![Pale Heart](img/Pale_Heart.png){ width=40 } | [Pale Heart](sticker.md) | Gathering while Blessed in a field it likes ([Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Clover Field](clover-field.md), [Mushroom Field](mushroom-field.md), [Blue Flower Field](blue-flower-field.md)) | 1 in 25,000 per flower gathered |
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).
 
 ## Trivia
 
-* Baby Bee and Tadpole Bee tie for the smallest [bees](bees.md) in the game. They are also the only two bee types to have a different size compared to other bees.
-* Baby Bee is the only bee that cannot attack any [mobs](mobs.md), even if it has an attack mutation.
-  * Baby Bee used to be able to attack and could do damage if the player had any damage boosts. After the 2018-11-25 Update, this is no longer the case.
-  * According to [Black Bear](black-bear.md), the reason why they don't attack is because "They're too dumb to notice" the mobs.
-  * Attack added to Baby Bee still counts towards total attack even if it is not displayed in-game. This can help with passives that rely on total attack like [Star Saw](passive-abilities.md#Star_Saw).
-* Baby Bee's stats have many specialities:
-  * It has the second-lowest base energy (lowest being [Tadpole Bee](tadpole-bee.md)), second-lowest base [Convert Rate](system-page.md#Convert_Rate) (lowest being [Fuzzy Bee](fuzzy-bee.md)), and the lowest base gather amount in the game.
-  * It also has the second-slowest base gather speed (lowest being Tadpole Bee and Fuzzy Bee).
-  * It, along with [Bumble Bee](bumble-bee.md), [Demon Bee](demon-bee.md), and [Exhausted Bee](exhausted-bee.md), are tied as the slowest bees in the game.
-* Baby Bee has the most field preferences in the game. It also dislikes the most [fields](fields.md).
-  * Baby Bee prefers the lower-tier fields (Dandelion, Blue Flower, Sunflower, Mushroom) and dislikes the higher-tier fields (Rose, Cactus, Pine Tree Forest, Spider, Pepper, and Stump).
+* Newborn Bee and Polliwog Bee tie for the smallest [bees](bees.md) in the game. They are also the only two bee types to have a different size compared to other bees.
+* Newborn Bee is the only bee that cannot attack any [mobs](mobs.md), even if it has an attack mutation.
+  * Newborn Bee used to be able to attack and could do damage if the player had any damage boosts. After the 2018-11-25 Update, this is no longer the case.
+  * According to [Honey Bear](black-bear.md), the reason why they don't attack is because "They're too dumb to notice" the mobs.
+  * Attack added to Newborn Bee still counts towards total attack even if it is not displayed in-game. This can help with passives that rely on total attack like [Star Blade](passive-abilities.md#Star_Saw).
+* Newborn Bee's stats have many specialities:
+  * It has the second-lowest base energy (lowest being [Polliwog Bee](tadpole-bee.md)), second-lowest base [Convert Rate](system-page.md#Convert_Rate) (lowest being [Fluffy Bee](fuzzy-bee.md)), and the lowest base gather amount in the game.
+  * It also has the second-slowest base gather speed (lowest being Polliwog Bee and Fluffy Bee).
+  * It, along with [Buzzy Bee](bumble-bee.md), [Fiend Bee](demon-bee.md), and [Drowsy Bee](exhausted-bee.md), are tied as the slowest bees in the game.
+* Newborn Bee has the most field preferences in the game. It also dislikes the most [fields](fields.md).
+  * Newborn Bee prefers the lower-tier fields (Dandelion, Blue Flower, Sunflower, Mushroom) and dislikes the higher-tier fields (Rose, Cactus, Pine Tree Forest, Spider, Pepper, and Stump).
   * It is the only bee that isn't red to like the Mushroom Field.
   * It is also the only bee to have a higher number of disliked fields than liked fields.
-* Baby Bee and [Stubborn Bee](stubborn-bee.md) are the only Colorless bees that like strawberries.
-* Baby Bee and [Rage Bee](rage-bee.md) are the only bees with three unique colors on their skins. Baby Bee is also the only gifted bee with three unique colors on its skin.
-* Before 2018-11-25 update, the Gifted Hive Bonus of Baby Bee was +5% Loot Luck, which was then changed to +10% in said update. This was then changed to +20% Loot Luck in the 2019-04-05 Update and once again to +25% Loot Luck in the Beesmas 2019 update.
-* Onett paid $2 for the laughing baby sound that Baby Love uses. It can be bought [here](https://audiojungle.net/item/baby-laughing/21354817).
-* There is a small chance that a Baby Bee egg will drop from [Tunnel Bear](tunnel-bear.md).
-  * This is one of the only 4 bees that has a specific egg obtainable from mob drops, with the others being a Rascal Bee egg from ladybugs, a Bumble Bee egg from rhino beetles, or a Honey Bee egg from cave monsters.
-* Baby Bee, along with [Basic Bee](basic-bee.md) and Bumble Bee, are shown on [Onett's Lid Art](onett-s-lid-art.md).
-* When gifted and in the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Mushroom Field](mushroom-field.md), or [Blue Flower Field](blue-flower-field.md) it has a very rare chance to find a [Pale Heart Sticker](sticker.md#Sticker_Index).
+* Newborn Bee and [Grumpy Bee](stubborn-bee.md) are the only Colorless bees that like strawberries.
+* Newborn Bee and [Fury Bee](rage-bee.md) are the only bees with three unique colors on their skins. Newborn Bee is also the only blessed bee with three unique colors on its skin.
+* Before 2018-11-25 update, the Blessed Hive Bonus of Newborn Bee was +5% Loot Luck, which was then changed to +10% in said update. This was then changed to +20% Loot Luck in the 2019-04-05 Update and once again to +25% Loot Luck in the Beesmas 2019 update.
+* Chicken paid $2 for the laughing baby sound that Cuddle uses. It can be bought [here](https://audiojungle.net/item/baby-laughing/21354817).
+* There is a small chance that a Newborn Bee egg will drop from [Tunnel Bear](tunnel-bear.md).
+  * This is one of the only 4 bees that has a specific egg obtainable from mob drops, with the others being a Scamp Bee egg from ladybugs, a Buzzy Bee egg from rhino beetles, or a Nectar Bee egg from cave monsters.
+* Newborn Bee, along with [Starter Bee](basic-bee.md) and Buzzy Bee, are shown on [Chicken's Lid Art](onett-s-lid-art.md).
+* When blessed and in the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Mushroom Field](mushroom-field.md), or [Blue Flower Field](blue-flower-field.md) it has a very rare chance to find a [Pale Heart Sticker](sticker.md#Sticker_Index).
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -442,27 +442,27 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 <tr>
 <th class="NavCategory">Common &amp; Rare
 </th>
-<td class="NavLinks NavLinksRare"><b><img alt="Basic Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Basic Bee</a> • <img alt="Bomber Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Bomber Bee</a>  • <img alt="Brave Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Brave Bee</a> • <img alt="Bumble Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Bumble Bee</a> • <img alt="Cool Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Cool Bee</a> • <img alt="Hasty Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Hasty Bee</a> • <img alt="Looker Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Looker Bee</a> • <img alt="Rad Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Rad Bee</a> • <img alt="Rascal Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Rascal Bee</a> • <img alt="Stubborn Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Stubborn Bee</a></b>
+<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Groovy Bee</a> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Epic
 </th>
-<td class="NavLinks NavLinksEpic"><b><img alt="Bubble Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Bubble Bee</a> • <img alt="Bucko Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Bucko Bee</a> • <img alt="Commander Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Commander Bee</a> • <img alt="Demo Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Demo Bee</a> • <img alt="Exhausted Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Exhausted Bee</a> • <img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a> • <img alt="Frosty Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Frosty Bee</a> • <img alt="Honey Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Honey Bee</a> • <img alt="Rage Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Rage Bee</a> • <img alt="Riley Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Riley Bee</a> • <img alt="Shocked Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Shocked Bee</a></b>
+<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Legendary
 </th>
-<td class="NavLinks NavLinksLegend"><b><img alt="Baby Bee" height="35" src="img/Baby_Bee.png" width="35"/> <strong class="mw-selflink selflink">Baby Bee</strong> • <img alt="Carpenter Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Carpenter Bee</a> • <img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a> • <img alt="Diamond Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Diamond Bee</a> • <img alt="Lion Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lion Bee</a> • <img alt="Music Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Music Bee</a> • <img alt="Ninja Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Ninja Bee</a> • <img alt="Shy Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Shy Bee</a></b>
+<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <strong class="mw-selflink selflink">Newborn Bee</strong> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Timid Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mythic
 </th>
-<td class="NavLinks NavLinksMythic"><b><img alt="Buoyant Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Buoyant Bee</a> • <img alt="Fuzzy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fuzzy Bee</a> • <img alt="Precise Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Precise Bee</a> • <img alt="Spicy Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Spicy Bee</a> • <img alt="Tadpole Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Tadpole Bee</a> • <img alt="Vector Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Vector Bee</a></b>
+<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fluffy Bee</a> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Prism Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event
 </th>
-<td class="NavLinks NavLinksEvent"><b><img alt="Bear Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Bear Bee</a> • <img alt="Cobalt Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Cobalt Bee</a> • <img alt="Crimson Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Crimson Bee</a> • <img alt="Digital Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Digital Bee</a> • <img alt="Festive Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Festive Bee</a> • <img alt="Gummy Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Gummy Bee</a> • <img alt="Photon Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Photon Bee</a> • <img alt="Puppy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Puppy Bee</a> • <img alt="Tabby Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Tabby Bee</a> • <img alt="Vicious Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Vicious Bee</a> • <img alt="Windy Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Windy Bee</a></b>
+<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Cub Bee</a> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>
 
 ## All bees

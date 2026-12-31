@@ -23,13 +23,13 @@ Datamined information: The formula for calculating Commando Chick's level at a g
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="timer">
 <h3 class="pi-data-label pi-secondary-font">Respawns Every</h3>
-<div class="pi-data-value pi-font">30:00 (25:30 with Gifted Vicious Bee hive boost)</div>
+<div class="pi-data-value pi-font">30:00 (25:30 with Blessed Spiked Bee hive boost)</div>
 </div>
 </aside>
 
-The **Commando Chick** is a mini-boss [chick](chicks.md) that spawns in [its hideout](commando-chick-s-hideout.md). Its hideout is located to the left of [Brown Bear](brown-bear.md) and the [Wealth Clock](wealth-clock.md). To cut the vines, the [Clippers](clippers.md), [Scissors](scissors.md), [Scythe](scythe.md) or [Dark Scythe](dark-scythe.md) needs to be equipped. Once the vines are cut, they will never regrow back.
+The **Commando Chick** is a mini-boss [chick](chicks.md) that spawns in [its hideout](commando-chick-s-hideout.md). Its hideout is located to the left of [Ted](brown-bear.md) and the [Wealth Clock](wealth-clock.md). To cut the vines, the [Snip-Snips](clippers.md), [Super Snip-Snips](scissors.md), [Crimson Cutter](scythe.md) or [Scorching Hot Scythe](dark-scythe.md) needs to be equipped. Once the vines are cut, they will never regrow back.
 
-The Commando Chick has a respawn time of 30:00 (25:30 with [Gifted](gifted-bee.md) [Vicious Bee](vicious-bee.md)). When Commando Chick hides in its egg, it throws grenades (1 if it has more than 2/3 of its health, 2 if it has less than 2/3 of its health, 3 if it has less than 1/3 of its health, 4 if less than 1/100).
+The Commando Chick has a respawn time of 30:00 (25:30 with [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md)). When Commando Chick hides in its egg, it throws grenades (1 if it has more than 2/3 of its health, 2 if it has less than 2/3 of its health, 3 if it has less than 1/3 of its health, 4 if less than 1/100).
 
 The Commando Chick deals 20 damage when colliding with the player and 50 damage if the player is near a grenade when it explodes. Starting at 150 health and level 3, the chick increases in health and level with each successive capture, reaching level 6 by the fifth capture. The chick will grow another level after a progressively higher amount of captures per level up.
 
@@ -178,16 +178,16 @@ The below table gives the number of kills required for a certain level, and the 
 * Many drops will always occur after a certain number of Commando Chick captures.
 * Commando Chick tokens will be automatically collected when they fade away.
 * Milestone rewards:
-    * Drops [Glue](glue.md) upon the 5th capture.
+    * Drops [Taffy](glue.md) upon the 5th capture.
     * Drops [Gold Egg](egg.md#Gold_Egg) upon the 10th capture.
-    * Drops [Star Jelly](royal-jelly.md#Star_Jelly) upon the 15th capture.
-    * Drops 3 [Blue Extracts](blue-extract.md) upon the 20th capture.
+    * Drops [Blessed Serum](royal-jelly.md#Star_Jelly) upon the 15th capture.
+    * Drops 3 [Blue Jams](blue-extract.md) upon the 20th capture.
     * Drops 100 [Tickets](ticket.md) upon the 25th capture.
     * Drops 10 [Stingers](stinger.md) upon the 30th capture.
     * Drops 10 [Ant Passes](ant-pass.md) and 10 [Stingers](stinger.md) upon the 40th capture.
     * Drops [Mythic Egg](egg.md#Mythic_Egg) upon the 50th capture.
-    * Drops [Star Treat](star-treat.md) upon the 100th capture.
-    * Drops [Commander Bee Egg](egg.md#Commander_Bee_Egg) upon the 200th capture.
+    * Drops [Blessing Sweet](star-treat.md) upon the 100th capture.
+    * Drops [Marshal Bee Egg](egg.md#Commander_Bee_Egg) upon the 200th capture.
 
 ### Captures 1-50
 
@@ -206,7 +206,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>2 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>2 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -218,8 +218,8 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>2 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>2 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a><br/>
-<img alt="Treat" height="25" src="img/Treat.png" width="25"/>2 <a href="treat.html"><span class="color-template color-template-treat">Treats</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
+<img alt="Sweet" height="25" src="img/Treat.png" width="25"/>2 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
 <tr>
@@ -232,8 +232,8 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>2 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>2 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a><br/>
-<img alt="Treat" height="25" src="img/Treat.png" width="25"/>5 <a href="treat.html"><span class="color-template color-template-treat">Treats</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
+<img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
 <tr>
@@ -245,7 +245,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>3 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>3 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -254,10 +254,10 @@ The below table gives the number of kills required for a certain level, and the 
 <li>Level 5</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>13,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Glue" height="25" src="img/Glue.png" width="25"/>1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glue</span></a><br/>
+<p><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>3 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>3 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>2 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -269,7 +269,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>3 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>3 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -281,7 +281,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>4 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>4 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -293,7 +293,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>4 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>4 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -302,11 +302,11 @@ The below table gives the number of kills required for a certain level, and the 
 <li>Level 6</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>42,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Red Extract" height="25" src="img/Red_Extract.png" width="25"/>2 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
+<p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>2 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>4 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>4 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -319,7 +319,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>4 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>4 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -331,7 +331,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>5 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>5 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -344,7 +344,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>5 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>5 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -356,7 +356,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>5 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>5 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -368,7 +368,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>5 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>5 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -377,11 +377,11 @@ The below table gives the number of kills required for a certain level, and the 
 <li>Level 8</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>6 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>6 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -393,7 +393,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>6 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>6 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -405,7 +405,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>6 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>6 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -417,7 +417,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>6 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>6 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -429,7 +429,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>6 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>6 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -438,11 +438,11 @@ The below table gives the number of kills required for a certain level, and the 
 <li>Level 9</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Blue Extract" height="25" src="img/Blue_Extract.png" width="25"/>3 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Extracts</span></a><br/>
+<p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>3 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>7 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>7 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -454,7 +454,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>7 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>7 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -466,7 +466,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>7 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>7 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -478,7 +478,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>7 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>7 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -490,7 +490,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>7 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>7 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -502,7 +502,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>100 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>7 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>7 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -514,7 +514,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>8 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>8 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -527,7 +527,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>8 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>8 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -539,7 +539,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>8 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>8 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -551,7 +551,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>8 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>8 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -564,7 +564,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>8 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>8 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -576,7 +576,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>8 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>8 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -588,7 +588,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>8 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>8 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -600,7 +600,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>8 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>8 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -612,7 +612,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>9 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>9 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -625,7 +625,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>9 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>9 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -638,7 +638,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>9 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>9 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -650,7 +650,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>9 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>9 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -662,7 +662,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>9 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>9 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -674,7 +674,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>10 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>3 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -688,7 +688,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>10 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -700,7 +700,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>10 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -712,7 +712,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>10 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -724,7 +724,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>10 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -736,7 +736,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>10 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -748,7 +748,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>10 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -761,7 +761,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>10 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -773,7 +773,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -785,7 +785,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -797,7 +797,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -810,7 +810,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -831,7 +831,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -843,7 +843,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -855,7 +855,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -867,7 +867,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -879,7 +879,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>12 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>12 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -891,7 +891,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>12 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>12 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -903,7 +903,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>12 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>12 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -915,7 +915,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>12 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>12 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -926,7 +926,7 @@ The below table gives the number of kills required for a certain level, and the 
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>60,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>12 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -938,7 +938,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>12 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>12 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -950,7 +950,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>12 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>12 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -962,7 +962,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>12 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>12 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -974,7 +974,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -986,7 +986,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -999,7 +999,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1011,7 +1011,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1024,7 +1024,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1036,7 +1036,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1048,7 +1048,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1060,7 +1060,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1072,7 +1072,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>13 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>13 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1084,7 +1084,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1097,7 +1097,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1109,7 +1109,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1121,7 +1121,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1133,7 +1133,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1146,7 +1146,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1159,7 +1159,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1171,7 +1171,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1183,7 +1183,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1195,7 +1195,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>14 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>14 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1207,7 +1207,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1219,7 +1219,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1231,7 +1231,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1243,7 +1243,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1255,7 +1255,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1267,7 +1267,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a><br/>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a>
 </p>
 </td></tr>
@@ -1280,7 +1280,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1292,7 +1292,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1305,7 +1305,7 @@ The below table gives the number of kills required for a certain level, and the 
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1317,7 +1317,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>15 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>15 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1329,7 +1329,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a><br/>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a>
 </p>
 </td></tr>
@@ -1342,7 +1342,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1354,7 +1354,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a><br/>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a>
 </p>
 </td></tr>
@@ -1367,7 +1367,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a><br/>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a>
 </p>
 </td></tr>
@@ -1380,7 +1380,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1392,7 +1392,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a><br/>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
 <img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a>
 </p>
 </td></tr>
@@ -1405,7 +1405,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1417,7 +1417,7 @@ The below table gives the number of kills required for a certain level, and the 
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1426,11 +1426,11 @@ The below table gives the number of kills required for a certain level, and the 
 <li>Level 18</li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="12,474,246,636">12.5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Star Treat" height="25" src="img/Star_Treat.png" width="25"/>1 <a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Star Treat</span></a><br/>
+<p><img alt="Blessing Sweet" height="25" src="img/Star_Treat.png" width="25"/>1 <a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Blessing Sweet</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>16 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>16 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -1467,7 +1467,7 @@ This list is not complete yet.
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>17 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>17 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -1553,11 +1553,11 @@ This list is not complete yet.
 <li>Level 19</li>
 <li>Health 7.5 Million</li></ul>
 </td>
-<td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>695,166,437 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> (with honey mask)<br/>
+<td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>695,166,437 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> (with nectar visor)<br/>
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>18 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>18 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>4 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </p>
 </td></tr>
 <tr>
@@ -2183,7 +2183,7 @@ This list is not complete yet.
 * Commando Chick can spawn many grenades by leaving and reentering Commando Chick's spawn area multiple times.
 * Commando Chick is the only chick with red eyes; all other chicks have black eyes.
 * Commando Chick is one of the two chicks to drop a [Mythic Egg](egg.md#Mythic_Egg), the other being the [Mondo Chick](mondo-chick.md).
-* Commando Chick is one of two [mobs](mobs.md) whose health is saved if the player leaves mid-session, the other being the [Stump Snail](stump-snail.md).
+* Commando Chick is one of two [mobs](mobs.md) whose health is saved if the player leaves mid-session, the other being the [Mossback Turtle](stump-snail.md).
 * Other player's bees can attack your Commando Chick.
 * Only your Commando Chick can damage you by contact, but all grenades can damage all players.
 * There used to be a [leaderboard](leaderboards.md) behind where it spawns called the Most Commando Captures Leaderboard. Since 2020-04-07, the leaderboard has been removed.
@@ -2204,12 +2204,12 @@ This list is not complete yet.
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -2229,14 +2229,14 @@ This list is not complete yet.
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

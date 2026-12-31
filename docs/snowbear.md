@@ -21,7 +21,7 @@ tags: ["Mobs", "Mini Bosses", "Bears", "Beesmas", "Multiplayer Bosses"]
 </div>
 </aside>
 
-**Snowbear** is a mini-boss that can be summoned every 15 seconds at the [Snowbear Summoner](snowbear-summoner.md) after completing [Panda Bear](panda-bear.md)'s Beesmas quest. When summoned, it spawns in the [Spider Field](spider-field.md), and players have 60 seconds (1 minute) to defeat it. If 60 seconds has passed without enough damage done to it, it will despawn (melt). All players' bees can attack another player's Snowbear, but the player that summoned it would receive more rewards.
+**Snowbear** is a mini-boss that can be summoned every 15 seconds at the [Snowbear Summoner](snowbear-summoner.md) after completing [Bambo](panda-bear.md)'s Beesmas quest. When summoned, it spawns in the [Spider Field](spider-field.md), and players have 60 seconds (1 minute) to defeat it. If 60 seconds has passed without enough damage done to it, it will despawn (melt). All players' bees can attack another player's Snowbear, but the player that summoned it would receive more rewards.
 
 ## Attacks
 
@@ -189,7 +189,7 @@ Guaranteed drops per kill of specific levels:
 <td>4
 </td></tr>
 <tr>
-<td><img alt="Hard Wax" height="25" src="img/Hard_Wax.png" width="25"/>3 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a>
+<td><img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>3 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a>
 </td>
 <td>5
 </td></tr>
@@ -199,7 +199,7 @@ Guaranteed drops per kill of specific levels:
 <td>7
 </td></tr>
 <tr>
-<td><img alt="Invigorating Vial" height="25" src="img/Invigorating_Vial.png" width="25"/>1 <a href="invigorating-vial.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Invigorating Vial</span></a>
+<td><img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>1 <a href="invigorating-vial.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Fierce Syrup</span></a>
 </td>
 <td>10
 </td></tr>
@@ -209,7 +209,7 @@ Guaranteed drops per kill of specific levels:
 <td>11
 </td></tr>
 <tr>
-<td><img alt="Swirled Wax" height="25" src="img/Swirled_Wax.png" width="25"/>3 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Swirled Waxes</span></a>
+<td><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>3 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a>
 </td>
 <td>13
 </td></tr>
@@ -219,7 +219,7 @@ Guaranteed drops per kill of specific levels:
 <td>15
 </td></tr>
 <tr>
-<td><img alt="Caustic Wax" height="25" src="img/Caustic_Wax.png" width="25"/>3 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Caustic Waxes</span></a>
+<td><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>3 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a>
 </td>
 <td>17
 </td></tr>
@@ -244,38 +244,38 @@ It is also recommended to have another player have their bees attack a high-leve
 
 ## Tips
 
-* Use [Oils](oil.md) to increase the [Bee Movespeed](system-page.md#Bee_Movespeed), and [Tropical Drinks](tropical-drink.md) to increase [Critical Chance](critical-hits.md). [Super Smoothies](super-smoothie.md) are also an option, as they increase both stats. However, they are expensive, so it is not recommended to use them unless you are far into the game and/or the Snowbear is very high-level.
-* Certain items like [Demon Mask](demon-mask.md) and [Fire Mask](fire-mask.md)'s passive abilities, [Windy Bee](windy-bee.md)'s tornado ability, [frogs](frog.md) and [Spicy Bee](spicy-bee.md)'s [Inferno](ability-tokens.md#Inferno) ability ignore enemy levels meaning they will always deal damage regardless of the Snowbear's level.
-* Have multiple bees with high attack such as [Lion Bee](lion-bee.md) or [Vicious Bee](vicious-bee.md).
+* Use [Sunflower Oils](oil.md) to increase the [Bee Movespeed](system-page.md#Bee_Movespeed), and [Piña Coladas](tropical-drink.md) to increase [Critical Chance](critical-hits.md). [Mega Smoothies](super-smoothie.md) are also an option, as they increase both stats. However, they are expensive, so it is not recommended to use them unless you are far into the game and/or the Snowbear is very high-level.
+* Certain items like [Battle Fiend Helm](demon-mask.md) and [Scorching Visor](fire-mask.md)'s passive abilities, [Gale Bee](windy-bee.md)'s tornado ability, [frogs](frog.md) and [Inferno Bee](spicy-bee.md)'s [Blaze Ring](ability-tokens.md#Inferno) ability ignore enemy levels meaning they will always deal damage regardless of the Snowbear's level.
+* Have multiple bees with high attack such as [Lionel Bee](lion-bee.md) or [Spiked Bee](vicious-bee.md).
 * Use [Stingers](stinger.md) to multiply the bee's attack by ×1.5 for 30 seconds.
-  * If you have the [Star Saw](passive-abilities.md#Star_Saw) passive, you can use it to deal more damage.
+  * If you have the [Star Blade](passive-abilities.md#Star_Saw) passive, you can use it to deal more damage.
 * Certain bees that generate battle tokens may be a necessity.
-  * It is recommended to have multiple [Rage Bees](rage-bee.md) or Spicy Bees, in order to get more [Rage Tokens](ability-tokens.md#Rage).
-  * Vicious Bee is important, as it can deal massive damage with [Impale](ability-tokens.md#Impale).
-  * Digital Bee is useful, as it can stun and make it take more damage with its [Mind Hack](ability-tokens.md) ability.
-  * Bees that can generate [Focus](ability-tokens.md#Focus) tokens, such as [Looker Bees](looker-bee.md), [Commander Bees](commander-bee.md), [Music Bees](music-bee.md), and [Puppy Bee](puppy-bee.md) (with [Reindeer Antlers](reindeer-antlers.md)) can help greatly.
-  * Music Bee can generate [Melody](ability-tokens.md#Melody), which increases critical power. Melody can also be generated by bees that have the [Toy Horn](toy-horn.md) or the [Kazoo](kazoo.md) equipped.
-  * [Precise Bees](precise-bee.md) generate [Target Practice](ability-tokens.md#Target_Practice) tokens, which grants [Precision](buffs-debuffs.md#From_Ability_Tokens), increasing [Super-Crit Chance](system-page.md#Super-Crit_Chance).
+  * It is recommended to have multiple [Fury Bees](rage-bee.md) or Inferno Bees, in order to get more [Fury Tokens](ability-tokens.md#Rage).
+  * Spiked Bee is important, as it can deal massive damage with [Spike Trap](ability-tokens.md#Impale).
+  * Cyber Bee is useful, as it can stun and make it take more damage with its [Overload](ability-tokens.md) ability.
+  * Bees that can generate [Keen Eye](ability-tokens.md#Focus) tokens, such as [Observant Bees](looker-bee.md), [Marshal Bees](commander-bee.md), [Melody Bees](music-bee.md), and [Doggy Bee](puppy-bee.md) (with [Reindeer Antlers](reindeer-antlers.md)) can help greatly.
+  * Melody Bee can generate [Crescendo](ability-tokens.md#Melody), which increases critical power. Crescendo can also be generated by bees that have the [Toy Horn](toy-horn.md) or the [Kazoo](kazoo.md) equipped.
+  * [Sniper Bees](precise-bee.md) generate [Shooting Range](ability-tokens.md#Target_Practice) tokens, which grants [Steady Aim](buffs-debuffs.md#From_Ability_Tokens), increasing [Super-Crit Chance](system-page.md#Super-Crit_Chance).
 * High-leveled bees are useful for landing hits on high-leveled Snowbears.
-  * Precise Bees can be very useful against high-leveled Snowbears, as their attacks never miss if the Snowbear is one level higher (two if Gifted).
+  * Sniper Bees can be very useful against high-leveled Snowbears, as their attacks never miss if the Snowbear is one level higher (two if Blessed).
 * The Snowball attack will land sooner than the actual snowball, so to prevent being frozen by seemingly nothing, try to keep moving while remaining in range of the Snowbear.
   * In addition, if a snowball comes your way, do not run away in the direction of the snowball, as you will likely be frozen. Instead, run towards the left or the right of it.
-* [Gifted Bees](gifted-bee.md) have 50% more attack than normal bees, making them useful for fighting Snowbears.
+* [Blessed Bees](gifted-bee.md) have 50% more attack than normal bees, making them useful for fighting Snowbears.
 * Having other players in the server to help the player is also a viable strategy.
-* Use Gifted Bees that increase bee attack, critical chance, critical power, super-crit chance and bee movespeed, such as Gifted Looker Bee, Gifted [Brave Bee](brave-bee.md), Gifted Rage Bee, Gifted Commander Bee, Gifted [Ninja Bee](ninja-bee.md), Gifted [Tabby Bee](tabby-bee.md) and Gifted [Precise Bee](precise-bee.md).
-* Use [Jelly Beans](jelly-beans.md) to get the green Jelly Bean token, which boosts Critical Chance.
-* Equip accessories that can boost the attack of the player's bees, primarily guards and masks, such as Fire Mask and Demon Mask.
-* Use [Onett's Lid Art](onett-s-lid-art.md), [Honeyday Candles](honeyday-candles.md), [Gummy Beacon](gummy-beacon.md), and the [Honey Bee](honey-bee-npc.md)'s [Honey Wreath](honey-wreath.md) as three of the Beesmas decorations summon 3 extra bees and the Honey Wreath will summon 1 extra bee for a certain amount of time.
-* With the [Coconut Canister](coconut-canister.md), a player can intentionally activate the [Emergency Coconut Shield](passive-abilities.md#Emergency_Coconut_Shield) to gain a ×1.25 bee attack boost for 10 seconds while also being immune to damage. Do note that having the Emergency Coconut Shield active does not make a player immune to freezing.
+* Use Blessed Bees that increase bee attack, critical chance, critical power, super-crit chance and bee movespeed, such as Blessed Observant Bee, Blessed [Valor Bee](brave-bee.md), Blessed Fury Bee, Blessed Marshal Bee, Blessed [Shinobi Bee](ninja-bee.md), Blessed [Calico Bee](tabby-bee.md) and Blessed [Sniper Bee](precise-bee.md).
+* Use [Candy Beans](jelly-beans.md) to get the green Candy Bean token, which boosts Critical Chance.
+* Equip accessories that can boost the attack of the player's bees, primarily guards and masks, such as Scorching Visor and Battle Fiend Helm.
+* Use [Chicken's Lid Art](onett-s-lid-art.md), [Honeyday Candles](honeyday-candles.md), [Jelly Beacon](gummy-beacon.md), and the [Nectar Bee](honey-bee-npc.md)'s [Honey Wreath](honey-wreath.md) as three of the Beesmas decorations summon 3 extra bees and the Honey Wreath will summon 1 extra bee for a certain amount of time.
+* With the [Coconut Delight Canister](coconut-canister.md), a player can intentionally activate the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield) to gain a ×1.25 bee attack boost for 10 seconds while also being immune to damage. Do note that having the Coconut Guard active does not make a player immune to freezing.
 * Try to stack battle buffs such as focus and precision to their maximum before spawning the Snowbear.
 
 ## Trivia
 
 * Snowbear uses the Cartoony Animation Pack.
 * The icon for the Frozen debuff is the asset for [Ice Cube](https://battlefordreamisland.fandom.com/wiki/Ice_Cube) from the animated show [Battle for Dream Island](https://en.wikipedia.org/wiki/Battle_for_Dream_Island).
-* Snowbear and [Stick Bug](stick-bug.md) are the only hostile mobs that can be directly summoned by players. They are also the only mobs whose cooldowns are not affected by [Gifted Vicious Bee's](vicious-bee.md) Gifted Hive Bonus.
+* Snowbear and [Stick Bug](stick-bug.md) are the only hostile mobs that can be directly summoned by players. They are also the only mobs whose cooldowns are not affected by [Blessed Spiked Bee's](vicious-bee.md) Blessed Hive Bonus.
   * It's also the only mob to return after being removed.
-* Snowbear's leveling up mechanic work similarly to Stick Bug and [Wild Windy Bee](wild-windy-bee.md).
+* Snowbear's leveling up mechanic work similarly to Stick Bug and [Wild Gale Bee](wild-windy-bee.md).
   * It's also the only mob that has a changing size, which also increases by leveling. This can make it the largest mob in the game.
 * Snowbear is the first and only mob able to freeze a player.
 * Snowbear and [Tunnel Bear](tunnel-bear.md) are the only hostile mobs that are bears.
@@ -285,9 +285,9 @@ It is also recommended to have another player have their bees attack a high-leve
 * Although a majority of the game refers to this mob as **Snowbear**, the message the player gets when they fail to defeat Snowbear says "**Snow Bear**".
 * This, [Tunnel Bear](tunnel-bear.md) and [Shadow Bear](shadow-bear.md) are the only faceless bears.
 * There was a glitch which causes the Snowbear to go idle, and it does not move around or attack the player. The cause of this glitch is unknown.
-* Snowbear has its own [Cub Buddy](cub-buddy.md) skin, the [Snow Cub](cub-buddy.md#Skins), which was the final reward for [Bee Bear](bee-bear.md)'s 2021 Beesmas quest.
+* Snowbear has its own [Cub Buddy](cub-buddy.md) skin, the [Snow Cub](cub-buddy.md#Skins), which was the final reward for [Santa Claws](bee-bear.md)'s 2021 Beesmas quest.
   * However, unlike its counterpart, the Snow Cub skin has a face and a carrot for a nose, and uses the Ninja Animation Pack.
 * There is a glitch which causes Snowbear to spawn inside the Mushroom Field. The cause of this glitch is unknown.
-* While Snowbear is bound to Spider Field, Digital Bee's Mind Hack ability can make Snowbear walk into fields it wouldn't be able to be in otherwise.
+* While Snowbear is bound to Spider Field, Cyber Bee's Overload ability can make Snowbear walk into fields it wouldn't be able to be in otherwise.
 * Although spawning in a field with no stuff, Snowbear has collision.
 * Snowbear's top hat is a retextured version of the [Psychedelic Top Hat](https://www.roblox.com/catalog/80293983/Psychedelic-Top-Hat).

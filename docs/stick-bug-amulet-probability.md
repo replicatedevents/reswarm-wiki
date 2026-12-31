@@ -111,28 +111,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Bomb Pollen</a>
+<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Bomb Pollen</a>
+<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Buzz Bomb Pollen</a>
+<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Bomb Pollen</a>
+<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
 </td>
 <td>+5% - +8%<br/>Intervals of 1%
 </td>
@@ -1674,7 +1674,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+3.5%
 </td></tr></tbody></table>
 
-### + Blue Bomb Pollen %
+### + Blue Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -1834,7 +1834,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr></tbody></table>
 
-### + Red Bomb Pollen %
+### + Red Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -1994,7 +1994,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr></tbody></table>
 
-### + Buzz Bomb Pollen %
+### + Pollen Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -2154,7 +2154,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+11%
 </td></tr></tbody></table>
 
-### + Bomb Pollen %
+### + Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -2400,28 +2400,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Bomb Pollen</a>
+<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Bomb Pollen</a>
+<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Buzz Bomb Pollen</a>
+<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Bomb Pollen</a>
+<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
 </td>
 <td>+8% - +12%<br/>Intervals of 1%
 </td>
@@ -5072,7 +5072,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+5.5%
 </td></tr></tbody></table>
 
-### + Blue Bomb Pollen %
+### + Blue Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -5317,7 +5317,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+17%
 </td></tr></tbody></table>
 
-### + Red Bomb Pollen %
+### + Red Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -5562,7 +5562,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+17%
 </td></tr></tbody></table>
 
-### + Buzz Bomb Pollen %
+### + Pollen Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -5807,7 +5807,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+17%
 </td></tr></tbody></table>
 
-### + Bomb Pollen %
+### + Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -6167,28 +6167,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Bomb Pollen</a>
+<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Bomb Pollen</a>
+<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Buzz Bomb Pollen</a>
+<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Bomb Pollen</a>
+<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
 </td>
 <td>+12% - +15%<br/>Intervals of 1%
 </td>
@@ -12787,7 +12787,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+7.8%
 </td></tr></tbody></table>
 
-### + Blue Bomb Pollen %
+### + Blue Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -13338,7 +13338,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+22%
 </td></tr></tbody></table>
 
-### + Red Bomb Pollen %
+### + Red Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -13889,7 +13889,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+22%
 </td></tr></tbody></table>
 
-### + Buzz Bomb Pollen %
+### + Pollen Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -14440,7 +14440,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+22%
 </td></tr></tbody></table>
 
-### + Bomb Pollen %
+### + Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -15006,28 +15006,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Bomb Pollen</a>
+<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Bomb Pollen</a>
+<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Buzz Bomb Pollen</a>
+<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Bomb Pollen</a>
+<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
 </td>
 <td>+15%
 </td>
@@ -45972,7 +45972,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+9.8%
 </td></tr></tbody></table>
 
-### + Blue Bomb Pollen %
+### + Blue Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -48563,7 +48563,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr></tbody></table>
 
-### + Red Bomb Pollen %
+### + Red Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -51154,7 +51154,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>+29%
 </td></tr></tbody></table>
 
-### + Buzz Bomb Pollen %
+### + Pollen Blast Pollen %
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -53874,28 +53874,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Bomb Pollen</a>
+<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Bomb Pollen</a>
+<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Buzz Bomb Pollen</a>
+<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Bomb Pollen</a>
+<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
 </td>
 <td>+30% - +40%<br/>Intervals of 1%
 </td>

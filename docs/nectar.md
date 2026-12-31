@@ -17,7 +17,7 @@ Datamined information: The scaling of all Nectars' buffs. — December 19th, 202
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/Nectar_Condenser.png" width="320"/><figcaption><p class="caption">The <a href="nectar-condenser.html">Nectar Condenser</a> located in the 35 Bee zone</p></figcaption></figure>
 
-**Nectar** is a set of [buffs](buffs-debuffs.md) that were added in the 2021-12-26 update. It is granted from [planters](planter.md), either through harvesting them, having [bees](bees.md) sip from planters, using [Dapper Bear](dapper-bear.md)'s [Samovar](samovar.md) during Beesmas, or using a nectar vial item. Some [quests](quests.md) require a certain amount and type of nectar to be collected. All sources of getting Nectar can contribute to those quests (except collecting Nectar from the Nectar Pot).
+**Nectar** is a set of [buffs](buffs-debuffs.md) that were added in the 2021-12-26 update. It is granted from [planters](planter.md), either through harvesting them, having [bees](bees.md) sip from planters, using [Madame Velvet](dapper-bear.md)'s [Samovar](samovar.md) during Beesmas, or using a nectar vial item. Some [quests](quests.md) require a certain amount and type of nectar to be collected. All sources of getting Nectar can contribute to those quests (except collecting Nectar from the Nectar Pot).
 
 There are five types of Nectar: Invigorating, Satisfying, Motivating, Comforting and Refreshing.
 
@@ -25,7 +25,7 @@ Nectar buffs can last for up to 24 hours and the boosts granted scale with the a
 
 ## Types
 
-The table below shows the 5 different Nectar types, the fields where a player can obtain them, and which planters give more Nectar than usual. All nectar types have a x0.75 bonus from the [Paper Planter](paper-planter.md), x1.5 from [The Planter Of Plenty](the-planter-of-plenty.md), x2 from [Ticket Planters](ticket-planter.md) and [Sticker Planters](sticker-planter.md), and x3 from [Festive Planters](festive-planter.md).
+The table below shows the 5 different Nectar types, the fields where a player can obtain them, and which planters give more Nectar than usual. All nectar types have a x0.75 bonus from the [Sack-O-Soil](paper-planter.md), x1.5 from [The Planter O' Time](the-planter-of-plenty.md), x2 from [Ticket Planters](ticket-planter.md) and [Sticker Planters](sticker-planter.md), and x3 from [Festive Planters](festive-planter.md).
 
 <table class="mw-collapsible fandom-table">
 <tbody><tr>
@@ -50,10 +50,10 @@ x1.1 - x2 <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate At Hive</
 <a href="pine-tree-forest.html">Pine Tree Forest</a>
 </p>
 </td>
-<td>x1.2 from <a href="blue-clay-planter.html">Blue Clay Planter</a><br/>
-<p>x1.25 from <a href="tacky-planter.html">Tacky Planter</a><br/>
-x1.4 from <a href="hydroponic-planter.html">Hydroponic Planter</a><br/>
-x1.5 from <a href="petal-planter.html">Petal Planter</a>
+<td>x1.2 from <a href="blue-clay-planter.html">Cobalt Cachepot</a><br/>
+<p>x1.25 from <a href="tacky-planter.html">Toadstool Trunk</a><br/>
+x1.4 from <a href="hydroponic-planter.html">Mother-O-Pearl</a><br/>
+x1.5 from <a href="petal-planter.html">Petal Pedestal</a>
 </p>
 </td></tr>
 <tr>
@@ -70,9 +70,9 @@ x1.5 from <a href="petal-planter.html">Petal Planter</a>
 <a href="rose-field.html">Rose Field</a>
 </p>
 </td>
-<td>x1.2 from <a href="candy-planter.html">Candy Planter</a><br/>
-<p>x1.3 from <a href="pesticide-planter.html">Pesticide Planter</a><br/>
-x1.4 from <a href="heat-treated-planter.html">Heat-Treated Planter</a>
+<td>x1.2 from <a href="candy-planter.html">Bonbon Bowl</a><br/>
+<p>x1.3 from <a href="pesticide-planter.html">Venom Vat</a><br/>
+x1.4 from <a href="heat-treated-planter.html">Molten Melting Pot</a>
 </p>
 </td></tr>
 <tr>
@@ -88,10 +88,10 @@ x1.05 - x1.5 <a href="system-page.html#Honey_At_Hive">Honey at Hive</a>
 <a href="pumpkin-patch.html">Pumpkin Patch</a>
 </p>
 </td>
-<td>x1.2 from <a href="red-clay-planter.html">Red Clay Planter</a><br/>
-<p>x1.25 from <a href="tacky-planter.html">Tacky Planter</a><br/>
-x1.3 from <a href="pesticide-planter.html">Pesticide Planter</a><br/>
-x1.5 from <a href="petal-planter.html">Petal Planter</a>
+<td>x1.2 from <a href="red-clay-planter.html">Crimson Crackpot</a><br/>
+<p>x1.25 from <a href="tacky-planter.html">Toadstool Trunk</a><br/>
+x1.3 from <a href="pesticide-planter.html">Venom Vat</a><br/>
+x1.5 from <a href="petal-planter.html">Petal Pedestal</a>
 </p>
 </td></tr>
 <tr>
@@ -107,8 +107,8 @@ x1.5 from <a href="petal-planter.html">Petal Planter</a>
 <a href="coconut-field.html">Coconut Field</a>
 </p>
 </td>
-<td>x1.2 from <a href="blue-clay-planter.html">Blue Clay Planter</a><br/>
-<p>x1.4 from <a href="hydroponic-planter.html">Hydroponic Planter</a>
+<td>x1.2 from <a href="blue-clay-planter.html">Cobalt Cachepot</a><br/>
+<p>x1.4 from <a href="hydroponic-planter.html">Mother-O-Pearl</a>
 </p>
 </td></tr>
 <tr>
@@ -125,8 +125,8 @@ x1.02 - x1.10 <a href="system-page.html#Bee_Attack">Bee Attack</a>
 <a href="pepper-patch.html">Pepper Patch</a>
 </p>
 </td>
-<td>x1.2 from <a href="red-clay-planter.html">Red Clay Planter</a><br/>
-<p>x1.4 from <a href="heat-treated-planter.html">Heat-Treated Planter</a>
+<td>x1.2 from <a href="red-clay-planter.html">Crimson Crackpot</a><br/>
+<p>x1.4 from <a href="heat-treated-planter.html">Molten Melting Pot</a>
 </p>
 </td></tr>
 <tr>
@@ -156,7 +156,7 @@ For example, let's calculate the amount of Blue Pollen a player gets from 18 hou
   * Satisfying has the letter 'S' resembling the lightning bolt in its decal.
   * Motivating has the letter 'M' in the lightbulb resembling the filament.
   * Invigorating has the lower part of 'I' or a small capital 'I' at the bottom of the fire.
-* [Shy Bee](shy-bee.md) has the passive [Nectar Lover](passive-abilities.md#Nectar_Lover), where it is twice as likely to sip nectar and gather twice as much nectar. It also contributes twice as much to the planter's growth.
-* Nectar cannot be collected from the [Ant Field](ant-field.md) although Onett announced that Ant Field contains Invigorating Nectar.
+* [Timid Bee](shy-bee.md) has the passive [Syrup Lover](passive-abilities.md#Nectar_Lover), where it is twice as likely to sip nectar and gather twice as much nectar. It also contributes twice as much to the planter's growth.
+* Nectar cannot be collected from the [Ant Field](ant-field.md) although Chicken announced that Ant Field contains Invigorating Nectar.
   * Likewise, nectar cannot be collected from the [Hub Field](hub-field.md), though a glitch allowed planters to be placed there.
     * As such, harvesting a planter in this field grants Comforting Nectar, though abusing this glitch may result in having your account flagged.

@@ -14,15 +14,15 @@ tags: ["Shops", "Locations", "Red"]
 </div>
 </aside>
 
-The **Red HQ** is a large, red building with a portal, a shop, and other features. It is located next to the [Rose Field](rose-field.md) and near the [Special Sprout Summoner](special-sprout-summoner.md). It has a [Riley Bee](riley-bee.md) model above the entrance. To enter, the player must have discovered 4 different red [bee](bees.md) types. The Red HQ is the red counterpart to the [Blue HQ](blue-hq.md).
+The **Red HQ** is a large, red building with a portal, a shop, and other features. It is located next to the [Rose Field](rose-field.md) and near the [Special Sprout Summoner](special-sprout-summoner.md). It has a [Crimson Captain Bee](riley-bee.md) model above the entrance. To enter, the player must have discovered 4 different red [bee](bees.md) types. The Red HQ is the red counterpart to the [Blue HQ](blue-hq.md).
 
-On the roof, there is an enlarged [Scythe](scythe.md). Unlike the actual Scythe, the one on the Red HQ doesn't emit flame particles.
+On the roof, there is an enlarged [Crimson Cutter](scythe.md). Unlike the actual Crimson Cutter, the one on the Red HQ doesn't emit flame particles.
 
 ## Interior
 
 On the first floor, there are five things that can be interacted with:
 
-* A [Red Teleporter](red-teleporter.md) that can teleport the player to the rock behind [Science Bear](science-bear.md).
+* A [Red Teleporter](red-teleporter.md) that can teleport the player to the rock behind [Professor Buck](science-bear.md).
 * The [Red Field Booster](red-field-booster.md) that gives a 15-minute boost for either the [Mushroom Field](mushroom-field.md) (3x), [Strawberry Field](strawberry-field.md) (1x), [Rose Field](rose-field.md) (1x), or the [Pepper Patch](pepper-patch.md) (1x).
 * The All-Time Top Red Collectors and Daily Top Red Collectors [leaderboards](leaderboards.md), which show the top 100 players who have collected the most red pollen and the top 100 players who have collected the most red pollen in a day respectively.
 * A set of red [items](items.md) for sale. (See the 'Store' section below.)
@@ -35,7 +35,7 @@ There is a [ticket](ticket.md) token hidden near the back of the ceiling visible
 
 The player may need boots and/or the parachute/glider for some of these.
 
-The player can climb two ladders to reach the other sections of the HQ. The first ladder leads to a [royal jelly](royal-jelly.md) token on the roof next to the base, as well as the [Strawberry Dispenser](strawberry-dispenser.md) and the [Red Extract Dispenser](red-extract-dispenser.md), which gives 10 [Red Extracts](red-extract.md) plus one for each red bee every 8 hours. The second ladder leads to the top, where the player will find the Top Riley Bee Helpers Leaderboard and [Gifted Riley Bee](gifted-riley-bee.md), who requires a [translator](translator.md) to be able to be communicated with. After the player gets a translator from Science Bear and uses it on Gifted Riley Bee, they can complete [quests](quests.md) for them. The player will also find the [code](codes.md) "ROOF" on the back side of the white facade, near the large Scythe.
+The player can climb two ladders to reach the other sections of the HQ. The first ladder leads to a [royal serum](royal-jelly.md) token on the roof next to the base, as well as the [Strawberry Dispenser](strawberry-dispenser.md) and the [Red Jam Dispenser](red-extract-dispenser.md), which gives 10 [Red Jams](red-extract.md) plus one for each red bee every 8 hours. The second ladder leads to the top, where the player will find the Top Crimson Captain Bee Helpers Leaderboard and [Blessed Crimson Captain Bee](gifted-riley-bee.md), who requires a [translator](translator.md) to be able to be communicated with. After the player gets a translator from Professor Buck and uses it on Blessed Crimson Captain Bee, they can complete [quests](quests.md) for them. The player will also find the [code](codes.md) "ROOF" on the back side of the white facade, near the large Crimson Cutter.
 
 ## Store
 
@@ -52,23 +52,23 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="scythe.html">Scythe</a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="scythe.html">Crimson Cutter</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>3,500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
 <td>Collects 8 <a href="pollen.html">pollen</a> from a line of 7 patches in 0.47 seconds. Collects ×2 from red flowers.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="dark-scythe.html">Dark Scythe</a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="dark-scythe.html">Scorching Hot Scythe</a>
 </div></td>
-<td>250 <a href="gifted-riley-bee.html">Gifted Riley Bee</a> quests completed<br/>
+<td>250 <a href="gifted-riley-bee.html">Blessed Crimson Captain Bee</a> quests completed<br/>
 <p><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="2,500,000,000,000">2.5T</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<img alt="Red Extract" height="25" src="img/Red_Extract.png" width="25"/>1,500 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
+<img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>1,500 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>200 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
-<img alt="Hard Wax" height="25" src="img/Hard_Wax.png" width="25"/>100 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a><br/>
-<img alt="Caustic Wax" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Caustic Waxes</span></a><br/>
-<img alt="Super Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Super Smoothies</span></a><br/>
-<img alt="Invigorating Vial" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="invigorating-vial.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Invigorating Vials</span></a>
+<img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>100 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
+<img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
+<img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
+<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="invigorating-vial.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Invigorating Vials</span></a>
 </p>
 </td>
 <td>Harvest flames to unlock their dark potential. Tend a violent field of violet fire to enhance your Super-Crit power and Red Ability Conversion
@@ -85,14 +85,14 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Red Port-O-Hive" data-image-key="Red_Port-O-Hive.png" data-image-name="Red Port-O-Hive.png" data-relevant="1" height="80" src="img/Red_Port-O-Hive.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="red-port-o-hive.html">Red Port-O-Hive</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Flaming Backpack" data-image-key="Red_Port-O-Hive.png" data-image-name="Red Port-O-Hive.png" data-relevant="1" height="80" src="img/Red_Port-O-Hive.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="red-port-o-hive.html">Flaming Backpack</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>12,500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Red Extract" height="25" src="img/Red_Extract.png" width="25"/>2 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
-<img alt="Soft Wax" height="25" src="img/Soft_Wax.png" width="25"/>2 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a>
+<p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>2 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
+<img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>2 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a>
 </p>
 </td>
-<td>A Port-O-Hive dipped in shiney <i>[sic]</i> red paint.
+<td>A Port-O-Jar dipped in shiney <i>[sic]</i> red paint.
 <ul><li>+375,000 Capacity.</li>
 <li>+150% <a href="system-page.html#Convert_Rate">Convert Rate</a>.</li>
 <li>+10% <a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a>.</li>
@@ -111,16 +111,16 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Fire Mask" data-image-key="Fire_Mask.png" data-image-name="Fire Mask.png" data-relevant="1" height="80" src="img/Fire_Mask.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="fire-mask.html">Fire Mask</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Scorching Visor" data-image-key="Fire_Mask.png" data-image-name="Fire Mask.png" data-relevant="1" height="80" src="img/Fire_Mask.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="fire-mask.html">Scorching Visor</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>500 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/>
-<img alt="Red Extract" height="25" src="img/Red_Extract.png" width="25"/>50 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
-<img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>25 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a><br/>
-<img alt="Glue" height="25" src="img/Glue.png" width="25"/>15 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+<img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>50 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
+<img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>25 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
+<img alt="Taffy" height="25" src="img/Glue.png" width="25"/>15 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </p>
 </td>
-<td>Ignite your mind to enhance your Red bees.
+<td>Ember Burst your mind to enhance your Red bees.
 <ul><li>[Hat]</li>
 <li>x1.5 Red Pollen.</li>
 <li>+15% Instant Red Conversion.</li>
@@ -129,14 +129,14 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <li>+15% Red Bee Attack.</li>
 <li>+35% Defense.</li>
 <li>+15% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>.</li>
-<li><a href="passive-abilities.html#Ignite">+Passive: Ignite</a>.</li></ul>
+<li><a href="passive-abilities.html#Ignite">+Passive: Ember Burst</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Red Guard" data-image-key="Red_Guard.png" data-image-name="Red Guard.png" data-relevant="1" height="80" src="img/Red_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="red-guard.html">Red Guard</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Scarlet Pauldron" data-image-key="Red_Guard.png" data-image-name="Red Guard.png" data-relevant="1" height="80" src="img/Red_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="red-guard.html">Scarlet Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>750,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>50 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/>
-<img alt="Royal Jelly" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a><br/>
+<img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>1 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stinger</span></a>
 </p>
 </td>
@@ -148,16 +148,16 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <li>+1 <a href="system-page.html#Red_Attack">Red Bee Attack</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Elite Red Guard" data-image-key="Elite_Red_Guard.png" data-image-name="Elite Red Guard.png" data-relevant="1" height="80" src="img/Elite_Red_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="elite-red-guard.html">Elite Red Guard</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Royal Scarlet Pauldron" data-image-key="Elite_Red_Guard.png" data-image-name="Elite Red Guard.png" data-relevant="1" height="80" src="img/Elite_Red_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="elite-red-guard.html">Royal Scarlet Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Red Extract" height="25" src="img/Red_Extract.png" width="25"/>3 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
+<p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>3 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
 <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>50 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/>
-<img alt="Royal Jelly" height="25" src="img/Royal_Jelly.png" width="25"/>5 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jellies</span></a><br/>
+<img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>5 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>5 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a>
 </p>
 </td>
-<td>A Red Guard reserved for the most dedicated Red Beekeepers.
+<td>A Scarlet Pauldron reserved for the most dedicated Red Beekeepers.
 <ul><li>[Left Shoulder]</li>
 <li>+75,000 Capacity.</li>
 <li>+25% Red Pollen.</li>
@@ -166,12 +166,12 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <li>+1 Red Bee Attack.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Riley Guard" data-image-key="Riley_Guard.png" data-image-name="Riley Guard.png" data-relevant="1" height="80" src="img/Riley_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="riley-guard.html">Riley Guard</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Briar Pauldron" data-image-key="Riley_Guard.png" data-image-name="Riley Guard.png" data-relevant="1" height="80" src="img/Riley_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="riley-guard.html">Briar Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>30,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Red Extract" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
+<p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
 <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>100 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/>
-<img alt="Glue" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a><br/>
+<img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>25 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a>
 </p>
 </td>
@@ -195,33 +195,33 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="red-clay-planter.html"><span class="color-template color-template-red-clay-planter color-template-background-clip">Red Clay Planter</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="red-clay-planter.html"><span class="color-template color-template-red-clay-planter color-template-background-clip">Crimson Crackpot</span></a>
 </div></td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>10,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a><br/>
-<img alt="Red Extract" height="25" src="img/Red_Extract.png" width="25"/>15 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
-<img alt="Soft Wax" height="25" src="img/Soft_Wax.png" width="25"/>20 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Waxes</span></a>
+<p><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
+<img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>15 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
+<img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>20 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a>
 </p>
 </td>
-<td>Alone, grows in about 6 hours. Stores around 3 million Pollen. Grants bonus Red Extracts and Waxes.
+<td>Alone, grows in about 6 hours. Stores around 3 million Pollen. Grants bonus Red Jams and Resins.
 <ul><li>Grows up to 25% faster in fields with Red flowers.</li>
 <li>Gives 50% bonus Red pollen from harvests</li>
 <li>Red Bees are 25% more likely to sip Nectar from this.</li>
 <li>Grants +20% Invigorating and Satisfying Nectar</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="heat-treated-planter.html"><span class="color-template color-template-heat-treated-planter color-template-background-clip">Heat-Treated Planter</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="heat-treated-planter.html"><span class="color-template color-template-heat-treated-planter color-template-background-clip">Molten Melting Pot</span></a>
 </div></td>
-<td>150 <a href="gifted-riley-bee.html">Gifted Riley Bee</a> quests completed<br/>
+<td>150 <a href="gifted-riley-bee.html">Blessed Crimson Captain Bee</a> quests completed<br/>
 <p><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="750,000,000,000">750B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>75 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a><br/>
-<img alt="Red Extract" height="25" src="img/Red_Extract.png" width="25"/>750 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Extracts</span></a><br/>
-<img alt="Hard Wax" height="25" src="img/Hard_Wax.png" width="25"/>150 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Waxes</span></a><br/>
-<img alt="Swirled Wax" height="25" src="img/Swirled_Wax.png" width="25"/>25 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Swirled Waxes</span></a><br/>
+<img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>75 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
+<img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>750 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
+<img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>150 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
+<img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>25 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>1 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentine</span></a>
 </p>
 </td>
-<td>Alone, grows in about 12 hours. Stores around 10 billion Pollen. Grants Red Extracts and Enzymes.
+<td>Alone, grows in about 12 hours. Stores around 10 billion Pollen. Grants Red Jams and Catalyst.
 <ul><li>Grows up to 50% faster in fields with Red flowers.</li>
 <li>Gives 50% bonus Red pollen from harvests</li>
 <li>Red Bees are 50% more likely to sip Nectar from this.</li>
@@ -235,14 +235,14 @@ The [music](music.md) here is "Vendor", which also plays inside the [Noob Shop](
 
 ## Trivia
 
-* [Rogue Vicious Bee](rogue-vicious-bee.md) can target the player if they are close enough to the wall, next to the Rose Field.
-* The Dark Scythe is currently the most expensive item able to be bought in the Red HQ.
+* [Rogue Spiked Bee](rogue-vicious-bee.md) can target the player if they are close enough to the wall, next to the Rose Field.
+* The Scorching Hot Scythe is currently the most expensive item able to be bought in the Red HQ.
 * After the 2019-04-05 update, a glass roof was added, preventing players from jumping out from the side and into the Rose Field. As of the 2019-09-28 update, the roof is no longer there, due to a new mechanic that teleported players back to spawn if they entered a restricted area.
-  * Bees (including Gifted Riley Bee) had no wings when viewed through the roof. This was because transparent parts seen through glass materials do not display properly, similar to the glass of the [Porcelain Dipper](porcelain-dipper.md).
+  * Bees (including Blessed Crimson Captain Bee) had no wings when viewed through the roof. This was because transparent parts seen through glass materials do not display properly, similar to the glass of the [Grandmaster's Dipper](porcelain-dipper.md).
 * Moving into the red field booster just as the shop was opened would cause the Shop Trap glitch.
   * The only way to fix this is to rejoin the game.
-* If the player uses Shift-Lock, they have the ability to look through the white wall behind the Dark Scythe, revealing a pad with the number 250 on it.
-* There is a [Loaded Dice](loaded-dice.md) token on the far end of the roof near [Robo Bear](robo-bear.md) which the player can obtain by jumping on top of the Top Riley Bee Helpers, then jumping onto the roof, and then walk/glide to the token.
+* If the player uses Shift-Lock, they have the ability to look through the white wall behind the Scorching Hot Scythe, revealing a pad with the number 250 on it.
+* There is a [Loaded Dice](loaded-dice.md) token on the far end of the roof near [M0U23](robo-bear.md) which the player can obtain by jumping on top of the Top Crimson Captain Bee Helpers, then jumping onto the roof, and then walk/glide to the token.
   * Before Beesmas 2022, this token was on a rock next to the roof that the player could climb using Shift-Lock.
 * The Red HQ is also known as the "Red Clubhouse." If the player does not have 4 red bee types discovered, the top of their screen will say, "Discover 4 Red Bee types to enter the **Red Clubhouse**."
 
@@ -258,17 +258,17 @@ The [music](music.md) here is "Vendor", which also plays inside the [Noob Shop](
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Basic Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Treat Shop</a> • <a href="gumdrop-shop.html">Gumdrop Shop</a> • <a href="royal-jelly-shop.html">Royal Jelly Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Magic Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <strong class="mw-selflink selflink">Red HQ</strong> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">Robo Bear's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <strong class="mw-selflink selflink">Red HQ</strong> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Basic Bee Gate</a> • <a href="brave-bee-gate.html">Brave Bee Gate</a> • <a href="honey-bee-gate.html">Honey Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lion Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Windy Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Jelly Dispenser</a> • <a href="treat-dispenser.html">Treat Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Extract Dispenser</a> • <a href="red-extract-dispenser.html">Red Extract Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Glue Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <a href="treat-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -278,15 +278,15 @@ The [music](music.md) here is "Vendor", which also plays inside the [Noob Shop](
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Bucko Bee Helpers • Top Riley Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Brown Bear Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest Robo Bear Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Gummy Bear's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Vicious Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Gummy Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Beesmas Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Onett's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Gummy Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

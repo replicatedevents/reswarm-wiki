@@ -34,7 +34,7 @@ If a player is unable to receive trading requests, the requester will receive on
 
 There are also many other notifications that can pop up, which can be viewed below.
 
-Onett may decide to disable trading for any number of reasons for a period of time. During this period, no player can request a trade or use the [Public Sticker Board](public-sticker-board.md). This has been observed a number of times:
+Chicken may decide to disable trading for any number of reasons for a period of time. During this period, no player can request a trade or use the [Public Sticker Board](public-sticker-board.md). This has been observed a number of times:
 
 * Trading was disabled for short periods to fix bugs when it was first introduced, on January 13 and January 16, 2024.
 * The first long period started on September 26, 2025, and was fully re-enabled on December 28, 2025, lasting 93 days.

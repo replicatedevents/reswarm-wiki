@@ -155,7 +155,7 @@ Show/hide tables
 <td>+4.6%
 </td></tr></tbody></table>
 
-### +Blue Bomb Pollen%
+### +Blue Blast Pollen%
 
 *Note that this stat may be displayed as its rounded value in-game. It is not rounded internally, however.*
 
@@ -2695,7 +2695,7 @@ Show/hide tables
 <td>+8.8%
 </td></tr></tbody></table>
 
-### +Blue Bomb Pollen%
+### +Blue Blast Pollen%
 
 *Note that this stat may be displayed as its rounded value in-game. It is not rounded internally, however.*
 
@@ -3363,7 +3363,7 @@ Show/hide tables
 <td>+1.8%
 </td></tr></tbody></table>
 
-### +Blue Bomb Pollen%
+### +Blue Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

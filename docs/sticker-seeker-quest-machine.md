@@ -17,7 +17,7 @@ Due to the nature of the information, details may be inaccurate or outdated.
 
 The **Sticker-Seeker Quest Machine** is a [quest giver](quest-givers.md) in the [Hive Hub](hive-hub.md). To interact with it, the player must own and have the [Sticker-Seeker](sticker-seeker.md) equipped. The player must also have a total of 15 bees hatched to interact with the machine.
 
-Similar to [Brown Bear](brown-bear.md), [Polar Bear](polar-bear.md), [Honey Bee](honey-bee-npc.md), [Gifted Riley Bee](gifted-riley-bee.md), and [Gifted Bucko Bee](gifted-bucko-bee.md), it can give infinite quests, with extra rewards at certain milestones, up to the 1000th quest.
+Similar to [Ted](brown-bear.md), [Chef Penny](polar-bear.md), [Nectar Bee](honey-bee-npc.md), [Blessed Crimson Captain Bee](gifted-riley-bee.md), and [Blessed Cobalt Captain Bee](gifted-bucko-bee.md), it can give infinite quests, with extra rewards at certain milestones, up to the 1000th quest.
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/Sticker-Seeker_Quest_Machine.png" width="480"/><figcaption>The Sticker-Seeker Quest Machine and its leaderboard.</figcaption></figure>
 
@@ -320,7 +320,7 @@ Below is a list of all possible requirements, along with its minimum rank requir
 <td>4
 </td></tr>
 <tr>
-<td>Collect a Sticker from <a href="wild-windy-bee.html">Wild Windy Bee</a>.</td>
+<td>Collect a Sticker from <a href="wild-windy-bee.html">Wild Gale Bee</a>.</td>
 <td>35</td>
 <td>4
 </td></tr>
@@ -359,18 +359,18 @@ Every quest reward always includes (assuming X is the quest's rank, clamped betw
 
 * \(\left\lfloor {\frac {P(X)\times 2}{50000}}\right\rfloor \times 50000\) [Honey](honey.md), where \(P(X)\) is the amount of pollen the player collected to finish the quest
 * \(\min(1+\left\lfloor {\frac {X}{100}}\right\rfloor ,5)\) [Tickets](ticket.md)
-* \(\max(\left\lfloor {\frac {X}{4}}\right\rfloor ,1)\) [Royal Jellies](royal-jelly.md)
+* \(\max(\left\lfloor {\frac {X}{4}}\right\rfloor ,1)\) [Royal Serums](royal-jelly.md)
 * One of:
-  * 1 [Soft Wax](soft-wax.md)
-  * 1 [Neonberry](neonberry.md)
-  * 1 [Micro-Converter](micro-converter.md)
+  * 1 [Soft Resin](soft-wax.md)
+  * 1 [Glowberry](neonberry.md)
+  * 1 [Pocket Converter](micro-converter.md)
   * 1 [Field Dice](field-dice.md)
-  * 3 [Whirligigs](whirligig.md)
+  * 3 [Pinwheels](whirligig.md)
 * A random [Sticker](sticker.md)
 
 There are also multiple quest milestones, which gives extra rewards like certain Stickers, [Eggs](egg.md) and [Sticker Planters](sticker-planter.md) for completing them.
 
-If a [Sticker Planter](sticker-planter.md) is not guaranteed from reaching a quest milestone, the player also has a 2 to 5% chance to receive a [Sticker Planter](sticker-planter.md) from the quest. The chance increases quadratically from rank 1 to 500, where it maxes out at 5%. More specifically, the formula for determining the probability of a quest giving the player a [Sticker Planter](sticker-planter.md) is \(2\%+3\%\times {({\frac {X-1}{499}})}^{2}\), where X is the quest's rank.
+If a [Sticker Stash](sticker-planter.md) is not guaranteed from reaching a quest milestone, the player also has a 2 to 5% chance to receive a [Sticker Stash](sticker-planter.md) from the quest. The chance increases quadratically from rank 1 to 500, where it maxes out at 5%. More specifically, the formula for determining the probability of a quest giving the player a [Sticker Stash](sticker-planter.md) is \(2\%+3\%\times {({\frac {X-1}{499}})}^{2}\), where X is the quest's rank.
 
 ### Sticker reward
 
@@ -531,7 +531,7 @@ Show/hide table
 <td colspan="2">0.4
 </td></tr>
 <tr>
-<td>4-Pronged Vector Bee
+<td>4-Pronged Prism Bee
 </td>
 <td>30
 </td>
@@ -962,7 +962,7 @@ Show/hide table
 <td>6.074%
 </td></tr>
 <tr>
-<td>4-Pronged Vector Bee
+<td>4-Pronged Prism Bee
 </td>
 <td>-
 </td>
@@ -1309,12 +1309,12 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>75
 </td>
-<td><img alt="Diamond Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Egg</span></a>
+<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>100
 </td>
-<td><img alt="Gifted Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Gifted Silver Egg</span></a>
+<td><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
 </td></tr>
 <tr>
 <td>110
@@ -1324,12 +1324,12 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>150
 </td>
-<td><img alt="Gifted Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Gifted Gold Egg</span></a>
+<td><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>200
 </td>
-<td><img alt="Gifted Diamond Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Gifted Diamond Egg</span></a>
+<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>210
@@ -1349,7 +1349,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>400
 </td>
-<td><img alt="Star Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Star Egg</span></a>
+<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
 </td></tr>
 <tr>
 <td>410
@@ -1359,7 +1359,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>500
 </td>
-<td><img alt="Gifted Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Gifted Mythic Egg</span></a>
+<td><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td>510
@@ -1369,7 +1369,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>600
 </td>
-<td><img alt="Gifted Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Gifted Silver Eggs</span></a>
+<td><img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Eggs</span></a>
 </td></tr>
 <tr>
 <td>610
@@ -1379,12 +1379,12 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>700
 </td>
-<td><img alt="Gifted Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Gifted Gold Eggs</span></a>
+<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Eggs</span></a>
 </td></tr>
 <tr>
 <td>800
 </td>
-<td><img alt="Gifted Diamond Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Gifted Diamond Eggs</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Diamond Eggs</span></a>
 </td></tr>
 <tr>
 <td>900
@@ -1394,10 +1394,10 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>1000
 </td>
-<td><img alt="Gifted Mythic Egg" height="25" src="img/Gifted_Mythic_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Gifted Mythic Eggs</span></a>
+<td><img alt="Blessed Mythic Egg" height="25" src="img/Gifted_Mythic_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Eggs</span></a>
 </td></tr></tbody></table>
 
-### Sticker Planter Milestones
+### Sticker Stash Milestones
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -1408,107 +1408,107 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>11
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>33
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>55
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>77
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>99
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>111
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>133
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>144
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>155
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>166
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>199
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>222
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>2 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>2 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
 </td></tr>
 <tr>
 <td>244
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>255
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>266
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>277
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>333
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>3 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>3 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
 </td></tr>
 <tr>
 <td>411
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planter</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a>
 </td></tr>
 <tr>
 <td>422
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>2 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>2 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
 </td></tr>
 <tr>
 <td>444
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>4 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>4 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
 </td></tr>
 <tr>
 <td>555
 </td>
-<td><img alt="Sticker Planter" height="25" src="img/Sticker_Planter.png" width="25"/>5 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>5 <a href="sticker-planter.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
 </td></tr></tbody></table>
 
 ### Sticker Milestones
@@ -1580,7 +1580,7 @@ All known quest milestones are shown in the tables below.
 ## Trivia
 
 * It is the only [Quest Giver](quest-givers.md) that does not have any dialogue and does not notify to talk to the Machine again after quest completion.
-* The Sticker Quest Giver is the fourth randomized [Quest Giver](quest-givers.md) to give [eggs](egg.md) at certain milestones, the other three being [Gifted Riley Bee](gifted-riley-bee.md), [Gifted Bucko Bee](gifted-bucko-bee.md), and [Brown Bear](brown-bear.md).
+* The Sticker Quest Giver is the fourth randomized [Quest Giver](quest-givers.md) to give [eggs](egg.md) at certain milestones, the other three being [Blessed Crimson Captain Bee](gifted-riley-bee.md), [Blessed Cobalt Captain Bee](gifted-bucko-bee.md), and [Ted](brown-bear.md).
 * The quests it gives always includes the requirements "Collect {amount} of Pollen using [Sticker-Seeker](sticker-seeker.md)," and "Find 2-7 Seeker-Stickers hidden in {zones}."
 * Sometimes, a quest requirement can get so long you can’t see part of it.
   * Progressing in the requirement a bit may fix this problem.
@@ -1603,17 +1603,17 @@ Your Sticker-Seeker quest is in progress… (if you have not yet completed the q
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Basic Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Treat Shop</a> • <a href="gumdrop-shop.html">Gumdrop Shop</a> • <a href="royal-jelly-shop.html">Royal Jelly Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Magic Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Dapper Bear's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">Robo Bear's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Basic Bee Gate</a> • <a href="brave-bee-gate.html">Brave Bee Gate</a> • <a href="honey-bee-gate.html">Honey Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lion Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Windy Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Jelly Dispenser</a> • <a href="treat-dispenser.html">Treat Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Extract Dispenser</a> • <a href="red-extract-dispenser.html">Red Extract Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Glue Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <a href="treat-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -1623,15 +1623,15 @@ Your Sticker-Seeker quest is in progress… (if you have not yet completed the q
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Bucko Bee Helpers • Top Riley Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Brown Bear Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest Robo Bear Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Gummy Bear's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Vicious Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Gummy Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <strong class="mw-selflink selflink">Sticker-Seeker Quest Machine</strong></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <strong class="mw-selflink selflink">Sticker-Seeker Quest Machine</strong></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Beesmas Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Onett's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Gummy Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

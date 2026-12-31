@@ -1,19 +1,19 @@
 ---
-title: "Fuzzy Bee"
+title: "Fluffy Bee"
 tags: ["Bees", "Mythic", "Colorless"]
 ---
 
-# Fuzzy Bee
+# Fluffy Bee
 
 <div class="bee-infobox bee-rarity-mythic">
-<div class="bee-infobox-title">Fuzzy Bee</div>
+<div class="bee-infobox-title">Fluffy Bee</div>
 <div class="bee-infobox-tabs">
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
-<div class="bee-infobox-image bee-tab-original"><img alt="Fuzzy Bee" src="img/Fuzzy_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Fuzzy Bee" src="img/Gifted_Fuzzy_Bee.png" width="150"></div>
+<label for="bee-tab-gifted">Blessed</label>
+<div class="bee-infobox-image bee-tab-original"><img alt="Fluffy Bee" src="img/Fuzzy_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Fluffy Bee" src="img/Gifted_Fuzzy_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"This unkempt ball of fluff is actually a bee. Its fur aids in the pollination of flowers."</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Mythic</span></div>
@@ -30,30 +30,30 @@ tags: ["Bees", "Mythic", "Colorless"]
 </div>
 </div>
 
-**Fuzzy Bee** is a Colorless [Mythic bee](bees-mythic.md).
+**Fluffy Bee** is a Colorless [Mythic bee](bees-mythic.md).
 
-Fuzzy Bee's favorite treat is [Pineapples](pineapple.md).
+Fluffy Bee's favorite sweet is [Pineapples](pineapple.md).
 
-Fuzzy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Pepper Patch](pepper-patch.md).
+Fluffy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Pepper Patch](pepper-patch.md).
 
 ## Stats
 
 * Collects 100 [Pollen](pollen.md) in 6 seconds.
 * Makes 40 [Honey](honey.md) in 6 seconds.
 * +150% [Energy](energy.md), -15% [Movespeed](stats.md#Speed), -50% gather and convert speed, -40 [Convert Amount](system-page.md#Convert_Amount), +90 [Gather Amount](stats.md#Gather_Amount), +2 [Attack](stats.md#Attack).
-* 🌟[Gifted Hive Bonus](gifted-bee.md): x1.1 [Bomb Power](system-page.md#Bomb_Pollen).
+* 🌟[Blessed Hive Bonus](gifted-bee.md): x1.1 [Blast Power](system-page.md#Bomb_Pollen).
 
 ### Abilities
 
-* <img alt="Fuzz Bombs" src="img/Fuzz_Bombs.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fuzz Bombs](ability-tokens.md#Fuzz_Bombs)** Spawns 2 (+1 every 5 bee lvls) fuzz bombs that wander the [Field](fields.md) for 8 seconds. Catching them collects pollen and [Pollinates](pollination.md) nearby [Flowers](flowers.md). The amount of pollen collected scales with buzz bomb multipliers and bee Level.
-* <img alt="Buzz Bomb+" src="img/Buzz_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Buzz Bomb+](ability-tokens.md#Bomb)** Collects 7 pollen from 29 surrounding flowers (+10% pollen per Level). This combined with other bombs will increase power.
-* <img alt="Pollen Haze" src="img/Pollen_Haze.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Gifted Ability: Pollen Haze](ability-tokens.md#Pollen_Haze)** Summons a yellow haze over the field for 30s that pollinates up to 30 random flowers every second and improves flower growth rate. Bomb Tokens within the haze are automatically collected and pollinate flowers. If there has been a Pollen Haze over the field within the last 3 minutes, this summons fuzz bombs instead.
-* **[Passive: Fuzzy Coat](passive-abilities.md#Fuzzy_Coat)** This bee may pollinate up to 5 nearby flowers (9 if gifted) every time it gathers. Pollinated flowers are temporarily upgraded to grant and store more pollen and grow faster. Lower tier flowers have a higher chance of being pollinated.
+* <img alt="Fluff Balls" src="img/Fuzz_Bombs.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fluff Balls](ability-tokens.md#Fuzz_Bombs)** Spawns 2 (+1 every 5 bee lvls) fluff balls that wander the [Field](fields.md) for 8 seconds. Catching them collects pollen and [Pollinates](pollination.md) nearby [Flowers](flowers.md). The amount of pollen collected scales with pollen blast multipliers and bee Level.
+* <img alt="Pollen Blast+" src="img/Buzz_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast+](ability-tokens.md#Bomb)** Collects 7 pollen from 29 surrounding flowers (+10% pollen per Level). This combined with other bombs will increase power.
+* <img alt="Pollen Mist" src="img/Pollen_Haze.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Pollen Mist](ability-tokens.md#Pollen_Haze)** Summons a yellow haze over the field for 30s that pollinates up to 30 random flowers every second and improves flower growth rate. Blast Tokens within the haze are automatically collected and pollinate flowers. If there has been a Pollen Mist over the field within the last 3 minutes, this summons fluff balls instead.
+* **[Passive: Fluffy Coat](passive-abilities.md#Fuzzy_Coat)** This bee may pollinate up to 5 nearby flowers (9 if blessed) every time it gathers. Pollinated flowers are temporarily upgraded to grant and store more pollen and grow faster. Lower tier flowers have a higher chance of being pollinated.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Fuzzy Bee has a base pollen collection of <b>100 </b> in <b>6 seconds</b>. 
+<p>Fluffy Bee has a base pollen collection of <b>100 </b> in <b>6 seconds</b>. 
 </p><p>That's equivalent to 16.66667  per second. 
 </p><p>(<b>200 </b> in <b>6 seconds</b> with x2 Bee Pollen gamepass)
 </p>
@@ -69,8 +69,8 @@ Fuzzy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest]
 </td><td colspan="2">with Critical Hit
 </td></tr>
 <tr>
-<td>without Melody
-</td><td>with Melody
+<td>without Crescendo
+</td><td>with Crescendo
 </td></tr>
 <tr>
 <td>Single
@@ -107,7 +107,7 @@ Fuzzy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest]
 <table style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #FFB75E, #ED8F03); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Fuzzy Bee can make <b>40 <span typeof="mw:Error mw:File"></span></b> in <b>6 seconds</b>!
+<p>Fluffy Bee can make <b>40 <span typeof="mw:Error mw:File"></span></b> in <b>6 seconds</b>!
 </p><p>That's equivalent to <b>6.66667 <span typeof="mw:Error mw:File"></span> per second</b>.
 </p><p>(<b>40 <span typeof="mw:Error mw:File"></span> in 3 seconds</b> with x2 Honeymaking Speed)
 </p>
@@ -310,7 +310,7 @@ Fuzzy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest]
 </td><td>Base Probability
 </td><td>Probability of getting a particular mythic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Basic Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Basic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -322,7 +322,7 @@ Fuzzy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest]
 </td><td>1%
 </td><td>0.16667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Diamond Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Diamond Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
 </td><td>5%
 </td><td>0.83333%
 </td></tr><tr>
@@ -330,7 +330,7 @@ Fuzzy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest]
 </td><td>100%
 </td><td>16.66667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html">Royal Jelly</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html">Royal Serum</a>
 </td><td>0.004%
 </td><td>0.00067%
 </td></tr>
@@ -338,32 +338,32 @@ Fuzzy Bee likes the [Dandelion Field](dandelion-field.md) and [Pine Tree Forest]
 
 ## Stickers
 
-These are the stickers Fuzzy Bee can find for you. Odds are from the game's code.
+These are the stickers Fluffy Bee can find for you. Odds are from the game's code.
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Fuzz Bomb](img/Fuzz_Bomb.png){ width=40 } | [Fuzz Bomb](sticker.md) | Gathering in the [Bamboo Field](bamboo-field.md) | 1 in 100,000 per flower gathered |
-| ![Fuzz Bomb](img/Fuzz_Bomb.png){ width=40 } | [Fuzz Bomb](sticker.md) | Collecting (popping) a Fuzz Bombs token in the Bamboo Field | 1 in 10,000 per token |
-| ![Explosion](img/Explosion.png){ width=40 } | [Explosion](sticker.md) | Collecting one of its Bomb tokens | 1 in 100,000 per token |
+| ![Fuzz Blast](img/Fuzz_Bomb.png){ width=40 } | [Fuzz Blast](sticker.md) | Gathering in the [Bamboo Field](bamboo-field.md) | 1 in 100,000 per flower gathered |
+| ![Fuzz Blast](img/Fuzz_Bomb.png){ width=40 } | [Fuzz Blast](sticker.md) | Collecting (popping) a Fluff Balls token in the Bamboo Field | 1 in 10,000 per token |
+| ![Explosion](img/Explosion.png){ width=40 } | [Explosion](sticker.md) | Collecting one of its Blast tokens | 1 in 100,000 per token |
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).
 
 ## Trivia
 
-* This bee, [Buoyant Bee](buoyant-bee.md), and [Precise Bee](precise-bee.md) are the first Mythic bees to be added since the release of the original Mythic bees.
+* This bee, [Jester Bee](buoyant-bee.md), and [Sniper Bee](precise-bee.md) are the first Mythic bees to be added since the release of the original Mythic bees.
   * It's also the only Mythic bee to be introduced on its own.
-    * Additionally, Fuzzy Bee is the only Mythic bee to be added outside of Beesmas.
+    * Additionally, Fluffy Bee is the only Mythic bee to be added outside of Beesmas.
 * This bee is currently the only bee that can pollinate flowers without the help of a [Beequip](beequip.md).
 * This bee may like the Dandelion Field because [dandelions](https://en.wikipedia.org/wiki/Taraxacum) in real life are also soft and fuzzy.
-* This bee, [Shy Bee](shy-bee.md), [Ninja Bee](ninja-bee.md), and [Windy Bee](windy-bee.md) are the only bees with one skin color.
-* This bee, [Spicy Bee](spicy-bee.md), [Tadpole Bee](tadpole-bee.md), [Buoyant Bee](buoyant-bee.md) and [Digital Bee](digital-bee.md) all have four different [abilities](ability-tokens.md), the most for any [bee](bees.md) in the game.
-* The [Fuzzy Bee Egg](egg.md#Specific_Bee_Eggs) was the fifth specific bee egg that could have been bought for [Robux](robux-shop.md), after [Bear Bee](bear-bee.md), [Festive Bee](festive-bee.md), Windy Bee, and [Puppy Bee](puppy-bee.md) and before Precise Bee and Buoyant Bee.
-  * Fuzzy Bee was the first non-Event bee that could have been purchased with Robux.
-* Fuzz bombs can be popped by using petal Shurikens from the [Petal Wand](petal-wand.md) and [Petal Storm](passive-abilities.md#Petal_Storm), Windy Bee's [tornado](ability-tokens.md#Tornado), and Puppy Bee's [fetch ball](ability-tokens.md#Fetch).
-  * Any player can pop fuzz bombs, even if they were summoned by another player's Fuzzy Bee.
-* Fuzzy Bee is the only [hive](hive.md) bee that was introduced in 2020 (not counting [Digital Bee](digital-bee.md), as it wasn't usable until 2022).
-* Fuzzy Bee's Fuzz Bombs can pop bubbles when the fuzz bombs touch them.
-* There was a visual glitch that causes Fuzzy Bee to not have it's fur on it despite the fact it has it when you obtain it through Eggs or Royal Jelly (You will only see Fuzzy Bee's Body and face)
+* This bee, [Timid Bee](shy-bee.md), [Shinobi Bee](ninja-bee.md), and [Gale Bee](windy-bee.md) are the only bees with one skin color.
+* This bee, [Inferno Bee](spicy-bee.md), [Polliwog Bee](tadpole-bee.md), [Jester Bee](buoyant-bee.md) and [Cyber Bee](digital-bee.md) all have four different [abilities](ability-tokens.md), the most for any [bee](bees.md) in the game.
+* The [Fluffy Bee Egg](egg.md#Specific_Bee_Eggs) was the fifth specific bee egg that could have been bought for [Robux](robux-shop.md), after [Cub Bee](bear-bee.md), [Jolly Bee](festive-bee.md), Gale Bee, and [Doggy Bee](puppy-bee.md) and before Sniper Bee and Jester Bee.
+  * Fluffy Bee was the first non-Event bee that could have been purchased with Robux.
+* Fuzz bombs can be popped by using petal Shurikens from the [Petal Parasol](petal-wand.md) and [Petal Barrage](passive-abilities.md#Petal_Storm), Gale Bee's [tornado](ability-tokens.md#Tornado), and Doggy Bee's [fetch ball](ability-tokens.md#Fetch).
+  * Any player can pop fluff balls, even if they were summoned by another player's Fluffy Bee.
+* Fluffy Bee is the only [hive](hive.md) bee that was introduced in 2020 (not counting [Cyber Bee](digital-bee.md), as it wasn't usable until 2022).
+* Fluffy Bee's Fluff Balls can pop bubbles when the fluff balls touch them.
+* There was a visual glitch that causes Fluffy Bee to not have it's fur on it despite the fact it has it when you obtain it through Eggs or Royal Serum (You will only see Fluffy Bee's Body and face)
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -372,27 +372,27 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 <tr>
 <th class="NavCategory">Common &amp; Rare
 </th>
-<td class="NavLinks NavLinksRare"><b><img alt="Basic Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Basic Bee</a> • <img alt="Bomber Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Bomber Bee</a>  • <img alt="Brave Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Brave Bee</a> • <img alt="Bumble Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Bumble Bee</a> • <img alt="Cool Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Cool Bee</a> • <img alt="Hasty Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Hasty Bee</a> • <img alt="Looker Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Looker Bee</a> • <img alt="Rad Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Rad Bee</a> • <img alt="Rascal Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Rascal Bee</a> • <img alt="Stubborn Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Stubborn Bee</a></b>
+<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Groovy Bee</a> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Epic
 </th>
-<td class="NavLinks NavLinksEpic"><b><img alt="Bubble Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Bubble Bee</a> • <img alt="Bucko Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Bucko Bee</a> • <img alt="Commander Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Commander Bee</a> • <img alt="Demo Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Demo Bee</a> • <img alt="Exhausted Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Exhausted Bee</a> • <img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a> • <img alt="Frosty Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Frosty Bee</a> • <img alt="Honey Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Honey Bee</a> • <img alt="Rage Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Rage Bee</a> • <img alt="Riley Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Riley Bee</a> • <img alt="Shocked Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Shocked Bee</a></b>
+<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Legendary
 </th>
-<td class="NavLinks NavLinksLegend"><b><img alt="Baby Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Baby Bee</a> • <img alt="Carpenter Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Carpenter Bee</a> • <img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a> • <img alt="Diamond Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Diamond Bee</a> • <img alt="Lion Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lion Bee</a> • <img alt="Music Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Music Bee</a> • <img alt="Ninja Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Ninja Bee</a> • <img alt="Shy Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Shy Bee</a></b>
+<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Newborn Bee</a> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Timid Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mythic
 </th>
-<td class="NavLinks NavLinksMythic"><b><img alt="Buoyant Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Buoyant Bee</a> • <img alt="Fuzzy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <strong class="mw-selflink selflink">Fuzzy Bee</strong> • <img alt="Precise Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Precise Bee</a> • <img alt="Spicy Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Spicy Bee</a> • <img alt="Tadpole Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Tadpole Bee</a> • <img alt="Vector Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Vector Bee</a></b>
+<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <strong class="mw-selflink selflink">Fluffy Bee</strong> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Prism Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event
 </th>
-<td class="NavLinks NavLinksEvent"><b><img alt="Bear Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Bear Bee</a> • <img alt="Cobalt Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Cobalt Bee</a> • <img alt="Crimson Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Crimson Bee</a> • <img alt="Digital Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Digital Bee</a> • <img alt="Festive Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Festive Bee</a> • <img alt="Gummy Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Gummy Bee</a> • <img alt="Photon Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Photon Bee</a> • <img alt="Puppy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Puppy Bee</a> • <img alt="Tabby Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Tabby Bee</a> • <img alt="Vicious Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Vicious Bee</a> • <img alt="Windy Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Windy Bee</a></b>
+<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Cub Bee</a> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>
 
 ## All bees

@@ -1,15 +1,15 @@
 ---
-title: "Party Mega Mechsquito"
-tags: ["Mobs", "Robo Bear", "Robo Party", "Beesmas"]
+title: "Party Mega Buzzkill"
+tags: ["Mobs", "M0U23", "Robo Party", "Beesmas"]
 ---
 
-# Party Mega Mechsquito
+# Party Mega Buzzkill
 
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Party Mega Mechsquito</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Party Mega Buzzkill</h2>
 <figure class="pi-item pi-image">
-<img alt="Party Mega Mechsquito" src="img/mobs/Party_Mega_Mechsquito.png"/>
+<img alt="Party Mega Buzzkill" src="img/mobs/Party_Mega_Mechsquito.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -17,9 +17,9 @@ tags: ["Mobs", "Robo Bear", "Robo Party", "Beesmas"]
 </div>
 </aside>
 
-*Not to be confused with [Party Mechsquitos](party-mechsquito.md), the smaller counterparts of Party Mega Mechsquitos or the [Mega Mechsquito](mega-mechsquito.md), the normal version of these.*
+*Not to be confused with [Party Mechsquitos](party-mechsquito.md), the smaller counterparts of Party Mega Mechsquitos or the [Mega Buzzkill](mega-mechsquito.md), the normal version of these.*
 
-The **Party Mega Mechsquito** is one of the mobs exclusive to the Robo Party. It functions similarly to a regular [Mega Mechsquito](mega-mechsquito.md), but they roam around a field rather than spawning at the vicinity of the player. They first spawn on Rank 15 and continue to keep spawning in the following ranks. The Party Mega Mechsquitos, similarly to [Mega Mechsquitos,](mega-mechsquito.md) fly away whenever a player is near them. This is the explanation to why the player always keeps distance from them.
+The **Party Mega Buzzkill** is one of the mobs exclusive to the Robo Party. It functions similarly to a regular [Mega Buzzkill](mega-mechsquito.md), but they roam around a field rather than spawning at the vicinity of the player. They first spawn on Rank 15 and continue to keep spawning in the following ranks. The Party Mega Mechsquitos, similarly to [Mega Mechsquitos,](mega-mechsquito.md) fly away whenever a player is near them. This is the explanation to why the player always keeps distance from them.
 
 ## Health per Level
 
@@ -118,14 +118,14 @@ The **Party Mega Mechsquito** is one of the mobs exclusive to the Robo Party. It
 ## Drops
 
 * [Honey](honey.md) (Guaranteed)
-* [Royal Jelly](royal-jelly.md)
-* [Gumdrops](gumdrops.md)
-* [Micro-Converter](micro-converter.md)
+* [Royal Serum](royal-jelly.md)
+* [Fruit Drops](gumdrops.md)
+* [Pocket Converter](micro-converter.md)
 * [Robo Party Blessing](buffs-debuffs.md#From_Other)
 * [Pink Balloon](pink-balloon.md) (Uncommon)
 * [Red Balloon](red-balloon.md) (Rare)
 * [Honeysuckle](honeysuckle.md)
-* [Hard Wax](hard-wax.md)
+* [Hard Resin](hard-wax.md)
 * [Party Robo Bear Sticker](sticker.md#Sticker_Index) (Unbelievably Rare)
 
 ## Strategies
@@ -133,8 +133,8 @@ The **Party Mega Mechsquito** is one of the mobs exclusive to the Robo Party. It
 Since they are essentially the same as their normal counterparts, Mega Mechsquitos, the same methods used for them can be followed.
 
 * Party Mega Mechsquitos aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Party Mega Mechsquitos missing their attack.
-* Stand near the Party Mega Mechsquito, this will allow your bees to lock on to the Party Mega Mechsquito and quickly deal damage.
-* [Vicious Bee](vicious-bee.md) and [Windy Bee](windy-bee.md) provide excellent crowd control, especially since Party Mega Mechsquitos often come in pairs or packs. [Digital Bee](digital-bee.md) can also stun many Party Mega Mechsquitos at once and allow them to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack).
+* Stand near the Party Mega Buzzkill, this will allow your bees to lock on to the Party Mega Buzzkill and quickly deal damage.
+* [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control, especially since Party Mega Mechsquitos often come in pairs or packs. [Cyber Bee](digital-bee.md) can also stun many Party Mega Mechsquitos at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 * Unlike their normal counterparts, they stay in fields which can be used for the players advantage. Stand right outside the field they are in and your bees will attack it while it doesn't aim for you. Note that this can be a bit risky since they can hover around the other parts of the field and don't come close enough for your bees to target them.
 
 ## Trivia
@@ -154,12 +154,12 @@ Since they are essentially the same as their normal counterparts, Mega Mechsquit
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -179,14 +179,14 @@ Since they are essentially the same as their normal counterparts, Mega Mechsquit
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <strong class="mw-selflink selflink">Party Mega Mechsquito</strong></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <strong class="mw-selflink selflink">Party Mega Buzzkill</strong></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

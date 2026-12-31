@@ -11,13 +11,13 @@ Throughout the map, plenty of **Easter Eggs** can be found. Some of them have be
 
 [Codes](codes.md) or hints for codes have been scattered across the map. They are written in white and are usually in peculiar places. The codes and their hiding places are:
 
-## Puppy Bee with Reindeer Antlers and Festive Bee with Festive Wreath (Level 2)
+## Doggy Bee with Reindeer Antlers and Jolly Bee with Festive Wreath (Level 2)
 
 
 
-The Puppy Bee with the [Reindeer Antlers](reindeer-antlers.md) statue doesn't actually have the Antlers, but it's still called 'Puppy Bee with Reindeer Antlers' because of its nose. The Festive Bee with the [Festive Wreath](festive-wreath.md) was added when Part 2 of Beesmas 2020 came, and was right next to Puppy Bee with Reindeer Antlers.
+The Doggy Bee with the [Reindeer Antlers](reindeer-antlers.md) statue doesn't actually have the Antlers, but it's still called 'Doggy Bee with Reindeer Antlers' because of its nose. The Jolly Bee with the [Festive Wreath](festive-wreath.md) was added when Part 2 of Beesmas 2020 came, and was right next to Doggy Bee with Reindeer Antlers.
 
-The Puppy Bee with Reindeer Antlers and Festive Bee with Festive Wreath can be found behind the wall of the [Blue HQ](blue-hq.md) outside the map.
+The Doggy Bee with Reindeer Antlers and Jolly Bee with Festive Wreath can be found behind the wall of the [Blue HQ](blue-hq.md) outside the map.
 
 You can get to this by:
 
@@ -28,15 +28,15 @@ You can get to this by:
 
 ## Onett Statue
 
-The statue is one of the easiest easter eggs to find and can be found on the top of the rightmost [hive](hive.md) (6th hive). Behind him, there is a [Royal Jelly](royal-jelly.md). On his backpack you can see the number 38217, which is actually a code that will give you 5 tickets. You can get to him using a few methods.
+The statue is one of the easiest easter eggs to find and can be found on the top of the rightmost [hive](hive.md) (6th hive). Behind him, there is a [Royal Serum](royal-jelly.md). On his backpack you can see the number 38217, which is actually a code that will give you 5 tickets. You can get to him using a few methods.
 
 1. Using the [Yellow Cannon](yellow-cannon.md), [Red Cannon](red-cannon.md), or [Blue Cannon](blue-cannon.md) (only glider) in combination with the [parachute](parachute.md)/[glider](glider.md) to glide to the top of the hive.
 2. On very rare occasions the statue will fall to the ground, and actually could be found inside the honeycombs within the rightmost hive. Rarely, he can be found behind the 5-Bee Gate.
-3. You can jump on the Puppy Bee's tail on the [Ticket Tent](ticket-tent.md) or the Gifted Photon Bee on the ticket tent and jump on top of the hive if you have enough jump power or speed.
-4. You can jump in the Gummy Bee in [Gummy Bee Claimer](gummy-bee-egg-claim.md), and use the Glider to get on the hives.
+3. You can jump on the Doggy Bee's tail on the [Ticket Tent](ticket-tent.md) or the Blessed Electron Bee on the ticket tent and jump on top of the hive if you have enough jump power or speed.
+4. You can jump in the Jelly Bee in [Jelly Bee Claimer](gummy-bee-egg-claim.md), and use the Hang Glider to get on the hives.
 5. Jump and use glider from the coconut field to get on top of the hives.
 
-Unlike the Onett NPC found in the [Bear Gate](bear-gate.md), he cannot be interacted with.
+Unlike the Chicken NPC found in the [Bear Gate](bear-gate.md), he cannot be interacted with.
 
 ## Dancing Bear / Shadow Bear
 
@@ -44,7 +44,7 @@ Unlike the Onett NPC found in the [Bear Gate](bear-gate.md), he cannot be intera
 
 Main article: [Shadow Bear](shadow-bear.md)
 
-[Shadow Bear](shadow-bear.md) can be found under the platform [Onett](onett.md) (NPC) is located on. He looks the same as [Tunnel Bear](tunnel-bear.md), but he will not kill upon contact and is much bigger. In front of him is a [Diamond Egg](egg.md#Diamond_Egg) token you can collect, however, if the player touches the ground for long enough, the player will die. If you have enough speed, you can run across the floor without dying. This makes getting the Diamond Egg a challenge.
+[Shadow Bear](shadow-bear.md) can be found under the platform [Chicken](onett.md) (NPC) is located on. He looks the same as [Tunnel Bear](tunnel-bear.md), but he will not kill upon contact and is much bigger. In front of him is a [Crystal Egg](egg.md#Diamond_Egg) token you can collect, however, if the player touches the ground for long enough, the player will die. If you have enough speed, you can run across the floor without dying. This makes getting the Crystal Egg a challenge.
 
 If you have enough ping, you can hold jump as the floor only kills you after a set amount of time, which is increased by ping.
 
@@ -70,17 +70,17 @@ Something interesting is that bees also appear to freeze or go under hibernation
 
 <figure class="mw-halign-right" typeof="mw:Error mw:File"><figcaption></figcaption></figure>
 
-Inside the Honey Void, there is a drawing of the game. It sits roughly in the middle of this area. It is completely two dimensional; therefore, it can only be viewed from the front. It depicts a Bear, [Windy Bee](windy-bee.md), [Vicious Bee](vicious-bee.md), [Coconut Crab](coconut-crab.md), [Onett](onett.md) with a [Petal Wand](petal-wand.md) and [Petal Belt](petal-belt.md) and [Beekeeper's Mask](beekeeper-s-mask.md), [Basic Bee](basic-bee.md), [King Beetle](king-beetle.md) and [Stick Bug](stick-bug.md).
+Inside the Honey Void, there is a drawing of the game. It sits roughly in the middle of this area. It is completely two dimensional; therefore, it can only be viewed from the front. It depicts a Bear, [Gale Bee](windy-bee.md), [Spiked Bee](vicious-bee.md), [Coconut Crab](coconut-crab.md), [Chicken](onett.md) with a [Petal Parasol](petal-wand.md) and [Blossom Weaver's Sash](petal-belt.md) and [Apiarist's Veil](beekeeper-s-mask.md), [Starter Bee](basic-bee.md), [King Beetle](king-beetle.md) and [Stick Bug](stick-bug.md).
 
-### Vector Bee and Tadpole Bee Statues (Level 2)
+### Prism Bee and Polliwog Bee Statues (Level 2)
 
-In the same area as the strange drawing in the honey void, there are two bee models of a Tadpole Bee and a Vector Bee. They cannot be interacted with.
+In the same area as the strange drawing in the honey void, there are two bee models of a Polliwog Bee and a Prism Bee. They cannot be interacted with.
 
 
 
-## Windy Bee and Vicious Bee Statues (Level 2)
+## Gale Bee and Spiked Bee Statues (Level 2)
 
-If you go out of bounds to the right of the map, you will see a Vicious Bee and Windy Bee statue that are level 2. They cannot be interacted with.
+If you go out of bounds to the right of the map, you will see a Spiked Bee and Gale Bee statue that are level 2. They cannot be interacted with.
 
 
 
@@ -92,7 +92,7 @@ This Easter Egg is located outside the map next to the [Stump Field](stump-field
 
 ## Red HQ Room
 
-This room is hidden behind a wall in the [Red HQ](red-hq.md). When it was first added, the room had an unusable Red Extract dispenser. The room had a slight change in the 2021-12-26 update, and another change in the 2022-12-26 update. It cannot be accessed without the use of glitches.
+This room is hidden behind a wall in the [Red HQ](red-hq.md). When it was first added, the room had an unusable Red Jam dispenser. The room had a slight change in the 2021-12-26 update, and another change in the 2022-12-26 update. It cannot be accessed without the use of glitches.
 
 
 

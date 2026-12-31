@@ -1,19 +1,19 @@
 ---
-title: "Gummy Bee"
-tags: ["Bees", "Event", "Colorless", "Gummy Invasion", "Goo"]
+title: "Jelly Bee"
+tags: ["Bees", "Event", "Colorless", "Jelly Invasion", "Goo"]
 ---
 
-# Gummy Bee
+# Jelly Bee
 
 <div class="bee-infobox bee-rarity-event">
-<div class="bee-infobox-title">Gummy Bee</div>
+<div class="bee-infobox-title">Jelly Bee</div>
 <div class="bee-infobox-tabs">
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
-<div class="bee-infobox-image bee-tab-original"><img alt="Gummy Bee" src="img/Gummy_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Gummy Bee" src="img/Gifted_Gummy_Bee.png" width="150"></div>
+<label for="bee-tab-gifted">Blessed</label>
+<div class="bee-infobox-image bee-tab-original"><img alt="Jelly Bee" src="img/Gummy_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Jelly Bee" src="img/Gifted_Gummy_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"A squishy bee who's sweet as sugar. Covers flowers in goo to grant you bonus honey!"</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
@@ -30,28 +30,28 @@ tags: ["Bees", "Event", "Colorless", "Gummy Invasion", "Goo"]
 </div>
 </div>
 
-**Gummy Bee** is a Colorless [Event bee](bees-event.md). It can be purchased for 2,500 [Gumdrops](gumdrops.md) from the [Gummy Bee Claimer](gummy-bee-egg-claim.md).
+**Jelly Bee** is a Colorless [Event bee](bees-event.md). It can be purchased for 2,500 [Fruit Drops](gumdrops.md) from the [Jelly Bee Claimer](gummy-bee-egg-claim.md).
 
-Like all other Event bees, this bee does not have a favorite treat, and the only way to make it gifted is by feeding it a [Star Treat](star-treat.md), [Gingerbread Bears](gingerbread-bear.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](star-treat.md), [Gingerbread Cubs](gingerbread-bear.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Gummy Bee likes the [Pineapple Patch](pineapple-patch.md), [Mountain Top Field](mountain-top-field.md), and the [Stump Field](stump-field.md). It dislikes the [Pumpkin Patch](pumpkin-patch.md).
+Jelly Bee likes the [Pineapple Patch](pineapple-patch.md), [Mountain Top Field](mountain-top-field.md), and the [Stump Field](stump-field.md). It dislikes the [Pumpkin Patch](pumpkin-patch.md).
 
 ## Stats
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 700 [Honey](honey.md) in 4 seconds.
 * +150% [Energy](energy.md), +620 [Convert Amount](system-page.md#Convert_Amount), +3 [Attack](stats.md#Attack).
-* 🌟 [Gifted Hive Bonus](gifted-bee.md): +5% [Honey Per Pollen](system-page.md#Honey_Per_Pollen).
+* 🌟 [Blessed Hive Bonus](gifted-bee.md): +5% [Honey Per Pollen](system-page.md#Honey_Per_Pollen).
 
 ### Abilities
 
-* <img alt="Gumdrop Barrage" src="img/Gumdrop_Barrage.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Gumdrop Barrage](ability-tokens.md#Gumdrop_Barrage)** Launches Gumdrops in a large area, covering the field in goo. [Flowers](flowers.md) covered in goo grant bonus Honey that increases with the size of the Goo puddle.
-* <img alt="Glob" src="img/Glob.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Glob](ability-tokens.md#Glob)** Covers 49 surrounding flowers in goo. If gifted, covers 81 Flowers instead.
+* <img alt="Fruit Drop Barrage" src="img/Gumdrop_Barrage.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fruit Drop Barrage](ability-tokens.md#Gumdrop_Barrage)** Launches Fruit Drops in a large area, covering the field in goo. [Flowers](flowers.md) covered in goo grant bonus Honey that increases with the size of the Goo puddle.
+* <img alt="Jelly Splat" src="img/Glob.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Jelly Splat](ability-tokens.md#Glob)** Covers 49 surrounding flowers in goo. If blessed, covers 81 Flowers instead.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Gummy Bee has a base pollen collection of <b>10 </b> in <b>4 seconds</b>. 
+<p>Jelly Bee has a base pollen collection of <b>10 </b> in <b>4 seconds</b>. 
 </p><p>That's equivalent to 2.5  per second. 
 </p><p>(<b>20 </b> in <b>4 seconds</b> with x2 Bee Pollen gamepass)
 </p>
@@ -67,8 +67,8 @@ Gummy Bee likes the [Pineapple Patch](pineapple-patch.md), [Mountain Top Field](
 </td><td colspan="2">with Critical Hit
 </td></tr>
 <tr>
-<td>without Melody
-</td><td>with Melody
+<td>without Crescendo
+</td><td>with Crescendo
 </td></tr>
 <tr>
 <td>Single
@@ -105,7 +105,7 @@ Gummy Bee likes the [Pineapple Patch](pineapple-patch.md), [Mountain Top Field](
 <table style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #FFB75E, #ED8F03); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Gummy Bee can make <b>700 <span typeof="mw:Error mw:File"></span></b> in <b>4 seconds</b>!
+<p>Jelly Bee can make <b>700 <span typeof="mw:Error mw:File"></span></b> in <b>4 seconds</b>!
 </p><p>That's equivalent to <b>175 <span typeof="mw:Error mw:File"></span> per second</b>.
 </p><p>(<b>700 <span typeof="mw:Error mw:File"></span> in 2 seconds</b> with x2 Honeymaking Speed)
 </p>
@@ -302,7 +302,7 @@ Gummy Bee likes the [Pineapple Patch](pineapple-patch.md), [Mountain Top Field](
 
 ## Stickers
 
-These are the stickers Gummy Bee can find for you. Odds are from the game's code.
+These are the stickers Jelly Bee can find for you. Odds are from the game's code.
 
 | | Sticker | How | Chance |
 |---|---|---|---|
@@ -313,29 +313,29 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 ## Trivia
 
-* There is a model of the Gummy Bee on the [Gummy Bee Claimer](gummy-bee-egg-claim.md). Using [gumdrops](gumdrops.md) right after touching it and receiving the message; "The Gummy Bee wants gumdrops" will teleport the player to [Gummy Bear's Lair](gummy-bear-s-lair.md). The player must have the [Goo Hotshot Badge](badges.md#Goo_Badge) to enter the lair, or else there is a message that says "Only Goo Hotshots can hear Gummy Bee...".
-* Gummy Bee is the only [Event bee](bees-event.md) that doesn't have extra body parts.
-* Gummy Bee and [Fireflies](fireflies.md) share the same face, which resembles [Basic Bee's](basic-bee.md) face.
-* The Gummy Bee is the fourth [Event bee](bees-event.md) to be released in an Update.
+* There is a model of the Jelly Bee on the [Jelly Bee Claimer](gummy-bee-egg-claim.md). Using [fruit drops](gumdrops.md) right after touching it and receiving the message; "The Jelly Bee wants fruit drops" will teleport the player to [Jelly Ant Queen's Lair](gummy-bear-s-lair.md). The player must have the [Goo Hotshot Badge](badges.md#Goo_Badge) to enter the lair, or else there is a message that says "Only Goo Hotshots can hear Jelly Bee...".
+* Jelly Bee is the only [Event bee](bees-event.md) that doesn't have extra body parts.
+* Jelly Bee and [Fireflies](fireflies.md) share the same face, which resembles [Starter Bee's](basic-bee.md) face.
+* The Jelly Bee is the fourth [Event bee](bees-event.md) to be released in an Update.
   * This bee was also the first bee to ever be a prize for completing the [Quests](quests.md) of a Traveling Bear.
   * It was also the third bee to have been unobtainable for a while.
-* The Gummy Bee, [Bear Bee](bear-bee.md), [Tabby Bee](tabby-bee.md), [Puppy Bee](puppy-bee.md), [Festive Bee](festive-bee.md), [Digital Bee](digital-bee.md), and [Windy Bee](windy-bee.md) are the only Event bees which can be a [First Edition Bee](first-edition-bee.md).
+* The Jelly Bee, [Cub Bee](bear-bee.md), [Calico Bee](tabby-bee.md), [Doggy Bee](puppy-bee.md), [Jolly Bee](festive-bee.md), [Cyber Bee](digital-bee.md), and [Gale Bee](windy-bee.md) are the only Event bees which can be a [First Edition Bee](first-edition-bee.md).
 * This is the only bee that is translucent.
-* The Gummy Bee was once obtainable through completing all 15 quests of [Gummy Bear](gummy-bear.md).
-  * Before the 2019-04-05 Update, the player could buy Gummy Bee in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
-  * [Festive Bee](festive-bee.md) took the place of Gummy Bee in the Ticket Tent after the 2019-04-05 Update.
-* The Gummy Bee and [Diamond Bee](diamond-bee.md) are the only bees that have a sparkle effect that surrounds their bodies.
-* Gummy Bee emits a faint light from its eyes that can be easily seen in dark places.
-* This is the only Event bee to have a Mask based on it, the [Gummy Mask](gummy-mask.md).
-  * The other bees that have a mask based off them are [Honey Bee](honey-bee.md), [Diamond Bee](diamond-bee.md), [Demon Bee](demon-bee.md), [Bubble Bee](bubble-bee.md), and [Fire Bee](fire-bee.md).
-* Gummy Bee is the third bee in the game to at some point cost a currency besides tickets, the first being Bear Bee (Robux), the second being [Vicious Bee](vicious-bee.md) ([Stingers](stinger.md)), and the fourth being [Windy Bee](windy-bee.md) ([Cloud Vials](cloud-vial.md)).
-* This bee, [Bear Bee](bear-bee.md), [Festive Bee](festive-bee.md), [Photon Bee](photon-bee.md), and [Tabby Bee](tabby-bee.md) are the only bees whose signature abilities are directly buffed by being gifted.
-* If it were to be bought by buying gumdrops from the [Gumdrop Shop](gumdrop-shop.md), it would cost 834 [Tickets](ticket.md), with 2 [gumdrops](gumdrops.md) left over.
-* When [Gummy Morph](passive-abilities.md#Gummy_Morph) is active, this bee has the highest base attack, an attack of 303 being about 30 times the base attack of [Lion Bee](lion-bee.md).
-* Gummy Bee can find two stickers when in a specific field:
-  * Gummy Bee has a chance to find a Launching Rocket [Sticker](sticker.md) in the [Clover Field](clover-field.md).
-  * Gummy Bee has a very rare chance to find a Yellow Sticky Hand [Sticker](sticker.md) in the [Sunflower Field](sunflower-field.md).
-* In the in-game stat menu for Gummy Bee, its convert amount is stated to be 720 more than the normal amount (80). However, it is actually 620 more.
+* The Jelly Bee was once obtainable through completing all 15 quests of [Jelly Ant Queen](gummy-bear.md).
+  * Before the 2019-04-05 Update, the player could buy Jelly Bee in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
+  * [Jolly Bee](festive-bee.md) took the place of Jelly Bee in the Ticket Tent after the 2019-04-05 Update.
+* The Jelly Bee and [Crystal Bee](diamond-bee.md) are the only bees that have a sparkle effect that surrounds their bodies.
+* Jelly Bee emits a faint light from its eyes that can be easily seen in dark places.
+* This is the only Event bee to have a Mask based on it, the [Jelly Royal Helm](gummy-mask.md).
+  * The other bees that have a mask based off them are [Nectar Bee](honey-bee.md), [Crystal Bee](diamond-bee.md), [Fiend Bee](demon-bee.md), [Suds Bee](bubble-bee.md), and [Ember Bee](fire-bee.md).
+* Jelly Bee is the third bee in the game to at some point cost a currency besides tickets, the first being Cub Bee (Robux), the second being [Spiked Bee](vicious-bee.md) ([Stingers](stinger.md)), and the fourth being [Gale Bee](windy-bee.md) ([Cloud Jars](cloud-vial.md)).
+* This bee, [Cub Bee](bear-bee.md), [Jolly Bee](festive-bee.md), [Electron Bee](photon-bee.md), and [Calico Bee](tabby-bee.md) are the only bees whose signature abilities are directly buffed by being blessed.
+* If it were to be bought by buying fruit drops from the [Fruit Drop Shop](gumdrop-shop.md), it would cost 834 [Tickets](ticket.md), with 2 [fruit drops](gumdrops.md) left over.
+* When [Jelly Bear Form](passive-abilities.md#Gummy_Morph) is active, this bee has the highest base attack, an attack of 303 being about 30 times the base attack of [Lionel Bee](lion-bee.md).
+* Jelly Bee can find two stickers when in a specific field:
+  * Jelly Bee has a chance to find a Launching Rocket [Sticker](sticker.md) in the [Clover Field](clover-field.md).
+  * Jelly Bee has a very rare chance to find a Yellow Sticky Hand [Sticker](sticker.md) in the [Sunflower Field](sunflower-field.md).
+* In the in-game stat menu for Jelly Bee, its convert amount is stated to be 720 more than the normal amount (80). However, it is actually 620 more.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -344,27 +344,27 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 <tr>
 <th class="NavCategory">Common &amp; Rare
 </th>
-<td class="NavLinks NavLinksRare"><b><img alt="Basic Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Basic Bee</a> • <img alt="Bomber Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Bomber Bee</a>  • <img alt="Brave Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Brave Bee</a> • <img alt="Bumble Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Bumble Bee</a> • <img alt="Cool Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Cool Bee</a> • <img alt="Hasty Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Hasty Bee</a> • <img alt="Looker Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Looker Bee</a> • <img alt="Rad Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Rad Bee</a> • <img alt="Rascal Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Rascal Bee</a> • <img alt="Stubborn Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Stubborn Bee</a></b>
+<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Groovy Bee</a> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Epic
 </th>
-<td class="NavLinks NavLinksEpic"><b><img alt="Bubble Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Bubble Bee</a> • <img alt="Bucko Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Bucko Bee</a> • <img alt="Commander Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Commander Bee</a> • <img alt="Demo Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Demo Bee</a> • <img alt="Exhausted Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Exhausted Bee</a> • <img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a> • <img alt="Frosty Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Frosty Bee</a> • <img alt="Honey Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Honey Bee</a> • <img alt="Rage Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Rage Bee</a> • <img alt="Riley Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Riley Bee</a> • <img alt="Shocked Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Shocked Bee</a></b>
+<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Legendary
 </th>
-<td class="NavLinks NavLinksLegend"><b><img alt="Baby Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Baby Bee</a> • <img alt="Carpenter Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Carpenter Bee</a> • <img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a> • <img alt="Diamond Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Diamond Bee</a> • <img alt="Lion Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lion Bee</a> • <img alt="Music Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Music Bee</a> • <img alt="Ninja Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Ninja Bee</a> • <img alt="Shy Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Shy Bee</a></b>
+<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Newborn Bee</a> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Timid Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mythic
 </th>
-<td class="NavLinks NavLinksMythic"><b><img alt="Buoyant Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Buoyant Bee</a> • <img alt="Fuzzy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fuzzy Bee</a> • <img alt="Precise Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Precise Bee</a> • <img alt="Spicy Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Spicy Bee</a> • <img alt="Tadpole Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Tadpole Bee</a> • <img alt="Vector Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Vector Bee</a></b>
+<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fluffy Bee</a> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Prism Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event
 </th>
-<td class="NavLinks NavLinksEvent"><b><img alt="Bear Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Bear Bee</a> • <img alt="Cobalt Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Cobalt Bee</a> • <img alt="Crimson Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Crimson Bee</a> • <img alt="Digital Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Digital Bee</a> • <img alt="Festive Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Festive Bee</a> • <img alt="Gummy Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <strong class="mw-selflink selflink">Gummy Bee</strong> • <img alt="Photon Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Photon Bee</a> • <img alt="Puppy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Puppy Bee</a> • <img alt="Tabby Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Tabby Bee</a> • <img alt="Vicious Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Vicious Bee</a> • <img alt="Windy Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Windy Bee</a></b>
+<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Cub Bee</a> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <strong class="mw-selflink selflink">Jelly Bee</strong> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>
 
 ## All bees

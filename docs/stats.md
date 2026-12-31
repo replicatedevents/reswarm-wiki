@@ -15,7 +15,7 @@ tags: ["Mechanics", "System"]
 
 ## Rarity
 
-**Rarity** refers to how often bees of each category can be expected to be generated from eggs or [royal jelly](royal-jelly.md). Bees of greater rarity tend to be of higher stats and possessing their own unique ability, but rarity itself does not have any bearing on performance. An [Event](bees-event.md) tier of bees are acquired through their unique obtainment method.
+**Rarity** refers to how often bees of each category can be expected to be generated from eggs or [royal serum](royal-jelly.md). Bees of greater rarity tend to be of higher stats and possessing their own unique ability, but rarity itself does not have any bearing on performance. An [Event](bees-event.md) tier of bees are acquired through their unique obtainment method.
 
 ## Color
 
@@ -27,10 +27,10 @@ Main article: [Bond](bond.md)
 
 **[Bond](bond.md)** is a stat to determine if a bee has enough "experience" to level up. The following methods can affect experience:
 
-* Treats
+* Sweets
 * Collecting Pollen
 * Bond from battle
-* Puppy Love
+* Belly Rub
 * Digging in to the [Beesmas Feast](beesmas-feast.md) during Beesmas.
 
 ## Energy
@@ -40,7 +40,7 @@ Main article: [Energy](energy.md)
 **Energy** represents the number of times a bee will gather pollen from a flower and attack [mobs](mobs.md) before returning to the [hive](hive.md) to rest (30 seconds to fully recharge upon entering the hive)
 
 * Spawning [Ability Tokens](ability-tokens.md) does not cost a bee any energy
-* The energy of all bees in a swarm can be increased with stacks of *[Polar Power](buffs-debuffs.md#From_NPCs)* from [Polar Bear](polar-bear.md)'s quests, or from an energy [mutation](mutation.md)
+* The energy of all bees in a swarm can be increased with stacks of *[Polar Power](buffs-debuffs.md#From_NPCs)* from [Chef Penny](polar-bear.md)'s quests, or from an energy [mutation](mutation.md)
 * Energy is increased by 5% for each level above 1
 * Resetting yourself will cause bees to go back to the hive, but they will not recharge their energy
 * An *energy reset* can be achieved by reseting again when bees are inside of the hive after a prior reset
@@ -56,33 +56,33 @@ The formula for energy is: *Base Energy \* (1 + .05 \* (Level - 1)) \* Polar Pow
 * Sipping nectar in a planter
 * Converting at hive.
 
-Bees move at approximately 1.5 times their move speed when not close to their owner and 0.5 of their move speed when returning to the hive to rest. The speed of all bees in a swarm can be increased by [Gifted](gifted-bee.md) [Ninja Bee's](ninja-bee.md) hive bonus, [Beesmas Cheer](ability-tokens.md#Beesmas_Cheer), [Playtime Badge](badges.md#Playtime_Badge), [oil](oil.md), [super smoothies](super-smoothie.md), and activating [Coconut Haste](passive-abilities.md#Coconut_Haste).
+Bees move at approximately 1.5 times their move speed when not close to their owner and 0.5 of their move speed when returning to the hive to rest. The speed of all bees in a swarm can be increased by [Blessed](gifted-bee.md) [Shinobi Bee's](ninja-bee.md) hive bonus, [Beesmas Cheer](ability-tokens.md#Beesmas_Cheer), [Playtime Badge](badges.md#Playtime_Badge), [oil](oil.md), [mega smoothies](super-smoothie.md), and activating [Coconut Rush](passive-abilities.md#Coconut_Haste).
 
-The formula for Bee Movespeed is: *Base Bee Movespeed \* (1 + .03 \* (Level - 1)) \* (1 + Ninja Bee Hive Bonus + Playtime Badge Bonus)*
+The formula for Bee Movespeed is: *Base Bee Movespeed \* (1 + .03 \* (Level - 1)) \* (1 + Shinobi Bee Hive Bonus + Playtime Badge Bonus)*
 
 ## Attack
 
-**Attack** is how much damage the bee will do when fighting mobs. Attack remains constant at all levels, but can be boosted through various accessories, [items](items.md), [amulets](amulet.md), certain [gifted hive bonuses](gifted-bee.md#List_of_Hive_Bonuses) and ability tokens. Gifted bees have 50% more attack.
+**Attack** is how much damage the bee will do when fighting mobs. Attack remains constant at all levels, but can be boosted through various accessories, [items](items.md), [amulets](amulet.md), certain [blessed hive bonuses](gifted-bee.md#List_of_Hive_Bonuses) and ability tokens. Blessed bees have 50% more attack.
 
-The formula for a bee's Attack is: (Base Attack Damage + Attack Buffs) \* Attack multiplier (\* 1.5 If the bee is gifted)
+The formula for a bee's Attack is: (Base Attack Damage + Attack Buffs) \* Attack multiplier (\* 1.5 If the bee is blessed)
 
 ## Gather Amount
 
-**Gather Amount** describes how much pollen a bee will collect from a flower and how quickly it does so. The amount collected increases by 10% for each level above 1. Gather amount may be increased with; amulets, certain Gifted Bee bonuses, [Gamepasses,](robux-shop.md) or items.
+**Gather Amount** describes how much pollen a bee will collect from a flower and how quickly it does so. The amount collected increases by 10% for each level above 1. Gather amount may be increased with; amulets, certain Blessed Bee bonuses, [Gamepasses,](robux-shop.md) or items.
 
-The formula for Gather Amount is: *Base Gather Amount \* (1 + .10 \* (Level - 1)) \* Gifted Multiplier*
+The formula for Gather Amount is: *Base Gather Amount \* (1 + .10 \* (Level - 1)) \* Blessed Multiplier*
 
 ## Production Amount
 
 **Production Amount** describes how much pollen a bee will convert into [honey](honey.md) at the hive and how quickly it does so. The amount converted increases by 10% for each level above 1.
 
-The formula for Production Amount is: *(Base Production Amount + Production Amount) \* (1 + .10 \* (Level - 1)) \* Conversion Rate \* Gifted Multiplier*
+The formula for Production Amount is: *(Base Production Amount + Production Amount) \* (1 + .10 \* (Level - 1)) \* Conversion Rate \* Blessed Multiplier*
 
 ## Mutations
 
 Main article: [Mutation](mutation.md)
 
-**Mutations** are a bonus granted through feeding bitterberries to a bee when they are under the **radioactive** effect. Mutations can grant bonus:
+**Mutations** are a bonus granted through feeding sourberries to a bee when they are under the **radioactive** effect. Mutations can grant bonus:
 
 * Attack
 * Convert Amount
@@ -93,14 +93,14 @@ Main article: [Mutation](mutation.md)
 * Critical Chance
 * Instant Conversion
 
-## Gifted
+## Blessed
 
-Main article: Gifted Bees
+Main article: Blessed Bees
 
-**Gifted** is a bonus granted through feeding a bee's favourite treat, [Star Treat](star-treat.md), [Gingerbread Bears](gingerbread-bear.md), or [Aged Gingerbread Bears](aged-gingerbread-bear.md). This stat grants:
+**Blessed** is a bonus granted through feeding a bee's favourite sweet, [Blessing Sweet](star-treat.md), [Gingerbread Cubs](gingerbread-bear.md), or [Aged Gingerbread Bears](aged-gingerbread-bear.md). This stat grants:
 
 * Multiplier to gather amount, convert amount, and bee attack all together by 1.5x
-* Ability to spawn - [[Inspire](ability-tokens.md)] tokens
-* A gifted hive bonus (only once for each bee)
-* A gifted ability (if the bee has one)
+* Ability to spawn - [[Rally](ability-tokens.md)] tokens
+* A blessed hive bonus (only once for each bee)
+* A blessed ability (if the bee has one)
 * A new appearance

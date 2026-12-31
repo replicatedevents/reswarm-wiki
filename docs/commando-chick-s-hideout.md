@@ -9,7 +9,7 @@ tags: ["Locations", "Starter Zone"]
 
 
 
-The **Commando Chick's Hideout** is a location in the [Starter Zone](starter-zone.md) that can be entered by completing the [obby](obstacle-courses.md#Commando_Chick's_Hideout_Obby) between the [Blue HQ](blue-hq.md) and the [Wealth Clock](wealth-clock.md). To enter the parkour, the player first needs to cut the vines blocking the entrance with either the [Clippers](clippers.md), [Scissors](scissors.md), [Scythe](scythe.md) or the [Dark Scythe](dark-scythe.md). It is home to the [Commando Chick](commando-chick.md).
+The **Commando Chick's Hideout** is a location in the [Starter Zone](starter-zone.md) that can be entered by completing the [obby](obstacle-courses.md#Commando_Chick's_Hideout_Obby) between the [Blue HQ](blue-hq.md) and the [Wealth Clock](wealth-clock.md). To enter the parkour, the player first needs to cut the vines blocking the entrance with either the [Snip-Snips](clippers.md), [Super Snip-Snips](scissors.md), [Crimson Cutter](scythe.md) or the [Scorching Hot Scythe](dark-scythe.md). It is home to the [Commando Chick](commando-chick.md).
 
 ## Strategy
 
@@ -22,5 +22,5 @@ The music "Crawlers" plays in the hideout.
 ## Trivia
 
 * This location used to house the [Most Commando Captures leaderboard](most-commando-captures.md) before it was removed from the game.
-* In Beesmas 2019, this location contained the Golden Present.
+* In Beesmas 2019, this location contained the Golden Gift Box.
   * The obstacle course remained after the presents were removed. When the 2020-04-06 update came out, it was repurposed into the hideout.

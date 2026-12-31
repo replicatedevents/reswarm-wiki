@@ -800,7 +800,7 @@ Show/hide tables
 
 ### Hive Bonuses
 
-### +Instant Red Bomb Conversion%
+### +Instant Red Blast Conversion%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>

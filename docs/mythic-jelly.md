@@ -1,15 +1,15 @@
 ---
-title: "Mythic Jelly"
+title: "Mythic Serum"
 tags: ["Items", "Inventory", "Re://:Swarm"]
 ---
 
-# Mythic Jelly
+# Mythic Serum
 
-![Mythic Jelly](img/Mythic_Jelly.png){ align=right width=150 }
+![Mythic Serum](img/Mythic_Jelly.png){ align=right width=150 }
 
 *"Always transforms a bee into a random Mythic!"*
 
-**Mythic Jelly** is a jelly that, when used on a [bee](bees.md), always turns it into a random [Mythic bee](bees-mythic.md). It uses the same icon as [Royal Jelly](royal-jelly.md).
+**Mythic Serum** is a jelly that, when used on a [bee](bees.md), always turns it into a random [Mythic bee](bees-mythic.md). It uses the same icon as [Royal Serum](royal-jelly.md).
 
 ## Ways to obtain
 
@@ -17,5 +17,5 @@ tags: ["Items", "Inventory", "Re://:Swarm"]
 
 ## See also
 
-* [Royal Jelly](royal-jelly.md)
+* [Royal Serum](royal-jelly.md)
 * [Mythic bees](bees-mythic.md)

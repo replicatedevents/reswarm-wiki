@@ -7,7 +7,7 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 
 ![Melittology](img/Melittology.png){ align=right width=150 }
 
-**Melittology** is Re://:Swarm's research tree. It unlocks at [Rebirth 10](rebirths.md) and lets you spend [Research Points](research-points.md) on permanent upgrades, ending with the [Honey Hammer](honey-hammer.md) and upgrades for [The Supreme Saturator](the-supreme-saturator.md).
+**Melittology** is Re://:Swarm's research tree. It unlocks at [Rebirth 10](rebirths.md) and lets you spend [Research Points](research-points.md) on permanent upgrades, ending with the [Nectar Hammer](honey-hammer.md) and upgrades for [The Supreme Saturator](the-supreme-saturator.md).
 
 ## How it works
 
@@ -15,9 +15,9 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 * **Opening it:** use the **Melittology Tree** tile in your Boosts bar, or the [Melittology Machine](melittology-machine.md) on the mountain top.
 * **Paths:** you pick **one Color path** (Red, Blue or White) and **one Discipline path** (Bees, Tools or Abilities). Each path has 10 nodes in a line, and each node needs the one before it.
 * **Costs:** tiers 1 to 9 cost **1** Research Point each and the tier 10 finale costs **5**, so a full path costs **14**.
-* **Capstone:** once both of your paths are finished, the capstone costs **10** Research Points and gives you the [Honey Hammer](honey-hammer.md). The whole base tree costs 38.
+* **Capstone:** once both of your paths are finished, the capstone costs **10** Research Points and gives you the [Nectar Hammer](honey-hammer.md). The whole base tree costs 38.
 * **Supreme paths:** after the capstone, three Supreme paths upgrade [The Supreme Saturator](the-supreme-saturator.md).
-* **Respec:** free. You can reset your Color path, your Discipline path, both, or only your Supreme paths. Resetting a base path also removes the capstone, everything after it and the Honey Hammer. A Supreme-only reset keeps the capstone.
+* **Respec:** free. You can reset your Color path, your Discipline path, both, or only your Supreme paths. Resetting a base path also removes the capstone, everything after it and the Nectar Hammer. A Supreme-only reset keeps the capstone.
 * **Rebirths** don't reset the tree.
 
 ## Research Points
@@ -39,15 +39,15 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 | Tier | Node | Cost | Effect |
 |---|---|---|---|
 | 1 | **Steady Burn** | 1 | Flames last 50% longer, and Red bees gain +2% Flame chance while gathering. |
-| 2 | **Red Arsenal** | 1 | Each unique Gifted Red bee type grants +5% Red bee attack, up to +50%. |
-| 3 | **Red Insight** | 1 | Each unique Gifted Red bee type grants +10% Red Pollen, up to +100%. |
-| 4 | **Crimson Boost** | 1 | Red Boost can stack to 15. Each stack also grants +10% Red Pollen, up to an additional x2.5. |
+| 2 | **Red Arsenal** | 1 | Each unique Blessed Red bee type grants +5% Red bee attack, up to +50%. |
+| 3 | **Red Insight** | 1 | Each unique Blessed Red bee type grants +10% Red Pollen, up to +100%. |
+| 4 | **Crimson Boost** | 1 | Red Bloom can stack to 15. Each stack also grants +10% Red Pollen, up to an additional x2.5. |
 | 5 | **Searing Flames** | 1 | Flames gather x3 Pollen. |
 | 6 | **Red Ferocity** | 1 | Red bees deal x2 attack. |
 | 7 | **Blazing Barrage** | 1 | Every fifth Red bee attack deals x3 damage and spawns a Flame. |
 | 8 | **Wildfire** | 1 | Entering a mostly Red field spawns one Flame per Red bee over 5 seconds. |
 | 9 | **Incinerator** | 1 | Flames gather x2 Pollen and instantly convert 25% of it. |
-| 10 | **Inferno** | 5 | Grants x5 Flame Pollen, 75% Red instant conversion, x3 Red bee attack, x2.5 Red Pollen, and x1.5 Flame duration. |
+| 10 | **Blaze Ring** | 5 | Grants x5 Flame Pollen, 75% Red instant conversion, x3 Red bee attack, x2.5 Red Pollen, and x1.5 Flame duration. |
 
 ### Blue path
 
@@ -57,8 +57,8 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 |---|---|---|---|
 | 1 | **Bubble Team** | 1 | Blue bees gain +5% Bubble chance while gathering. |
 | 2 | **Cobalt Burster** | 1 | Blue Pulses can hop to owned Bubbles and burst them for x3 power. |
-| 3 | **Blue Dividends** | 1 | Each unique Gifted Blue bee type grants +5% Honey Per Pollen, up to +50%. |
-| 4 | **Cobalt Boost** | 1 | Blue Boost can stack to 15. Each stack also grants +10% Blue Pollen, up to an additional x2.5. |
+| 3 | **Blue Dividends** | 1 | Each unique Blessed Blue bee type grants +5% Honey Per Pollen, up to +50%. |
+| 4 | **Cobalt Boost** | 1 | Blue Bloom can stack to 15. Each stack also grants +10% Blue Pollen, up to an additional x2.5. |
 | 5 | **Bubble Compression** | 1 | Bubbles gather x2.5 Pollen and instantly convert 50% of the Pollen they gather. |
 | 6 | **Pressurized Bubbles** | 1 | Bubbles have x2 radius and gather x2 Pollen. |
 | 7 | **Expansive Balloons** | 1 | Field Balloons have x3 capacity. |
@@ -68,38 +68,38 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 
 ### White path
 
-*Critical hits, marks, Focus, and colorless power.*
+*Critical hits, marks, Keen Eye, and colorless power.*
 
 | Tier | Node | Cost | Effect |
 |---|---|---|---|
-| 1 | **White Insight** | 1 | Each unique Gifted Colorless bee type grants +10% White Pollen, up to +100%. |
-| 2 | **Focus Expansion** | 1 | Focus can stack to 20. Each stack also grants +2% Critical Chance. |
+| 1 | **White Insight** | 1 | Each unique Blessed Colorless bee type grants +10% White Pollen, up to +100%. |
+| 2 | **Keen Eye Expansion** | 1 | Keen Eye can stack to 20. Each stack also grants +2% Critical Chance. |
 | 3 | **Critical Power** | 1 | Critical hits gather x1.5 Pollen. |
-| 4 | **Mark Expansion** | 1 | Marks have x1.5 radius. |
-| 5 | **Mark Persistence** | 1 | Marks last x3 longer. |
-| 6 | **Marked Fortune** | 1 | Standing inside one of your Marks grants x2 Honey Per Pollen. |
-| 7 | **Precision Conversion** | 1 | Critical collections instantly convert 80% of their pollen. |
-| 8 | **Inspire Expansion** | 1 | Inspire can stack up to 100 instead of 50. |
+| 4 | **Mark Expansion** | 1 | Zones have x1.5 radius. |
+| 5 | **Mark Persistence** | 1 | Zones last x3 longer. |
+| 6 | **Marked Fortune** | 1 | Standing inside one of your Zones grants x2 Honey Per Pollen. |
+| 7 | **Steady Aim Conversion** | 1 | Critical collections instantly convert 80% of their pollen. |
+| 8 | **Rally Expansion** | 1 | Rally can stack up to 100 instead of 50. |
 | 9 | **Colorless Mastery** | 1 | Colorless bees gather and convert x2, and non-bomb Colorless bee abilities gather x2 Pollen. |
-| 10 | **Absolute Focus** | 5 | At 20 Focus, gain x3 White Pollen and x2 Honey Per Pollen. |
+| 10 | **Absolute Keen Eye** | 5 | At 20 Keen Eye, gain x3 White Pollen and x2 Honey Per Pollen. |
 
 ## Discipline paths
 
 ### Bees path
 
-*Gathering, energy, rarity, and gifted hive synergy.*
+*Gathering, energy, rarity, and blessed hive synergy.*
 
 | Tier | Node | Cost | Effect |
 |---|---|---|---|
 | 1 | **Multi-Gather** | 1 | Bees have a 5% chance to gather from 5 flowers at once. |
 | 2 | **Fast Metabolism** | 1 | Bees use x5 Energy while gathering, but non-bomb bee abilities gather x1.75 Pollen. |
-| 3 | **Rare Synergy** | 1 | Each unique Gifted Rare bee type grants +5% Rare bee gathering and conversion, up to +50%. |
+| 3 | **Rare Synergy** | 1 | Each unique Blessed Rare bee type grants +5% Rare bee gathering and conversion, up to +50%. |
 | 4 | **Epic Might** | 1 | Epic bees gather, convert, and attack at x3 power. |
-| 5 | **Legendary Industry** | 1 | Each unique Gifted Legendary bee type grants +10% hive conversion and +5% Honey Per Pollen. |
+| 5 | **Legendary Industry** | 1 | Each unique Blessed Legendary bee type grants +10% hive conversion and +5% Honey Per Pollen. |
 | 6 | **Mythic Mastery** | 1 | Each Mythic bee type in your hive grants +15% Pollen and capacity, up to +90%. |
 | 7 | **Powerful Gatherers** | 1 | Bees gather x2 Pollen. |
 | 8 | **Tireless Workers** | 1 | Bees have x3 Energy and recover Energy x3 faster. |
-| 9 | **Gifted Unity** | 1 | Each unique Gifted bee type grants +2% bee gathering and conversion, up to +50%. |
+| 9 | **Blessed Unity** | 1 | Each unique Blessed bee type grants +2% bee gathering and conversion, up to +50%. |
 | 10 | **Perpetual Motion** | 5 | Bees use no Energy and gather, convert, and attack at x2 power. |
 
 ### Tools path
@@ -138,9 +138,9 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 
 ## Capstone
 
-![Honey Hammer](img/Honey_Hammer.png){ align=right width=60 }
+![Nectar Hammer](img/Honey_Hammer.png){ align=right width=60 }
 
-**A Beginning to a end.** costs **10** Research Points and needs both of your paths fully researched. *"Master both active paths to unlock the Honey Hammer, the ultimate collector."* It adds the [Honey Hammer](honey-hammer.md) to your collectors. If the capstone is reset, the Honey Hammer is taken away again.
+**A Beginning to a end.** costs **10** Research Points and needs both of your paths fully researched. *"Master both active paths to unlock the Nectar Hammer, the ultimate collector."* It adds the [Nectar Hammer](honey-hammer.md) to your collectors. If the capstone is reset, the Nectar Hammer is taken away again.
 
 ## Supreme paths
 
@@ -197,5 +197,5 @@ These open after the capstone and only work through [The Supreme Saturator](the-
 * [Melittology Research](melittology-research.md)
 * [Melittology Machine](melittology-machine.md)
 * [Melittology Quests](melittology-quest-giver.md)
-* [Honey Hammer](honey-hammer.md)
+* [Nectar Hammer](honey-hammer.md)
 * [The Supreme Saturator](the-supreme-saturator.md)

@@ -18,11 +18,11 @@ tags: ["Mechanics"]
 
 Bond can be checked at any time by clicking on the bee's [hive slot](hive-slot.md) and it will show the bee's bond and [stats](stats.md).
 
-A bee will automatically gain bond when collecting [pollen](pollen.md) in a [field](fields.md). When collecting pollen, each bee type has different opinions of each field and either likes, is neutral toward, or dislikes any given field. If a bee has a sad [emoticon](emoticons.md) over its head, it means that the bee does not like that field and will gain only minimal bond from collecting pollen in that field. If it has a happy emoticon instead, it likes the field and will gain extra bond. If it doesn't have an emoticon at all, it's neutral towards that field and will gain the usual amount of bond. Bees can be fed [treats](treats.md) to increase the bee's bond by 10, 25, 50, 100, 250, 500, or 1000 depending on the type of treat the bee is fed. If the player feeds a bee its favorite treat, it will gain double the amount of bond it would otherwise get, as well as having a very low chance to become [gifted](gifted-bee.md) or [mutated](mutation.md). Bond is also rewarded from defeating [mobs](mobs.md) and collecting a [Puppy Love](ability-tokens.md#Puppy_Love) token from [Puppy Bee](puppy-bee.md).
+A bee will automatically gain bond when collecting [pollen](pollen.md) in a [field](fields.md). When collecting pollen, each bee type has different opinions of each field and either likes, is neutral toward, or dislikes any given field. If a bee has a sad [emoticon](emoticons.md) over its head, it means that the bee does not like that field and will gain only minimal bond from collecting pollen in that field. If it has a happy emoticon instead, it likes the field and will gain extra bond. If it doesn't have an emoticon at all, it's neutral towards that field and will gain the usual amount of bond. Bees can be fed [sweets](treats.md) to increase the bee's bond by 10, 25, 50, 100, 250, 500, or 1000 depending on the type of sweet the bee is fed. If the player feeds a bee its favorite sweet, it will gain double the amount of bond it would otherwise get, as well as having a very low chance to become [blessed](gifted-bee.md) or [mutated](mutation.md). Bond is also rewarded from defeating [mobs](mobs.md) and collecting a [Belly Rub](ability-tokens.md#Puppy_Love) token from [Doggy Bee](puppy-bee.md).
 
-The amount of bond a bee can get from [treats](treats.md) can also be increased via the gifted [Puppy Bee's](puppy-bee.md) ability, giving a 20% boost to all bond, and one of the [Moon Amulet's](moon-amulet.md) abilities to increase bond by 10% from treats. The [Reindeer antler beequip](reindeer-antlers.md) also gives a 3% boost to all bond when equipped on the Puppy Bee. Having these buffs combined will give the player a total of a 33% boost to all bond for their bees, the max the player can achieve within the game.
+The amount of bond a bee can get from [sweets](treats.md) can also be increased via the blessed [Doggy Bee's](puppy-bee.md) ability, giving a 20% boost to all bond, and one of the [Moon Amulet's](moon-amulet.md) abilities to increase bond by 10% from sweets. The [Reindeer antler beequip](reindeer-antlers.md) also gives a 3% boost to all bond when equipped on the Doggy Bee. Having these buffs combined will give the player a total of a 33% boost to all bond for their bees, the max the player can achieve within the game.
 
-A bee's bond does **not** reset after a level up; however, the information window only shows the bond required for the next level, so it can appear as if the bond went down to zero. (This is why when feeding a bee a treat, the server message on the lower right of the screen and the chat will have a different number than the bee information window.) A bee's rarity does not affect how much bond it needs to level up. Both a [Common](bees-common.md) and [Mythic bee](bees-mythic.md) at level 1 would require 10 bonds to level up. Bond does not diminish when using [Royal Jellies](royal-jelly.md) or replacing it with an [egg](egg.md).
+A bee's bond does **not** reset after a level up; however, the information window only shows the bond required for the next level, so it can appear as if the bond went down to zero. (This is why when feeding a bee a sweet, the server message on the lower right of the screen and the chat will have a different number than the bee information window.) A bee's rarity does not affect how much bond it needs to level up. Both a [Common](bees-common.md) and [Mythic bee](bees-mythic.md) at level 1 would require 10 bonds to level up. Bond does not diminish when using [Royal Serums](royal-jelly.md) or replacing it with an [egg](egg.md).
 
 Mobs also have levels, which affects whether a bee will hit, or miss its attack. If the bee has the same or a higher level than the mob, it is guaranteed to hit. If the bee is one level lower than the mob, it has a 50% chance to hit the mob. If the bee is two levels down, it only has a 25% chance to hit, and so on.
 
@@ -38,20 +38,20 @@ The maximum level a bee can achieve is 25. It is generally difficult to reach le
 </th>
 <th rowspan="2">Bond required for level
 </th>
-<th colspan="7"><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> cost for level (assuming each <img alt="Treat" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Treat</span></a> is priced at 10K honey)
+<th colspan="7"><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> cost for level (assuming each <img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweet</span></a> is priced at 10K honey)
 </th></tr>
 <tr>
 <th><b>Base</b>
 </th>
 <th>With Moon Amulet Max <b>(+10% BFT)</b>
 </th>
-<th>With Gifted Puppy Bee <b>(+20% BFT)</b>
+<th>With Blessed Doggy Bee <b>(+20% BFT)</b>
 </th>
 <th>Both <b>(+30% BFT)</b>
 </th>
 <th>Base cost for 50 bees
 </th>
-<th>Cost for 50 bees with Gifted Puppy Bee <b>(+20% BFT)</b>
+<th>Cost for 50 bees with Blessed Doggy Bee <b>(+20% BFT)</b>
 </th>
 <th>Cost for 50 bees with Both <b>(+30% BFT)</b>
 </th></tr>
@@ -546,9 +546,9 @@ Note that the sound is slightly faster in-game.
 
 ## Trivia
 
-* The maximum Bond from Treats currently possible is 133%: 100% as a base, 20% from Gifted [Puppy Bee's](puppy-bee.md) Hive Bonus, 10% from Moon Amulet and 3% from the [Reindeer Antlers](reindeer-antlers.md) Beequip.
+* The maximum Bond from Sweets currently possible is 133%: 100% as a base, 20% from Blessed [Doggy Bee's](puppy-bee.md) Hive Bonus, 10% from Moon Amulet and 3% from the [Reindeer Antlers](reindeer-antlers.md) Beequip.
 * [Temporary bees](bees.md#Summoned_Bees) can still be leveled up.
 * Prior to the 2018-11-25 update, the bee information page always showed the bee's total bond, not the current bond-to-next-level.
-* Leveling a full hive of 50 bees from level 0 to level 25 would cost 500Qn [Honey](honey.md) (500 quintillion) honey in treats.
-  * With the maximum Bond from Treats currently possible (133%), this cost could be reduced to about 376Qn [Honey](honey.md) (376 quintillion) honey in treats.
+* Leveling a full hive of 50 bees from level 0 to level 25 would cost 500Qn [Honey](honey.md) (500 quintillion) honey in sweets.
+  * With the maximum Bond from Sweets currently possible (133%), this cost could be reduced to about 376Qn [Honey](honey.md) (376 quintillion) honey in sweets.
 

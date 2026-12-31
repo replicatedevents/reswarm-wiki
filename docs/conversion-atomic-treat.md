@@ -1,15 +1,15 @@
 ---
-title: "Conversion Atomic Treat"
-tags: ["Items", "Inventory", "Treats", "Re://:Swarm"]
+title: "Conversion Mutation Sweet"
+tags: ["Items", "Inventory", "Sweets", "Re://:Swarm"]
 ---
 
-# Conversion Atomic Treat
+# Conversion Mutation Sweet
 
-![Conversion Atomic Treat](img/Conversion_Atomic_Treat.png){ align=right width=150 }
+![Conversion Mutation Sweet](img/Conversion_Atomic_Treat.png){ align=right width=150 }
 
 *"Always gives a bee a Conversion Mutation."*
 
-The **Conversion Atomic Treat** is a [treat](treats.md) that always gives a [bee](bees.md) a **Convert Amount** [mutation](mutation.md). It works like an [Atomic Treat](atomic-treat.md), but the mutation is always Convert Amount instead of a random one.
+The **Conversion Mutation Sweet** is a [sweet](treats.md) that always gives a [bee](bees.md) a **Convert Amount** [mutation](mutation.md). It works like an [Mutation Sweet](atomic-treat.md), but the mutation is always Convert Amount instead of a random one.
 
 ## Effect
 
@@ -29,6 +29,6 @@ The value is random and leans towards the low end, but 7% of the time it rolls t
 
 ## See also
 
-* [Atomic Treat](atomic-treat.md)
+* [Mutation Sweet](atomic-treat.md)
 * [Mutation](mutation.md)
-* [Treats](treats.md)
+* [Sweets](treats.md)

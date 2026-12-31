@@ -1,13 +1,13 @@
 ---
-title: "Cog Amulet/Probability"
+title: "Gear Amulet/Probability"
 tags: []
 ---
 
-# Cog Amulet/Probability
+# Gear Amulet/Probability
 
 The tables below give the percentage of a certain stat having a specific strength value, at as many quality milestones as possible. Due to the size of the tables affecting readability, it has been moved to a separate subpage.
 
-/// tab | Bronze <span class="tier-suffix">Cog Amulet</span>
+/// tab | Bronze <span class="tier-suffix">Gear Amulet</span>
 
 **What it can roll**
 
@@ -35355,7 +35355,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 
 ///
 
-/// tab | Silver <span class="tier-suffix">Cog Amulet</span>
+/// tab | Silver <span class="tier-suffix">Gear Amulet</span>
 
 **What it can roll**
 
@@ -78595,7 +78595,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 
 ///
 
-/// tab | Gold <span class="tier-suffix">Cog Amulet</span>
+/// tab | Gold <span class="tier-suffix">Gear Amulet</span>
 
 **What it can roll**
 
@@ -122866,7 +122866,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 
 ///
 
-/// tab | Diamond <span class="tier-suffix">Cog Amulet</span>
+/// tab | Diamond <span class="tier-suffix">Gear Amulet</span>
 
 **What it can roll**
 
@@ -123032,7 +123032,7 @@ The chance breakdown for this tier is not available yet. The table above shows w
 
 ///
 
-/// tab | Supreme <span class="tier-suffix">Cog Amulet</span>
+/// tab | Supreme <span class="tier-suffix">Gear Amulet</span>
 
 **What it can roll**
 

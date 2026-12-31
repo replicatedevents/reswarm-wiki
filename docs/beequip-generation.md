@@ -60,7 +60,7 @@ This table can have the following keys. Keys important to understanding beequip 
 
 ### Seed
 
-*Every beequip is assigned a new seed* when first generated, and when a Swirled Wax is applied to it. This seed is used as the seed for the random number generator **used through the entirety of the beequip's generation**, and is how the game stores a beequip's stats, as opposed to storing every stat of the beequip alongside it. *Note that this seed does not affect whether waxes are successful or not when applied to the beequip, only the stats the beequip will get from the wax points applied by the waxes.*
+*Every beequip is assigned a new seed* when first generated, and when a Marbled Resin is applied to it. This seed is used as the seed for the random number generator **used through the entirety of the beequip's generation**, and is how the game stores a beequip's stats, as opposed to storing every stat of the beequip alongside it. *Note that this seed does not affect whether waxes are successful or not when applied to the beequip, only the stats the beequip will get from the wax points applied by the waxes.*
 
 Note that while this may mean that it is possible to *determine a beequip's stats before waxing it* (assuming the player somehow manages to find the beequip's seed, and only uses waxes that are guaranteed to be successful), **in practice this is made much more difficult (if not impossible)** due to factors that will be talked about later in the article.
 
@@ -94,7 +94,7 @@ The beequip first checks if it has any wax point, by going through every wax app
 
 If the beequip has wax points, it will then **iterate through every table in the *Upgrades* array to calculate each upgradable stat's weight value.** This is done by running the Resolve function on the table's *Chance* table, and saving the result to a pool.
 
-*2 pools are created, each with their own weight sums*: 1 for every possible upgradable stat, and 1 for every upgradable stat that does not require wax points from a Caustic/Debug Wax.
+*2 pools are created, each with their own weight sums*: 1 for every possible upgradable stat, and 1 for every upgradable stat that does not require wax points from a Caustic/Debug Resin.
 
 **Upgrades can have a maximum number of wax points allowed to upgrade it.** When this number is reached, *the upgrade is removed from the pools*, improving the probabilities of upgrading every other stat.
 
@@ -126,17 +126,17 @@ There are a few quirks to keep in mind here:
 
 After all the above steps are completed, the beequip's newly chosen stats are then parsed into a format understandable by the rest of the code.
 
-While this step doesn't have any notable quirk in of itself, **if an ability pool was chosen by a wax point earlier, the ability the wax point picks is decided here, after every wax point has been applied**. This is why *applying extra wax points (through a Soft/Debug Wax or a successful Hard/Caustic Wax) can change which ability is chosen* - as the random number generation has gone through more numbers and therefore will give a different value - without having to use a Swirled Wax.
+While this step doesn't have any notable quirk in of itself, **if an ability pool was chosen by a wax point earlier, the ability the wax point picks is decided here, after every wax point has been applied**. This is why *applying extra wax points (through a Soft/Debug Resin or a successful Hard/Caustic Resin) can change which ability is chosen* - as the random number generation has gone through more numbers and therefore will give a different value - without having to use a Marbled Resin.
 
 ## Items
 
-[Waxes](waxes.md) and [Turpentines](turpentine.md) can have an effect on a Beequip. Their exact effect is listed here:
+[Resins](waxes.md) and [Turpentines](turpentine.md) can have an effect on a Beequip. Their exact effect is listed here:
 
 * Non-Swirled waxes: If successful, **runs the beequip's random number generation a random number of times** and then **applies a certain number of wax points to the beequip**.
-  * [Soft Wax](soft-wax.md): 1 wax point, 100% success rate
-  * [Hard Wax](hard-wax.md): 2 wax points, 60% success rate
-  * [Caustic Wax](caustic-wax.md): 4 wax points, 25% success rate, destroys the beequip if it fails
-  * [Debug Wax](debug-wax.md): 4 wax points, 100% success rate
-* [Swirled Wax](swirled-wax.md): **Changes the seed of the beequip**. This effectively changes the base stats and upgrade values of the beequip, but *does not change the number of times each wax runs the beequip's random number generation*.
+  * [Soft Resin](soft-wax.md): 1 wax point, 100% success rate
+  * [Hard Resin](hard-wax.md): 2 wax points, 60% success rate
+  * [Corrosive Resin](caustic-wax.md): 4 wax points, 25% success rate, destroys the beequip if it fails
+  * [Debug Resin](debug-wax.md): 4 wax points, 100% success rate
+* [Marbled Resin](swirled-wax.md): **Changes the seed of the beequip**. This effectively changes the base stats and upgrade values of the beequip, but *does not change the number of times each wax runs the beequip's random number generation*.
 * [Turpentine](turpentine.md): **Resets the beequip's seed to its original seed**, and **runs the beequip's random number generation** once for each time a Turpentine has been applied after its base bee stats and hive bonuses have been generated, **but before its abilities are generated**.
   * This makes it so that while a beequip's base bee stats and hive bonuses revert to their original base values, *if the beequip has an ability pool, the chosen ability may be different from the original one*.

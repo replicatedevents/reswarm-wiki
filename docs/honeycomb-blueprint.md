@@ -1,15 +1,15 @@
 ---
-title: "Honeycomb Blueprint"
+title: "Hive Blueprint"
 tags: ["Items", "Inventory", "Re://:Swarm"]
 ---
 
-# Honeycomb Blueprint
+# Hive Blueprint
 
-![Honeycomb Blueprint](img/Honeycomb_Blueprint.png){ align=right width=150 }
+![Hive Blueprint](img/Honeycomb_Blueprint.png){ align=right width=150 }
 
 *"Manage your hive!"*
 
-The **Honeycomb Blueprint** is a permanent inventory item for managing your [hive](hive.md). Open it from your inventory to see your whole hive and work on your bees from one screen. It has no use cooldown.
+The **Hive Blueprint** is a permanent inventory item for managing your [hive](hive.md). Open it from your inventory to see your whole hive and work on your bees from one screen. It has no use cooldown.
 
 ## What it does
 

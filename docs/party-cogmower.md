@@ -1,15 +1,15 @@
 ---
-title: "Party Cogmower"
-tags: ["Mobs", "Robo Bear", "Robo Party", "Beesmas"]
+title: "Party Cogbeetle"
+tags: ["Mobs", "M0U23", "Robo Party", "Beesmas"]
 ---
 
-# Party Cogmower
+# Party Cogbeetle
 
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Party Cogmower</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Party Cogbeetle</h2>
 <figure class="pi-item pi-image">
-<img alt="Party Cogmower" src="img/mobs/Party_Cogmower.png"/>
+<img alt="Party Cogbeetle" src="img/mobs/Party_Cogmower.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -19,7 +19,7 @@ tags: ["Mobs", "Robo Bear", "Robo Party", "Beesmas"]
 
 *Not to be confused with [Cogmowers](cogmower.md), the normal version of these or [Golden Cogmowers](golden-cogmower.md), the rarer, golden counterpart of Cogmowers.*
 
-The **Party Cogmower** is one of the mobs exclusive to Robo Party. It functions similar to a [Golden Cogmower](golden-cogmower.md), only staying at one field until the party ends.
+The **Party Cogbeetle** is one of the mobs exclusive to Robo Party. It functions similar to a [Golden Cogbeetle](golden-cogmower.md), only staying at one field until the party ends.
 
 ## Health per Level
 
@@ -174,16 +174,16 @@ The **Party Cogmower** is one of the mobs exclusive to Robo Party. It functions 
 
 * [Honey](honey.md) (Guaranteed)
 * [Robo Party Blessing](buffs-debuffs.md#From_Other)
-* [Gumdrops](gumdrops.md)
+* [Fruit Drops](gumdrops.md)
 * [Pink Balloon](pink-balloon.md)
 * [Honeysuckle](honeysuckle.md)
-* [Royal Jelly](royal-jelly.md)
-* [Soft Wax](soft-wax.md)
-* [Hard Wax](hard-wax.md)
-* [Jelly Beans](jelly-beans.md)
-* [Whirligig](whirligig.md)
+* [Royal Serum](royal-jelly.md)
+* [Soft Resin](soft-wax.md)
+* [Hard Resin](hard-wax.md)
+* [Candy Beans](jelly-beans.md)
+* [Pinwheel](whirligig.md)
 * [Ticket](ticket.md)
-* [Ticket Planter](ticket-planter.md) (Very Rare)
+* [Ticket Tumbler](ticket-planter.md) (Very Rare)
 * [Robo Pass](robo-pass.md)
 * [Mythic Egg](egg.md#Mythic_Egg) (Extremely Rare)
 * [Red Balloon](red-balloon.md) (Extremely Rare)
@@ -193,15 +193,15 @@ The **Party Cogmower** is one of the mobs exclusive to Robo Party. It functions 
 ## Strategies
 
 * Party Cogmowers don't aim for the player, allowing players to easily sidestep them.
-* Stand near the Party Cogmower, this will allow your bees to lock on to the Party Cogmower and quickly deal damage.
-* [Vicious Bee](vicious-bee.md) provides very strong single-target damage. [Digital Bee](digital-bee.md) can also stun the Party Cogmower in place and allow it to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack).
+* Stand near the Party Cogbeetle, this will allow your bees to lock on to the Party Cogbeetle and quickly deal damage.
+* [Spiked Bee](vicious-bee.md) provides very strong single-target damage. [Cyber Bee](digital-bee.md) can also stun the Party Cogbeetle in place and allow it to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 
 ## Trivia
 
 * This is one of the first mobs to appear during a Robo Party if the player is just starting at the first ranks.
 * This is the only Robo Party mob to not have the same health per level as its normal version.
   * The health per level is exactly half of its normal version's health per level.
-* When Bubble Bee Man's Winter Beesmas 2024 quest was added, it originally referred to Party Cogmowers as "Festive Cogmowers".
+* When Silly Bee's Winter Beesmas 2024 quest was added, it originally referred to Party Cogmowers as "Festive Cogmowers".
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -215,12 +215,12 @@ The **Party Cogmower** is one of the mobs exclusive to Robo Party. It functions 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -240,14 +240,14 @@ The **Party Cogmower** is one of the mobs exclusive to Robo Party. It functions 
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <a href="golden-cogmower.html">Golden Cogmower</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <strong class="mw-selflink selflink">Party Cogmower</strong> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <strong class="mw-selflink selflink">Party Cogbeetle</strong> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

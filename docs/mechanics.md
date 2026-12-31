@@ -18,7 +18,7 @@ Bee Attack
 Bond
 Emoticons
 Energy
-Gifted Bee
+Blessed Bee
 Mutation
 Radiation
 Stats

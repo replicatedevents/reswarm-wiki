@@ -1,11 +1,11 @@
 ---
-title: "Brown Bear"
+title: "Ted"
 tags: ["NPC", "Bears", "Quest Giver", "Starter Zone"]
 ---
 
-# Brown Bear
+# Ted
 
-![Brown Bear](img/bears/Brown_Bear.png){ align=right width=150 }
+![Ted](img/bears/Brown_Bear.png){ align=right width=150 }
 
 This piece of content contains information obtained through datamining.
 
@@ -13,7 +13,7 @@ Due to the nature of the information, details may be inaccurate or outdated.
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>
-<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Brown Bear</b>
+<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Ted</b>
 </td></tr>
 <tr>
 <td colspan="2"><center> <span typeof="mw:Error mw:File"></span></center>
@@ -83,19 +83,19 @@ Due to the nature of the information, details may be inaccurate or outdated.
 </tbody></table>
 </td></tr></tbody></table>
 
-**Brown Bear** is a [quest giver](quest-givers.md) and one of eight permanent bears that can be accessed in the game, the others being [Black Bear](black-bear.md), [Mother Bear](mother-bear.md), [Panda Bear](panda-bear.md), [Science Bear](science-bear.md), [Dapper Bear](dapper-bear.md), [Polar Bear](polar-bear.md), and [Spirit Bear](spirit-bear.md). He is located behind the [Clover Field](clover-field.md) and next to the [Wealth Clock](wealth-clock.md) and the Top Brown Bear Helpers leaderboard. His [quests](quests.md) primarily focus on collecting [pollen](pollen.md) from randomized [fields](fields.md). After initiating a quest, a new one will be available in 1 hour.
+**Ted** is a [quest giver](quest-givers.md) and one of eight permanent bears that can be accessed in the game, the others being [Honey Bear](black-bear.md), [Miss Buttercup](mother-bear.md), [Bambo](panda-bear.md), [Professor Buck](science-bear.md), [Madame Velvet](dapper-bear.md), [Chef Penny](polar-bear.md), and [Mrs. Petalita](spirit-bear.md). He is located behind the [Clover Field](clover-field.md) and next to the [Wealth Clock](wealth-clock.md) and the Top Ted Helpers leaderboard. His [quests](quests.md) primarily focus on collecting [pollen](pollen.md) from randomized [fields](fields.md). After initiating a quest, a new one will be available in 1 hour.
 
 ## Quests
 
-Brown Bear is an infinite quest giver. His quests requires collecting pollen from a selection of fields, scaling up in difficulty the more the player completes, with the reward also getting bigger the more difficult it gets. Certain quests are only given if the player has reached a minimum number of bees.
+Ted is an infinite quest giver. His quests requires collecting pollen from a selection of fields, scaling up in difficulty the more the player completes, with the reward also getting bigger the more difficult it gets. Certain quests are only given if the player has reached a minimum number of bees.
 
 ### Scaling
 
-The amount of quests the player has to collect from a field is defined by the function \(P(x)\), where \(x\) is a hard-coded number that is different for each quest. The value of \(P(x)\) scales with the number of Brown Bear quests the player has done.
+The amount of quests the player has to collect from a field is defined by the function \(P(x)\), where \(x\) is a hard-coded number that is different for each quest. The value of \(P(x)\) scales with the number of Ted quests the player has done.
 
 The function \(P(x)\) is defined as follows:
 
-* \(cnt\) be the number of Brown Bear quests the player has done as of claiming the quest.
+* \(cnt\) be the number of Ted quests the player has done as of claiming the quest.
 * We define 3 variables:
   * \(base=\left\lfloor {\frac {2500\times x+0.5}{100}}\right\rfloor \times 100\)
   * \(inc=\left\lfloor {\frac {5000\times x+0.5}{100}}\right\rfloor \times 100\)
@@ -112,7 +112,7 @@ The function \(P(x)\) is defined as follows:
 
 ### Possible quests
 
-There are a total of 41 different quests Brown Bear can give.
+There are a total of 41 different quests Ted can give.
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -123,7 +123,7 @@ There are a total of 41 different quests Brown Bear can give.
 <th>Requirements
 </th></tr>
 <tr>
-<td>Brown Bear: Sun-Dand
+<td>Ted: Sun-Dand
 </td>
 <td>0
 </td>
@@ -132,7 +132,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Dandelion Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Mush-Clove
+<td>Ted: Mush-Clove
 </td>
 <td>0
 </td>
@@ -141,7 +141,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Mushroom Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Bluf-Clove
+<td>Ted: Bluf-Clove
 </td>
 <td>0
 </td>
@@ -150,7 +150,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Blue Flower Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: White-Mush
+<td>Ted: White-Mush
 </td>
 <td>0
 </td>
@@ -159,7 +159,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Mushroom Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: White-Bluf
+<td>Ted: White-Bluf
 </td>
 <td>0
 </td>
@@ -168,7 +168,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Blue Flower Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Solo-Clove
+<td>Ted: Solo-Clove
 </td>
 <td>15
 </td>
@@ -176,7 +176,7 @@ There are a total of 41 different quests Brown Bear can give.
 <ul><li>Collect <span class="arithmatex">\(P(1)\)</span> Pollen from Clover Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Straw-Spide
+<td>Ted: Straw-Spide
 </td>
 <td>5
 </td>
@@ -185,7 +185,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.5)\)</span> Pollen from Spider Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Bamb-Spide
+<td>Ted: Bamb-Spide
 </td>
 <td>5
 </td>
@@ -194,7 +194,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.5)\)</span> Pollen from Spider Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: White-Bamb-Mush
+<td>Ted: White-Bamb-Mush
 </td>
 <td>5
 </td>
@@ -204,7 +204,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Mushroom Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Red-Straw-Sun
+<td>Ted: Red-Straw-Sun
 </td>
 <td>5
 </td>
@@ -214,7 +214,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.2)\)</span> Pollen from Sunflower Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Blue-Clov-Spide
+<td>Ted: Blue-Clov-Spide
 </td>
 <td>5
 </td>
@@ -224,7 +224,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.2)\)</span> Pollen from Spider Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Solo-Spide
+<td>Ted: Solo-Spide
 </td>
 <td>5
 </td>
@@ -232,7 +232,7 @@ There are a total of 41 different quests Brown Bear can give.
 <ul><li>Collect <span class="arithmatex">\(P(1.1)\)</span> Pollen from Spider Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Solo-Straw
+<td>Ted: Solo-Straw
 </td>
 <td>5
 </td>
@@ -240,7 +240,7 @@ There are a total of 41 different quests Brown Bear can give.
 <ul><li>Collect <span class="arithmatex">\(P(1.1)\)</span> Pollen from Strawberry Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Solo-Bamb
+<td>Ted: Solo-Bamb
 </td>
 <td>5
 </td>
@@ -248,7 +248,7 @@ There are a total of 41 different quests Brown Bear can give.
 <ul><li>Collect <span class="arithmatex">\(P(1.1)\)</span> Pollen from Bamboo Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Blue-Pinap-Clov
+<td>Ted: Blue-Pinap-Clov
 </td>
 <td>10
 </td>
@@ -258,7 +258,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Clover Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Red-Pinap-Dand
+<td>Ted: Red-Pinap-Dand
 </td>
 <td>10
 </td>
@@ -268,7 +268,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.2)\)</span> Pollen from Dandelion Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Pinap-Bamb
+<td>Ted: Pinap-Bamb
 </td>
 <td>10
 </td>
@@ -277,7 +277,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.5)\)</span> Pollen from Bamboo Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Pinap-Straw
+<td>Ted: Pinap-Straw
 </td>
 <td>10
 </td>
@@ -286,7 +286,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.5)\)</span> Pollen from Strawberry Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Solo-Cact
+<td>Ted: Solo-Cact
 </td>
 <td>15
 </td>
@@ -294,7 +294,7 @@ There are a total of 41 different quests Brown Bear can give.
 <ul><li>Collect <span class="arithmatex">\(P(1.1)\)</span> Pollen from Cactus Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: White-Cact-Sun
+<td>Ted: White-Cact-Sun
 </td>
 <td>15
 </td>
@@ -304,7 +304,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Sunflower Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Blue-Pump-Bluf
+<td>Ted: Blue-Pump-Bluf
 </td>
 <td>15
 </td>
@@ -314,7 +314,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Blue Flower Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Red-Cact-Rose
+<td>Ted: Red-Cact-Rose
 </td>
 <td>15
 </td>
@@ -324,7 +324,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.5)\)</span> Pollen from Rose Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Blue-Pine-Mush
+<td>Ted: Blue-Pine-Mush
 </td>
 <td>15
 </td>
@@ -334,7 +334,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Mushroom Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: White-Pine-Straw
+<td>Ted: White-Pine-Straw
 </td>
 <td>15
 </td>
@@ -344,7 +344,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Strawberry Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: White-Rose-Bamb
+<td>Ted: White-Rose-Bamb
 </td>
 <td>15
 </td>
@@ -354,7 +354,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Bamboo Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Red-Pump-Dand
+<td>Ted: Red-Pump-Dand
 </td>
 <td>15
 </td>
@@ -364,7 +364,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Dandelion Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Red-Mount-Mush
+<td>Ted: Red-Mount-Mush
 </td>
 <td>25
 </td>
@@ -374,7 +374,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Mushroom Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Blue-Mount-Bluf
+<td>Ted: Blue-Mount-Bluf
 </td>
 <td>25
 </td>
@@ -384,7 +384,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Blue Flower Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Solo-Mount
+<td>Ted: Solo-Mount
 </td>
 <td>25
 </td>
@@ -392,7 +392,7 @@ There are a total of 41 different quests Brown Bear can give.
 <ul><li>Collect <span class="arithmatex">\(P(1.2)\)</span> Pollen from Mountain Top Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Mount-Spide-Rose-Pinap
+<td>Ted: Mount-Spide-Rose-Pinap
 </td>
 <td>25
 </td>
@@ -403,7 +403,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.2)\)</span> Pollen from Pineapple Patch.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Mount-Bamb-Pump-Sun
+<td>Ted: Mount-Bamb-Pump-Sun
 </td>
 <td>25
 </td>
@@ -414,7 +414,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.2)\)</span> Pollen from Sunflower Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Blue-Coco-Bluf
+<td>Ted: Blue-Coco-Bluf
 </td>
 <td>35
 </td>
@@ -424,7 +424,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Blue Flower Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Red-Coco-Mush
+<td>Ted: Red-Coco-Mush
 </td>
 <td>35
 </td>
@@ -434,7 +434,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Mushroom Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: White-Pepp-Pinap
+<td>Ted: White-Pepp-Pinap
 </td>
 <td>35
 </td>
@@ -444,7 +444,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Pineapple Patch.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: White-Pepp-Bamb
+<td>Ted: White-Pepp-Bamb
 </td>
 <td>35
 </td>
@@ -454,7 +454,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.4)\)</span> Pollen from Bamboo Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Coco-Pepp-Clove-Pine
+<td>Ted: Coco-Pepp-Clove-Pine
 </td>
 <td>35
 </td>
@@ -465,7 +465,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Pine Tree Forest.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Coco-Mount-Cact-Rose
+<td>Ted: Coco-Mount-Cact-Rose
 </td>
 <td>35
 </td>
@@ -476,7 +476,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Rose Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Solo-Coco
+<td>Ted: Solo-Coco
 </td>
 <td>35
 </td>
@@ -484,7 +484,7 @@ There are a total of 41 different quests Brown Bear can give.
 <ul><li>Collect <span class="arithmatex">\(P(1.2)\)</span> Pollen from Coconut Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Solo-Stump
+<td>Ted: Solo-Stump
 </td>
 <td>40
 </td>
@@ -492,7 +492,7 @@ There are a total of 41 different quests Brown Bear can give.
 <ul><li>Collect <span class="arithmatex">\(P(1.2)\)</span> Pollen from Stump Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Red-Stump-Mush
+<td>Ted: Red-Stump-Mush
 </td>
 <td>40
 </td>
@@ -502,7 +502,7 @@ There are a total of 41 different quests Brown Bear can give.
 <li>Collect <span class="arithmatex">\(P(0.3)\)</span> Pollen from Mushroom Field.</li></ul>
 </td></tr>
 <tr>
-<td>Brown Bear: Blue-Stump-Rose
+<td>Ted: Blue-Stump-Rose
 </td>
 <td>40
 </td>
@@ -514,15 +514,15 @@ There are a total of 41 different quests Brown Bear can give.
 
 ## Rewards
 
-Each quest always rewards 1 [Ticket](ticket.md), and increasing amounts of [Royal Jellies](royal-jelly.md) and [Honey](honey.md) depending on the difficulty of the current quest. Every 3 quests, the player is also rewarded 3 [Jelly Beans](jelly-beans.md). Certain thresholds may reward other items as well.
+Each quest always rewards 1 [Ticket](ticket.md), and increasing amounts of [Royal Serums](royal-jelly.md) and [Honey](honey.md) depending on the difficulty of the current quest. Every 3 quests, the player is also rewarded 3 [Candy Beans](jelly-beans.md). Certain thresholds may reward other items as well.
 
-The amount of [Royal Jellies](royal-jelly.md) rewarded can be found using the below table.
+The amount of [Royal Serums](royal-jelly.md) rewarded can be found using the below table.
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
 <th>Number of quests completed
 </th>
-<th><img alt="Royal Jelly" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a> amount
+<th><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a> amount
 </th></tr>
 <tr>
 <td>0-5</td>
@@ -661,7 +661,7 @@ The amount of [Royal Jellies](royal-jelly.md) rewarded can be found using the be
 <td>2,500,000
 </td></tr></tbody></table>
 
-Every known milestone is listed below. Bolded quest numbers are special milestones that Brown Bear notifies the player about in their dialogue.
+Every known milestone is listed below. Bolded quest numbers are special milestones that Ted notifies the player about in their dialogue.
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -677,7 +677,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>10
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>15
@@ -687,7 +687,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>20
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>25 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>25 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td><b>25</b>
@@ -697,22 +697,22 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>30
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>35
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oil</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a>
 </td></tr>
 <tr>
 <td>40
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>45
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>1 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>1 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td><b>50</b>
@@ -722,12 +722,12 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>55
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a>
 </td></tr>
 <tr>
 <td>60
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>65
@@ -737,32 +737,32 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>70
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td><b>75</b>
 </td>
-<td><img alt="Diamond Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Egg</span></a>
+<td><img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>80
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>85
 </td>
-<td><img alt="Tropical Drink" height="25" src="img/Tropical_Drink.png" width="25"/>1 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Tropical Drink</span></a>
+<td><img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>1 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Colada</span></a>
 </td></tr>
 <tr>
 <td>90
 </td>
-<td><img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </td></tr>
 <tr>
 <td>95
 </td>
-<td><img alt="Gumdrops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a>
+<td><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a>
 </td></tr>
 <tr>
 <td><b>100</b>
@@ -772,7 +772,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>105
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oil</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a>
 </td></tr>
 <tr>
 <td>111
@@ -782,12 +782,12 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>115
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>1 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>1 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>120
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a>
 </td></tr>
 <tr>
 <td>123
@@ -797,22 +797,22 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>125
 </td>
-<td><img alt="Atomic Treat" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Atomic Treat</span></a>
+<td><img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a>
 </td></tr>
 <tr>
 <td>130
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>1 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>1 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>135
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>140
 </td>
-<td><img alt="Glue" height="25" src="img/Glue.png" width="25"/>1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glue</span></a>
+<td><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a>
 </td></tr>
 <tr>
 <td>145
@@ -827,47 +827,47 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>155
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>160
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>3 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>3 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td></tr>
 <tr>
 <td>165
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>1 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>1 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>170
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>175
 </td>
-<td><img alt="Gumdrops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a>
+<td><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a>
 </td></tr>
 <tr>
 <td>180
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>185
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oil</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a>
 </td></tr>
 <tr>
 <td>190
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a>
 </td></tr>
 <tr>
 <td>195
 </td>
-<td><img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </td></tr>
 <tr>
 <td><b>200</b>
@@ -882,42 +882,42 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>210
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>215
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>220
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a>
 </td></tr>
 <tr>
 <td>225
 </td>
-<td><img alt="Atomic Treat" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Atomic Treat</span></a>
+<td><img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a>
 </td></tr>
 <tr>
 <td>230
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>3 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>3 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>235
 </td>
-<td><img alt="Glue" height="25" src="img/Glue.png" width="25"/>1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glue</span></a>
+<td><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a>
 </td></tr>
 <tr>
 <td>240
 </td>
-<td><img alt="Gumdrops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a>
+<td><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a>
 </td></tr>
 <tr>
 <td>245
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td><b>250</b>
@@ -927,7 +927,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>255
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>3 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>3 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td></tr>
 <tr>
 <td>260
@@ -942,32 +942,32 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>270
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td><b>275</b>
 </td>
-<td><img alt="Gifted Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Gifted Gold Egg</span></a>
+<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>280
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a>
 </td></tr>
 <tr>
 <td>285
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>3 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>3 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td></tr>
 <tr>
 <td>290
 </td>
-<td><img alt="Gumdrops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a>
+<td><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a>
 </td></tr>
 <tr>
 <td>295
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>50 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td><b>300</b>
@@ -977,17 +977,17 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>305
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>3 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>3 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>310
 </td>
-<td><img alt="Glue" height="25" src="img/Glue.png" width="25"/>3 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+<td><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>3 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </td></tr>
 <tr>
 <td>315
 </td>
-<td><img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
 </td></tr>
 <tr>
 <td>320
@@ -997,12 +997,12 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>325
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>330
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>75 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>75 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>333
@@ -1012,7 +1012,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>335
 </td>
-<td><img alt="Gumdrops" height="25" src="img/Gumdrops.png" width="25"/>150 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a>
+<td><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>150 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a>
 </td></tr>
 <tr>
 <td>340
@@ -1022,7 +1022,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>345
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </td></tr>
 <tr>
 <td><b>350</b>
@@ -1032,12 +1032,12 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>355
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>5 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>5 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>360
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>5 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>5 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td></tr>
 <tr>
 <td>365
@@ -1047,22 +1047,22 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>370
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>75 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>75 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>375
 </td>
-<td><img alt="Atomic Treat" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Atomic Treat</span></a>
+<td><img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a>
 </td></tr>
 <tr>
 <td>380
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>385
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>390
@@ -1072,7 +1072,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>395
 </td>
-<td><img alt="Glue" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+<td><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </td></tr>
 <tr>
 <td><b>400</b>
@@ -1082,12 +1082,12 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>405
 </td>
-<td><img alt="Gumdrops" height="25" src="img/Gumdrops.png" width="25"/>50 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a>
+<td><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>50 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a>
 </td></tr>
 <tr>
 <td>410
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>10 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>10 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td></tr>
 <tr>
 <td>415
@@ -1097,27 +1097,27 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>420
 </td>
-<td><img alt="Neonberry" height="25" src="img/Neonberry.png" width="25"/>4 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Neonberries</span></a>
+<td><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>4 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a>
 </td></tr>
 <tr>
 <td><b>425</b>
 </td>
-<td><img alt="Gifted Diamond Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Gifted Diamond Egg</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>430
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>435
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>10 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>10 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>440
 </td>
-<td><img alt="Gifted Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Gifted Silver Egg</span></a>
+<td><img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
 </td></tr>
 <tr>
 <td>444
@@ -1127,7 +1127,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>445
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </td></tr>
 <tr>
 <td><b>450</b>
@@ -1137,7 +1137,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>455
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </td></tr>
 <tr>
 <td>460
@@ -1147,12 +1147,12 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>465
 </td>
-<td><img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
 </td></tr>
 <tr>
 <td>470
 </td>
-<td><img alt="Glue" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+<td><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </td></tr>
 <tr>
 <td>475
@@ -1162,17 +1162,17 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>480
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>15 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>15 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td></tr>
 <tr>
 <td>485
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>75 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>75 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>490
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>15 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>15 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td>495
@@ -1182,17 +1182,17 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>500</b>
 </td>
-<td><img alt="Star Treat" height="25" src="img/Star_Treat.png" width="25"/>1 <a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Star Treat</span></a>
+<td><img alt="Blessing Sweet" height="25" src="img/Star_Treat.png" width="25"/>1 <a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Blessing Sweet</span></a>
 </td></tr>
 <tr>
 <td>505
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>15 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>15 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>510
 </td>
-<td><img alt="Glue" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Glues</span></a>
+<td><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </td></tr>
 <tr>
 <td>515
@@ -1202,32 +1202,32 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>520
 </td>
-<td><img alt="Tropical Drink" height="25" src="img/Tropical_Drink.png" width="25"/>10 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Tropical Drinks</span></a>
+<td><img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>10 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a>
 </td></tr>
 <tr>
 <td>525
 </td>
-<td><img alt="Diamond Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Egg</span></a>
+<td><img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>530
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td></tr>
 <tr>
 <td>535
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </td></tr>
 <tr>
 <td>540
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>75 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>75 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>545
 </td>
-<td><img alt="Micro-Converter" height="25" src="img/Micro-Converter.png" width="25"/>15 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Micro-Converters</span></a>
+<td><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>15 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr>
 <tr>
 <td><b>550</b>
@@ -1242,42 +1242,42 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>560
 </td>
-<td><img alt="Gumdrops" height="25" src="img/Gumdrops.png" width="25"/>200 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Gumdrops</span></a>
+<td><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>200 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a>
 </td></tr>
 <tr>
 <td>565
 </td>
-<td><img alt="Enzymes" height="25" src="img/Enzymes.png" width="25"/>25 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Enzymes</span></a>
+<td><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>25 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td></tr>
 <tr>
 <td>570
 </td>
-<td><img alt="Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Oils</span></a>
+<td><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td></tr>
 <tr>
 <td>575
 </td>
-<td><img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>7 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Beans</span></a>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>7 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </td></tr>
 <tr>
 <td>580
 </td>
-<td><img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jellies</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
 </td></tr>
 <tr>
 <td>585
 </td>
-<td><img alt="Tropical Drink" height="25" src="img/Tropical_Drink.png" width="25"/>15 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Tropical Drinks</span></a>
+<td><img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>15 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a>
 </td></tr>
 <tr>
 <td>590
 </td>
-<td><img alt="Bitterberry" height="25" src="img/Bitterberry.png" width="25"/>100 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Bitterberries</span></a>
+<td><img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>100 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>
 </td></tr>
 <tr>
 <td>595
 </td>
-<td><img alt="Atomic Treat" height="25" src="img/Atomic_Treat.png" width="25"/>3 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Atomic Treats</span></a>
+<td><img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>3 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweets</span></a>
 </td></tr>
 <tr>
 <td><b>600</b>
@@ -1307,7 +1307,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>1000</b>
 </td>
-<td><img alt="Star Treat" height="25" src="img/Star_Treat.png" width="25"/>5 <a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Star Treats</span></a>
+<td><img alt="Blessing Sweet" height="25" src="img/Star_Treat.png" width="25"/>5 <a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Blessing Sweets</span></a>
 </td></tr></tbody></table>
 
 ## Dialogue
@@ -1321,21 +1321,21 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>First quest
 </td>
-<td>Hey there bud! Ready to get started? The road to an awesome hive is paved by [Royal Jelly]! If you want to unlock Epic, Legendary, and even Mythic Bees, you'll need [Royal Jelly] for sure. I've got plenty to share, and not just [Royal Jelly]... After certain milestones, I'll give all sorts of cool rewards, including Gold, Diamond, and even Mythic [Eggs]! But those'll <i>[sic] </i>come way down the road. For now, let's keep it simple. Check out the quest I've put in your Quest Menu, and report back when you've collected all the pollen.
+<td>Hey there bud! Ready to get started? The road to an awesome hive is paved by [Royal Serum]! If you want to unlock Epic, Legendary, and even Mythic Bees, you'll need [Royal Serum] for sure. I've got plenty to share, and not just [Royal Serum]... After certain milestones, I'll give all sorts of cool rewards, including Gold, Diamond, and even Mythic [Eggs]! But those'll <i>[sic] </i>come way down the road. For now, let's keep it simple. Check out the quest I've put in your Quest Menu, and report back when you've collected all the pollen.
 <p><i>-During-</i>
 </p><p>Looks like you haven't quite finished my quest yet. Check the quest menu, then collect all of the requested pollen. Come back when the meters are filled all the way up, and I'll give you your prize!
 </p><p><i>-Completion-</i>
-</p><p>Great job bud! Here's some [Royal Jelly]. You've completed [# of Brown Bear quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]! I haven't quite finished preparing the next quest for you. Come back to me in [time left], and we'll be ready to roll.
+</p><p>Great job bud! Here's some [Royal Serum]. You've completed [# of Ted quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]! I haven't quite finished preparing the next quest for you. Come back to me in [time left], and we'll be ready to roll.
 </p>
 </td></tr>
 <tr>
 <td>Repeatable Quests
 </td>
-<td>Welcome back! You ready for a new quest? Complete it and I'll give you some [Royal Jelly] - and a [Ticket]! You've completed [# of Brown Bear quests] of my quests so far. And every new quest becomes a bit more challenging. Check your Quest Menu to see what's up next!
+<td>Welcome back! You ready for a new quest? Complete it and I'll give you some [Royal Serum] - and a [Ticket]! You've completed [# of Ted quests] of my quests so far. And every new quest becomes a bit more challenging. Check your Quest Menu to see what's up next!
 <p><i>-During-</i>
 </p><p>Looks like you haven't quite finished my quest yet. Check the quest menu, then collect all of the requested pollen. Come back when the meters are filled all the way up, and I'll give you your prize!
 </p><p><i>-Completion-</i>
-</p><p>Great job bud! Here's some [Royal Jelly]. You've completed [# of Brown Bear quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!<br/>
+</p><p>Great job bud! Here's some [Royal Serum]. You've completed [# of Ted quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!<br/>
 </p><p><i>Past Cooldown</i><br/>
 Looks like it's been over an hour since I gave you your last quest. Talk to me again when you're ready for the next one.
 </p><p><i>Cooldown</i>
@@ -1346,14 +1346,14 @@ Looks like it's been over an hour since I gave you your last quest. Talk to me a
 <td>Reaching Major Milestone
 </td>
 <td><i>Completion</i>
-<p>Great job bud! Here's some [Royal Jelly]. And, more importantly, a [milestone reward]! You've completed [# of Brown Bear quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!
+<p>Great job bud! Here's some [Royal Serum]. And, more importantly, a [milestone reward]! You've completed [# of Ted quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!
 </p>
 </td></tr>
 <tr>
 <td>Reaching Minor Milestone
 </td>
 <td><i>Completion</i>
-<p>Great job bud! Here's some [Royal Jelly]. And, as a bonus: [milestone reward]! You've completed [# of Brown Bear quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!
+<p>Great job bud! Here's some [Royal Serum]. And, as a bonus: [milestone reward]! You've completed [# of Ted quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!
 </p>
 </td></tr>
 <tr>
@@ -1364,35 +1364,35 @@ Looks like it's been over an hour since I gave you your last quest. Talk to me a
 <tr>
 <td>Exclusive Beesmas Dialogue 2018
 </td>
-<td>What's up, bud? <b>You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.</b> Ah, of course! Time to exchange some Beemas gifts. Let me see what you got me this year... Whoa! A 1-year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks buddy. Here's a little something I know you're gonna love as well.
+<td>What's up, bud? <b>You are given a choice to give a present to Ted or continue talking like normal. You choose to give him a present.</b> Ah, of course! Time to exchange some Beemas gifts. Let me see what you got me this year... Whoa! A 1-year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks buddy. Here's a little something I know you're gonna love as well.
 </td></tr>
 <tr>
 <td>Exclusive Beesmas Dialogue 2020
 </td>
-<td>Man, it's cold! <b>You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.</b> But not too cold for us to exchange gifts! SO what is it, huh? What'd you get ol' Brown Bear? Whoa! A 1-year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks bud. Now look at what I got you, including the [Royal Jelly Ornament]! With this on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate; +25% Capacity in the Clover Field; and +20% Pollen from "Bomb" abilities! Happy Beesmas!
+<td>Man, it's cold! <b>You are given a choice to give a present to Ted or continue talking like normal. You choose to give him a present.</b> But not too cold for us to exchange gifts! SO what is it, huh? What'd you get ol' Ted? Whoa! A 1-year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks bud. Now look at what I got you, including the [Royal Serum Ornament]! With this on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate; +25% Capacity in the Clover Field; and +20% Pollen from "Blast" abilities! Happy Beesmas!
 </td></tr>
 <tr>
 <td>Exclusive Beesmas Dialogue 2021
 </td>
-<td>Man, it's cold! <b>You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.</b> But not too cold for us to exchange gifts! So what is it, huh? What'd you get ol' Brown Bear? Whoa! A 1 year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks bud. Now look at what I got you, including the [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate; +25% Capacity in the Clover Field; And +20% Pollen from "Bomb" abilities! Happy Beesmas!
+<td>Man, it's cold! <b>You are given a choice to give a present to Ted or continue talking like normal. You choose to give him a present.</b> But not too cold for us to exchange gifts! So what is it, huh? What'd you get ol' Ted? Whoa! A 1 year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks bud. Now look at what I got you, including the [Royal Serum Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate; +25% Capacity in the Clover Field; And +20% Pollen from "Blast" abilities! Happy Beesmas!
 </td></tr>
 <tr>
 <td>Exclusive Beesmas Dialogue 2022
 </td>
-<td>Man, it's cold! <b>You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.</b> Maybe your present will help warm me up! Can't wait to find out. ...(krumple krumple)... Whoa! A 25$ Ubear Eats gift card! I'm ordering some warm soup and hot cocoa right away. I hope they deliver to ROBLOX games... Thanks bud. Now check out what I got you, some [Royal Jelly], a [Glue]... And the [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Clover Field And +20% Pollen from "Bomb" abilities! Happy Beesmas!
+<td>Man, it's cold! <b>You are given a choice to give a present to Ted or continue talking like normal. You choose to give him a present.</b> Maybe your present will help warm me up! Can't wait to find out. ...(krumple krumple)... Whoa! A 25$ Ubear Eats gift card! I'm ordering some warm soup and hot cocoa right away. I hope they deliver to ROBLOX games... Thanks bud. Now check out what I got you, some [Royal Serum], a [Taffy]... And the [Royal Serum Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Clover Field And +20% Pollen from "Blast" abilities! Happy Beesmas!
 </td></tr>
 <tr>
 <td>Exclusive Beesmas Dialogue 2024 Summer
 </td>
-<td>Man, it's REALLY cold this summer! <b>You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.</b> You got something in that [Present] that could warm me up? ...(krumple krumple)... Whoa! It's a 90 day membership to Beequinox, the bougiest bee-themed gym around! I think they've even got a steam room! That'll warm me up for sure. Is this you hinting that I need to work out more? Haha! Just playing. Thanks bud! Now check out what I got YOU: the [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate, +25% Capacity in the Clover Field And +20% Pollen from "Bomb" abilities! Happy Beesmas!
+<td>Man, it's REALLY cold this summer! <b>You are given a choice to give a present to Ted or continue talking like normal. You choose to give him a present.</b> You got something in that [Gift Box] that could warm me up? ...(krumple krumple)... Whoa! It's a 90 day membership to Beequinox, the bougiest bee-themed gym around! I think they've even got a steam room! That'll warm me up for sure. Is this you hinting that I need to work out more? Haha! Just playing. Thanks bud! Now check out what I got YOU: the [Royal Serum Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate, +25% Capacity in the Clover Field And +20% Pollen from "Blast" abilities! Happy Beesmas!
 </td></tr>
 <tr>
 <td>Exclusive Beesmas Dialogue 2024 Winter
 </td>
-<td>Brrrr, it's cold! <b>You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.</b> But not too cold for us to exchange gifts! So what is it, huh? What'd you get ol' Brown Bear? ...(krumple krumple)... Whoa! A 12 month subscription to ChatGPBee! Not sure exactly how I'll use this, but I'll try it out! Maybe it can come up with quests to give you. Or maybe it can just keep me company. Thanks bud! Now look at what I got you, including the [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Clover Field And +20% Pollen from "Bomb" abilities! Happy Beesmas!
+<td>Brrrr, it's cold! <b>You are given a choice to give a present to Ted or continue talking like normal. You choose to give him a present.</b> But not too cold for us to exchange gifts! So what is it, huh? What'd you get ol' Ted? ...(krumple krumple)... Whoa! A 12 month subscription to ChatGPBee! Not sure exactly how I'll use this, but I'll try it out! Maybe it can come up with quests to give you. Or maybe it can just keep me company. Thanks bud! Now look at what I got you, including the [Royal Serum Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Clover Field And +20% Pollen from "Blast" abilities! Happy Beesmas!
 </td></tr></tbody></table>
 
-## Beesmas Quest - Brown Bear's Stockings
+## Beesmas Quest - Ted's Stockings
 
 ### 2025
 
@@ -1412,7 +1412,7 @@ Looks like it's been over an hour since I gave you your last quest. Talk to me a
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Smooth Dice" height="25" src="img/Smooth_Dice.png" width="25"/>1 <a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a><br/>
 <img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>25 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
 Access to the <a href="stockings.html">Stockings</a>
@@ -1426,10 +1426,10 @@ Access to the <a href="stockings.html">Stockings</a>
 <th>Dialogue
 </th></tr>
 <tr>
-<td>Brown Bear's Stockings
+<td>Ted's Stockings
 </td>
 <td>
-<p>Hey there bud! Merry Beesmas! You know, [Presents] are great and all, but there's something even better. Usually, they'd be hanging right on those hooks! That's right. I'm talking about stockings, stuffed full of goodies! But I've ran out of stuff to stuff them with. Hey... Could you help me gather more stuff? Just as a heads up, it won't be easy... Here's everything we'll need: Collect 2,500,00 Pollen from the Clover Field... Pop 10 Blooms in the Clover Field... Collect 5 [Field Dice]... And defeat 25 Ladybugs and Rhino Beetles!
+<p>Hey there bud! Merry Beesmas! You know, [Gift Boxes] are great and all, but there's something even better. Usually, they'd be hanging right on those hooks! That's right. I'm talking about stockings, stuffed full of goodies! But I've ran out of stuff to stuff them with. Hey... Could you help me gather more stuff? Just as a heads up, it won't be easy... Here's everything we'll need: Collect 2,500,00 Pollen from the Clover Field... Pop 10 Blooms in the Clover Field... Collect 5 [Field Dice]... And defeat 25 Ladybugs and Rhino Beetles!
 </p><p><i>- During -</i><br/>
 N/A
 </p><p><i>- Completion -</i><br/>
@@ -1469,7 +1469,7 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 <td>N/A</td>
 <td>N/A
 </td>
-<td><img alt="Royal Jelly" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a><br/>
+<td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 </p>
 </td></tr>
@@ -1480,10 +1480,10 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 <td>17,000</td>
 <td>N/A
 </td>
-<td><img alt="Royal Jelly" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a><br/>
+<td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>10,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<img alt="Treat" height="25" src="img/Treat.png" width="25"/>10 <a href="treat.html"><span class="color-template color-template-treat">Treats</span></a> (20% chance)
+<img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> (20% chance)
 </p>
 </td></tr>
 <tr>
@@ -1493,11 +1493,11 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 <td>30,000</td>
 <td>45,000
 </td>
-<td><img alt="Royal Jelly" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a><br/>
+<td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>20,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<img alt="Treat" height="25" src="img/Treat.png" width="25"/>25 <a href="treat.html"><span class="color-template color-template-treat">Treats</span></a> (20% chance)<br/>
-<img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a> (10% chance)
+<img alt="Sweet" height="25" src="img/Treat.png" width="25"/>25 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> (20% chance)<br/>
+<img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a> (10% chance)
 </p>
 </td></tr>
 <tr>
@@ -1507,11 +1507,11 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 <td>200,000</td>
 <td>300,000
 </td>
-<td><img alt="Royal Jelly" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a><br/>
+<td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>2 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>50,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<img alt="Treat" height="25" src="img/Treat.png" width="25"/>50 <a href="treat.html"><span class="color-template color-template-treat">Treats</span></a> (20% chance)<br/>
-<img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a> (20% chance)
+<img alt="Sweet" height="25" src="img/Treat.png" width="25"/>50 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> (20% chance)<br/>
+<img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a> (20% chance)
 </p>
 </td></tr>
 <tr>
@@ -1521,12 +1521,12 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 <td>500,000</td>
 <td>750,000
 </td>
-<td><img alt="Royal Jelly" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Jelly</span></a><br/>
+<td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>2 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<img alt="Treat" height="25" src="img/Treat.png" width="25"/>100 <a href="treat.html"><span class="color-template color-template-treat">Treats</span></a> (20% chance)<br/>
-<img alt="Magic Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Magic Bean</span></a> (20% chance)<br/>
-<img alt="Star Jelly" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Star Jelly</span></a> (2% chance)
+<img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> (20% chance)<br/>
+<img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a> (20% chance)<br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (2% chance)
 </p>
 </td></tr></tbody></table>
 
@@ -1539,16 +1539,16 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 <tr>
 <td>Initial (First Talk)
 </td>
-<td>Hey there! I'm Brown Bear. You ever heard of [Royal Jelly]? It's a special food that changes a bee's type! Apply it to a bee's honeycomb cell, and it'll instantly transform! The great thing is the new type will always be Rare, Epic, or Legendary. Well, I happen to have a LOT of [Royal Jelly]. Don't ask me how I got it. And if you complete my quests I'll give you some. I'll only give you 1 quest every 4 hours, though. Come talk to me again whenever you're ready for a quest!
+<td>Hey there! I'm Ted. You ever heard of [Royal Serum]? It's a special food that changes a bee's type! Apply it to a bee's honeycomb cell, and it'll instantly transform! The great thing is the new type will always be Rare, Epic, or Legendary. Well, I happen to have a LOT of [Royal Serum]. Don't ask me how I got it. And if you complete my quests I'll give you some. I'll only give you 1 quest every 4 hours, though. Come talk to me again whenever you're ready for a quest!
 </td></tr>
 <tr>
 <td>Quests
 </td>
-<td>Welcome back! You ready for a new quest? Complete it and I'll give you a jar of [Royal Jelly] and a [Ticket]! Check your Quest menu to see your next task.
+<td>Welcome back! You ready for a new quest? Complete it and I'll give you a jar of [Royal Serum] and a [Ticket]! Check your Quest menu to see your next task.
 <p><i>-During-</i>
 </p><p>Looks like you haven't quite finished my quest. Check the quest menu, then collect pollen from the field I've written down. Come back when the meter is filled all the way up. 
 </p><p><i>-Completion-</i>
-</p><p>Great job bud! Here's a [Royal Jelly]! Apply it to a bee's honeycomb cell and the bee will transform into a new type. In 4 hours, I'll have another quest ready for you.
+</p><p>Great job bud! Here's a [Royal Serum]! Apply it to a bee's honeycomb cell and the bee will transform into a new type. In 4 hours, I'll have another quest ready for you.
 </p><p><i>-Cooldown-</i>
 </p><p>Remember, I'll only give you 1 quest every 4 hours. I need some time to prepare your next rewards!
 </p>
@@ -1556,28 +1556,28 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 
 ## Trivia
 
-* Before the 2020-04-19 Update, Brown Bear's quests only focused on a single [Field](fields.md) and were scaled relative to the number of bees in the player's hive.
-* Prior to the 2018-09-10 update, Brown Bear gave a "daily" quest every 16 hours. However, after the 2018-09-10 update, it changed to 4 hours. After the 2020-04-19 update, he gave a quest every hour.
-* There is a [Royal Jellies](royal-jelly.md) token on a hill behind Brown Bear. The player can reach it by having high [Jump Power](system-page.md#Jump_Power) or by using the [Parachute](parachute.md) or [Glider](glider.md) and glide down to it from the top of the [Blue HQ](blue-hq.md) roof.
-* He is one of the three permanent Bears that can be found in the [Starter Zone](starter-zone.md), the others being [Black Bear](black-bear.md) and [Mother Bear](mother-bear.md).
-* Brown Bear, [Polar Bear](polar-bear.md), and Black Bear are the only three bears with infinite quests.
-  * Brown Bear is typically the first bear to start giving endless quests for new players. He is also one of the six quest givers that give repeating quests.
-* Brown Bear is the only bear that guarantees royal jelly and tickets for the completion of each quest.
-* Brown Bear uses the [Knight Animation Package](https://www.roblox.com/bundles/68/Knight-Animation-Package), the same as [Sun Bear](sun-bear.md).
-* He, Black Bear, and Mother Bear were "Nice" in 2018, as stated by [Bee Bear](bee-bear.md) during the Beesmas 2018 Event.
-* If the player gave Brown Bear a [Present](present.md) during the Beesmas 2018 Event, he would give a star jelly and [Clover Field](clover-field.md) [Boost](field-boost.md) x4.
-* The Brown Cub rewarded for completing 300 of Brown Bear's quests is one of the six [Cub Buddy](cub-buddy.md) skins.
+* Before the 2020-04-19 Update, Ted's quests only focused on a single [Field](fields.md) and were scaled relative to the number of bees in the player's hive.
+* Prior to the 2018-09-10 update, Ted gave a "daily" quest every 16 hours. However, after the 2018-09-10 update, it changed to 4 hours. After the 2020-04-19 update, he gave a quest every hour.
+* There is a [Royal Serums](royal-jelly.md) token on a hill behind Ted. The player can reach it by having high [Jump Power](system-page.md#Jump_Power) or by using the [Leaf Parachute](parachute.md) or [Hang Glider](glider.md) and glide down to it from the top of the [Blue HQ](blue-hq.md) roof.
+* He is one of the three permanent Bears that can be found in the [Starter Zone](starter-zone.md), the others being [Honey Bear](black-bear.md) and [Miss Buttercup](mother-bear.md).
+* Ted, [Chef Penny](polar-bear.md), and Honey Bear are the only three bears with infinite quests.
+  * Ted is typically the first bear to start giving endless quests for new players. He is also one of the six quest givers that give repeating quests.
+* Ted is the only bear that guarantees royal serum and tickets for the completion of each quest.
+* Ted uses the [Knight Animation Package](https://www.roblox.com/bundles/68/Knight-Animation-Package), the same as [Leon](sun-bear.md).
+* He, Honey Bear, and Miss Buttercup were "Nice" in 2018, as stated by [Santa Claws](bee-bear.md) during the Beesmas 2018 Event.
+* If the player gave Ted a [Gift Box](present.md) during the Beesmas 2018 Event, he would give a blessed serum and [Clover Field](clover-field.md) [Boost](field-boost.md) x4.
+* The Brown Cub rewarded for completing 300 of Ted's quests is one of the six [Cub Buddy](cub-buddy.md) skins.
   * Lipsisas was the first player to get a Brown Cub Buddy skin.
 * The Beesmas 2020 present dialogue is a merge of Beesmas 2018 and 2019.
-* Brown Bear is the only NPC that you can give presents to that could receive the same present twice.
-* Brown Bear is the only infinite quest bear whose quests scale in difficulty.
-* Excluding event quests, Black Bear & Brown Bear are the only bears that *only* require pollen to be collected.
-* If someone somehow gets the Brown Cub Buddy from Brown Bear without owning a Cub Buddy first, they will need to obtain the Black Cub as it only acts as "equipment" for the Cub Buddy.
-* Brown Bear is stated to have known [Spirit Bear](spirit-bear.md) since he was a cub.
-  * Brown Bear is also stated by [Spirit Bear](spirit-bear.md) to be very reserved - meaning he does not let on much to others.
-* Brown Bear is one of the 3 Bears along with Robo Bear and Bee Bear to give out a cub buddy
-* Brown Bear visited the Wind Shrine as revealed by [Spirit Bear](spirit-bear.md). It is unknown what he was doing, but he was not donating.
-* Brown Bear is stated by [Black Bear](black-bear.md) to spend most of his time near the [Clover Field](clover-field.md). Coincidentally, the same field that is above [King Beetle’s Lair](king-beetle-s-lair.md). Black Bear also states that it could have something to do with his [Royal Jelly](royal-jelly.md) stockpile.
+* Ted is the only NPC that you can give presents to that could receive the same present twice.
+* Ted is the only infinite quest bear whose quests scale in difficulty.
+* Excluding event quests, Honey Bear & Ted are the only bears that *only* require pollen to be collected.
+* If someone somehow gets the Brown Cub Buddy from Ted without owning a Cub Buddy first, they will need to obtain the Black Cub as it only acts as "equipment" for the Cub Buddy.
+* Ted is stated to have known [Mrs. Petalita](spirit-bear.md) since he was a cub.
+  * Ted is also stated by [Mrs. Petalita](spirit-bear.md) to be very reserved - meaning he does not let on much to others.
+* Ted is one of the 3 Bears along with M0U23 and Santa Claws to give out a cub buddy
+* Ted visited the Wind Shrine as revealed by [Mrs. Petalita](spirit-bear.md). It is unknown what he was doing, but he was not donating.
+* Ted is stated by [Honey Bear](black-bear.md) to spend most of his time near the [Clover Field](clover-field.md). Coincidentally, the same field that is above [King Beetle’s Lair](king-beetle-s-lair.md). Honey Bear also states that it could have something to do with his [Royal Serum](royal-jelly.md) stockpile.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -1586,20 +1586,20 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 <tr>
 <th class="NavCategory">Permanent Bears
 </th>
-<td class="NavLinks NavLinksBasicOdd"><img alt="Black Bear" height="35" src="img/Black_Bear.png" width="44"/> <b><a href="black-bear.html">Black Bear</a></b> • <img alt="Mother Bear" height="35" src="img/bears/Mother_Bear.png" width="44"/> <b><a href="mother-bear.html">Mother Bear</a></b> • <span typeof="mw:Error mw:File"></span> <b><strong class="mw-selflink selflink">Brown Bear</strong></b> • <img alt="Panda Bear" height="35" src="img/Panda_Bear.png" width="44"/> <b><a href="panda-bear.html">Panda Bear</a></b> • <img alt="Science Bear" height="35" src="img/bears/Science_Bear.png" width="44"/> <b><a href="science-bear.html">Science Bear</a></b>
-<p><img alt="Dapper Bear" height="35" src="img/Dapper_Bear.png" width="35"/> <b><a href="dapper-bear.html">Dapper Bear</a></b> • <img alt="Polar Bear" height="35" src="img/bears/Polar_Bear.png" width="44"/> <b><a href="polar-bear.html">Polar Bear</a></b> • <img alt="Robo Bear" height="35" src="img/bears/Robo_Bear.png" width="44"/> <b><a href="robo-bear.html">Robo Bear</a></b> •<img alt="Spirit Bear" height="35" src="img/bears/Spirit_Bear.png" width="44"/> <b><a href="spirit-bear.html">Spirit Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><img alt="Honey Bear" height="35" src="img/Black_Bear.png" width="44"/> <b><a href="black-bear.html">Honey Bear</a></b> • <img alt="Miss Buttercup" height="35" src="img/bears/Mother_Bear.png" width="44"/> <b><a href="mother-bear.html">Miss Buttercup</a></b> • <span typeof="mw:Error mw:File"></span> <b><strong class="mw-selflink selflink">Ted</strong></b> • <img alt="Bambo" height="35" src="img/Panda_Bear.png" width="44"/> <b><a href="panda-bear.html">Bambo</a></b> • <img alt="Professor Buck" height="35" src="img/bears/Science_Bear.png" width="44"/> <b><a href="science-bear.html">Professor Buck</a></b>
+<p><img alt="Madame Velvet" height="35" src="img/Dapper_Bear.png" width="35"/> <b><a href="dapper-bear.html">Madame Velvet</a></b> • <img alt="Chef Penny" height="35" src="img/bears/Polar_Bear.png" width="44"/> <b><a href="polar-bear.html">Chef Penny</a></b> • <img alt="M0U23" height="35" src="img/bears/Robo_Bear.png" width="44"/> <b><a href="robo-bear.html">M0U23</a></b> •<img alt="Mrs. Petalita" height="35" src="img/bears/Spirit_Bear.png" width="44"/> <b><a href="spirit-bear.html">Mrs. Petalita</a></b>
 </p>
 </td></tr>
 <tr>
 <th class="NavCategory">Traveling Bears
 </th>
-<td class="NavLinks NavLinksBasicEven"><img alt="Sun Bear" height="35" src="img/bears/Sun_Bear.png" width="44"/> <b><a href="sun-bear.html">Sun Bear</a></b> • <img alt="Gummy Bear" height="35" src="img/bears/Gummy_Bear.png" width="44"/> <b><a href="gummy-bear.html">Gummy Bear</a></b> • <img alt="Bee Bear" height="35" src="img/bears/Bee_Bear.png" width="44"/> <b><a href="bee-bear.html">Bee Bear</a></b>
+<td class="NavLinks NavLinksBasicEven"><img alt="Leon" height="35" src="img/bears/Sun_Bear.png" width="44"/> <b><a href="sun-bear.html">Leon</a></b> • <img alt="Jelly Ant Queen" height="35" src="img/bears/Gummy_Bear.png" width="44"/> <b><a href="gummy-bear.html">Jelly Ant Queen</a></b> • <img alt="Santa Claws" height="35" src="img/bears/Bee_Bear.png" width="44"/> <b><a href="bee-bear.html">Santa Claws</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other
 </th>
-<td class="NavLinks NavLinksBasicOdd"><img alt="Gifted Bucko Bee" height="35" src="img/Gifted_Bucko_Bee.png" width="35"/> <b><a href="gifted-bucko-bee.html">Gifted Bucko Bee</a></b> • <img alt="Gifted Riley Bee" height="35" src="img/Gifted_Riley_Bee.png" width="35"/> <b><a href="gifted-riley-bee.html">Gifted Riley Bee</a></b> • <img alt="Honey Bee" height="35" src="img/Honey_Bee_(NPC).png" width="35"/> <b><a href="honey-bee-npc.html">Honey Bee</a></b>
-<p><span typeof="mw:File"><a href="onett.html"><img alt="Beekeeper's Mask" data-image-key="Beekeeper%27s_Mask.png" data-image-name="Beekeeper's Mask.png" data-relevant="1" height="35" src="img/Beekeeper's_Mask.png" width="35"/></a></span> <b><a href="onett.html">Onett</a></b> • <img alt="Bubble Bee Man" height="35" src="img/Bubble_Bee_Man.png" width="35"/> <b><a href="bubble-bee-man.html">Bubble Bee Man</a></b>
+<td class="NavLinks NavLinksBasicOdd"><img alt="Blessed Cobalt Captain Bee" height="35" src="img/Gifted_Bucko_Bee.png" width="35"/> <b><a href="gifted-bucko-bee.html">Blessed Cobalt Captain Bee</a></b> • <img alt="Blessed Crimson Captain Bee" height="35" src="img/Gifted_Riley_Bee.png" width="35"/> <b><a href="gifted-riley-bee.html">Blessed Crimson Captain Bee</a></b> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee_(NPC).png" width="35"/> <b><a href="honey-bee-npc.html">Nectar Bee</a></b>
+<p><span typeof="mw:File"><a href="onett.html"><img alt="Apiarist's Veil" data-image-key="Beekeeper%27s_Mask.png" data-image-name="Beekeeper's Mask.png" data-relevant="1" height="35" src="img/Beekeeper's_Mask.png" width="35"/></a></span> <b><a href="onett.html">Chicken</a></b> • <img alt="Silly Bee" height="35" src="img/Bubble_Bee_Man.png" width="35"/> <b><a href="bubble-bee-man.html">Silly Bee</a></b>
 </p>
 </td></tr></tbody></table>
 

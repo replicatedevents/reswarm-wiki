@@ -1,15 +1,15 @@
 ---
-title: "Pro Bear"
+title: "Rusty"
 tags: ["NPC", "Bears"]
 ---
 
-# Pro Bear
+# Rusty
 
-![Pro Bear](img/places/Pro_Bear.png){ .wiki-photo }
+![Rusty](img/places/Pro_Bear.png){ .wiki-photo }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>
-<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Pro Bear</b>
+<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Rusty</b>
 </td></tr>
 <tr>
 <td colspan="2"><center> <span typeof="mw:Error mw:File"></span></center>
@@ -78,12 +78,12 @@ tags: ["NPC", "Bears"]
 </tbody></table>
 </td></tr></tbody></table>
 
-**Pro Bear** is a bear who runs the [Pro Shop](pro-shop.md). He is the second shop bear encountered by most players. His presence is not required to purchase [items](items.md) in the shop.
+**Rusty** is a bear who runs the [Pro Shop](pro-shop.md). He is the second shop bear encountered by most players. His presence is not required to purchase [items](items.md) in the shop.
 
-Pro Bear has a similar appearance to [Noob Bear](noob-bear.md) and [Top Bear](top-bear.md): yellow skin, red shirt, green pants, and a smiley face. The only difference between them is the colors of their clothing.
+Rusty has a similar appearance to [Barnaby](noob-bear.md) and [Hazel](top-bear.md): yellow skin, red shirt, green pants, and a smiley face. The only difference between them is the colors of their clothing.
 
 ## Trivia
 
-* Pro Bear is one of the four bears in the [10 Bee Area](brave-bee-gate.md), the others being [Science Bear](science-bear.md), [Dapper Bear](dapper-bear.md), and [Tunnel Bear](tunnel-bear.md).
-* This bear, Noob Bear, Top Bear, and [Shadow Bear](shadow-bear.md) are the only bears without a function whatsoever.
-* Behind Pro Bear, there is a [maze](mazes.md#Pro_Shop_Maze) that contains a [royal jelly](royal-jelly.md) token, sunflower seed token, and has the ability to host [hidden stickers](sticker.md#Hidden_Stickers).
+* Rusty is one of the four bears in the [10 Bee Area](brave-bee-gate.md), the others being [Professor Buck](science-bear.md), [Madame Velvet](dapper-bear.md), and [Tunnel Bear](tunnel-bear.md).
+* This bear, Barnaby, Hazel, and [Shadow Bear](shadow-bear.md) are the only bears without a function whatsoever.
+* Behind Rusty, there is a [maze](mazes.md#Pro_Shop_Maze) that contains a [royal serum](royal-jelly.md) token, sunflower seed token, and has the ability to host [hidden stickers](sticker.md#Hidden_Stickers).

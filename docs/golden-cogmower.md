@@ -1,25 +1,25 @@
 ---
-title: "Golden Cogmower"
-tags: ["Mobs", "Robo Bear Challenge", "Robo Bear"]
+title: "Golden Cogbeetle"
+tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 ---
 
-# Golden Cogmower
+# Golden Cogbeetle
 
 
 *Not to be confused with [Cogmowers](cogmower.md), the more common counterparts of Golden Cogmowers or [Party Cogmowers](party-cogmower.md), the Beesmas edition of Cogmowers.*
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Golden Cogmower</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Golden Cogbeetle</h2>
 <figure class="pi-item pi-image">
-<img alt="Golden Cogmower" src="img/mobs/Golden_Cogmower.png"/>
+<img alt="Golden Cogbeetle" src="img/mobs/Golden_Cogmower.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
-<div class="pi-data-value pi-font"><a href="clover-field.html">Clover Field</a>, <a href="pineapple-patch.html">Pineapple Patch</a>, <a href="pumpkin-patch.html">Pumpkin Patch</a> or <a href="mountain-top-field.html">Mountain Top Field</a> while the <a href="robo-bear-challenge.html">Robo Bear Challenge</a> is active.</div>
+<div class="pi-data-value pi-font"><a href="clover-field.html">Clover Field</a>, <a href="pineapple-patch.html">Pineapple Patch</a>, <a href="pumpkin-patch.html">Pumpkin Patch</a> or <a href="mountain-top-field.html">Mountain Top Field</a> while the <a href="robo-bear-challenge.html">M0U23 Challenge</a> is active.</div>
 </div>
 </aside>
 
-A **Golden Cogmower** is a mob that appears during [Robo Bear's Challenge](robo-bear-challenge.md), known for its distinct golden and bronze accents, which separates itself from its much more common counterpart, the [Cogmower](cogmower.md). They are the rarest mob type that appears in Robo Bear Challenge, only spawning a total of 3 times:
+A **Golden Cogbeetle** is a mob that appears during [M0U23's Challenge](robo-bear-challenge.md), known for its distinct golden and bronze accents, which separates itself from its much more common counterpart, the [Cogbeetle](cogmower.md). They are the rarest mob type that appears in M0U23 Challenge, only spawning a total of 3 times:
 
 * once on either rounds 3, 4, or 6;
 * once again on either rounds 12, 14, or 16;
@@ -34,9 +34,9 @@ They can appear only on 4 following fields:
 
 They do not despawn until the round is over. Unlike regular Cogmowers, Golden Cogmowers will not follow the player if they go to another field, they stay in the random field they spawned in.
 
-Golden Cogmowers rise up from the field before slowly moving around the field, draining flowers they pass over. The higher the level of the Golden Cogmower, the more pollen is drained. Golden Cogmowers bounce off of the edges of the field. They also only take half as much damage from [Critical Hits](critical-hits.md).
+Golden Cogmowers rise up from the field before slowly moving around the field, draining flowers they pass over. The higher the level of the Golden Cogbeetle, the more pollen is drained. Golden Cogmowers bounce off of the edges of the field. They also only take half as much damage from [Critical Hits](critical-hits.md).
 
-A Golden Cogmower's level can range from 6-22, depending on what round of Robo Bear Challenge the player is on.
+A Golden Cogbeetle's level can range from 6-22, depending on what round of M0U23 Challenge the player is on.
 
 ## Health per Level
 
@@ -134,21 +134,21 @@ A Golden Cogmower's level can range from 6-22, depending on what round of Robo B
 
 ## Drops
 
-* 14-20 [Cogs](cog.md)(Guaranteed)
+* 14-20 [Gears](cog.md)(Guaranteed)
 * [Wavy Yellow Hive Skin](sticker.md#Sticker_Index)(Unbelievably Rare)
 
 ## Strategies
 
 * Golden Cogmowers don't aim for the player, allowing players to easily sidestep them.
-* Stand near the Golden Cogmower, this will allow your bees to lock on to the Golden Cogmower and quickly deal damage.
-* [Vicious Bee](vicious-bee.md) provides very strong single-target damage. [Digital Bee](digital-bee.md) can also stun the Golden Cogmower in place and allow it to take extra damage via [Mind Hack](ability-tokens.md#Mind_Hack) (this still allows the Golden Cogmower to take half the damage from critical hits).
-* After starting a round, quickly use the [Red Cannon](red-cannon.md) to check all fields for a Golden Cogmower. The cogs it drops can help you afford 1 or 2 extra upgrades during the challenge.
+* Stand near the Golden Cogbeetle, this will allow your bees to lock on to the Golden Cogbeetle and quickly deal damage.
+* [Spiked Bee](vicious-bee.md) provides very strong single-target damage. [Cyber Bee](digital-bee.md) can also stun the Golden Cogbeetle in place and allow it to take extra damage via [Overload](ability-tokens.md#Mind_Hack) (this still allows the Golden Cogbeetle to take half the damage from critical hits).
+* After starting a round, quickly use the [Red Cannon](red-cannon.md) to check all fields for a Golden Cogbeetle. The cogs it drops can help you afford 1 or 2 extra upgrades during the challenge.
 
 ## Trivia
 
-* Golden Cogmowers have a more common counterpart known as a Cogmower.
-  * While they don't have a Robo Party variant, the [Party Cogmower](party-cogmower.md) behaves similarly to the Golden Cogmower as they will not leave the Field they spawned in.
-* Golden Cogmowers are the only mobs in the Robo Bear Challenge to drop loot.
+* Golden Cogmowers have a more common counterpart known as a Cogbeetle.
+  * While they don't have a Robo Party variant, the [Party Cogbeetle](party-cogmower.md) behaves similarly to the Golden Cogbeetle as they will not leave the Field they spawned in.
+* Golden Cogmowers are the only mobs in the M0U23 Challenge to drop loot.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -162,12 +162,12 @@ A Golden Cogmower's level can range from 6-22, depending on what round of Robo B
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Rage Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Vicious Bee</a> • <a href="wild-windy-bee.html">Wild Windy Bee</a> • <a href="stump-snail.html">Stump Snail</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -187,14 +187,14 @@ A Golden Cogmower's level can range from 6-22, depending on what round of Robo B
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">Robo Bear Challenge</a>
+<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Mechsquito</a> • <a href="cogmower.html">Cogmower</a> • <a href="cogturret.html">Cogturret</a> • <a href="mega-mechsquito.html">Mega Mechsquito</a> • <strong class="mw-selflink selflink">Golden Cogmower</strong></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <strong class="mw-selflink selflink">Golden Cogbeetle</strong></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Mechsquito</a> • <a href="party-cogmower.html">Party Cogmower</a> • <a href="party-cogturret.html">Party Cogturret</a> • <a href="party-mega-mechsquito.html">Party Mega Mechsquito</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

@@ -1,19 +1,19 @@
 ---
-title: "Bear Bee"
+title: "Cub Bee"
 tags: ["Bees", "Event", "Colorless"]
 ---
 
-# Bear Bee
+# Cub Bee
 
 <div class="bee-infobox bee-rarity-event">
-<div class="bee-infobox-title">Bear Bee</div>
+<div class="bee-infobox-title">Cub Bee</div>
 <div class="bee-infobox-tabs">
 <input type="radio" name="bee-infobox-tab" id="bee-tab-original" checked>
 <label for="bee-tab-original">Original</label>
 <input type="radio" name="bee-infobox-tab" id="bee-tab-gifted">
-<label for="bee-tab-gifted">Gifted</label>
-<div class="bee-infobox-image bee-tab-original"><img alt="Bear Bee" src="img/Bear_Bee.png" width="150"></div>
-<div class="bee-infobox-image bee-tab-gifted"><img alt="Gifted Bear Bee" src="img/Gifted_Bear_Bee.png" width="150"></div>
+<label for="bee-tab-gifted">Blessed</label>
+<div class="bee-infobox-image bee-tab-original"><img alt="Cub Bee" src="img/Bear_Bee.png" width="150"></div>
+<div class="bee-infobox-image bee-tab-gifted"><img alt="Blessed Cub Bee" src="img/Gifted_Bear_Bee.png" width="150"></div>
 </div>
 <div class="bee-infobox-quote"><i>"A friendly bee who periodically transforms you into a bear!"</i></div>
 <div class="bee-infobox-row"><b>Rarity</b><span>Event</span></div>
@@ -30,29 +30,29 @@ tags: ["Bees", "Event", "Colorless"]
 </div>
 </div>
 
-*This article is about the bee called the "Bear Bee." For the Bear NPC of a similar name, see "[Bee Bear](bee-bear.md)."*
+*This article is about the bee called the "Cub Bee." For the Bear NPC of a similar name, see "[Santa Claws](bee-bear.md)."*
 
-**Bear Bee** is a Colorless [Event bee](bees-event.md). You can get this bee by redeeming a [Bear Bee Voucher](sticker.md#Sticker_Index), which can be obtained by purchasing in the [Robux Shop](robux-shop.md) for 800 Robux, from trading, as an incredibly rare drop from [Tunnel Bear](tunnel-bear.md).
+**Cub Bee** is a Colorless [Event bee](bees-event.md). You can get this bee by redeeming a [Cub Bee Voucher](sticker.md#Sticker_Index), which can be obtained by purchasing in the [Robux Shop](robux-shop.md) for 800 Robux, from trading, as an incredibly rare drop from [Tunnel Bear](tunnel-bear.md).
 
-Similar to all other Event bees, this bee does not have a favorite treat, and can only become [gifted](gifted-bee.md) if the player bought it during its release, by feeding it a [Star Treat](star-treat.md), [Gingerbread Bears](gingerbread-bear.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Similar to all other Event bees, this bee does not have a favorite sweet, and can only become [blessed](gifted-bee.md) if the player bought it during its release, by feeding it a [Blessing Sweet](star-treat.md), [Gingerbread Cubs](gingerbread-bear.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
-Bear Bee likes the [Pumpkin Patch](pumpkin-patch.md) and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
+Cub Bee likes the [Pumpkin Patch](pumpkin-patch.md) and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
 
 ## Stats
 
 * Collects 15 [Pollen](pollen.md) in 2 seconds.
 * Makes 200 [Honey](honey.md) in 2 seconds.
 * +75% [Energy](energy.md), +50% gather and convert speed, +5 [Gather Amount](stats.md#Gather_Amount), +120 [Convert Amount](system-page.md#Convert_Amount), +4 [Attack](stats.md#Attack).
-* 🌟 [Gifted Hive Bonus](gifted-bee.md): +10% [Pollen](system-page.md#Pollen).
+* 🌟 [Blessed Hive Bonus](gifted-bee.md): +10% [Pollen](system-page.md#Pollen).
 
 ### Abilities
 
-* <img alt="Brown Bear Morph" src="img/Brown_Bear_Morph.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Bear Morph](ability-tokens.md#Bear_Morph)** Transforms you into a random bear! Grants ×2 Pollen and boosts [Speed](system-page.md#Movespeed) and [Jump Power](system-page.md#Jump_Power). If Gifted, has a 20% chance to transform the player into a rare bear that gives special boosts (either [Mother Bear](mother-bear.md), which gives x2.5 Pollen and an additional x1.5 [Pollen from Bee Gathering](system-page.md#Bee_Gather_Pollen) or [Science Bear](science-bear.md), which adds +1 Conversion Link).
+* <img alt="Brown Bear Suit" src="img/Brown_Bear_Morph.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Bear Suit](ability-tokens.md#Bear_Morph)** Transforms you into a random bear! Grants ×2 Pollen and boosts [Speed](system-page.md#Movespeed) and [Jump Power](system-page.md#Jump_Power). If Blessed, has a 20% chance to transform the player into a rare bear that gives special boosts (either [Miss Buttercup](mother-bear.md), which gives x2.5 Pollen and an additional x1.5 [Pollen from Bee Gathering](system-page.md#Bee_Gather_Pollen) or [Professor Buck](science-bear.md), which adds +1 Conversion Link).
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Bear Bee has a base pollen collection of <b>15 </b> in <b>2 seconds</b>. 
+<p>Cub Bee has a base pollen collection of <b>15 </b> in <b>2 seconds</b>. 
 </p><p>That's equivalent to 7.5  per second. 
 </p><p>(<b>30 </b> in <b>2 seconds</b> with x2 Bee Pollen gamepass)
 </p>
@@ -68,8 +68,8 @@ Bear Bee likes the [Pumpkin Patch](pumpkin-patch.md) and the [Pine Tree Forest](
 </td><td colspan="2">with Critical Hit
 </td></tr>
 <tr>
-<td>without Melody
-</td><td>with Melody
+<td>without Crescendo
+</td><td>with Crescendo
 </td></tr>
 <tr>
 <td>Single
@@ -106,7 +106,7 @@ Bear Bee likes the [Pumpkin Patch](pumpkin-patch.md) and the [Pine Tree Forest](
 <table style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #FFB75E, #ED8F03); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid">
 <tbody><tr>
 <td style="width:100%; text-align:center">
-<p>Bear Bee can make <b>200 <span typeof="mw:Error mw:File"></span></b> in <b>2 seconds</b>!
+<p>Cub Bee can make <b>200 <span typeof="mw:Error mw:File"></span></b> in <b>2 seconds</b>!
 </p><p>That's equivalent to <b>100 <span typeof="mw:Error mw:File"></span> per second</b>.
 </p><p>(<b>200 <span typeof="mw:Error mw:File"></span> in 1 second</b> with x2 Honeymaking Speed)
 </p>
@@ -303,34 +303,34 @@ Bear Bee likes the [Pumpkin Patch](pumpkin-patch.md) and the [Pine Tree Forest](
 
 ## Stickers
 
-These are the stickers Bear Bee can find for you. Odds are from the game's code.
+These are the stickers Cub Bee can find for you. Odds are from the game's code.
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Bear Bee Offer](img/Bear_Bee_Offer.png){ width=40 } | [Bear Bee Offer](sticker.md) | Gathering while Gifted in the [Pineapple Patch](pineapple-patch.md) | 1 in 100,000 per flower gathered |
+| ![Cub Bee Offer](img/Bear_Bee_Offer.png){ width=40 } | [Cub Bee Offer](sticker.md) | Gathering while Blessed in the [Pineapple Patch](pineapple-patch.md) | 1 in 100,000 per flower gathered |
 
-<p class="game-bug"><b>Game bug:</b> The Bear Bee Offer sticker says it comes from feeding a Star Treat to an already Gifted Bear Bee, but the game never rolls stickers when you feed a bee, so this way doesn't work.</p>
+<p class="game-bug"><b>Game bug:</b> The Cub Bee Offer sticker says it comes from feeding a Blessing Sweet to an already Blessed Cub Bee, but the game never rolls stickers when you feed a bee, so this way doesn't work.</p>
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).
 
 ## Trivia
 
-* Bear Morph's extra jump power and speed can give early access to things such as [royal jellies](royal-jelly.md) and [tickets](ticket.md) that can normally only be accessed later in the game.
-* The First-edition [Bear Bee Pack](robux-shop.md) was available in the first month of the game's release for 650 Robux. Later, when it went on sale again, it cost 1,000 Robux. It currently costs 800 Robux.
+* Bear Suit's extra jump power and speed can give early access to things such as [royal serums](royal-jelly.md) and [tickets](ticket.md) that can normally only be accessed later in the game.
+* The First-edition [Cub Bee Pack](robux-shop.md) was available in the first month of the game's release for 650 Robux. Later, when it went on sale again, it cost 1,000 Robux. It currently costs 800 Robux.
 * This was the first Event bee added to the game and the only Event bee which was in the original release.
-* This was the first bee that is obtainable with Robux, the second being [Festive Bee](festive-bee.md), the third being [Windy Bee](windy-bee.md), the fourth being [Fuzzy Bee](fuzzy-bee.md), the fifth being [Puppy Bee](puppy-bee.md), the sixth and seventh being [Precise Bee](precise-bee.md) and [Buoyant Bee](buoyant-bee.md), the eighth being [Digital Bee](digital-bee.md).
-* This bee, Festive Bee, [Gummy Bee](gummy-bee.md), [Vicious Bee](vicious-bee.md), Windy Bee, and Digital Bee are the only Event bees obtainable without spending tickets.
-  * Gummy Bee was previously purchasable with tickets and the Festive Bee is currently purchasable for 500 tickets.
-* This bee, Gummy Bee, [Tabby Bee](tabby-bee.md), Puppy Bee, Festive Bee, Windy Bee, and Digital Bee are the only bees that can be a First Edition Bee.
-* Before the 2018-11-25 update, Bear Bee's [Gifted Hive Bonus](gifted-bee.md#List_of_Hive_Bonuses) was +20% [White Pollen](system-page.md#White_Pollen). It was later changed to +40% White Pollen and then to +5% Pollen. The current [Gifted Hive Bonus](gifted-bee.md#List_of_Hive_Bonuses) is +10% Pollen.
-* This bee, Tabby Bee, Puppy Bee, [Tadpole Bee](tadpole-bee.md), and [Lion Bee](lion-bee.md) are the only bees based on real life animals other than bees.
-* This bee, Festive Bee, Gummy Bee, [Photon Bee](photon-bee.md), and Tabby Bee are the only bees to have a gifted bonus that affects its signature ability.
-  * This enhanced Bear Morph in the gifted hive bonus, adding Science Bear and Mother Bear morphs, was added in the 2019-04-17 Update.
-* This bee is the only bee who can transform the player into a bear, and one of three ways to do so. The other ways are by using the [Gummy Mask](gummy-mask.md), which can transform the player into [Gummy Bear](gummy-bear.md), and redeeming certain expired [codes](codes.md).
-* This is the only Event bee that can become gifted without the use of a star treat or gingerbread bear, as all First Edition Bear Bees become automatically gifted when the owner joins the game if they are not gifted yet.
-* There is a glitch in which dying with bear morph active will leave the player's character without a head when it deactivates.
-* There is a [sticker](sticker.md) that can be obtained by a Gifted Bear Bee, that being the Bear Bee Offer Sticker, as an extremely rare drop while gathering in the [Pineapple Patch](pineapple-patch.md), or a 1/3 chance from feeding it a [Star Treat](star-treat.md).
-* Bear Bee LLC, the company created by Onett that owns the Re://:Swarm trademark, uses this bee for the company's name.[1]
+* This was the first bee that is obtainable with Robux, the second being [Jolly Bee](festive-bee.md), the third being [Gale Bee](windy-bee.md), the fourth being [Fluffy Bee](fuzzy-bee.md), the fifth being [Doggy Bee](puppy-bee.md), the sixth and seventh being [Sniper Bee](precise-bee.md) and [Jester Bee](buoyant-bee.md), the eighth being [Cyber Bee](digital-bee.md).
+* This bee, Jolly Bee, [Jelly Bee](gummy-bee.md), [Spiked Bee](vicious-bee.md), Gale Bee, and Cyber Bee are the only Event bees obtainable without spending tickets.
+  * Jelly Bee was previously purchasable with tickets and the Jolly Bee is currently purchasable for 500 tickets.
+* This bee, Jelly Bee, [Calico Bee](tabby-bee.md), Doggy Bee, Jolly Bee, Gale Bee, and Cyber Bee are the only bees that can be a First Edition Bee.
+* Before the 2018-11-25 update, Cub Bee's [Blessed Hive Bonus](gifted-bee.md#List_of_Hive_Bonuses) was +20% [White Pollen](system-page.md#White_Pollen). It was later changed to +40% White Pollen and then to +5% Pollen. The current [Blessed Hive Bonus](gifted-bee.md#List_of_Hive_Bonuses) is +10% Pollen.
+* This bee, Calico Bee, Doggy Bee, [Polliwog Bee](tadpole-bee.md), and [Lionel Bee](lion-bee.md) are the only bees based on real life animals other than bees.
+* This bee, Jolly Bee, Jelly Bee, [Electron Bee](photon-bee.md), and Calico Bee are the only bees to have a blessed bonus that affects its signature ability.
+  * This enhanced Bear Suit in the blessed hive bonus, adding Professor Buck and Miss Buttercup morphs, was added in the 2019-04-17 Update.
+* This bee is the only bee who can transform the player into a bear, and one of three ways to do so. The other ways are by using the [Jelly Royal Helm](gummy-mask.md), which can transform the player into [Jelly Ant Queen](gummy-bear.md), and redeeming certain expired [codes](codes.md).
+* This is the only Event bee that can become blessed without the use of a star sweet or gingerbread cub, as all First Edition Cub Bees become automatically blessed when the owner joins the game if they are not blessed yet.
+* There is a glitch in which dying with bear suit active will leave the player's character without a head when it deactivates.
+* There is a [sticker](sticker.md) that can be obtained by a Blessed Cub Bee, that being the Cub Bee Offer Sticker, as an extremely rare drop while gathering in the [Pineapple Patch](pineapple-patch.md), or a 1/3 chance from feeding it a [Blessing Sweet](star-treat.md).
+* Cub Bee LLC, the company created by Onett that owns the Re://:Swarm trademark, uses this bee for the company's name.[1]
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -339,30 +339,30 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 <tr>
 <th class="NavCategory">Common &amp; Rare
 </th>
-<td class="NavLinks NavLinksRare"><b><img alt="Basic Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Basic Bee</a> • <img alt="Bomber Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Bomber Bee</a>  • <img alt="Brave Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Brave Bee</a> • <img alt="Bumble Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Bumble Bee</a> • <img alt="Cool Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Cool Bee</a> • <img alt="Hasty Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Hasty Bee</a> • <img alt="Looker Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Looker Bee</a> • <img alt="Rad Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Rad Bee</a> • <img alt="Rascal Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Rascal Bee</a> • <img alt="Stubborn Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Stubborn Bee</a></b>
+<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Groovy Bee</a> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Epic
 </th>
-<td class="NavLinks NavLinksEpic"><b><img alt="Bubble Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Bubble Bee</a> • <img alt="Bucko Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Bucko Bee</a> • <img alt="Commander Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Commander Bee</a> • <img alt="Demo Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Demo Bee</a> • <img alt="Exhausted Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Exhausted Bee</a> • <img alt="Fire Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Fire Bee</a> • <img alt="Frosty Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Frosty Bee</a> • <img alt="Honey Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Honey Bee</a> • <img alt="Rage Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Rage Bee</a> • <img alt="Riley Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Riley Bee</a> • <img alt="Shocked Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Shocked Bee</a></b>
+<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Legendary
 </th>
-<td class="NavLinks NavLinksLegend"><b><img alt="Baby Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Baby Bee</a> • <img alt="Carpenter Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Carpenter Bee</a> • <img alt="Demon Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Demon Bee</a> • <img alt="Diamond Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Diamond Bee</a> • <img alt="Lion Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lion Bee</a> • <img alt="Music Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Music Bee</a> • <img alt="Ninja Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Ninja Bee</a> • <img alt="Shy Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Shy Bee</a></b>
+<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Newborn Bee</a> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Timid Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mythic
 </th>
-<td class="NavLinks NavLinksMythic"><b><img alt="Buoyant Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Buoyant Bee</a> • <img alt="Fuzzy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fuzzy Bee</a> • <img alt="Precise Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Precise Bee</a> • <img alt="Spicy Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Spicy Bee</a> • <img alt="Tadpole Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Tadpole Bee</a> • <img alt="Vector Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Vector Bee</a></b>
+<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fluffy Bee</a> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Prism Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event
 </th>
-<td class="NavLinks NavLinksEvent"><b><img alt="Bear Bee" height="35" src="img/Bear_Bee.png" width="35"/> <strong class="mw-selflink selflink">Bear Bee</strong> • <img alt="Cobalt Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Cobalt Bee</a> • <img alt="Crimson Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Crimson Bee</a> • <img alt="Digital Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Digital Bee</a> • <img alt="Festive Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Festive Bee</a> • <img alt="Gummy Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Gummy Bee</a> • <img alt="Photon Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Photon Bee</a> • <img alt="Puppy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Puppy Bee</a> • <img alt="Tabby Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Tabby Bee</a> • <img alt="Vicious Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Vicious Bee</a> • <img alt="Windy Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Windy Bee</a></b>
+<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <strong class="mw-selflink selflink">Cub Bee</strong> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>
 
-1. ↑ [[1]](https://trademarks.justia.com/owners/bear-bee-llc-3823322/) Trademarks owned by Bear Bee LLC.
+1. ↑ [[1]](https://trademarks.justia.com/owners/bear-bee-llc-3823322/) Trademarks owned by Cub Bee LLC.
 
 ## All bees
 

@@ -227,7 +227,7 @@ Show/hide tables
 <td>+13.8%
 </td></tr></tbody></table>
 
-### +Buzz Bomb Pollen%
+### +Pollen Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -560,7 +560,7 @@ Show/hide tables
 
 ### Hive Bonuses
 
-### +Buzz Bomb Pollen%
+### +Pollen Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -1240,7 +1240,7 @@ Show/hide tables
 <td>+3.6%
 </td></tr></tbody></table>
 
-### +Buzz Bomb Pollen%
+### +Pollen Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
@@ -1731,7 +1731,7 @@ Show/hide tables
 
 ### Hive Bonuses
 
-### +Buzz Bomb Pollen%
+### +Pollen Blast Pollen%
 
 <table class="wikitable" style="border:2px solid">
 <tbody><tr>
