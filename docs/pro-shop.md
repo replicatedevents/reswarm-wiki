@@ -16,7 +16,7 @@ tags: ["Shops", "Locations"]
 
 The **Pro Shop** is a [shop](shops.md) located past the [Valor Bee Gate](valor-bee-gate.md), next to the [Pineapple Patch](pineapple-patch.md). The [Mythic Meteor Shower Summoner](mythic-meteor-shower.md) used to be on top of the shop before being moved in the Trading Update to the [Badge Bearer's Guild](badge-bearer-s-guild.md).
 
-This shop sells four [Bags](bags.md), five [Tools](tools.md), four Guards, a Hat, a Belt, a pair of Boots, [Paper Planters](sack-o-soil.md), and the [Leaf Parachute](leaf-parachute.md).
+This shop sells four [Bags](bags.md), five [Tools](tools.md), four Guards, a Hat, a Belt, a pair of Boots, [Sack-O-Soils](sack-o-soil.md), and the [Leaf Parachute](leaf-parachute.md).
 
 As with the [Noob Shop](noob-shop.md), the game does not explicitly name the shop. However, the bear who runs the shop is named "[Rusty](rusty.md)". Therefore, the community has named the shop as such.
 

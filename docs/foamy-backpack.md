@@ -45,7 +45,7 @@ The **Foamy Backpack** is a [bag](bags.md) that was added in the 2019-04-05 Upda
 
 ## Trivia
 
-* This is one of the three improved [Port-O-Hives](port-o-jar.md), alongside the [Flaming Backpack](flaming-backpack.md) and the [Grandmaster's Backpack](grandmaster-s-backpack.md).
+* This is one of the three improved [Port-O-Jars](port-o-jar.md), alongside the [Flaming Backpack](flaming-backpack.md) and the [Grandmaster's Backpack](grandmaster-s-backpack.md).
 * Out of the 4 Port-O-Jar variants, this and the Flaming Backpack were the last ones to be added to the game.
 * This is the only bag purchasable in the Blue HQ.
 * Prior to the 2024-05-23 Update, this item had no material requirements.

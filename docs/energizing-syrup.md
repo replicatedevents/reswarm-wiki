@@ -31,7 +31,7 @@ The **Energizing Syrup** is a consumable [nectar vial](nectar-vial.md) [item](it
 
 <table class="article-table">
 <tbody><tr>
-<th style="text-align: center"><img alt="Energizing Syrup" height="35" src="img/Motivating_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-motivating-vial color-template-background-clip">Motivating Vials</span></strong>
+<th style="text-align: center"><img alt="Energizing Syrup" height="35" src="img/Motivating_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-motivating-vial color-template-background-clip">Energizing Syrups</span></strong>
 </th>
 <th>Other ingredients
 </th>

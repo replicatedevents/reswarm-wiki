@@ -359,7 +359,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Prism Bee is the only [bee](bees.md) to have a different skin pattern on each of its sides.
 * Prism Bee's design is heavily inspired by mathematics.
   * Its relation to trigonometry is implied in its description and the triangular motifs on its head.
-  * Vectors reference Euclidean vectors, objects with magnitude and direction. A triangle can be composed of three vectors.
+  * Prisms reference Euclidean vectors, objects with magnitude and direction. A triangle can be composed of three vectors.
   * Triangulation is a method to determine the location of a point through forming triangles from known points.
 * Prism Bee, [Inferno Bee](inferno-bee.md), [Sniper Bee](sniper-bee.md) and [Jester Bee](jester-bee.md) emit light when they are blessed.
 * Prism Bee shares similar color schemes with [Valor Bee](valor-bee.md).

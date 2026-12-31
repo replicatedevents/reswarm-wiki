@@ -49,16 +49,16 @@ A Purple Jam buff cannot exist simultaneously along with [Red Jam](red-jam.md), 
   * [King Beetle](king-beetle.md)
   * [Tunnel Bear](tunnel-bear.md)
 * As a drop from certain [Planters](planter.md):
-  * [Paper Planters](sack-o-soil.md)
-  * [Plastic Planters](basic-bucket.md)
-  * [Candy Planters](bonbon-bowl.md)
-  * [Red Clay Planters](crimson-crackpot.md)
+  * [Sack-O-Soils](sack-o-soil.md)
+  * [Basic Buckets](basic-bucket.md)
+  * [Bonbon Bowls](bonbon-bowl.md)
+  * [Crimson Crackpots](crimson-crackpot.md)
     * Planting a [Crimson Crackpot](crimson-crackpot.md) in a red field, then to a blue field or vice versa has a high chance to drop a Purple Jam.
-  * [Blue Clay Planters](cobalt-cachepot.md)
-  * [Pesticide Planters](venom-vat.md)
-  * [Hydroponic Planters](mother-o-pearl.md)
-  * [Petal Planters](petal-pedestal.md)
-  * [Festive Planters](gingerbread-garden.md)
+  * [Cobalt Cachepots](cobalt-cachepot.md)
+  * [Venom Vats](venom-vat.md)
+  * [Mother-O-Pearls](mother-o-pearl.md)
+  * [Petal Pedestals](petal-pedestal.md)
+  * [Gingerbread Gardens](gingerbread-garden.md)
 * As a Very Rare drop from [Mythic Meteors](mythic-meteor-shower.md).
 * As an Exceptionally Rare drop from [Wild Gale Bees](wild-gale-bee.md).
 
@@ -104,7 +104,7 @@ Total required for all single-purchase items: 200 **Purple Jams**
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>1,500 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>200 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>3 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Tropic Husk Girdle" data-image-key="Coconut_Belt.png" data-image-name="Coconut Belt.png" data-relevant="1" height="80" src="img/Coconut_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="tropic-husk-girdle.html">Tropic Husk Girdle</a></div>

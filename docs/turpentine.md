@@ -83,7 +83,7 @@ Total required for all single-purchase items: 35 **Turpentines**
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>1,500 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>200 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a><br/>
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>200 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Tropic Husk Girdle" data-image-key="Coconut_Belt.png" data-image-name="Coconut Belt.png" data-relevant="1" height="80" src="img/Coconut_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="tropic-husk-girdle.html">Tropic Husk Girdle</a>
@@ -96,7 +96,7 @@ Total required for all single-purchase items: 35 **Turpentines**
 <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>2,000 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a>
-<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Satisfying Vials</span></a>
+<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Rich Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="jelly-impactor.html">Jelly Impactor</a>

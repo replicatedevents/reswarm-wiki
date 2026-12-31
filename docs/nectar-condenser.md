@@ -31,7 +31,7 @@ tags: ["Machines", "Locations"]
 
 *Not to be confused with the [Nectar Pot](nectar-pot.md), located in 30 Bee Zone, used to store one type of nectar at a time.*
 
-The **Nectar Condenser** is a machine added in the January 12, 2024 update and is located past the [Gale Bee Gate](gale-bee-gate.md) near the [Wind Shrine](wind-shrine.md). It allows the player to condense 12 hours of any [nectar](nectar.md) to receive a [vial](nectar-vial.md) that holds 4 hours of nectar. This vial can be used at any time and grants 4 hours of that nectar type. It requires at least 35 bees to use and access. The Nectar Condenser cannot be used to make [Nectar Shower Vials](syrup-shower.md).
+The **Nectar Condenser** is a machine added in the January 12, 2024 update and is located past the [Gale Bee Gate](gale-bee-gate.md) near the [Wind Shrine](wind-shrine.md). It allows the player to condense 12 hours of any [nectar](nectar.md) to receive a [vial](nectar-vial.md) that holds 4 hours of nectar. This vial can be used at any time and grants 4 hours of that nectar type. It requires at least 35 bees to use and access. The Nectar Condenser cannot be used to make [Syrup Showers](syrup-shower.md).
 
 
 

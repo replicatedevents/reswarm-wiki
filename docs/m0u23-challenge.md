@@ -13,7 +13,7 @@ tags: ["Challenges", "M0U23 Challenge", "M0U23"]
 
 The **M0U23 Challenge** is a 5-minute challenge that can be started by talking to [M0U23](m0u23.md).
 
-Upon entering the challenge, the player receives 2 quests, which can be rerolled once for free in the whole run. Then, the player picks 3 bees from their hive, which can also be rerolled. After the 3 bees are chosen, all other bees that aren't picked in prior rounds or the current round are locked. The player is then allowed to purchase buffs/upgrades that cost [Gears](gear.md). After this, the player has 5 minutes to complete the quest that they have chosen. [Mechsquitos](buzzkill.md), [Mega Mechsquitos](mega-buzzkill.md), [Cogmowers](cogbeetle.md), [Cogturrets](bugapult.md), are mainly spawned and [Golden Cogmowers](golden-cogbeetle.md) spawns at random fields during the challenge. Each 5 rounds completed gets to earn a new tier of [Gear Amulet](amulet.md#Cog_Amulet).
+Upon entering the challenge, the player receives 2 quests, which can be rerolled once for free in the whole run. Then, the player picks 3 bees from their hive, which can also be rerolled. After the 3 bees are chosen, all other bees that aren't picked in prior rounds or the current round are locked. The player is then allowed to purchase buffs/upgrades that cost [Gears](gear.md). After this, the player has 5 minutes to complete the quest that they have chosen. [Buzzkills](buzzkill.md), [Mega Buzzkills](mega-buzzkill.md), [Cogbeetles](cogbeetle.md), [Bugapults](bugapult.md), are mainly spawned and [Golden Cogbeetles](golden-cogbeetle.md) spawns at random fields during the challenge. Each 5 rounds completed gets to earn a new tier of [Gear Amulet](amulet.md#Cog_Amulet).
 
 ## Gameplay
 
@@ -40,10 +40,10 @@ Upon completion of the quest, the round ends, and the player will receive cogs b
 
 After a round is finished or if the challenge ends, all mobs exclusive in the challenge will be gone along with the upgrades and the M0U23 Challenge Debuff. This process will repeat again in subsequent rounds, but the player can only select two bees to add on to the bees they already selected.
 
-* **Upon reaching Round 5**, there is a guaranteed quest to that requires the Player to defeat 25 Mechsquitos and collect 1,600,000 of a certain color of Pollen. This Round grants the Player a [Bronze Gear Amulet](gear-amulet.md#Bronze_Cog_Amulet) upon completion.
-* **Upon reaching Round 10**, there is a guaranteed quest that requires the Player to defeat 10 Cogmowers that are spread out throughout the mountain and collect 60,000,000 of a certain color of Pollen. This Round grants the Player a [Silver Gear Amulet](gear-amulet.md#Silver_Cog_Amulet) upon completion.
-* **Upon reaching Round 15**, there is a guaranteed quest that requires the Player to defeat 10 Mega Mechsquitos and collect 2,000,000,000 of a certain color of Pollen. This Round grants the Player a [Gold Gear Amulet](gear-amulet.md#Gold_Cog_Amulet) upon completion.
-* **Upon reaching Round 20**, there is a guaranteed quest that requires the Player to defeat 20 Cogmowers and collect 60,000,000,000 of a certain color of Pollen. This Round grants the Player a [Diamond Gear Amulet](gear-amulet.md#Diamond_Cog_Amulet) upon completion.
+* **Upon reaching Round 5**, there is a guaranteed quest to that requires the Player to defeat 25 Buzzkills and collect 1,600,000 of a certain color of Pollen. This Round grants the Player a [Bronze Gear Amulet](gear-amulet.md#Bronze_Cog_Amulet) upon completion.
+* **Upon reaching Round 10**, there is a guaranteed quest that requires the Player to defeat 10 Cogbeetles that are spread out throughout the mountain and collect 60,000,000 of a certain color of Pollen. This Round grants the Player a [Silver Gear Amulet](gear-amulet.md#Silver_Cog_Amulet) upon completion.
+* **Upon reaching Round 15**, there is a guaranteed quest that requires the Player to defeat 10 Mega Buzzkills and collect 2,000,000,000 of a certain color of Pollen. This Round grants the Player a [Gold Gear Amulet](gear-amulet.md#Gold_Cog_Amulet) upon completion.
+* **Upon reaching Round 20**, there is a guaranteed quest that requires the Player to defeat 20 Cogbeetles and collect 60,000,000,000 of a certain color of Pollen. This Round grants the Player a [Diamond Gear Amulet](gear-amulet.md#Diamond_Cog_Amulet) upon completion.
 * **Upon completing Round 25**, the Challenge ends and grants the Player a [Supreme Gear Amulet](gear-amulet.md#Supreme_Cog_Amulet) and the [Robo Bear Cub Buddy](cub-buddy.md) (If not already owned) upon completion.
 
 During and between rounds, cogs may be spent at [M0U23's Shop](m0u23-s-shop.md).
@@ -772,9 +772,9 @@ Golden Cogbeetle
 ### Tips During Rounds
 
 * **Always keep on your toes!** Mechsquitoes will apply Buzzkill Toxin on you, which reduces Pollen and Player movespeed. This can quickly accumulate in later rounds and severely hamper your collection. Mega Mechsquitoes can also do considerable damage to a still player.
-* **Prioritize Cogturrets** if possible. Cogturrets can make large swathes of the field dangerous with their rolling cogs, so try to stay near them so your Bees will attack them and take them down before they pile up and make the field impossible to navigate.
-  * In addition, Cogturrets only shoot their rolling cogs forward, to the left, to the right or backwards, so tracking where the rolling cogs will go and avoiding those spaces can be very helpful in dodging their cogs.
-* If the Cogbeetle/Cogturret spam is becoming too great, **use Star Blade (if you have it).** Star Blade circles around you for 30 seconds after activation, and while it's difficult to hit Mechsquitoes and Mega Mechsquitoes (owing to their flying hitboxes), Cogmowers and Cogturrets can easily be hit with it, allowing you to quickly take down these threats if the Bees are preoccupied with Mechsquitoes and Mega Mechsquitoes.
+* **Prioritize Bugapults** if possible. Bugapults can make large swathes of the field dangerous with their rolling cogs, so try to stay near them so your Bees will attack them and take them down before they pile up and make the field impossible to navigate.
+  * In addition, Bugapults only shoot their rolling cogs forward, to the left, to the right or backwards, so tracking where the rolling cogs will go and avoiding those spaces can be very helpful in dodging their cogs.
+* If the Cogbeetle/Cogturret spam is becoming too great, **use Star Blade (if you have it).** Star Blade circles around you for 30 seconds after activation, and while it's difficult to hit Mechsquitoes and Mega Mechsquitoes (owing to their flying hitboxes), Cogbeetles and Bugapults can easily be hit with it, allowing you to quickly take down these threats if the Bees are preoccupied with Mechsquitoes and Mega Mechsquitoes.
 * **Finish the round quickly!** A fast and decisive completion is key to a good run. As the round drags on, waves of enemies will pile up on each other, making them harder to clear. This in turn leads to a more cluttered field and a higher chance of death, ending in a death spiral that's sure to end in defeat (especially in later rounds).
 * If you're a Blue Hive or a mid-game Blast Hive, make sure to use both Crimson and Azure Bee as the synchronize upgrade can save you. Also, in general there are a ton of upgrades that synergize around bombs and Crimson and Cobalt bee.
 * If you have any boost items active, such as [Purple Jam](purple-jam.md) or [Mega Smoothie](mega-smoothie.md) when the round seems unbeatable, it is best to leave the challenge to give their buffs more time to be used in later sessions.
@@ -879,7 +879,7 @@ After the challenge ends, a message box displays the rewards. The number of rewa
 ## Trivia
 
 * Almost all upgrades and their names in the M0U23 Challenge have to do with actual software and software engineering processes, components, and procedures, like a robot.
-* There is a visual glitch where Gears spent during a round or gained from Golden Cogmowers do not change the counter of Gears on the quest menu on the right side of the screen.
+* There is a visual glitch where Gears spent during a round or gained from Golden Cogbeetles do not change the counter of Gears on the quest menu on the right side of the screen.
 * When you complete a quest, you might briefly see a green 'Finish' button that's in the place of the 'Quit' button. It is unknown what purpose this button would have served, as the round automatically finishes once the quest(s) are completed.
 * There is a glitch where after the timer ends, it disappears and the challenge doesn't end. In this period, you get infinite time to complete the quest. It is unknown why this glitch is caused, but it's most likely caused by lag.
 * If you attempt to use a royal serum on a bee or hatch an egg in-between M0U23 Challenge rounds, it will prompt you with the message: "⚠ Hatching or transforming a bee will end your M0U23 Challenge. Continue?⚠". Choosing "Yes" will end your M0U23 Challenge, and "No" will cancel it.

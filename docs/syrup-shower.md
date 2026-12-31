@@ -29,7 +29,7 @@ When one is used, a message pops up saying
 * As a stack reward for adding certain [stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):
   * The [Offline Voucher](sticker.md#Sticker_Index) rewards 1 **Syrup Shower**.
 * Purchasing the Season's Sharing Bundle from [Santa Claws's Catalog](santa-claws-s-catalog.md) for 600 [Snowflakes](snowflake.md) and 60 [Gingerbread Cubs](gingerbread-cub.md) grants 1 **Syrup Shower** and other items.
-* Purchasing the Feelin' Festive Pack for 800 Robux grants 5 **Nectar Shower Vials** and other items.
+* Purchasing the Feelin' Festive Pack for 800 Robux grants 5 **Syrup Showers** and other items.
 * Completing [Mrs. Petalita](mrs-petalita.md)'s Galentine Shrine quest in Beesmas 2025 rewards 1 **Syrup Shower** and other items.
 * Completing [Madame Velvet](madame-velvet.md)'s Sticker Style quest rewards 1 **Syrup Shower** and other items.
 

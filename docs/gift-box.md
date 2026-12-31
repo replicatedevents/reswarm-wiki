@@ -139,7 +139,7 @@ Gift Boxes are available during the Beesmas event. Their main function is adding
 <ul><li>+25% Convert Rate</li>
 <li>+25% <a href="dandelion-field.html">Dandelion Field</a> Capacity</li>
 <li>+5% <a href="nectar.html">Nectar</a></li></ul>
-<p><img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>2 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planters</span></a><br/>
+<p><img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>2 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumblers</span></a><br/>
 <span typeof="mw:Error mw:File"></span>1 random <a href="beequip.html">Beequip</a><br/>
 <img alt="Spider Field" height="25" src="img/Spider_Field_Stamp.png" width="25"/>x3 <a href="spider-field.html">Spider Field</a> Boost
 </p>

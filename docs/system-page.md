@@ -193,7 +193,7 @@ Jump power of your character in studs. It can be increased with Bear Suit, all b
 
 Reduces the damage that you take.  
 Example: If a mob deals 50 damage, with 50% Defense it will deal 25 damage instead.  
-It can be increased with the [Shell Amulet](shell-amulet.md), hats, or with guards. Having 100% defense means that you take no damage and can be achieved by activating the [coconut guard](passive-abilities.md#Emergency_Coconut_Shield) passive. The maximum defense without the coconut guard is 60%. This is achieved by having the [Battle Fiend Helm](battle-fiend-helm.md) or [Crystal Scuba Helm](crystal-scuba-helm.md) (+35%), both the [Crimson](supreme-scarlet-pauldron.md) and [Cobalt Guards](supreme-azure-pauldron.md) (+10% each), and +5% on a Shell Amulet. Defense was originally Damage Reduction.
+It can be increased with the [Shell Amulet](shell-amulet.md), hats, or with guards. Having 100% defense means that you take no damage and can be achieved by activating the [coconut guard](passive-abilities.md#Emergency_Coconut_Shield) passive. The maximum defense without the coconut guard is 60%. This is achieved by having the [Battle Fiend Helm](battle-fiend-helm.md) or [Crystal Scuba Helm](crystal-scuba-helm.md) (+35%), both the [Crimson](supreme-scarlet-pauldron.md) and [Supreme Azure Pauldrons](supreme-azure-pauldron.md) (+10% each), and +5% on a Shell Amulet. Defense was originally Damage Reduction.
 
 ### Bond From Sweets
 

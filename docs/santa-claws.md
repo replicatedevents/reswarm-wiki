@@ -90,7 +90,7 @@ His second visit was from December 22, 2019, to February 10, 2020. Santa Claws r
 
 His third visit was from December 25, 2020, to March 1, 2021. His quests were used to help introduce [Beequips](beequip.md). His quests also required completing and using Beesmas Decorations from multiple NPCs, collecting [Snowflakes](snowflake.md), purchasing items from his [Catalog](santa-claws-s-catalog.md), and delivering [Gift Boxes](gift-box.md). He rewarded players with a Jolly Bee ( or 500 [Tickets](ticket.md) if [Jolly Bee](jolly-bee.md) was already owned by the player) when his first 15 quests were completed, and rewarded a [Festive Wreath](festive-wreath.md) [Beequip](beequip.md) for the Jolly Bee when all his quests were completed.
 
-His fourth visit was from December 26, 2021, to April 1, 2022. His quests were used to help introduce the new [planters](planter.md), rewarded a special type of his own ([Festive Planters](gingerbread-garden.md)), alongside giving players the opportunity to obtain a [Cub Buddy](cub-buddy.md#Skins) (or a [Blessing Sweet](blessing-sweet.md) if already owned) by completing his first 15 quests once again. In the second part of Beesmas, he rewards players a [Snow Cub](cub-buddy.md#Skins) after all of his quests (new ones included) were completed.
+His fourth visit was from December 26, 2021, to April 1, 2022. His quests were used to help introduce the new [planters](planter.md), rewarded a special type of his own ([Gingerbread Gardens](gingerbread-garden.md)), alongside giving players the opportunity to obtain a [Cub Buddy](cub-buddy.md#Skins) (or a [Blessing Sweet](blessing-sweet.md) if already owned) by completing his first 15 quests once again. In the second part of Beesmas, he rewards players a [Snow Cub](cub-buddy.md#Skins) after all of his quests (new ones included) were completed.
 
 His fifth visit was from December 26, 2022, to May 7, 2023. His quests were used to help introduce the [M0U23 Challenge](m0u23-challenge.md) and [drives](chips.md), another new addition in the update. He rewarded players with a [Cub Buddy](cub-buddy.md#Skins) (or a [Blessing Sweet](blessing-sweet.md) if Cub Buddy was already owned by the player) when his first 15 quests were completed. In the second part of Beesmas, he rewarded players a [Peppermint Robo Cub](cub-buddy.md#Skins) after all of his quests (new ones included) were completed.
 
@@ -429,7 +429,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <li>Collect 100 Tokens from <a href="ability-tokens.html#Festive_Gift">Festive Gifts</a>.</li>
 <li>Collect 250 Tokens from <a href="snowbear.html">Snowbear</a>.</li>
 <li>Collect 10 <a href="pocket-converter.html">Pocket Converters</a>.</li>
-<li>Collect 10 <a href="moon-dust.html">Glitters</a>.</li>
+<li>Collect 10 <a href="moon-dust.html">Moon Dusts</a>.</li>
 <li>Catch 40 <a href="mythic-meteor-shower.html">Mythic Meteors</a>.</li>
 <li>Check <a href="gingerbread-house.html">Miss Buttercup's Gingerbread House</a> 3 times.</li>
 <li>Defeat a Level 9+ Snowbear</li>
@@ -531,7 +531,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>6 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
-<img alt="Syrup Shower" height="25" src="img/Nectar_Shower_Vial.png" width="25"/>3 <a href="syrup-shower.html"><span class="color-template color-template-nectar-shower-vial color-template-background-clip">Nectar Shower Vials</span></a><br/>
+<img alt="Syrup Shower" height="25" src="img/Nectar_Shower_Vial.png" width="25"/>3 <a href="syrup-shower.html"><span class="color-template color-template-nectar-shower-vial color-template-background-clip">Syrup Showers</span></a><br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>10 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>10 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
 <img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>10 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloons</span></a><br/>
@@ -716,7 +716,7 @@ Oh ho ho. That's a nice [Sticker] you stuck up there. I think you deserve anothe
 <td>What ARE Planters??? Do you know? Not many do. I gave you some earlier, but do you know how they work? Well, I know! Because I'm magic. And also because I read up on them on the wiki. Listen closely, little one. If you're serious about honeymaking, you NEED to use your Planters. They are the best source of Nectar - special buffs which grant insane multipliers to your pollen and more! Farming without Nectar is like shoveling snow with your hands instead of a shovel. Or like writing a book with a pencil, instead of a computer... Like, you COULD do it, but why would you?? Unless you just like taking 100 times longer to do stuff. Ho ho! Nectar is magic, and magic is joy, and joy is love and love is what Beesmas is all about. Plus, Planters give lots of materials you will need for crafting serious gear. That's where Jolly Bee gets all the fruits for her Festive Gifts, you know. So for this next quest, go plant some Planters!
 <p><br/>
 <i>-During-</i>
-</p><p>Want to know a jolly little tip for collecting Planter tokens fast? Ho ho! Well, just use a [Sack-O-Soil]! [Paper Planters] may not give great Nectar, but they give plenty of Tokens, and they grow extra fast. Don't forget, you can buy them in the shop near the Pineapple Patch.
+</p><p>Want to know a jolly little tip for collecting Planter tokens fast? Ho ho! Well, just use a [Sack-O-Soil]! [Sack-O-Soils] may not give great Nectar, but they give plenty of Tokens, and they grow extra fast. Don't forget, you can buy them in the shop near the Pineapple Patch.
 </p><p><br/>
 <i>-Completion-</i>
 </p><p>🎵 Planter pot, planter pot, planter pot rock 🎵 🎵 They're gonna bring you so many things 🎵 🎵 Resin and Nectar and even a [Sweet] 🎵 🎵 That's the Planter pot rocckk ~ 🎵 Ho hoooo! Did you get anything good in those things? Maybe some [Soft Resin]? That stuff is great for crafting even BETTER planters! Now, let's keep spreading that cheer to each and every field. Complete my next quest, and I'll have another [Gift Box] ready for you!
@@ -932,12 +932,12 @@ Oh ho ho. That's a nice [Sticker] you stuck up there. I think you deserve anothe
 * The quest "Festive Wreath Workshop 2" originally had you gander at [Chicken's Lid Art](chicken-s-lid-art.md) 2 times. This was changed to 1 time, as twice could take up to slightly below 16 hours.
 * 2018 is the only year when there was not a second quest line from Santa Claws.
 * There was a bug that says you have to inspect Miss Buttercup's Gingerbread House 1 time but in reality, you have to do it twice. This has now been fixed.
-* Santa Claws says that the [Paper Planters](sack-o-soil.md) costs 10,000 Honey, but it actually costs 25,000 Honey.
+* Santa Claws says that the [Sack-O-Soils](sack-o-soil.md) costs 10,000 Honey, but it actually costs 25,000 Honey.
 * Santa Claws is the only questgiver to require the player to defeat a [Coconut Crab](coconut-crab.md). The quests that requires it are "Snow Cub Reformation 5/5" and "Cheering Up Gloomy Cub (5/5): Anything???".
 * Santa Claws mentions a Festive Puffshroom on "Puffshroom For Gift Boxes" that isn't in the game.
 * Santa Claws uses catalog's alternative spelling, 'catalogue', in his 2021 dialogue. This is the only time it is spelled as such.
 * During Beesmas 2022, in the quest "Decorating For Chips", Santa Claws asks for the player to purchase 4 items from Santa Claws's Catalog. However, later on in the quest "Shiverin' In The Snow", Santa Claws asks the player to purchase 3 items from the catalog instead.
-* During Beesmas 2022, in the quest "Merry Mechsquitos", Santa Claws asks for "Collect 1,000 tokens from bomb". However, later on, the objective was renamed to "Collect 1,000 Blast Tokens."
+* During Beesmas 2022, in the quest "Merry Buzzkills", Santa Claws asks for "Collect 1,000 tokens from bomb". However, later on, the objective was renamed to "Collect 1,000 Blast Tokens."
 * Santa Claws's "Decorating For Chips" quest was originally named "Chip".
 * Noob Cub Buddy is one of the only NPCs featured in the Words of Farewell.
   * The other NPCs are Santa Claws and Leon.
@@ -947,7 +947,7 @@ Oh ho ho. That's a nice [Sticker] you stuck up there. I think you deserve anothe
   * 5 [Tickets](ticket.md)
   * 5 [Red Jams](red-jam.md)
   * 5 [Blue Jams](blue-jam.md)
-  * 2 [Ticket Planters](ticket-tumbler.md)
+  * 2 [Ticket Tumblers](ticket-tumbler.md)
   * 1 [Black Balloon](black-balloon.md)
   * 3 [Purple Jams](purple-jam.md)
   * 150 [Fruit Drops](fruit-drops.md)
@@ -965,7 +965,7 @@ Oh ho ho. That's a nice [Sticker] you stuck up there. I think you deserve anothe
 * Santa Claws is bilingual, or at least knows enough Spanish to rewrite the "Prospero año y felicidad" ("prosperous year and happiness"), a line of 'Feliz Navidad' to "Osos felices, esa es la verdad" ("happy bears, that's the truth").
 * The dialogue in 'All I Want For Beesmas Is Goo' referenced hidden tokens in the Beesmas Tree.
 * In Festive Wreath Workshop 8, Santa Claws says "Have you ever seen Monsters Inc? The Pixar movie? Well, you know how the monsters charge up batteries by scaring children? Ho ho ho, well what we're doing is basically that, but the opposite! We charge up our festive powers through spreading pure joy! ... Jolly Bee has just informed me that the monsters end up charging their batteries through laughter. So basically the same thing we're doing. **Please don't sue us Pixar!** Ho ho ho ho!", which is a direct reference to Monsters. Inc.
-* The completion dialogue for the quest Merry Mechsquitos is a reference to the song “Jingle Bell Rock” by Bobby Helms.
+* The completion dialogue for the quest Merry Buzzkills is a reference to the song “Jingle Bell Rock” by Bobby Helms.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

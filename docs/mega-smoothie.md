@@ -44,7 +44,7 @@ The **Mega Smoothie** is a craftable inventory item added in the 2020-06-06 upda
 * As an extremely rare drop from [Mythic Meteor Showers](mythic-meteor-shower.md).
 * As a reward from the [M0U23 Challenge](m0u23-challenge.md).
 * As a very rare drop from [planters](planter.md). Some guaranteed sources are listed below:
-  * [Plastic Planters](basic-bucket.md) have a rare chance of dropping 1 **Mega Smoothie** in any field, 36 days cooldown.
+  * [Basic Buckets](basic-bucket.md) have a rare chance of dropping 1 **Mega Smoothie** in any field, 36 days cooldown.
   * [The Planter O' Time](the-planter-o-time.md) drops 10 Mega Smoothies when harvested from the [Bamboo Field](bamboo-field.md), 36 days cooldown.
 * As a reward from certain [quests](quests.md):
   * [Madame Velvet](madame-velvet.md)'s "More Than Myth" (#15) gives 1 **Mega Smoothie** and other items.
@@ -119,7 +119,7 @@ Total required for all single-purchase items: 275 **Mega Smoothies**
 <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>2,000 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>5 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Satisfying Vials</span></a>
+<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Rich Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="jelly-impactor.html">Jelly Impactor</a>

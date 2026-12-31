@@ -30,13 +30,13 @@ The **Restorative Syrup** is a consumable [nectar vial](nectar-vial.md) [item](i
 
 ## Crafting Uses
 
-Total required for all single-purchase items: 6 **Refreshing Vials**
+Total required for all single-purchase items: 6 **Restorative Syrups**
 
 <table class="mw-collapsible mw-collapsed article-table">
 <caption>
 </caption>
 <tbody><tr>
-<th style="text-align: center"><img alt="Restorative Syrup" height="35" src="img/Refreshing_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></strong>
+<th style="text-align: center"><img alt="Restorative Syrup" height="35" src="img/Refreshing_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></strong>
 </th>
 <th>Other ingredients
 </th>

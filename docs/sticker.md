@@ -449,7 +449,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <li>Dropped by Coconut Crab (Extremely Rare)</li>
 <li>Sticker-Seeker Quest Reward (Extremely Rare)</li>
 <li>Sticker Stash in the Dandelion Field or Coconut Field (Unbelievably Rare)</li>
-<li>Sticker Printer (Basic, Gold, Diamond, Star, Blessed Silver, and Blessed Diamond Eggs)</li></ul>
+<li>Sticker Printer (Basic, Gold, Diamond, Star, Blessed Silver, and Blessed Crystal Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Basic Black Hive Skin" src="img/Basic_Black_Hive_Skin.png" width="70"/>
@@ -2876,7 +2876,7 @@ They can be placed on your hive or added to the Sticker Stack.
 </td>
 <td>​+2% Ungifted Bee Pollen
 </td>
-<td>5 Paper Planters
+<td>5 Sack-O-Soils
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Using the Sticker-Seeker in the Cactus Field (Very Rare)</li>
@@ -4182,7 +4182,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between December 22 and January 19 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between December 22 and January 19 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Stump Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Aquarius Star Sign" src="img/Aquarius_Star_Sign.png" width="70"/>
@@ -4200,7 +4200,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between January 20 and February 18 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between January 20 and February 18 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Mushroom Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Pisces Star Sign" src="img/Pisces_Star_Sign.png" width="70"/>
@@ -4218,7 +4218,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between February 19 and March 20 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between February 19 and March 20 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Pineapple Patch during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Aries Star Sign" src="img/Aries_Star_Sign.png" width="70"/>
@@ -4236,7 +4236,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between March 21 and April 19 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between March 21 and April 19 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Pepper Patch (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Taurus Star Sign" src="img/Taurus_Star_Sign.png" width="70"/>
@@ -4254,7 +4254,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between April 20 and May 20 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between April 20 and May 20 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Rose Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Gemini Star Sign" src="img/Gemini_Star_Sign.png" width="70"/>
@@ -4272,7 +4272,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between May 21 and June 20 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between May 21 and June 20 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Dandelion Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Cancer Star Sign" src="img/Cancer_Star_Sign.png" width="70"/>
@@ -4290,7 +4290,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between June 21 and July 22 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between June 21 and July 22 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Clover Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Leo Star Sign" src="img/Leo_Star_Sign.png" width="70"/>
@@ -4308,7 +4308,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between July 23 and August 22 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between July 23 and August 22 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Sunflower Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Virgo Star Sign" src="img/Virgo_Star_Sign.png" width="70"/>
@@ -4326,7 +4326,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between August 23 and September 22 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between August 23 and September 22 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Bamboo Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Libra Star Sign" src="img/Libra_Star_Sign.png" width="70"/>
@@ -4344,7 +4344,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between September 23 and October 22 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between September 23 and October 22 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Blue Flower Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Scorpio Star Sign" src="img/Scorpio_Star_Sign.png" width="70"/>
@@ -4362,7 +4362,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between October 23 and November 21 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between October 23 and November 21 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Spider Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Sagittarius Star Sign" src="img/Sagittarius_Star_Sign.png" width="70"/>
@@ -4380,7 +4380,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Mythic Meteors between November 22 and December 21 (Unbelievably Rare)</li>
 <li>Using Blessed Serum between November 22 and December 21 (1 in 1,000 chance)</li>
 <li>Using the Sticker-Seeker in the Mountain Top Field during Nighttime (Unfathomably Rare)</li>
-<li>Sticker Printer (Star Eggs, most Blessed Eggs)</li></ul>
+<li>Sticker Printer (Blessed Eggs, most Blessed Eggs)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Sunflower Field Stamp" src="img/Sunflower_Field_Stamp.png" width="70"/>
@@ -4866,12 +4866,12 @@ Stickers, hive skins and cub skins added in Re://:Swarm. The Painter Bee set is 
 |---|---|---|---|---|---|
 | ![Eureka!](img/Eureka!.png){ width=40 } | Eureka! | *"Such a shocking discovery!"* | +2.5% Instant Conversion | 5 [Moon Cakes](moon-cake.md) | Reaching Rank 21 in Melittology Research (once per account). |
 | ![Joyous Gubbee](img/Joyous_Gubbee.png){ width=40 } | Joyous Gubbee | *"You ask and you won't receive."* | +2.5% Bond From Sweets | 2 [Jolly Beans](jolly-bean.md) | Chef Penny's [Beesmas Feast](beesmas-feast.md): 1 in 20 per serving. |
-| ![Flying Mortar Bee](img/Flying_Mortar_Bee.png){ width=40 } | Flying Mortar Bee | *"Raining from the Sky."* | +5% Attack | 2 [Invigorating Vials](fierce-syrup.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 750. |
+| ![Flying Mortar Bee](img/Flying_Mortar_Bee.png){ width=40 } | Flying Mortar Bee | *"Raining from the Sky."* | +5% Attack | 2 [Fierce Syrups](fierce-syrup.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 750. |
 | ![Menacing Crimbolt Bee](img/Menacing_Crimbolt_Bee.png){ width=40 } | Menacing Crimbolt Bee | *"Three Colors, One Hive."* | +1.5% Red, Blue and White Pollen | 5 [Purple Jams](purple-jam.md) | [Crimbolt Bee](crimbolt-bee.md) rockets landing in a field: 1 in 1,750. |
 | ![Red Pointing Arrow](img/Red_Pointing_Arrow.png){ width=40 } | Red Pointing Arrow | *"Bro look over here."* | +0.5% Red Pollen | 1 [Red Jam](red-jam.md) | [Hidden sticker](#hidden-stickers) (Rare). |
 | ![Nectar Hammer](img/Honey_Hammer.png){ width=40 } | Nectar Hammer | *"The ultimate collector, earned through total mastery."* | +2% Tool Pollen | 3 [Tickets](ticket.md) | Using the [Nectar Hammer](nectar-hammer.md) in any field (Unfathomably Rare). Better chances in the [Mountain Top Field](mountain-top-field.md) and [Hub Field](hub-field.md). |
 | ![Chicken Bee](img/Chicken_Bee.png){ width=40 } | Chicken Bee | *"Hatched with a blessing."* | +1% Honey At Hive | 25 [Sunflower Seeds](sunflower-seed.md) | The code **chickenbee**, which also gives x1.5 Capacity and x1.5 Honey At Hive for 15 minutes. |
-| ![Happy Mortar Bee](img/Happy_Mortar_Bee.png){ width=40 } | Happy Mortar Bee | *"Never happier than when the shells are falling."* | +5% Attack | 2 [Invigorating Vials](fierce-syrup.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 3,000. |
+| ![Happy Mortar Bee](img/Happy_Mortar_Bee.png){ width=40 } | Happy Mortar Bee | *"Never happier than when the shells are falling."* | +5% Attack | 2 [Fierce Syrups](fierce-syrup.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 3,000. |
 | ![Explosion](img/Explosion.png){ width=40 } | Explosion | *"Everything worth doing ends with a bang."* | +2.5% Blast Pollen | 2 [Moon Dust](moon-dust.md) | Collecting any Blast token: 1 in 100,000. Mortar Bee or [Crimbolt Bee](crimbolt-bee.md) shells landing in a field: 1 in 10,000. |
 
 ### New hive skins
@@ -4880,7 +4880,7 @@ Stickers, hive skins and cub skins added in Re://:Swarm. The Painter Bee set is 
 |---|---|---|---|---|---|
 | ![Basic Hive Skin](img/Basic_Hive_Skin.png){ width=40 } | Basic Hive Skin |  | +1% Honey At Hive | 5 [Tickets](ticket.md) | The default hive skin. Everyone has it. |
 |  | Veridian Crowned Hive Skin | *"A Crowned hive with a Veridian sheen"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Beating Round 25 of [M0U23's Challenge](m0u23-challenge.md): 1 in 10 every time. |
-| ![Robo Comb Hive Skin](img/Robo_Comb_Hive_Skin.png){ width=40 } | Robo Comb Hive Skin | *"A Hive with petruding cogs"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Dropped by [Cogturrets](bugapult.md) in M0U23's Challenge: 1 in 2,000. |
+| ![Robo Comb Hive Skin](img/Robo_Comb_Hive_Skin.png){ width=40 } | Robo Comb Hive Skin | *"A Hive with petruding cogs"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Dropped by [Bugapults](bugapult.md) in M0U23's Challenge: 1 in 2,000. |
 
 ### New cub skins
 

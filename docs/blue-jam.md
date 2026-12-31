@@ -168,7 +168,7 @@ Total required for all single-purchase items: 3,083 **Blue Jams**
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="25,000,000,000">25B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>150 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>150 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a><br/>
-<img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>150 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>2 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>150 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>2 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Coconut Delight Canister" data-image-key="Coconut_Canister.png" data-image-name="Coconut Canister.png" data-relevant="1" height="80" src="img/Coconut_Canister.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="coconut-delight-canister.html">Coconut Delight Canister</a></div>
@@ -179,7 +179,7 @@ Total required for all single-purchase items: 3,083 **Blue Jams**
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="5,000,000,000">5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>150 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>100 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Eggs</span></a><br/>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a><br/>
 <img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>1 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrup</span></a>
 </p>
 </td>
@@ -218,7 +218,7 @@ Total required for all single-purchase items: 3,083 **Blue Jams**
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>150 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>75 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Comforting Vials</span></a>
+<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="bubble-breaker.html">Bubble Breaker</a></div>

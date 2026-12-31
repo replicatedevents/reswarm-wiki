@@ -23,7 +23,7 @@ Similar to [Ted](ted.md), [Chef Penny](chef-penny.md), [Nectar Bee](nectar-bee-n
 
 ## Ranks
 
-A player's rank is the amount of Sticker-Seeker Quest Machine's quests they have completed. Ranks are also the way the Top Sticker-Seekers leaderboard is measured, and increases every time a player completes a quest. The higher the rank, the better the rewards. For example, a player is more likely to get Sticker Planters when they have achieved further ranks than players with a Rank of 5. Quest requirement amounts also scale to the ranks.
+A player's rank is the amount of Sticker-Seeker Quest Machine's quests they have completed. Ranks are also the way the Top Sticker-Seekers leaderboard is measured, and increases every time a player completes a quest. The higher the rank, the better the rewards. For example, a player is more likely to get Sticker Stashs when they have achieved further ranks than players with a Rank of 5. Quest requirement amounts also scale to the ranks.
 
 ## Quests
 
@@ -368,7 +368,7 @@ Every quest reward always includes (assuming X is the quest's rank, clamped betw
   * 3 [Pinwheels](pinwheel.md)
 * A random [Sticker](sticker.md)
 
-There are also multiple quest milestones, which gives extra rewards like certain Stickers, [Eggs](egg.md) and [Sticker Planters](sticker-stash.md) for completing them.
+There are also multiple quest milestones, which gives extra rewards like certain Stickers, [Eggs](egg.md) and [Sticker Stashs](sticker-stash.md) for completing them.
 
 If a [Sticker Stash](sticker-stash.md) is not guaranteed from reaching a quest milestone, the player also has a 2 to 5% chance to receive a [Sticker Stash](sticker-stash.md) from the quest. The chance increases quadratically from rank 1 to 500, where it maxes out at 5%. More specifically, the formula for determining the probability of a quest giving the player a [Sticker Stash](sticker-stash.md) is \(2\%+3\%\times {({\frac {X-1}{499}})}^{2}\), where X is the quest's rank.
 
@@ -1384,7 +1384,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>800
 </td>
-<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Diamond Eggs</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Eggs</span></a>
 </td></tr>
 <tr>
 <td>900
@@ -1463,7 +1463,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>222
 </td>
-<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>2 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>2 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stashs</span></a>
 </td></tr>
 <tr>
 <td>244
@@ -1488,7 +1488,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>333
 </td>
-<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>3 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>3 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stashs</span></a>
 </td></tr>
 <tr>
 <td>411
@@ -1498,17 +1498,17 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>422
 </td>
-<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>2 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>2 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stashs</span></a>
 </td></tr>
 <tr>
 <td>444
 </td>
-<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>4 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>4 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stashs</span></a>
 </td></tr>
 <tr>
 <td>555
 </td>
-<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>5 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a>
+<td><img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>5 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stashs</span></a>
 </td></tr></tbody></table>
 
 ### Sticker Milestones

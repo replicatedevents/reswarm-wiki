@@ -427,7 +427,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * The Jester Bee and the [Lionel Bee](lionel-bee.md) have the most amount of finite [energy](energy.md).
 * The Jester Bee, [Sniper Bee](sniper-bee.md), and [Fluffy Bee](fluffy-bee.md) are the only Mythic bees to be added since the release of the original three [Mythic bees](bees-mythic.md).
 * The Jester Bee and the Sniper Bee are the only two bees to have their own Robux pack in the same update.
-* The Jester Bee and [Gale Bee](gale-bee.md) are the only bees to be able to produce a White Bloom token. Jester Bee, however, only produces it through Surprise Parties, meaning it has to be blessed in order to produce white bloom tokens.
+* The Jester Bee and [Gale Bee](gale-bee.md) are the only bees to be able to produce a White Bloom token. Jester Bee, however, only produces it through Balloon Bashs, meaning it has to be blessed in order to produce white bloom tokens.
 * If you have a lot of Balloon Boon, the bee will have the same attack as [Lionel Bee](lionel-bee.md) because of the Party Animal passive.
 * If the player is not in a field when another player in the same server activates a Balloon Bash, the subtitle for it will appear on the player's screen but won't summon any Golden Balloons.
 * Blessed Jester Bee's hat glows.

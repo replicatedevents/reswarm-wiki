@@ -124,7 +124,7 @@ Ways to obtain a Blessed Gold Egg:
 
 The Crystal Egg is a type of egg that will most likely hatch into a Legendary bee (95% chance), but it has a rare chance to hatch into a Mythic bee (5% chance). A Starter Bee, Rare bee, Epic bee, or an Event bee cannot hatch from this egg.
 
-5 Diamond Eggs are required in order to craft the [Crystal Scuba Helm](crystal-scuba-helm.md).
+5 Crystal Eggs are required in order to craft the [Crystal Scuba Helm](crystal-scuba-helm.md).
 
 Ways to obtain a Crystal Egg:
 
@@ -607,21 +607,21 @@ Ways to obtain a Gale Bee Egg:
 ## Trivia
 
 * The [Cyber Bee](cyber-bee.md), [Spiked Bee](spiked-bee.md), [Gale Bee](gale-bee.md), [Cub Bee](cub-bee.md) and [Jelly Bee](jelly-bee.md) Eggs are the only types of [Event bee](bees-event.md) eggs that could or can be obtained without spending Robux or [Tickets](ticket.md). (A Cub Bee Egg can be obtained by redeeming a [Cub Bee Voucher](sticker.md).)
-* Star Eggs and Basic Eggs are the only two eggs that can hatch into a [Starter Bee](starter-bee.md)(Blessed variant if Blessed Egg)
+* Blessed Eggs and Starter Eggs are the only two eggs that can hatch into a [Starter Bee](starter-bee.md)(Blessed variant if Blessed Egg)
 * Plastic Eggs, the Flight of the Bumble Egg (Egg Hunt 2019), and the Swarming Egg of the Hive (Egg Hunt 2020) are the only types of eggs that do not hatch into a [bee](bees.md).
 * Any kind of specific bee egg and event bee egg will have the same icon as a Starter Egg in the inventory.
 * The Cub Bee, Jolly Bee, [Doggy Bee](doggy-bee.md), Gale Bee, and Cyber Bee Eggs are the only type of Event bee eggs that can or could be obtained directly by spending robux. However, as of now, Cub Bee is the only event bee that can be obtained directly by Robux
-* Basic Eggs are the only type of eggs that can be obtained directly with honey.
+* Starter Eggs are the only type of eggs that can be obtained directly with honey.
 * The star that appears on the Blessed Egg is slightly larger than the stars on the other types of blessed eggs.
 * The Mythic Egg is the only type of egg with the name of the bee rarity that it hatches into.
-  * The Mythic Egg is also the only egg that has a 100% of hatching into a certain bee rarity (except for Event bee eggs and specific bee eggs). However, before mythic bees were added, Diamond Eggs used to have a 100% chance of hatching into a Legendary bee.
-* The Diamond and Basic Eggs are the only non-specific or event eggs that can hatch into a bee of their name (the [Diamond](crystal-bee.md) and Starter Bees, respectively), though you can get other bees from these eggs.
+  * The Mythic Egg is also the only egg that has a 100% of hatching into a certain bee rarity (except for Event bee eggs and specific bee eggs). However, before mythic bees were added, Crystal Eggs used to have a 100% chance of hatching into a Legendary bee.
+* The Diamond and Starter Eggs are the only non-specific or event eggs that can hatch into a bee of their name (the [Diamond](crystal-bee.md) and Starter Bees, respectively), though you can get other bees from these eggs.
 * The Mythic Egg is also the only egg with a letter on it.
 * The Choose-a-Mythic Egg is the only egg that allows the player to choose which bee hatches.
 * The [Fluffy Bee](fluffy-bee.md), [Jester Bee](jester-bee.md), and the [Sniper Bee](sniper-bee.md) Eggs are the only (non-event) specific bee eggs that could have been bought from the Robux Shop.
 * The Blessed Silver Egg and the Blessed Egg are the only Blessed eggs that can be obtained by completing the main questlines from NPCs (Honey Bear's "Getting Stumped", Miss Buttercup's "Seven To Seven", and Bambo's "Royal Rumble").
 * The player cannot hatch a specific bee egg on that specific bee. For example, a Buzzy Bee Egg cannot be hatched on a Buzzy Bee.
-  * Even though Basic Eggs don't guarantee a Starter Bee, they still can't be used on Starter Bees.
+  * Even though Starter Eggs don't guarantee a Starter Bee, they still can't be used on Starter Bees.
 * The Starter Egg and Mythic Pick Egg are the only eggs without blessed variants of themselves, excluding specific bee eggs.
   * Similarly, the Blessed Egg is the only blessed egg without a regular variant.
 * The Suds Bee Egg is the only non-Event specific bee egg that can be obtained from a quest (B.B.M's Naughty List).

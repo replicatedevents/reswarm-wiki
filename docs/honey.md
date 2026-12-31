@@ -13,7 +13,7 @@ tags: ["Currency", "Gameplay", "Mechanics"]
 
 ### Usage
 
-**Honey** can be used to purchase many [items](items.md) such as [tools](tools.md), [bags](bags.md), and in-game accessories such as guards and gliding tools, and to play [Memory Match](memory-match.md). Honey can also be used to purchase products such as [Tickets](ticket.md), [Basic Eggs](egg.md#Basic_Egg), [Royal Serums](royal-serum.md), [Sweets](sweet.md), and [hive slots](hive-slot.md). In addition, Honey used along with [Tickets](ticket.md), could have been used to purchase [Market Boosts](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md), which is now removed. The price of many consumables increases with each purchase, for example, [Basic Eggs](egg.md#Basic_Egg).
+**Honey** can be used to purchase many [items](items.md) such as [tools](tools.md), [bags](bags.md), and in-game accessories such as guards and gliding tools, and to play [Memory Match](memory-match.md). Honey can also be used to purchase products such as [Tickets](ticket.md), [Starter Eggs](egg.md#Basic_Egg), [Royal Serums](royal-serum.md), [Sweets](sweet.md), and [hive slots](hive-slot.md). In addition, Honey used along with [Tickets](ticket.md), could have been used to purchase [Market Boosts](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md), which is now removed. The price of many consumables increases with each purchase, for example, [Starter Eggs](egg.md#Basic_Egg).
 
 ### Obtaining Honey
 

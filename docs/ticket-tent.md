@@ -16,7 +16,7 @@ tags: ["Shops", "Locations", "Starter Zone"]
 
 *This page is for the shop that sells items for tickets. For the shop that sells tickets, see the [Ticket Shop](ticket-shop.md) page.*
 
-The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-cannon.md) and near the [Hives](hive.md). It sells six types of [Event Bees](bees-event.md), [Silver Eggs](egg.md#Silver_Egg), [Gold Eggs](egg.md#Gold_Egg), [Diamond Eggs](egg.md#Diamond_Egg), [Mythic Eggs](egg.md#Mythic_Egg), and [Blessing Sweets](blessing-sweet.md). They can only be purchased with [Tickets](ticket.md), hence its name. There is also a [Royal Serum](royal-serum.md) token on top of the Ticket Tent.
+The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-cannon.md) and near the [Hives](hive.md). It sells six types of [Event Bees](bees-event.md), [Silver Eggs](egg.md#Silver_Egg), [Gold Eggs](egg.md#Gold_Egg), [Crystal Eggs](egg.md#Diamond_Egg), [Mythic Eggs](egg.md#Mythic_Egg), and [Blessing Sweets](blessing-sweet.md). They can only be purchased with [Tickets](ticket.md), hence its name. There is also a [Royal Serum](royal-serum.md) token on top of the Ticket Tent.
 
 ## Prices
 

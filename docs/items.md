@@ -194,7 +194,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>150 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>75 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Comforting Vials</span></a>
+<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrups</span></a>
 </p>
 </td>
 <td><a href="blue-hq.html">Blue HQ</a>
@@ -210,7 +210,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>100 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Invigorating Vials</span></a>
+<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Fierce Syrups</span></a>
 </p>
 </td>
 <td><a href="red-hq.html">Red HQ</a>
@@ -226,7 +226,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>5 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Satisfying Vials</span></a>
+<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Rich Syrups</span></a>
 </p>
 </td>
 <td><a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a>
@@ -389,7 +389,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>250 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a><br/>
 <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>150 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
 <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>150 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>2 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>2 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><a href="coconut-cave.html">Coconut Cave</a>
@@ -590,7 +590,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>250 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>150 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>100 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Eggs</span></a><br/>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a><br/>
 <img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>1 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrup</span></a>
 </p>
 </td>
@@ -982,7 +982,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>200 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a><br/>
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>200 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>3 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><a href="coconut-cave.html">Coconut Cave</a>

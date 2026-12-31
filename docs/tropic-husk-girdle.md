@@ -18,7 +18,7 @@ tags: ["Items", "Accessories", "Belts", "Crafted"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>
-<div class="pi-data-value pi-font">7.5 Trillion Honey, 500 Coconuts, 1500 Piña Coladas, 200 Purple Jams, 200 Hard Resin, 3 Turpentine, 3 Refreshing Vials</div>
+<div class="pi-data-value pi-font">7.5 Trillion Honey, 500 Coconuts, 1500 Piña Coladas, 200 Purple Jams, 200 Hard Resin, 3 Turpentine, 3 Restorative Syrups</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>
@@ -39,7 +39,7 @@ The **Tropic Husk Girdle** is a belt that can be crafted in the [Coconut Cave](c
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>200 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a><br/>
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>200 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>3 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td></tr></tbody></table>
 

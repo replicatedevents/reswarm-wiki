@@ -126,7 +126,7 @@ Chicken currently has 5 quests.
 <li>Collect 15,000,000 Goo from the Pineapple Patch.</li>
 <li>Collect 15,000,000 Goo from the Pumpkin Patch.</li>
 <li>Collect 5,000 Keen Eye Tokens.</li>
-<li>Collect 5,000 Token Links.</li>
+<li>Collect 5,000 Token Magnets.</li>
 <li>Collect 5,000 Honey Tokens.</li>
 <li>Defeat 150 <a href="ants.html#Army_Ant">Army Ants</a>.</li>
 <li>Defeat 30 <a href="mantis.html">Mantises</a>.</li>
@@ -339,7 +339,7 @@ Access to <a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
 </p><p><i>-During-</i>
 </p><p>N/A
 </p><p><i>-Completion-</i>
-</p><p>Hmm, yeaaah... Ok, I think it's coming to me now... What this work of art needs... Is the pure joy, innocence, and charm... And pure helplessness maybe...? Of a Newborn Bee!!! What does this all mean? Who knows, not me. Art is for the world to interpret not the artist. I live in the moment and I just channel stuff and let it speak through me.  (cough) Ok.  And I'm tired and I've been awake a long time and it just felt "right", you know?  Just a little baby in a manger, like us all, just trying to get by. I don't know. All I know is, the Yard Art is done, and you are free to gander at it once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. Hopefully to make up for all the time you spent on this quest. And best of all, it'll summon a 🌟 Wander Star 🌟in a random field for you and your friends to use! Guiding Stars boost pollen, convert rate, capacity for all players in the field. They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. Anyways, I hope you're enjoying the Honeydays! And if you're new here, I hope you haven't found the quests too hard! Thanks to new and old players alike, for coming to celebrate winter right here. Happy Honeymaking!
+</p><p>Hmm, yeaaah... Ok, I think it's coming to me now... What this work of art needs... Is the pure joy, innocence, and charm... And pure helplessness maybe...? Of a Newborn Bee!!! What does this all mean? Who knows, not me. Art is for the world to interpret not the artist. I live in the moment and I just channel stuff and let it speak through me.  (cough) Ok.  And I'm tired and I've been awake a long time and it just felt "right", you know?  Just a little baby in a manger, like us all, just trying to get by. I don't know. All I know is, the Yard Art is done, and you are free to gander at it once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. Hopefully to make up for all the time you spent on this quest. And best of all, it'll summon a 🌟 Wander Star 🌟in a random field for you and your friends to use! Wander Stars boost pollen, convert rate, capacity for all players in the field. They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. Anyways, I hope you're enjoying the Honeydays! And if you're new here, I hope you haven't found the quests too hard! Thanks to new and old players alike, for coming to celebrate winter right here. Happy Honeymaking!
 </p>
 </td></tr></tbody></table>
 

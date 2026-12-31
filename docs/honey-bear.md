@@ -1634,9 +1634,9 @@ Honey Bear gives a lot of information in his quest dialogues. Some of the inform
 <tr>
 <td>Pollen Fetcher
 </td>
-<td>Aren't bees amazing! They collect pollen, make honey, and even defend you from attackers. But did you know some bees are even more amazing than others? There are 4 classes of bees <i>[sic]</i>: Basic <i>[sic]</i>, Rare, Epic, and Legendary. Basic bees <i>[sic]</i> all look and act the same, but there are different types of Rares, Epics, and Legendaries. And those all have special abilities! Some of them are faster or stronger. Some of them even create tokens that give you special boosts! Those bees are pretty hard to get in Basic Eggs... But a [Silver Egg] has a guaranteed chance of being at least a Rare. If you complete my next few quests, I'll give you a [Silver Egg]! But don't expect it to be easy. First: Collect 500 pollen.
+<td>Aren't bees amazing! They collect pollen, make honey, and even defend you from attackers. But did you know some bees are even more amazing than others? There are 4 classes of bees <i>[sic]</i>: Basic <i>[sic]</i>, Rare, Epic, and Legendary. Basic bees <i>[sic]</i> all look and act the same, but there are different types of Rares, Epics, and Legendaries. And those all have special abilities! Some of them are faster or stronger. Some of them even create tokens that give you special boosts! Those bees are pretty hard to get in Starter Eggs... But a [Silver Egg] has a guaranteed chance of being at least a Rare. If you complete my next few quests, I'll give you a [Silver Egg]! But don't expect it to be easy. First: Collect 500 pollen.
 <p><i>-During-</i>
-</p><p>[Silver Eggs] usually hatch into Rare bees, but sometimes Epic or Legendary. [Gold Eggs] usually hatch into Epic bees, but sometimes Legendary. [Diamond Eggs] usually hatch into Legendary bees, but sometimes Mythic! Anyways, come back when you've collected 500 pollen.
+</p><p>[Silver Eggs] usually hatch into Rare bees, but sometimes Epic or Legendary. [Gold Eggs] usually hatch into Epic bees, but sometimes Legendary. [Crystal Eggs] usually hatch into Legendary bees, but sometimes Mythic! Anyways, come back when you've collected 500 pollen.
 </p><p><i>-Completion-</i>
 </p><p>Nice job! Here's a reward to hold you over. A few more quests and the [Silver Egg] is yours! That's right, no egg yet! You've got to work for it!
 </p>
@@ -1767,7 +1767,7 @@ Honey Bear gives a lot of information in his quest dialogues. Some of the inform
 <tr>
 <td>Colorless Collection
 </td>
-<td>By now I bet you feel pretty at home here. That means you're finally ready for some real-deal honeymaking! My upcoming requests are for top-beekeepers only. I believe you've got what it takes! Complete my next 20 quests, and I'll give you my most valuable possession: A [Crystal Egg]! [Diamond Eggs] always hatch into Legendary or Mythic bees. They're the best of the best. Oh, and to help you out, I'll give you a [Royal Serum] for every 4 quests you complete before then. Let's kick off with something simple. Collect 50,000 White pollen!
+<td>By now I bet you feel pretty at home here. That means you're finally ready for some real-deal honeymaking! My upcoming requests are for top-beekeepers only. I believe you've got what it takes! Complete my next 20 quests, and I'll give you my most valuable possession: A [Crystal Egg]! [Crystal Eggs] always hatch into Legendary or Mythic bees. They're the best of the best. Oh, and to help you out, I'll give you a [Royal Serum] for every 4 quests you complete before then. Let's kick off with something simple. Collect 50,000 White pollen!
 <p><i>-During-</i>
 </p><p>Collecting White pollen can be hard because your colored bees don't get any bonuses. Although Red and Blue bombs don't collect White pollen, you should still collect them: They boost the power of your other bombs for a few seconds, which can really add up! Come back when you've collected 50,000 White pollen.
 </p><p><i>-Completion-</i>

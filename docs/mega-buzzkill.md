@@ -6,7 +6,7 @@ tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 # Mega Buzzkill
 
 
-*Not to be confused with [Mechsquitos](buzzkill.md), the smaller counterparts of Mega Mechsquitos or [Party Mega Mechsquitos](party-mega-buzzkill.md), the Beesmas Edition of these.*
+*Not to be confused with [Buzzkills](buzzkill.md), the smaller counterparts of Mega Buzzkills or [Party Mega Buzzkills](party-mega-buzzkill.md), the Beesmas Edition of these.*
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Mega Buzzkill</h2>
@@ -23,11 +23,11 @@ A **Mega Buzzkill** is a mob that appears during [M0U23's Challenge](m0u23-chall
 
 This is the fourth and last unique mob type a player will encounter in M0U23's Challenge, first appearing at Round 15.
 
-Mega Mechsquitos behave similarly to [Mechsquitos](buzzkill.md). Flies away from the player when they are not attacking and staying in position while attacking the player from a distance. Unlike the Mechsquitos, they try to get away from the player farther than Mechsquitos and consecutively shoot at the player with 6 small exploding projectiles in a short amount of time, inflicting [Buzzkill Toxin](buffs-debuffs.md#Debuffs) debuff upon hitting the player.
+Mega Buzzkills behave similarly to [Buzzkills](buzzkill.md). Flies away from the player when they are not attacking and staying in position while attacking the player from a distance. Unlike the Buzzkills, they try to get away from the player farther than Buzzkills and consecutively shoot at the player with 6 small exploding projectiles in a short amount of time, inflicting [Buzzkill Toxin](buffs-debuffs.md#Debuffs) debuff upon hitting the player.
 
 A Mega Buzzkill's level can range from 13 to 22 depending on what round of M0U23's Challenge the player is on.
 
-In Round 15 of the M0U23 Challenge, the player has to defeat 10 Mega Mechsquitos and collect 2,000,000,000 pollen of a certain color to complete it.
+In Round 15 of the M0U23 Challenge, the player has to defeat 10 Mega Buzzkills and collect 2,000,000,000 pollen of a certain color to complete it.
 
 ## Health per Level
 
@@ -95,13 +95,13 @@ In Round 15 of the M0U23 Challenge, the player has to defeat 10 Mega Mechsquitos
 
 ## Strategies
 
-* Mega Mechsquitos aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Mega Mechsquitos missing their attack.
+* Mega Buzzkills aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Mega Buzzkills missing their attack.
 * Stand near the Mega Buzzkill, this will allow your bees to lock on to the Buzzkill and quickly deal damage.
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Mega Mechsquitos often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Mega Mechsquitos at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Mega Buzzkills often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Mega Buzzkills at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 
 ## Trivia
 
-* Mega Mechsquitos have a party variant of them called a Party Mega Buzzkill.
+* Mega Buzzkills have a party variant of them called a Party Mega Buzzkill.
   * They also have a smaller counterpart called a Buzzkill.
 * This mob takes the longest to encounter as you need to reach Round 15 first while you can find all the other mob types during M0U23's Challenge.
 

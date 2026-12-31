@@ -100,7 +100,7 @@ Specific items donated to the Wind Shrine can give specific winds. For example, 
 <tr>
 <td>Mountain Top Field
 </td>
-<td>Tickets, Basic Eggs
+<td>Tickets, Starter Eggs
 </td></tr>
 <tr>
 <td>Pepper Patch

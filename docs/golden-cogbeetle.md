@@ -6,7 +6,7 @@ tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 # Golden Cogbeetle
 
 
-*Not to be confused with [Cogmowers](cogbeetle.md), the more common counterparts of Golden Cogmowers or [Party Cogmowers](party-cogbeetle.md), the Beesmas edition of Cogmowers.*
+*Not to be confused with [Cogbeetles](cogbeetle.md), the more common counterparts of Golden Cogbeetles or [Party Cogbeetles](party-cogbeetle.md), the Beesmas edition of Cogbeetles.*
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Golden Cogbeetle</h2>
@@ -32,9 +32,9 @@ They can appear only on 4 following fields:
 * [Pumpkin Patch](pumpkin-patch.md)
 * [Mountain Top Field](mountain-top-field.md)
 
-They do not despawn until the round is over. Unlike regular Cogmowers, Golden Cogmowers will not follow the player if they go to another field, they stay in the random field they spawned in.
+They do not despawn until the round is over. Unlike regular Cogbeetles, Golden Cogbeetles will not follow the player if they go to another field, they stay in the random field they spawned in.
 
-Golden Cogmowers rise up from the field before slowly moving around the field, draining flowers they pass over. The higher the level of the Golden Cogbeetle, the more pollen is drained. Golden Cogmowers bounce off of the edges of the field. They also only take half as much damage from [Critical Hits](critical-hits.md).
+Golden Cogbeetles rise up from the field before slowly moving around the field, draining flowers they pass over. The higher the level of the Golden Cogbeetle, the more pollen is drained. Golden Cogbeetles bounce off of the edges of the field. They also only take half as much damage from [Critical Hits](critical-hits.md).
 
 A Golden Cogbeetle's level can range from 6-22, depending on what round of M0U23 Challenge the player is on.
 
@@ -139,16 +139,16 @@ A Golden Cogbeetle's level can range from 6-22, depending on what round of M0U23
 
 ## Strategies
 
-* Golden Cogmowers don't aim for the player, allowing players to easily sidestep them.
+* Golden Cogbeetles don't aim for the player, allowing players to easily sidestep them.
 * Stand near the Golden Cogbeetle, this will allow your bees to lock on to the Golden Cogbeetle and quickly deal damage.
 * [Spiked Bee](spiked-bee.md) provides very strong single-target damage. [Cyber Bee](cyber-bee.md) can also stun the Golden Cogbeetle in place and allow it to take extra damage via [Overload](ability-tokens.md#Mind_Hack) (this still allows the Golden Cogbeetle to take half the damage from critical hits).
 * After starting a round, quickly use the [Red Cannon](red-cannon.md) to check all fields for a Golden Cogbeetle. The cogs it drops can help you afford 1 or 2 extra upgrades during the challenge.
 
 ## Trivia
 
-* Golden Cogmowers have a more common counterpart known as a Cogbeetle.
+* Golden Cogbeetles have a more common counterpart known as a Cogbeetle.
   * While they don't have a Robo Party variant, the [Party Cogbeetle](party-cogbeetle.md) behaves similarly to the Golden Cogbeetle as they will not leave the Field they spawned in.
-* Golden Cogmowers are the only mobs in the M0U23 Challenge to drop loot.
+* Golden Cogbeetles are the only mobs in the M0U23 Challenge to drop loot.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

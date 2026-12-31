@@ -17,7 +17,7 @@ tags: ["Mobs", "M0U23", "Robo Party", "Beesmas"]
 </div>
 </aside>
 
-*Not to be confused with [Party Mega Mechsquitos](party-mega-buzzkill.md), the larger counterparts of Party Mechsquitos or [Mechsquitos](buzzkill.md), the normal version of these.*
+*Not to be confused with [Party Mega Buzzkills](party-mega-buzzkill.md), the larger counterparts of Party Buzzkills or [Buzzkills](buzzkill.md), the normal version of these.*
 
 The **Party Buzzkill** is one of the mobs exclusive to Robo Party. It functions similarly to a regular [Buzzkill](buzzkill.md), but roams around a field instead of following the player around.
 
@@ -190,17 +190,17 @@ The **Party Buzzkill** is one of the mobs exclusive to Robo Party. It functions 
 
 ## Strategies
 
-Since they are essentially the same as their normal counterparts, Mechsquitos, the same methods used for them can be followed.
+Since they are essentially the same as their normal counterparts, Buzzkills, the same methods used for them can be followed.
 
-* Party Mechsquitos aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Party Mechsquitos missing their attack.
+* Party Buzzkills aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Party Buzzkills missing their attack.
 * Stand near the Party Buzzkill, and this will allow your bees to lock on to the Party Buzzkill and quickly deal damage.
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Party Mechsquitos often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Party Mechsquitos at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Party Buzzkills often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Party Buzzkills at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 * Unlike their normal counterparts, they stay in fields which can be used for the players advantage. Stand right outside the field they are in and your bees will attack it while it doesn't aim for you. Note that this can be a bit risky since they can hover around the other parts of the field and don't come close enough for your bees to target them.
 
 ## Trivia
 
 * This is one of the first mobs to appear during a Robo Party if the player is just starting at the first ranks.
-* This, [Party Cogturrets](party-bugapult.md), and [Party Mega Mechsquitos](party-mega-buzzkill.md) have the same health per level as their normal counterparts.
+* This, [Party Bugapults](party-bugapult.md), and [Party Mega Buzzkills](party-mega-buzzkill.md) have the same health per level as their normal counterparts.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

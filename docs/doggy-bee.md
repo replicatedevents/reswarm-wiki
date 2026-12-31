@@ -324,7 +324,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Doggy Bee, [Cub Bee](cub-bee.md), and Calico Bee are currently the only bees that were sold at a discount for a limited amount of time.
 * This bee, Cub Bee, [Jelly Bee](jelly-bee.md), Calico Bee, Jolly Bee, [Cyber Bee](cyber-bee.md), and [Gale Bee](gale-bee.md) are the only Event bees that can be a [First Edition Bee](first-edition-bee.md).
   * First Edition Doggy Bee could have been obtained by buying it before September 22, 2018.
-* Sweet tokens produced by Doggy Bee's fetch can be collected with a Token Magnet, similar to [Honey Gifts](ability-tokens.md#Honey_Gift).
+* Sweet tokens produced by Doggy Bee's fetch can be collected with a Token Magnet, similar to [Honey Stashs](ability-tokens.md#Honey_Gift).
 * Doggy Bee is the third bee to produce a token that has its face on it, the second being Calico Bee, and the first being [Fury Bee](fury-bee.md).
 * This is the only bee that is able to raise the bond of other bees, through its belly rub token.
 * This bee, [Spiked Bee](spiked-bee.md), [Scarlet Bee](scarlet-bee.md), [Azure Bee](azure-bee.md), and Gale Bee are the only Event bees that don't have an 'enhanced' ability if blessed.

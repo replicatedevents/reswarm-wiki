@@ -161,7 +161,7 @@ This is a list of all 12 bags currently in the game:
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>150 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>150 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
 <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>150 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>2 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>2 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><a href="coconut-cave.html">Coconut Cave</a>

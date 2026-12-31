@@ -91,7 +91,7 @@ Total required for all single-purchase items: 1,850 **Piña Coladas**
 <p><img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>250 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a><br/>
 <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>150 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
 <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>150 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>2 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>2 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Coconut Delight Canister" data-image-key="Coconut_Canister.png" data-image-name="Coconut Canister.png" data-relevant="1" height="80" src="img/Coconut_Canister.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="coconut-delight-canister.html">Coconut Delight Canister</a>
@@ -104,7 +104,7 @@ Total required for all single-purchase items: 1,850 **Piña Coladas**
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>150 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>75 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Comforting Vials</span></a>
+<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="bubble-breaker.html">Bubble Breaker</a>
@@ -117,7 +117,7 @@ Total required for all single-purchase items: 1,850 **Piña Coladas**
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>200 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a><br/>
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>200 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>3 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Tropic Husk Girdle" data-image-key="Coconut_Belt.png" data-image-name="Coconut Belt.png" data-relevant="1" height="80" src="img/Coconut_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="tropic-husk-girdle.html">Tropic Husk Girdle</a>

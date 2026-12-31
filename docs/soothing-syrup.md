@@ -32,13 +32,13 @@ The **Soothing Syrup** is a consumable [nectar vial](nectar-vial.md) [item](item
 
 ## Crafting Uses
 
-Total required for all single-purchase items: 4 **Comforting Vials**
+Total required for all single-purchase items: 4 **Soothing Syrups**
 
 <table class="mw-collapsible mw-collapsed article-table">
 <caption>
 </caption>
 <tbody><tr>
-<th style="text-align: center"><img alt="Soothing Syrup" height="35" src="img/Comforting_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-comforting-vial color-template-background-clip">Comforting Vials</span></strong>
+<th style="text-align: center"><img alt="Soothing Syrup" height="35" src="img/Comforting_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrups</span></strong>
 </th>
 <th>Other ingredients
 </th>
@@ -51,7 +51,7 @@ Total required for all single-purchase items: 4 **Comforting Vials**
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>250 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>150 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>100 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Eggs</span></a>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Crystal Scuba Helm" data-image-key="Diamond_Mask.png" data-image-name="Diamond Mask.png" data-relevant="1" height="80" src="img/Diamond_Mask.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="crystal-scuba-helm.html">Crystal Scuba Helm</a>

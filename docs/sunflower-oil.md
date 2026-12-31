@@ -215,7 +215,7 @@ Total required for all single-purchase items: 506 **Sunflower Oils**
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="5,000,000,000">5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>250 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>100 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Eggs</span></a>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="crystal-scuba-helm.html"><img alt="Crystal Scuba Helm" data-image-key="Diamond_Mask.png" data-image-name="Diamond Mask.png" data-relevant="1" height="80" src="img/Diamond_Mask.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="crystal-scuba-helm.html">Crystal Scuba Helm</a>

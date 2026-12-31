@@ -29,13 +29,13 @@ The **Fierce Syrup** is a consumable [nectar vial](nectar-vial.md) [item](items.
 
 ## Crafting Uses
 
-Total required for all single-purchase items: 4 **Invigorating Vials**
+Total required for all single-purchase items: 4 **Fierce Syrups**
 
 <table class="mw-collapsible mw-collapsed article-table">
 <caption>
 </caption>
 <tbody><tr>
-<th style="text-align: center"><img alt="Fierce Syrup" height="35" src="img/Invigorating_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-invigorating-vial color-template-background-clip">Invigorating Vials</span></strong>
+<th style="text-align: center"><img alt="Fierce Syrup" height="35" src="img/Invigorating_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-invigorating-vial color-template-background-clip">Fierce Syrups</span></strong>
 </th>
 <th>Other ingredients
 </th>

@@ -217,7 +217,7 @@ Can't afford {Item/Bundle}
 </td>
 <td><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <p><img alt="Jolly Bean" height="25" src="img/Festive_Bean.png" width="25"/>5 <a href="jolly-bean.html"><span class="color-template color-template-festive-bean color-template-background-clip">Jolly Beans</span></a><br/>
-<img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>5 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planters</span></a><br/>
+<img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>5 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumblers</span></a><br/>
 <img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>5 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>555 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a>
 </p>
@@ -230,7 +230,7 @@ Can't afford {Item/Bundle}
 </p>
 </td>
 <td><img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>1 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentine</span></a><br/>
-<p><img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>10 <a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Festive Planters</span></a><br/>
+<p><img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>10 <a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Gardens</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>10 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>10 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>100 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a>

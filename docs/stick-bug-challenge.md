@@ -199,7 +199,7 @@ In this section, there will be some tips to progress further in the Stick Bug Ch
 * The Bamboo Copy Paste can help stun the stickbug. To do this, go to the stairs in Bamboo.
 * Certain equipment can be very useful in the challenge.
   * Many gears boost bee attack in some way.
-  * The [Fire](scorching-visor.md) and [Demon Masks](battle-fiend-helm.md) boost multiple helpful stats, like bee attack and defense, as well as spawning many flames with their passives.
+  * The [Fire](scorching-visor.md) and [Battle Fiend Helms](battle-fiend-helm.md) boost multiple helpful stats, like bee attack and defense, as well as spawning many flames with their passives.
   * The [Jelly Royal Helm](jelly-royal-helm.md)'s Jelly Bear Form passive greatly boosts [Jelly Bee](jelly-bee.md)'s stats, including attack.
   * The [Scorching Hot Scythe](scorching-hot-scythe.md) can create Dark Flames, which boost Super-Crit Power. The flames themselves also deal more damage.
   * The [Coconut Delight Canister](coconut-delight-canister.md) has two useful passives, being Rally Coconuts and Coconut Guard.

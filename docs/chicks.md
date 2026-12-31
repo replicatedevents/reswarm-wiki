@@ -294,7 +294,7 @@ When it runs out of time, it will jump out of the field towards the [Lionel Bee 
 * If the Mondo Chick falls out of the Mountain Top field and into another field, when defeated, the rewards will spawn in that field it was defeated in. However, if it dies outside of a field, their drops will form in a ring.
 * As of the Beesmas 2020 update, the Mondo Chick no longer drops [Pudding Bees](pudding-bee.md).
 * There was a glitch where Commando Chick would stay in its egg and would not go out of its egg, even when it is moving. This can also make some player's bees keep on missing their shots. The easiest way to fix this glitch was to exit Commando Chick's Hideout and re-enter it.
-* Chicks, [Ants](ants.md), [Aphids](aphid.md), [Stick Nymphs](stick-nymph.md), [Mechsquitos](buzzkill.md), [Cogmowers](cogbeetle.md) and [Cogturrets](bugapult.md) are the only mobs that come in different varieties.
+* Chicks, [Ants](ants.md), [Aphids](aphid.md), [Stick Nymphs](stick-nymph.md), [Buzzkills](buzzkill.md), [Cogbeetles](cogbeetle.md) and [Bugapults](bugapult.md) are the only mobs that come in different varieties.
 * Commando Chick is the only chick with red eyes; all other chicks have black eyes.
 
 <table class="mw-collapsible NavTable">

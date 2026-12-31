@@ -123,7 +123,7 @@ Total required for all single-purchase items: 228 **Corrosive Resins**
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>150 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>100 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Invigorating Vials</span></a>
+<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Fierce Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="scorching-hot-scythe.html">Scorching Hot Scythe</a>
@@ -136,7 +136,7 @@ Total required for all single-purchase items: 228 **Corrosive Resins**
 <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>2,000 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>5 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Satisfying Vials</span></a>
+<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Rich Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><br/>

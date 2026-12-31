@@ -156,7 +156,7 @@ One from the following pool:
 </td>
 <td>
 <p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
-<img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>4 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planters</span></a><br/>
+<img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>4 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumblers</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>50 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>50 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a>
 </p>

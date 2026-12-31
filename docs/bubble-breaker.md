@@ -26,7 +26,7 @@ Datamined information: How much pollen Bubble Breaker collects on its own. — D
 <tr>
 <td class="templateToolDefaultCell"><b>Price</b>
 </td>
-<td>(Needs to have 250 Blessed Cobalt Captain Bee quests completed) 1,500 Blue Jams, 150 Stingers, 150 Piña Coladas, 75 Marbled Resins, 50 Mega Smoothies, 3 Comforting Vials, <span style="border-bottom:1px dotted;" title="2,500,000,000,000">2.5T</span> Honey
+<td>(Needs to have 250 Blessed Cobalt Captain Bee quests completed) 1,500 Blue Jams, 150 Stingers, 150 Piña Coladas, 75 Marbled Resins, 50 Mega Smoothies, 3 Soothing Syrups, <span style="border-bottom:1px dotted;" title="2,500,000,000,000">2.5T</span> Honey
 </td></tr>
 <tr>
 <td class="templateToolDefaultCell"><b><span style="border-bottom:1px dotted gray;cursor:help;" title="Location where tool can be purchased.">Shop</span></b>
@@ -129,7 +129,7 @@ The **Bubble Breaker** is a [tool](tools.md) that can be crafted in the [Blue HQ
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>150 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>75 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Comforting Vials</span></a>
+<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrups</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -163,11 +163,11 @@ Activating a Tidal Surge grants 1 minute of "Tide Blessing". Whenever a tidal wa
   * 417,900 [Royal Serums](royal-serum.md) or 418B [Honey](honey.md)
   * 450 [Wonder Beans](wonder-bean.md) or 9,000 [Tickets](ticket.md)
   * 150 [Stingers](stinger.md) or 1,500 [Tickets](ticket.md)
-  * 3 [Comforting Vials](soothing-syrup.md) or 36 hours of Comforting Nectar
+  * 3 [Soothing Syrups](soothing-syrup.md) or 36 hours of Comforting Nectar
 * On December 28, 2021, the Bubble Breaker was obtainable through an exploit that was able to give you the Bubble Breaker, the same going for the Jelly Impactor and Scorching Hot Scythe. This was later patched by Chicken and everybody who used the exploit would get a full reset on their account.
 * On 2022-01-01, there was a glitch where if the Bubble Breaker was viewed in the shop, it would cause the game to freeze and not let the player exit.
 * There was a glitch allowing players to buy the Bubble Breaker without completing 250 Blessed Cobalt Captain Bee quests. If the Bubble Breaker was bought without doing 250 Blessed Cobalt Captain Bee quests, the item could be equipped after doing 250 Blessed Cobalt Captain Bee quests. This was also the case with the [Scorching Hot Scythe](scorching-hot-scythe.md).
-* After the 2024-05-23 update, the Bubble Breaker needs 3 [Comforting Vials](soothing-syrup.md) and 150 Stingers, more than the previous 0 and less than the previous 200 (respectively) before.
+* After the 2024-05-23 update, the Bubble Breaker needs 3 [Soothing Syrups](soothing-syrup.md) and 150 Stingers, more than the previous 0 and less than the previous 200 (respectively) before.
 * The Bubble Breaker, alongside the [Scorching Hot Scythe](scorching-hot-scythe.md) and [Jelly Impactor](jelly-impactor.md) are the only items without an in-game description which details stats.
 * The Bubble Breaker, as well as any other item that costed more than 1 billion [Honey](honey.md), used to display the honey cost as the full number, rather than shortening it.
 

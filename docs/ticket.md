@@ -50,7 +50,7 @@ Ticket
 
 * As a drop from [planters](planter.md):
   * The number of **Tickets** it can potentially drop depends on the type of planter.
-  * [Ticket Planters](ticket-tumbler.md) always drop 10+ **Tickets** when harvested at full growth.
+  * [Ticket Tumblers](ticket-tumbler.md) always drop 10+ **Tickets** when harvested at full growth.
 * As a common drop from [Mythic Meteors](mythic-meteor-shower.md).
 * As a drop from [Stockings](stockings.md).
 * There is a chance of getting a **Ticket** as a reward for defeating [mobs](mobs.md). The probability depends on the type of mob as well as the player's Loot Luck.

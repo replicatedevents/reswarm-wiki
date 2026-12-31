@@ -117,7 +117,7 @@ Total required for all single-purchase items: 250 **Marbled Resins**
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>150 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>150 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Comforting Vials</span></a>
+<img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>3 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="bubble-breaker.html">Bubble Breaker</a></div>

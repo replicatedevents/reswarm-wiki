@@ -29,7 +29,7 @@ The **Smooth Dice** is an inventory item that was added in the 2021-12-26 update
   * As a token on top of [Hive Hub](hive-hub.md), after completing parkour.
 * As a rare drop from [Mantis](mantis.md) and [King Beetle](king-beetle.md).
 * As a drop from Planters:
-  * [Petal Planters](petal-pedestal.md) and [Tacky Planters](toadstool-trunk.md) have a chance to drop smooth dice.
+  * [Petal Pedestals](petal-pedestal.md) and [Toadstool Trunks](toadstool-trunk.md) have a chance to drop smooth dice.
   * Planters in the [Pumpkin Patch](pumpkin-patch.md) give extra smooth dice.
 * As a bonus drop by harvesting a planter in the [Clover Field](clover-field.md).
 * As a rare drop from [Puffshrooms](puffshroom.md) except for common puffshroom.

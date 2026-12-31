@@ -37,10 +37,10 @@ A **Sweet** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.md) 
 * Harvesting [sparkles](sparkles.md).
 * As a drop from [Puffshrooms](puffshroom.md).
 * As a drop from Planters, which include:
-  * [Plastic Planters](basic-bucket.md)
-  * [Candy Planters](bonbon-bowl.md)
-  * [Red Clay Planters](crimson-crackpot.md)
-  * [Tacky Planters](toadstool-trunk.md)
+  * [Basic Buckets](basic-bucket.md)
+  * [Bonbon Bowls](bonbon-bowl.md)
+  * [Crimson Crackpots](crimson-crackpot.md)
+  * [Toadstool Trunks](toadstool-trunk.md)
 * Activating certain targets grants a small amount of sweets.
 * Using [Chef Penny's](chef-penny.md) [Beesmas Feast](beesmas-feast.md) during Beesmas will give sweets and other items.
 

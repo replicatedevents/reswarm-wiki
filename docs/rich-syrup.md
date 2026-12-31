@@ -29,13 +29,13 @@ The **Rich Syrup** is a consumable [nectar vial](nectar-vial.md) [item](items.md
 
 ## Crafting Uses
 
-Total required for all single-purchase items: 5 **Satisfying Vials**
+Total required for all single-purchase items: 5 **Rich Syrups**
 
 <table class="mw-collapsible mw-collapsed article-table">
 <caption>
 </caption>
 <tbody><tr>
-<th style="text-align: center"><img alt="Rich Syrup" height="35" src="img/Satisfying_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-satisfying-vial color-template-background-clip">Satisfying Vials</span></strong>
+<th style="text-align: center"><img alt="Rich Syrup" height="35" src="img/Satisfying_Vial.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-satisfying-vial color-template-background-clip">Rich Syrups</span></strong>
 </th>
 <th>Other ingredients
 </th>

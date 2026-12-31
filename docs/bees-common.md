@@ -89,5 +89,5 @@ tags: ["Bees", "Common"]
 * Excluding [blessed](blessed-bee.md) forms, this and [Rare bees](bees-rare.md) are the only rarity of bees that has a bee that can't spawn [ability tokens](ability-tokens.md). The rare bee that can't spawn ability tokens is [Valor Bee](valor-bee.md).
 * The [Hive Slot](hive-slot.md) color for a **Common Bee** is brown, which may represent bronze.
 * The Common rarity is the rarity with the least amount of bee types, having only 1 bee type.
-* This rarity has only three ways of getting a bee of this rarity which are [Basic Eggs](egg.md#Basic_Egg), [Star Eggs](egg.md#Star_Egg), and the [Starter Bee Serum](royal-serum.md#Specific_Bee_Jelly_Variants).
+* This rarity has only three ways of getting a bee of this rarity which are [Starter Eggs](egg.md#Basic_Egg), [Blessed Eggs](egg.md#Star_Egg), and the [Starter Bee Serum](royal-serum.md#Specific_Bee_Jelly_Variants).
 

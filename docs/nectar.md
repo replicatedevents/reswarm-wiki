@@ -25,7 +25,7 @@ Nectar buffs can last for up to 24 hours and the boosts granted scale with the a
 
 ## Types
 
-The table below shows the 5 different Nectar types, the fields where a player can obtain them, and which planters give more Nectar than usual. All nectar types have a x0.75 bonus from the [Sack-O-Soil](sack-o-soil.md), x1.5 from [The Planter O' Time](the-planter-o-time.md), x2 from [Ticket Planters](ticket-tumbler.md) and [Sticker Planters](sticker-stash.md), and x3 from [Festive Planters](gingerbread-garden.md).
+The table below shows the 5 different Nectar types, the fields where a player can obtain them, and which planters give more Nectar than usual. All nectar types have a x0.75 bonus from the [Sack-O-Soil](sack-o-soil.md), x1.5 from [The Planter O' Time](the-planter-o-time.md), x2 from [Ticket Tumblers](ticket-tumbler.md) and [Sticker Stashs](sticker-stash.md), and x3 from [Gingerbread Gardens](gingerbread-garden.md).
 
 <table class="mw-collapsible fandom-table">
 <tbody><tr>

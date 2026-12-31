@@ -37,13 +37,13 @@ A **Pineapple** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.
 * Harvesting [sparkles](sparkles.md) (Higher chances in the [Pineapple Patch](pineapple-patch.md)).
 * As a drop from [Puffshrooms](puffshroom.md).
 * As a drop from [planters](planter.md), which include:
-  * [Ticket Planters](ticket-tumbler.md)
-  * [Festive Planters](gingerbread-garden.md)
-  * [Plastic Planters](basic-bucket.md)
-  * [Candy Planters](bonbon-bowl.md)
-  * [Blue Clay Planters](cobalt-cachepot.md)
-  * [Red Clay Planters](crimson-crackpot.md)
-  * [Pesticide Planters](venom-vat.md)
+  * [Ticket Tumblers](ticket-tumbler.md)
+  * [Gingerbread Gardens](gingerbread-garden.md)
+  * [Basic Buckets](basic-bucket.md)
+  * [Bonbon Bowls](bonbon-bowl.md)
+  * [Cobalt Cachepots](cobalt-cachepot.md)
+  * [Crimson Crackpots](crimson-crackpot.md)
+  * [Venom Vats](venom-vat.md)
   * [Planters Of Plenty](the-planter-o-time.md)
 * Digging into the [Beesmas Feast](beesmas-feast.md) sometimes grants **Pineapples**.
 

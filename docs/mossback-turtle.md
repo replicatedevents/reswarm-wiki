@@ -20,11 +20,21 @@ tags: ["Mobs", "Mini Bosses"]
 </div>
 </aside>
 
-The **Mossback Turtle** is a level 6 mob that occupies the [Stump Field](stump-field.md). With 30,000,000 health, it idly moves along the circumference of the field, posing no direct threat but dealing 30 damage upon contact.
+The **Mossback Turtle** is a boss that lives on the stump in the [Stump Field](stump-field.md). It has 150,000 health, 30 attack and 3 defense, and gives 500 [Battle Points](battle-points.md) when defeated.
 
 Like the [Commando Chick](commando-chick.md), the Mossback Turtle's health is saved, allowing players to attack it in multiple sessions until it is fully defeated.
 
-Once defeated, it takes 96 hours (4 days) to respawn. If the player has the [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md), the time is reduced to 81 hours and 36 minutes (3.4 days).
+Once defeated, it takes 96 hours (4 days) to respawn. If the player has the [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md), the time is reduced to 81 hours and 36 minutes (3.4 days). A fight times out after 24 hours.
+
+## Fight
+
+The Mossback Turtle sleeps in his shell until you stand in the gold ring to wake him. Your bees do the hitting while you dodge. Bees hit harder while you stand in the marked area in front of his head and weaker from behind, where his shell is. He turns slowly.
+
+* **Phase 1:** he snaps, throws boulders that stay on the stump, and rears up. Stand in the gold ring behind him when he rears up and he falls on his back and takes triple damage. Otherwise he stamps and sends a wave across the stump, which you jump over.
+* **Phase 2:** he also slides around in his shell, breaking boulders, and is dizzy afterwards. He shoots leaves that only a boulder can stop, so hide behind one.
+* **Phase 3:** he also jumps three times, each landing sending out a wave.
+
+If you fall off the stump he waits 10 seconds, so you can climb back and carry on. His amulet window waits until he is down.
 
 ## Drops
 
@@ -93,9 +103,8 @@ Once defeated, it takes 96 hours (4 days) to respawn. If the player has the [Ble
 * As of the 2019-01-02 update, the Mossback Turtle, [Rogue Spiked Bee](rogue-spiked-bee.md), King Beetle (only if it drops a [King Beetle Amulet](king-beetle-amulet.md)), and [ants](ants.md) are the only mobs that do not drop tokens when defeat; instead the loot directly goes to the player's inventory.
   * Even though the Mossback Turtle does not drop tokens, the total amount of honey rewarded is still increased by [Honey From Tokens](system-page.md#Honey_From_Tokens).
 * [Mrs. Petalita](mrs-petalita.md) refers to the Mossback Turtle as "Ol' Stumpy," which may be a reference to YouTuber [ThnxCya](https://www.youtube.com/user/ThnxCya) as he is also known to refer to the Mossback Turtle as "Ol' Stumpy."
-* It is possible to damage other players' snails with [flames](flame.md).
-* Mossback Turtle originally had 25,000,000 health prior to the 2019-04-05 update. The change was due to most bees' attacks being buffed in said update.
-* Mossback Turtle has the most health and the longest respawn time among all mobs.
+* It is possible to damage other players' turtles with [flames](flame.md).
+* Mossback Turtle has the longest respawn time among all mobs.
 * Previously, there was a bug where the Mossback Turtle would spawn at a lower position than usual, causing it to bob up before falling under the field.
   * On rare occasions, it would fall significantly beneath the map beyond the player's bees' attack range. During such occurrences, bees would be unable to focus on it, flying up and down and rendering its defeat unrealistic.
   * This has since been patched.

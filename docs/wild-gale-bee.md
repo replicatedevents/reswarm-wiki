@@ -347,7 +347,7 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 ## Tips
 
 * When summoning one, 5 - 10 Field Dice/3-5 Sunflower Oils/5-10 Taffy is the best way if the player wants a cheap but reliable way.
-  * Other options include: 1 Blessed Serum, 3-5 Glitters.
+  * Other options include: 1 Blessed Serum, 3-5 Moon Dusts.
 * Before summoning one, the player should make sure to defeat any tough mobs and bosses beforehand that would make fighting the windy bee much harder, particularly the [Coconut Crab](coconut-crab.md) and [Mondo Chick](mondo-chick.md).
 * [Nectars](nectar.md) such as Invigorating Nectar grants x1.01 - x1.10 Bee attack and Motivating for 1% - 5% Bee Ability Rate.
 * Equip accessories that improve bee attack, such as the [Scorching Visor](scorching-visor.md), [Battle Fiend Helm](battle-fiend-helm.md), [Tropical Sneakers](tropical-sneakers.md) or [Jelly Sneakers](jelly-sneakers.md).

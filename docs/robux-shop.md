@@ -25,7 +25,7 @@ This shop sells gamepasses, limited-time packs, [Eggs](egg.md), [Wonder Beans](w
 | ![](img/Gamepass_Half_Item_Cooldown.png){ width=50 } | Half Item Cooldown | 45 | Reduces usable item cooldowns by half. |
 | ![](img/Gamepass_Digital_Bee_Dupe_Chance.png){ width=50 } | x1.5 [Cyber Bee](cyber-bee.md) Dupe Chance | 180 | Multiplies Cyber Bee's ability duplication chance by 1.5 (0% becomes 1%, 20% becomes 30%). |
 | ![](img/Gamepass_50%25_Monster_Respawn.png){ width=50 } | -50% Monster Respawn Time | 45 | Reduces monster respawn times by 50%. Stacks with other respawn bonuses. |
-| ![](img/Gamepass_x2_Item_Loot.png){ width=50 } | x2 Item Loot | 90 | Doubles eligible item loot. It doesn't affect Blessed Eggs, Mythic Eggs, Mythic Serum, Choose-A-Mythic Eggs, Star Eggs, Blessing Sweets or Jolly Beans. |
+| ![](img/Gamepass_x2_Item_Loot.png){ width=50 } | x2 Item Loot | 90 | Doubles eligible item loot. It doesn't affect Blessed Eggs, Mythic Eggs, Mythic Serum, Mythic Pick Eggs, Blessed Eggs, Blessing Sweets or Jolly Beans. |
 
 ### Limited-Time Packs
 

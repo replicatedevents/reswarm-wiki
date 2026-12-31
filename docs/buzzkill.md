@@ -6,7 +6,7 @@ tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 # Buzzkill
 
 
-*Not to be confused with [Mega Mechsquitos](mega-buzzkill.md), the larger counterparts of Mechsquitos or [Party Mechsquitos](party-buzzkill.md), the Beesmas Edition of these.*
+*Not to be confused with [Mega Buzzkills](mega-buzzkill.md), the larger counterparts of Buzzkills or [Party Buzzkills](party-buzzkill.md), the Beesmas Edition of these.*
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Buzzkill</h2>
@@ -21,7 +21,7 @@ tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 
 A **Buzzkill** is one of the five [Mobs](mobs.md) that spawns during [M0U23's Challenge](m0u23-challenge.md).
 
-This is the first M0U23 Challenge mob that the player will encounter, appearing as early as round one. Mechsquitos often spawn a few seconds into the round.
+This is the first M0U23 Challenge mob that the player will encounter, appearing as early as round one. Buzzkills often spawn a few seconds into the round.
 
 Mechquitos spawn far away from the player and will fly towards the players' vicinity. Mechquitos hover away from the player when they are near them when not in an attacking state. When starting to attack, they will become immobile and only aim at the player for a few seconds before shooting a small exploding projectile aimed at the player. The projectile explodes upon contact or after a short while. When in the vicinity of its explosion radius, the player will get damaged and receive [Buzzkill Toxin](buffs-debuffs.md#Debuffs), lowering the Pollen and Movespeed of the player and can stack up to 10 times. Note: The toxin projectile cannot damage and/or affect other players, only the player playing the challenge.
 
@@ -158,16 +158,16 @@ A Buzzkill's level can increase depending on what round of M0U23's Challenge the
 
 ## Strategies
 
-* Mechsquitos aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Mechsquitos missing their attack.
+* Buzzkills aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Buzzkills missing their attack.
 * Stand near the Buzzkill, this will allow your bees to lock on to the Buzzkill and quickly deal damage.
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Mechsquitos often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Mechsquitos at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Buzzkills often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Buzzkills at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 
 ## Trivia
 
 * Buzzkill is a portmanteau of "Mechanical" and "Mosquito".
-* Mechsquitos have a party variant called Party Buzzkill.
-* Mechsquitos have a stronger variant called [Mega Buzzkill](mega-buzzkill.md).
-* Mechsquitos are the only mob that can appear in every round of M0U23's Challenge.
+* Buzzkills have a party variant called Party Buzzkill.
+* Buzzkills have a stronger variant called [Mega Buzzkill](mega-buzzkill.md).
+* Buzzkills are the only mob that can appear in every round of M0U23's Challenge.
   * It's also the mob with the most levels in M0U23's Challenge.
 
 <table class="mw-collapsible NavTable">

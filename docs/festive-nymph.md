@@ -181,7 +181,7 @@ Rewards can include:
 * [Pinecones](pinecone.md) (Rare)
 * [Gold Eggs](egg.md#Gold_Egg) (Rare)
 * [Dusk Bells](dusk-bell.md) (Very rare)
-* [Diamond Eggs](egg.md#Diamond_Egg) (Very rare)
+* [Crystal Eggs](egg.md#Diamond_Egg) (Very rare)
 * [Jolly Beans](jolly-bean.md) (Extremely rare)
 * [Blessing Sweets](blessing-sweet.md) (Extremely rare)
 

@@ -100,7 +100,7 @@ The lair contains [Jelly Ant Queen](jelly-ant-queen.md) and Jelly Bee. It also h
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>5 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Satisfying Vials</span></a>
+<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Rich Syrups</span></a>
 </p>
 </td>
 <td>

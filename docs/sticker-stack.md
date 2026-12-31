@@ -164,8 +164,8 @@ x3 Common Bee Pollen<br/>
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>11 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>2 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>2 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
-<img alt="Sack-O-Soil" height="25" src="img/Paper_Planter.png" width="25"/>5 <a href="sack-o-soil.html"><span class="color-template color-template-paper-planter color-template-background-clip">Paper Planters</span></a><br/>
-<img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>2 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planters</span></a><br/>
+<img alt="Sack-O-Soil" height="25" src="img/Paper_Planter.png" width="25"/>5 <a href="sack-o-soil.html"><span class="color-template color-template-paper-planter color-template-background-clip">Sack-O-Soils</span></a><br/>
+<img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>2 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumblers</span></a><br/>
 <img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a><br/>
 <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>5 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a>
 </p>

@@ -162,7 +162,7 @@ From [Professor Buck](professor-buck.md).
 From [Chicken](chicken.md).
 
 * Collect [goo](goo.md) in each of the 17 [fields](fields.md).
-* Defeat 250 [Mechsquitos](buzzkill.md), 1 [Mossback Turtle](mossback-turtle.md), 2 [Tunnel Bears](tunnel-bear.md), 2 [King Beetles](king-beetle.md), 500 [Ants](ant.md) and 50 [Giant Ants](giant-ant.md).
+* Defeat 250 [Buzzkills](buzzkill.md), 1 [Mossback Turtle](mossback-turtle.md), 2 [Tunnel Bears](tunnel-bear.md), 2 [King Beetles](king-beetle.md), 500 [Ants](ant.md) and 50 [Giant Ants](giant-ant.md).
 * Complete 5 quests.
 * Find 4 hidden [stickers](sticker.md#hidden-stickers) around the map.
 * Use toys (five tasks, 2 to 5 uses each).
@@ -183,7 +183,7 @@ From [Mrs. Petalita](mrs-petalita.md).
 From [Silly Bee](silly-bee.md).
 
 * Collect pollen and [goo](goo.md) in each of the 17 [fields](fields.md).
-* Defeat 250 [Rhino Beetles](rhino-beetle.md), 250 [Ladybugs](ladybug.md), 25 [Spiked Bees](spiked-bee.md), 30 [Snowbears](snowbear.md), 10 [Werewolves](werewolf.md) and 2 [Stump Snails](mossback-turtle.md).
+* Defeat 250 [Rhino Beetles](rhino-beetle.md), 250 [Ladybugs](ladybug.md), 25 [Spiked Bees](spiked-bee.md), 30 [Snowbears](snowbear.md), 10 [Werewolves](werewolf.md) and 2 [Mossback Turtles](mossback-turtle.md).
 * Collect 676 stacks of Kickup Streak.
 * Use 5,000 [Stingers](stinger.md) and 10 [Turpentine](turpentine.md).
 * Find 25 hidden [stickers](sticker.md#hidden-stickers) around the map.

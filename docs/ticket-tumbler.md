@@ -27,7 +27,7 @@ tags: ["Inventory", "Items", "Planter", "Consumables"]
 </div>
 </div>
 
-A **Ticket Tumbler** is a single use [planter](planter.md) added in the 2021-12-26 update. Alone, it grows in about 2 hours and stores 50,000 [pollen](pollen.md). When harvested, it grants bonus Tickets. A player can store up to 100 Ticket Planters at a time, and up to 3 planters can be planted at once.
+A **Ticket Tumbler** is a single use [planter](planter.md) added in the 2021-12-26 update. Alone, it grows in about 2 hours and stores 50,000 [pollen](pollen.md). When harvested, it grants bonus Tickets. A player can store up to 100 Ticket Tumblers at a time, and up to 3 planters can be planted at once.
 
 ## Growth, pollen and nectar
 
@@ -87,7 +87,7 @@ On every full harvest:
 
 ## Ways to obtain
 
-* [Madame Velvet](madame-velvet.md) gives 3 Ticket Planters if the player speaks to him for the first time.
+* [Madame Velvet](madame-velvet.md) gives 3 Ticket Tumblers if the player speaks to him for the first time.
 * As a reward from certain [quests](quests.md):
   * If the player completes Madame Velvet's quests and they already got Beequip slots from [Santa Claws](santa-claws.md) in previous years, they get a Ticket Tumbler for each Beequip slot.
   * Santa Claws's "Searching For Snowflakes" quest rewards 1 Ticket Tumbler and other items.
@@ -95,7 +95,7 @@ On every full harvest:
 * As a Stack Reward for adding certain stickers to the [Sticker Stack](sticker-stack.md):
   * [Dapper From Above Sticker](sticker.md#Sticker_Index) rewards 1 Ticket Tumbler.
   * [Ticket Voucher](sticker.md#Sticker_Index) rewards 1 Ticket Tumbler
-* Buying the Tempting Ticket Pack from [Santa Claws's Catalog](santa-claws-s-catalog.md) for 55,555 [Snowflakes](snowflake.md) gives 5 Ticket Planters and other items.
+* Buying the Tempting Ticket Pack from [Santa Claws's Catalog](santa-claws-s-catalog.md) for 55,555 [Snowflakes](snowflake.md) gives 5 Ticket Tumblers and other items.
 * As a drop from Madame Velvet's [Samovar](samovar.md) after every 5th use (except for the 25th, which drops a [turpentine](turpentine.md) instead).
 
 ## Trivia

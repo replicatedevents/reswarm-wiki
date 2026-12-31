@@ -377,7 +377,7 @@ Cub buddies will produce gifts in a ring of 5 tokens, which usually contain comm
 * All of the cub skins except for the Gingerbread Cub, Doodle, Peppermint Robo, and the Gloomy Cub skin are based on their original NPC/mob counterpart.
   * However, the Gingerbread cub skin looks like a bigger and more elaborate version of a [Gingerbread Cub](gingerbread-cub.md), and the Peppermint Robo cub is a reskin of the normal Robo cub.
   * The Doodle cub fits the sticker update, and goes with the Doodle Hive skin too.
-* Santa Claws has stated that a Snow Cub’s favorite sweet is [Basic Eggs](egg.md).
+* Santa Claws has stated that a Snow Cub’s favorite sweet is [Starter Eggs](egg.md).
 * Cub buddies are affected by the player's [Swiftness](ability-tokens.md#Haste) stacks.
 * The Robo Cub skin is the first of 3 skins to have 2 ways to be obtained, the other two being the Stick Cub and Star Cub, added in the same update.
   * It is also the first skin to have 3 ways of obtainment.

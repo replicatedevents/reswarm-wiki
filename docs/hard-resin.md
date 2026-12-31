@@ -51,7 +51,7 @@ The Resin didn't seem to help...
 * As a reward from Blessed Crimson Captain Bee's [Honeyday Candles](honeyday-candles.md). (16.3%)
 * As a rare drop from [Planters](planter.md).
   * Planters in the [Pumpkin Patch](pumpkin-patch.md) drop waxes more frequently, including Hard Resin.
-  * The [Red Clay Planters](crimson-crackpot.md) and [Planters Of Plenty](the-planter-o-time.md) drop bonus waxes, including Hard Resin.
+  * The [Crimson Crackpots](crimson-crackpot.md) and [Planters Of Plenty](the-planter-o-time.md) drop bonus waxes, including Hard Resin.
 
 ### Quests
 
@@ -135,7 +135,7 @@ Total required for all single-purchase items: 465 **Hard Resins**
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>150 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Invigorating Vials</span></a>
+<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Fierce Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="scorching-hot-scythe.html">Scorching Hot Scythe</a>
@@ -160,7 +160,7 @@ Total required for all single-purchase items: 465 **Hard Resins**
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>1,500 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>200 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>3 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Refreshing Vials</span></a>
+<img alt="Restorative Syrup" height="25" src="img/Refreshing_Vial.png" width="25"/>3 <a href="restorative-syrup.html"><span class="color-template color-template-refreshing-vial color-template-background-clip">Restorative Syrups</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Tropic Husk Girdle" data-image-key="Coconut_Belt.png" data-image-name="Coconut Belt.png" data-relevant="1" height="80" src="img/Coconut_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="tropic-husk-girdle.html">Tropic Husk Girdle</a>

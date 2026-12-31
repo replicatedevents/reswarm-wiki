@@ -26,7 +26,7 @@ Datamined information: How much pollen Jelly Impactor collects on its own. — D
 <tr>
 <td class="templateToolDefaultCell"><b>Price</b>
 </td>
-<td>1,500 Taffy, 2,000 Fruit Drops, 50 Corrosive Resins, 50 Mega Smoothies, 5 Turpentines, 3 Satisfying Vials, <span style="border-bottom:1px dotted;" title="10,000,000,000,000">10T</span> Honey
+<td>1,500 Taffy, 2,000 Fruit Drops, 50 Corrosive Resins, 50 Mega Smoothies, 5 Turpentines, 3 Rich Syrups, <span style="border-bottom:1px dotted;" title="10,000,000,000,000">10T</span> Honey
 </td></tr>
 <tr>
 <td class="templateToolDefaultCell"><b><span style="border-bottom:1px dotted gray;cursor:help;" title="Location where tool can be purchased.">Shop</span></b>
@@ -128,7 +128,7 @@ The **Jelly Impactor** is a [tool](tools.md) that can be crafted in [Jelly Ant Q
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>5 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentines</span></a><br/>
-<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Satisfying Vials</span></a>
+<img alt="Rich Syrup" height="25" src="img/Satisfying_Vial.png" width="25"/>3 <a href="rich-syrup.html"><span class="color-template color-template-satisfying-vial color-template-background-clip">Rich Syrups</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -165,7 +165,7 @@ The Gummyball rewards the player with "Gummyball Combo", giving 2 stacks for hit
   * 6,000 [Coconuts](coconut.md)
   * 812,700 [Royal Serums](royal-serum.md) or 813B [Honey](honey.md)
   * 2,400 [Wonder Beans](wonder-bean.md) or 48,000 [Tickets](ticket.md)
-  * 3 [Satisfying Vials](rich-syrup.md) or 36 hours of Satisfying Nectar
+  * 3 [Rich Syrups](rich-syrup.md) or 36 hours of Satisfying Nectar
 * The Jelly Impactor is the only item to be added to Jelly Ant Queen's Lair in an update after the lair came out.
 * This is the only tool that undergoes visual changes with its ability.
 * This is the only tool that has the ability to take goo patches from flowers.

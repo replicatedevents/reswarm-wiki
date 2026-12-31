@@ -304,7 +304,7 @@ to<br/>
 <img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a><br/>
 <img alt="Stickers" height="35" src="img/Stickers.png" width="35"/> <a href="sticker.html">Stickers</a><br/>
 <img alt="Resins" height="35" src="img/Waxes.png" width="35"/> <a href="resins.html">Resins</a><br/>
-<img alt="Sticker Stash" height="35" src="img/Sticker_Planter.png" width="35"/><a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Planters</span></a><br/>
+<img alt="Sticker Stash" height="35" src="img/Sticker_Planter.png" width="35"/><a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stashs</span></a><br/>
 <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 Crafting Materials
 </p>

@@ -20,18 +20,23 @@ tags: ["Mobs", "Bosses"]
 </div>
 </aside>
 
-The **Coconut Crab** is a level 12 boss mob that defends the [Coconut Field](coconut-field.md). It has 250,000 health and moves along the back wall of the Coconut Field. Like [Tunnel Bear](tunnel-bear.md), [chicks](chicks.md) (besides the [Commando Chick](commando-chick.md)), [Aphids](aphid.md), [Wild Gale Bee](wild-gale-bee.md) and [Puffshrooms](puffshroom.md), the player has a limited amount of time (two hours) to defeat it. After 2 hours, its health resets. The amount of time left can be found above its health.
+The **Coconut Crab** is a level 12 boss mob that defends the [Coconut Field](coconut-field.md). It has 250,000 health, 180 attack and 5 defense, and gives 400 [Battle Points](battle-points.md) when defeated. Like [Tunnel Bear](tunnel-bear.md), [chicks](chicks.md) (besides the [Commando Chick](commando-chick.md)), [Aphids](aphid.md), [Wild Gale Bee](wild-gale-bee.md) and [Puffshrooms](puffshroom.md), the player has a limited amount of time (two hours) to defeat it. After 2 hours, its health resets. The amount of time left can be found above its health.
 
 Unlike the [Mossback Turtle](mossback-turtle.md) and the [Commando Chick](commando-chick.md), its health will not save, meaning it must be defeated without leaving the field. If the player leaves, its health will reset, and it will go back inside the [Coconut Cave](coconut-cave.md). Once defeated, it will take 36 hours (1.5 days) or 30 hours and 36 minutes (1.275 days) if the player has a [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md) to respawn.
 
 The loot it drops is scattered around the field, similar to a [Sprout](sprout.md)'s drops and the [Mondo Chick](chicks.md#Mondo_Chick)'s drops. However, only the player who has defeated their own Coconut Crab can see and pick up the tokens. A [Token Magnet](ability-tokens.md#Token_Link) can also be used to pick up the tokens, along with the [Gale Bee](gale-bee.md)'s [Whirlwind](ability-tokens.md#Tornado), [Prism Bee](prism-bee.md)'s [Prism Snare](ability-tokens.md#Triangulate), or [Sniper Bee](sniper-bee.md)'s [Shooting Range](ability-tokens.md#Target_Practice). The quality, quantity, and rarity of the items dropped vary depending on the time taken to defeat the Coconut Crab, similar to the Mondo Chick. But even if you kill it in a slow time the drops you get can still be rare.
 
-## Attacks
+## Fight
 
-The Coconut Crab alternates between two attack types:
+Despite its name, the Coconut Crab is now a coconut octopus. It rolls in across the Coconut Field when the fight starts and fights in three phases. Your bees do the hitting while you dodge.
 
-* Claw attack: The Coconut Crab will try and line itself up with the player, then proceed to jab quickly with its claws. Each hit deals 180 damage before [Defense](system-page.md#Defense) is applied. It will attack 7 times, then pause to move to where the player is standing and repeat it twice more, attempting to claw the player 21 times in total.
-* Coconut attack: The Coconut Crab will move to the middle of the back wall. It will then jump up a total of 8 times, each jump causing 1 large coconut to fall into the field. Each coconut deals 150 damage before defense is applied. The first coconut to fall will always target the player, but the others will randomly fall around the field.
+* **Phase 1:** he stays shut inside his coconut, hops and shakes coconuts loose, and rolls along a red lane. A whole coconut lying in his lane cracks his shell when he rolls over it. After 3 cracks, or when his health is low, he hatches.
+* **Phase 2:** he slams the ground with his arms, drops and spits coconuts, sweeps across the field and digs his arms in. While his arms are stuck after a slam, stand in the gold ring for double damage.
+* **Phase 3:** he also hides under his shell and swings two arms around until he gets dizzy.
+
+**Close-range bonus:** your bees deal x1.5 damage while you stand near him and x0.6 from further away. Dodging his attacks up close builds the bonus up to x2, and getting hit resets it. He also hits 25% harder up close.
+
+He can reach every edge and corner of the field, and coconuts fall on anyone who stays off the field for 3 seconds. Leaving the field ends the fight. Jumping high does not reset him.
 
 ## Drops
 
@@ -79,13 +84,7 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 ## Tips
 
 * Avoid making contact with the Coconut Crab's hitbox, as doing so will deal a large amount of damage. If your defense is too low, it may be lethal.
-* The claw attack can be avoided by passing the Coconut Crab by walking or gliding as it moves closer. It will lock onto the player's position once the player is in front, wait for a moment, and jab its claws. If they continue moving, they will pass by the attack. Sometimes, the Crab may not stop in place and will continue to follow in the opposite direction. If this happens, it is often easiest to change direction and cross it once more.
-  * Using the [Hang Glider](hang-glider.md) and gliding around the claws can allow players to dodge all hits from the claws and may get 1 or 2 hits from them.
-* Do not stay in the middle of the field when the Coconut Crab's coconut attack is finished (unless the player has high movement speed), as the Crab will almost immediately begin its claw attack, resulting in massive damage.
 * Avoid stepping outside the field while fighting, as this will reset the Coconut Crab's heatlh.
-  * Touching the walls of the Coconut Field can reset Coconut Crab's health occasionally.
-  * Having too much jump power may cause the player to exit the field's range vertically, thereby causing Coconut Crab to reset its health.
-* It is possible to stand on the edge of the Coconut Field's walls and defeat the Coconut Crab from there due to a bug that allows players to. When the player jumps at the right time, they can avoid the falling coconut attack (right after its second jump hold space until the coconut falls on top).
 * Have bees that have a high attack and/or are specialized in attacking, such as [Fury Bee](fury-bee.md), [Inferno Bee](inferno-bee.md), [Lionel Bee](lionel-bee.md), [Sniper Bee](sniper-bee.md) and [Spiked Bee](spiked-bee.md) will be necessary to quickly defeat the Coconut Crab.
   * Be sure to also have [Melody Bees](melody-bee.md) and other bees who produce [Keen Eye](ability-tokens.md#Focus) tokens for Critical Chance/Power, as they will also play a major role.
   * Bees with the [Token Magnet](ability-tokens.md#Token_Link) ability are recommended to collect tokens that are in high-risk areas.
@@ -99,7 +98,6 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 * Before fighting the Crab, collect Keen Eye tokens first on the [Pepper Patch](pepper-patch.md). Once the player has a ×10 stack of focus, jump immediately to the Coconut Field.
   * Players can also collect a [Crescendo](ability-tokens.md#Melody) token (if possible, without losing the focus stack) for more critical power, making the focus tokens much more effective.
   * If the player owns a [Sniper Bee](sniper-bee.md), try and stack [Steady Aim](buffs-debuffs.md#From_Ability_Tokens) to increase Super-Crit chance.
-  * Stand behind the Coconut Tree farthest from the Coconut Cave and closest to Mrs. Petalita. The Crab gets stuck and cannot move. This gives the bees a better opportunity to defeat the Crab.
 * [Level](bond.md) bees up to Level 12 or higher. Bees with a lower level than the mob will most likely miss when they attack. Bees with levels much lower than the level of the mob will have a higher chance of missing their attacks on the mob. Bees with an equal level or higher than the mob will never miss.
 * Using a [Stinger](stinger.md) gives a ×1.5 Bee Attack buff for 30 seconds.
   * If owned, using 3 stingers will activate Star Blade which will deal damage to the Coconut Crab and collect tokens that would be dangerous to collect otherwise.
@@ -117,14 +115,12 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 * (Only during Beesmas Events) Using Chicken's Lid Art, Jelly Beacon, Honeyday Candles, and Honey Wreath (after completing [Nectar Bee](nectar-bee-npc.md)'s Beesmas quest) grants extra bees to help the player defeat the Crab.
 * The timer is very lenient, even for a player who just got to the 35 Bee Zone. However, it would most likely be a tight timer if the player doesn't own the [Spiked Bee](spiked-bee.md).
 * Having [Nectars](nectar.md) like Invigorating Nectar grants x1.01 - 1.1 Bee Attack and Motivating Nectar for +1% - 5% Bee Ability Rate.
-* If the crab is lagging, try moving opposite the crab to the other side of the field. If it is doing its Coconut Attack, then move to the corner of the field to avoid getting hit by one. However, sometimes the coconut may hit the corner of the field, so the player must keep moving around until they find an empty space in the field.
-* Standing half-side in the field and half-side out can cause the crab to go left and right constantly and can't attack. Be aware that any more into the field can cause it to start attacking and any less will cause it to run back to the cave (i.e. despawning).
 * The [Beesmas Cheer](ability-tokens.md) buff gives x2 Bee Movespeed, this benefits the player similarly to how [Sunflower Oil](sunflower-oil.md) does.
 
 ## Trivia
 
 * The Coconut Crab has the highest base level of any mob in the game, even surpassing [Cave Monsters](cave-monster.md), which are level 11.
-* The Coconut Crab has the third-highest base health out of all mobs, right behind the [Mondo Chick](mondo-chick.md) at 300,000 health, and the [Mossback Turtle](mossback-turtle.md) at 30 million health.
+* The Coconut Crab has the third-highest base health out of all mobs, behind the [Web Crawler](web-crawler.md) at 455,000 health and the [Mondo Chick](mondo-chick.md) at 300,000 health.
 * The Coconut Crab is the only boss mob that spawns in a cave (not including the Mossback Turtle as it is considered a mini-boss).
 * The Coconut Crab is the only mob to deal enough damage instantly kill the player upon getting hit by its falling coconut or touching it. [Stick Bug](stick-bug.md) is the only one to rival this with its flailing sticks attack at higher levels.
 * The Coconut Crab is based on the real-life equivalent *["Birgus latro"](https://en.wikipedia.org/wiki/Coconut_Crab)*, more commonly known as the "Coconut Crab".

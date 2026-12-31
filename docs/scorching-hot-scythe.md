@@ -20,7 +20,7 @@ tags: ["Items", "Tools", "Crafted", "Red"]
 <tr>
 <td class="templateToolDefaultCell"><b>Price</b>
 </td>
-<td>(Needs to have 250 Blessed Crimson Captain Bee quests complete) 1,500 Red Jams, 150 Stingers, 100 Hard Resins, 50 Corrosive Resins, 50 Mega Smoothies, 3 Invigorating Vials, <span style="border-bottom:1px dotted;" title="2,500,000,000,000">2.5T</span> Honey
+<td>(Needs to have 250 Blessed Crimson Captain Bee quests complete) 1,500 Red Jams, 150 Stingers, 100 Hard Resins, 50 Corrosive Resins, 50 Mega Smoothies, 3 Fierce Syrups, <span style="border-bottom:1px dotted;" title="2,500,000,000,000">2.5T</span> Honey
 </td></tr>
 <tr>
 <td class="templateToolDefaultCell"><b><span style="border-bottom:1px dotted gray;cursor:help;" title="Location where tool can be purchased.">Shop</span></b>
@@ -122,7 +122,7 @@ The **Scorching Hot Scythe** is a [tool](tools.md) that can be crafted in the [R
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>100 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>50 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>50 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
-<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Invigorating Vials</span></a>
+<img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>3 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Fierce Syrups</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -132,7 +132,7 @@ If a [flame](flame.md) gets hit by the Scorching Hot Scythe's collection, it wil
 
 A Dark Flame grants a stack of [Dark Heat](buffs-debuffs.md#From_Tools), which grants +10% Instant Red Ability Conversion and x1.05 Super-Crit Power, with each additional Dark Flame granting an extra x0.05 Super-Crit Power to the stack and +1% Instant Red Ability Conversion, capping at x6 Super-Crit Power and 109% Instant Red Ability Conversion. An active Dark Flame always gives the player a stack of dark heat whether they are touching the flame or not.
 
-Touching a Dark Flame grants 33% more growth to [Scorching Stars](passive-abilities.md#Scorching_Star) than normal flames. Dark Flames also deal 50% more damage than regular flames.
+Touching a Dark Flame grants 33% more growth to [Blaze Stars](passive-abilities.md#Scorching_Star) than normal flames. Dark Flames also deal 50% more damage than regular flames.
 
 ## Trivia
 
@@ -141,7 +141,7 @@ Touching a Dark Flame grants 33% more growth to [Scorching Stars](passive-abilit
 * If the player's backpack is full and scooped their Scorching Hot Scythe while in a field, it will prompt the full backpack message three times.
 * This is the only red collector that doesn't multiply the amount of red pollen collected. This is the same case as [Bubble Breaker](bubble-breaker.md).
 * This is tied with the Bubble Breaker for being the fifth most expensive item in the game, both having a cost of 2.5T Honey. In front of the Scorching Hot Scythe and Bubble Breaker is the [Petal Pedestal](petal-pedestal.md), costing 5T Honey, Tropic Husk Girdle costing 7.5T Honey, the Jelly Impactor, costing 10T Honey, and [The Planter O' Time](the-planter-o-time.md), costing 100T Honey.
-* The Dark Scythes's raw ingredients cost:
+* The Scorching Hot Scythes's raw ingredients cost:
   * 2.5T [Honey](honey.md)
   * 247,500 [Blueberries](blueberry.md)
   * 322,500 [Strawberries](strawberry.md)
@@ -154,7 +154,7 @@ Touching a Dark Flame grants 33% more growth to [Scorching Stars](passive-abilit
   * 374,850 [Royal Serums](royal-serum.md) or 375B [Honey](honey.md)
   * 450 [Wonder Beans](wonder-bean.md) or 9,000 [Tickets](ticket.md)
   * 150 [Stingers](stinger.md) or 1,500 [Tickets](ticket.md)
-  * 3 [Invigorating Vials](fierce-syrup.md) or 36 hours of Invigorating Nectar
+  * 3 [Fierce Syrups](fierce-syrup.md) or 36 hours of Invigorating Nectar
 * On December 28, 2021, there was an exploit that could have been used to obtain the Scorching Hot Scythe, as well as Bubble Breaker and Jelly Impactor for free. This was later patched by Chicken, and everybody who used the exploit got a full reset on their account.
 * There was a glitch allowing players to buy the Scorching Hot Scythe without completing 250 [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) quests. If the Scorching Hot Scythe was bought without doing 250 [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) quests, the player could only equip the item after doing 250 [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) quests.
   * This was also the case with the [Bubble Breaker](bubble-breaker.md).

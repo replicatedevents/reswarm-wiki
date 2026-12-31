@@ -27,7 +27,7 @@ tags: ["Inventory", "Items", "Planter", "Consumables"]
 </div>
 </div>
 
-The **Sticker Stash** is a single-use [planter](planter.md) added in the 2024-01-12 update. Alone, it grows in about 3 hours of playtime and stores 200,000 [pollen](pollen.md). A player can store up to 25 Sticker Planters at a time, and up to 3 planters can be planted at once.
+The **Sticker Stash** is a single-use [planter](planter.md) added in the 2024-01-12 update. Alone, it grows in about 3 hours of playtime and stores 200,000 [pollen](pollen.md). A player can store up to 25 Sticker Stashs at a time, and up to 3 planters can be planted at once.
 
 ## Growth, pollen and nectar
 
@@ -153,10 +153,10 @@ On every full harvest:
 * By purchasing it in the [Robux Shop](robux-shop.md) for 100 Robux (requires having 20 bees to purchase, and has a limit of 10 per player.)
 * Completing [Sticker-Seeker](sticker-seeker-quest-machine.md) quests has between a 2% and 5% chance of awarding a Sticker Stash based on if you haven't completed any Sticker-Seeker quests or if you have completed 500 or more respectively.
   * Completing Quests 11, 33, 55, 66, 77, 99, 111, 133, 144, 155, 166, 199, 244, 255, 266, 277, or 411 each guarantee a Sticker Stash.
-  * Completing Quest 222 and 422 guarantees 2 Sticker Planters.
-  * Completing Quest 333 guarantees 3 Sticker Planters.
-  * Completing Quest 444 guarantees 4 Sticker Planters.
-  * Completing Quest 555 guarantees 5 Sticker Planters.
+  * Completing Quest 222 and 422 guarantees 2 Sticker Stashs.
+  * Completing Quest 333 guarantees 3 Sticker Stashs.
+  * Completing Quest 444 guarantees 4 Sticker Stashs.
+  * Completing Quest 555 guarantees 5 Sticker Stashs.
 * Completing [Santa Claws](santa-claws.md)'s "Stocking Up On Stickers" quest rewards a Sticker Stash and other items.
 * Purchasing the Saint Puff's Pack from [Santa Claws's Catalog](santa-claws-s-catalog.md) for 50 [Gingerbread Cubs](gingerbread-cub.md) gives a Sticker Stash and other items.
 

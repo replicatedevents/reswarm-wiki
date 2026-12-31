@@ -568,7 +568,7 @@ Rewards and pollen scale up by level and rarity.
 </td>
 <td>No
 </td>
-<td>Is a version of <a href="cogbeetle.html">Cogmowers</a> exclusive to the Robo Party.
+<td>Is a version of <a href="cogbeetle.html">Cogbeetles</a> exclusive to the Robo Party.
 </td></tr>
 <tr>
 <td><a href="party-bugapult.html">Party Bugapult</a>

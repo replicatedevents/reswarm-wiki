@@ -19,25 +19,25 @@ tags: ["Inventory", "Nectar Vials", "Consumables", "Items"]
   * Adding the [Offline Voucher](sticker.md#Sticker_Index) rewards 1 [Syrup Shower](syrup-shower.md).
 * As a reward from certain [quests](quests.md).
   * Completing several [Madame Velvet](madame-velvet.md) quests reward the player with at least one of every nectar vial.
-    * [Satisfying Vials](rich-syrup.md):
+    * [Rich Syrups](rich-syrup.md):
       * Means of Mutation (5) rewards 1 [Rich Syrup](rich-syrup.md) and other items.
       * The Trick To Tickets (11) rewards 1 [Rich Syrup](rich-syrup.md) and other items.
       * More Than Myth (15) rewards 1 [Rich Syrup](rich-syrup.md) and other items.
-    * [Comforting Vials](soothing-syrup.md):
+    * [Soothing Syrups](soothing-syrup.md):
       * Creative Comforts (6) rewards 1 [Soothing Syrup](soothing-syrup.md) and other items.
       * The Long Haul (10) rewards 1 [Soothing Syrup](soothing-syrup.md) and other items.
       * Ongoing Maintenance (13) rewards 1 [Soothing Syrup](soothing-syrup.md) and other items.
       * Barter For The Blue Chip rewards 1 [Soothing Syrup](soothing-syrup.md) and other items.
-    * [Refreshing Vials](restorative-syrup.md):
+    * [Restorative Syrups](restorative-syrup.md):
       * Keeping It Chromatic (7) rewards 1 [Restorative Syrup](restorative-syrup.md) and other items.
       * Solitarily Steadfast (14) rewards 1 [Restorative Syrup](restorative-syrup.md) and other items.
       * Madame Velvet's Samovar rewards 1 [Restorative Syrup](restorative-syrup.md) and other items.
-    * [Motivating Vials](energizing-syrup.md):
+    * [Energizing Syrups](energizing-syrup.md):
       * Wandering Ambition (8) rewards 1 [Energizing Syrup](energizing-syrup.md) and other items.
-    * [Invigorating Vials](fierce-syrup.md):
+    * [Fierce Syrups](fierce-syrup.md):
       * Unintended Intimidation (9) rewards 1 [Fierce Syrup](fierce-syrup.md) and other items.
       * Invigorating View (12) rewards 1 [Fierce Syrup](fierce-syrup.md) and other items.
-    * [Nectar Shower Vials](syrup-shower.md):
+    * [Syrup Showers](syrup-shower.md):
       * Sticker Style (16) rewards 1 [Syrup Shower](syrup-shower.md) and other items.
 
 ## Variants
@@ -50,7 +50,7 @@ There is a total of six variants of Nectar Vials. Five of which; immediately gra
 
 Main article: [Soothing Syrup](soothing-syrup.md)
 
-[Comforting Vials](soothing-syrup.md) instantly give the player 4 hours of the Comforting Nectar [buff](buffs-debuffs.md).
+[Soothing Syrups](soothing-syrup.md) instantly give the player 4 hours of the Comforting Nectar [buff](buffs-debuffs.md).
 
 ### [Fierce Syrup](fierce-syrup.md)
 
@@ -58,7 +58,7 @@ Main article: [Soothing Syrup](soothing-syrup.md)
 
 Main article: [Fierce Syrup](fierce-syrup.md)
 
-[Invigorating Vials](fierce-syrup.md) instantly give the player 4 hours of the Invigorating Nectar buff.
+[Fierce Syrups](fierce-syrup.md) instantly give the player 4 hours of the Invigorating Nectar buff.
 
 ### [Energizing Syrup](energizing-syrup.md)
 
@@ -66,7 +66,7 @@ Main article: [Fierce Syrup](fierce-syrup.md)
 
 Main article: [Energizing Syrup](energizing-syrup.md)
 
-[Motivating Vials](energizing-syrup.md) instantly give the player 4 hours of the Motivating Nectar buff.
+[Energizing Syrups](energizing-syrup.md) instantly give the player 4 hours of the Motivating Nectar buff.
 
 ### [Restorative Syrup](restorative-syrup.md)
 
@@ -74,7 +74,7 @@ Main article: [Energizing Syrup](energizing-syrup.md)
 
 Main article: [Restorative Syrup](restorative-syrup.md)
 
-[Refreshing Vials](restorative-syrup.md) instantly give the player 4 hours of the Refreshing Nectar buff.
+[Restorative Syrups](restorative-syrup.md) instantly give the player 4 hours of the Refreshing Nectar buff.
 
 ### [Rich Syrup](rich-syrup.md)
 
@@ -82,7 +82,7 @@ Main article: [Restorative Syrup](restorative-syrup.md)
 
 Main article: [Rich Syrup](rich-syrup.md)
 
-[Satisfying Vials](rich-syrup.md) instantly give the player 4 hours of the Satisfying Nectar buff.
+[Rich Syrups](rich-syrup.md) instantly give the player 4 hours of the Satisfying Nectar buff.
 
 ### [Syrup Shower](syrup-shower.md)
 
@@ -90,18 +90,18 @@ Main article: [Rich Syrup](rich-syrup.md)
 
 Main article: [Syrup Shower](syrup-shower.md)
 
-[Nectar Shower Vials](syrup-shower.md) instantly give all players in the server 4 hours of each Nectar buff.
+[Syrup Showers](syrup-shower.md) instantly give all players in the server 4 hours of each Nectar buff.
 
 ## Trivia
 
 * While most of the Nectar Vials have a letter on them which represents the first letter of their name (C for Comforting, I for Invigorating, M for Motivating, S for Satisfying), the [Restorative Syrup](restorative-syrup.md) doesn't have an R on it to represent the first letter of its name. The [Syrup Shower](syrup-shower.md) has no icon at all, as it just seems to be a mix of all the previous Nectars.
 * There is only a limited amount of Nectar Vials that can be obtained by the player without the use of the [Nectar Condenser](nectar-condenser.md).
-  * For [Comforting Vials](soothing-syrup.md), the total amount that can be obtained is 26.
-  * For [Invigorating Vials](fierce-syrup.md), the total amount that can be obtained is 22.
-  * For [Motivating Vials](energizing-syrup.md), the total amount that can be obtained is 13.
-  * For [Refreshing Vials](restorative-syrup.md), the total amount that can be obtained is 14.
-  * For [Satisfying Vials](rich-syrup.md), the total amount that can be obtained is 19.
-  * For [Nectar Shower Vials](syrup-shower.md), the total amount that can be obtained is 34.
+  * For [Soothing Syrups](soothing-syrup.md), the total amount that can be obtained is 26.
+  * For [Fierce Syrups](fierce-syrup.md), the total amount that can be obtained is 22.
+  * For [Energizing Syrups](energizing-syrup.md), the total amount that can be obtained is 13.
+  * For [Restorative Syrups](restorative-syrup.md), the total amount that can be obtained is 14.
+  * For [Rich Syrups](rich-syrup.md), the total amount that can be obtained is 19.
+  * For [Syrup Showers](syrup-shower.md), the total amount that can be obtained is 34.
 * The [Syrup Shower](syrup-shower.md) is the only vial that is not obtainable from the [Nectar Condenser](nectar-condenser.md).
 * Using Nectar Vials does count toward collecting nectar in [quests](quests.md).
   * However, they do not contribute to the [Top Nectar Collector Leaderboards](daily-top-nectar-collectors.md).

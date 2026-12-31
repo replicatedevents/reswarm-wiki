@@ -12,7 +12,7 @@ tags: ["Machines", "Shops", "Locations", "Starter Zone"]
 <h2 class="pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background">Information</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="usage">
 <h3 class="pi-data-label pi-secondary-font">Usage</h3>
-<div class="pi-data-value pi-font">Obtaining <a href="hive-slot.html">Hive Slots</a> through <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Basic Eggs</span></a></div>
+<div class="pi-data-value pi-font">Obtaining <a href="hive-slot.html">Hive Slots</a> through <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="requirement">
 <h3 class="pi-data-label pi-secondary-font">Requirement(s)</h3>
@@ -29,7 +29,7 @@ tags: ["Machines", "Shops", "Locations", "Starter Zone"]
 </section>
 </aside>
 
-The **Starter Egg Shop** is a [shop](shops.md) located next to the [Sunflower Field](sunflower-field.md) and behind an [Instant Converter](instant-converter.md). It sells [Basic Eggs](egg.md#Basic_Egg) for increasing amounts of [honey](honey.md).
+The **Starter Egg Shop** is a [shop](shops.md) located next to the [Sunflower Field](sunflower-field.md) and behind an [Instant Converter](instant-converter.md). It sells [Starter Eggs](egg.md#Basic_Egg) for increasing amounts of [honey](honey.md).
 
 The cost begins at 1,000 honey and increases exponentially (see Formula section below), eventually capping off at 10,000,000 honey for the 22nd egg and beyond.
 
@@ -37,7 +37,7 @@ The cost begins at 1,000 honey and increases exponentially (see Formula section 
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
-<th><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Basic Eggs</span></a>
+<th><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a>
 </th>
 <th><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </th></tr>

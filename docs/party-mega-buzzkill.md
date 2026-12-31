@@ -17,9 +17,9 @@ tags: ["Mobs", "M0U23", "Robo Party", "Beesmas"]
 </div>
 </aside>
 
-*Not to be confused with [Party Mechsquitos](party-buzzkill.md), the smaller counterparts of Party Mega Mechsquitos or the [Mega Buzzkill](mega-buzzkill.md), the normal version of these.*
+*Not to be confused with [Party Buzzkills](party-buzzkill.md), the smaller counterparts of Party Mega Buzzkills or the [Mega Buzzkill](mega-buzzkill.md), the normal version of these.*
 
-The **Party Mega Buzzkill** is one of the mobs exclusive to the Robo Party. It functions similarly to a regular [Mega Buzzkill](mega-buzzkill.md), but they roam around a field rather than spawning at the vicinity of the player. They first spawn on Rank 15 and continue to keep spawning in the following ranks. The Party Mega Mechsquitos, similarly to [Mega Mechsquitos,](mega-buzzkill.md) fly away whenever a player is near them. This is the explanation to why the player always keeps distance from them.
+The **Party Mega Buzzkill** is one of the mobs exclusive to the Robo Party. It functions similarly to a regular [Mega Buzzkill](mega-buzzkill.md), but they roam around a field rather than spawning at the vicinity of the player. They first spawn on Rank 15 and continue to keep spawning in the following ranks. The Party Mega Buzzkills, similarly to [Mega Buzzkills,](mega-buzzkill.md) fly away whenever a player is near them. This is the explanation to why the player always keeps distance from them.
 
 ## Health per Level
 
@@ -130,17 +130,17 @@ The **Party Mega Buzzkill** is one of the mobs exclusive to the Robo Party. It f
 
 ## Strategies
 
-Since they are essentially the same as their normal counterparts, Mega Mechsquitos, the same methods used for them can be followed.
+Since they are essentially the same as their normal counterparts, Mega Buzzkills, the same methods used for them can be followed.
 
-* Party Mega Mechsquitos aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Party Mega Mechsquitos missing their attack.
+* Party Mega Buzzkills aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Party Mega Buzzkills missing their attack.
 * Stand near the Party Mega Buzzkill, this will allow your bees to lock on to the Party Mega Buzzkill and quickly deal damage.
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Party Mega Mechsquitos often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Party Mega Mechsquitos at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Party Mega Buzzkills often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Party Mega Buzzkills at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 * Unlike their normal counterparts, they stay in fields which can be used for the players advantage. Stand right outside the field they are in and your bees will attack it while it doesn't aim for you. Note that this can be a bit risky since they can hover around the other parts of the field and don't come close enough for your bees to target them.
 
 ## Trivia
 
 * This is the last mob to appear during a Robo Party if the player is just starting at the first ranks.
-* This, [Party Mechsquitos](party-buzzkill.md), and [Party Cogturrets](party-bugapult.md) are the only Robo Party variants to have the same health per level as their normal counterparts.
+* This, [Party Buzzkills](party-buzzkill.md), and [Party Bugapults](party-bugapult.md) are the only Robo Party variants to have the same health per level as their normal counterparts.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

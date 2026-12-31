@@ -4169,7 +4169,7 @@ x3 <a href="royal-serum.html">Royal Serums</a>
 <li>Pop 1 Level 8+ <a href="puffshroom.html">Puffshroom</a>.</li></ul>
 </td>
 <td>x25,000,000 <a href="honey.html">Honey</a><br/>
-<p>x3 <a href="ticket-tumbler.html">Ticket Planters</a><br/>
+<p>x3 <a href="ticket-tumbler.html">Ticket Tumblers</a><br/>
 x1 <a href="rich-syrup.html">Rich Syrup</a><br/>
 x25 <a href="honeysuckle.html">Honeysuckles</a><br/>
 x3 <a href="smooth-dice.html">Smooth Dice</a><br/>
@@ -4273,7 +4273,7 @@ x1 <a href="purple-jam.html">Purple Jam</a>
 </p><p>x2,500 <a href="sweets.html">Sweets</a>
 </p><p>x10 <a href="pocket-converter.html">Micro Converters</a>
 </p><p>x3 <a href="hard-resin.html">Hard Resins</a>
-</p><p>x2 <a href="moon-dust.html">Glitters</a>
+</p><p>x2 <a href="moon-dust.html">Moon Dusts</a>
 </p><p>x1 <a href="purple-jam.html">Purple Jam</a>
 </p>
 </td></tr>
@@ -4779,7 +4779,7 @@ Below is a list of all possible requirements:
 <li>Collect 15,000,000 <a href="goo.html">Goo</a> from the <a href="pineapple-patch.html">Pineapple Patch</a>.</li>
 <li>Collect 15,000,000 <a href="goo.html">Goo</a> from the <a href="pumpkin-patch.html">Pumpkin Patch</a>.</li>
 <li>Collect 5,000 Keen Eye Tokens.</li>
-<li>Collect 5,000 Token Links.</li>
+<li>Collect 5,000 Token Magnets.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
 <li>Defeat 150 <a href="ants.html#Army_Ant">Army Ants</a>.</li>
 <li>Defeat 30 <a href="mantis.html">Mantises</a>.</li>
@@ -5324,7 +5324,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 
 <img align="right" alt="Santa Claws" src="img/bears/Bee_Bear.png" width="150"/>
 
-[Santa Claws](santa-claws.md) is one of the three traveling bears who appears every Beesmas. During his 2018 visit, which started from December 19, 2018, and ended on January 31, 2019, his quests focused on creating presents and, at the very end, a [Jolly Bee](jolly-bee.md) (or 500 tickets if the player has purchased the [Jolly Bee Pack](robux-shop.md)). During his 2019 visit from December 22, 2019, to February 10, 2020, he gave a [Cub Buddy](cub-buddy.md) after 10 quests and the Bee Cub skin after another 5 quests. During his 2020 visit from December 25, 2020 to March 1, 2021, He rewarded players with a Jolly Bee (500 tickets if Jolly Bee was already owned by the player) when his first 15 quests were completed, and rewarded a [Festive Wreath](festive-wreath.md) beequip for the Jolly Bee when all his quests were completed. During his 2021 visit on December 26, 2021, He rewarded players with a special type of his own (Festive Planters), and a [Cub Buddy](cub-buddy.md) (Tickets if Cub Buddy was already owned by the player) when his first 15 quests were completed.
+[Santa Claws](santa-claws.md) is one of the three traveling bears who appears every Beesmas. During his 2018 visit, which started from December 19, 2018, and ended on January 31, 2019, his quests focused on creating presents and, at the very end, a [Jolly Bee](jolly-bee.md) (or 500 tickets if the player has purchased the [Jolly Bee Pack](robux-shop.md)). During his 2019 visit from December 22, 2019, to February 10, 2020, he gave a [Cub Buddy](cub-buddy.md) after 10 quests and the Bee Cub skin after another 5 quests. During his 2020 visit from December 25, 2020 to March 1, 2021, He rewarded players with a Jolly Bee (500 tickets if Jolly Bee was already owned by the player) when his first 15 quests were completed, and rewarded a [Festive Wreath](festive-wreath.md) beequip for the Jolly Bee when all his quests were completed. During his 2021 visit on December 26, 2021, He rewarded players with a special type of his own (Gingerbread Gardens), and a [Cub Buddy](cub-buddy.md) (Tickets if Cub Buddy was already owned by the player) when his first 15 quests were completed.
 
 For both of his visits, his quests generally have a huge variety of requirements, including collecting tokens, pollen, and goo, defeating mobs, completing quests from Chef Penny, and more.
 
@@ -5949,7 +5949,7 @@ Beesmas Beeliever Badge
 <p>5x Tickets<br/>
 1x Mutation Sweet<br/>
 1x Dusk Bell<br/>
-5x Glitters<br/>
+5x Moon Dusts<br/>
 5x Wonder Beans<br/>
 <a href="cub-buddy.html">Bee Bear Cub Buddy Skin</a>
 </p>
@@ -6286,7 +6286,7 @@ This was removed from the game.
 <li>Defeat 5 <a href="king-beetle.html">King Beetles</a>.</li>
 <li>Defeat 4 <a href="tunnel-bear.html">Tunnel Bears</a>.</li>
 <li>Defeat 3 <a href="coconut-crab.html">Coconut Crabs</a>.</li>
-<li>Defeat 2 <a href="mossback-turtle.html">Stump Snails</a>.</li></ul>
+<li>Defeat 2 <a href="mossback-turtle.html">Mossback Turtles</a>.</li></ul>
 </td>
 <td>
 <ul><li>349 Honey</li>

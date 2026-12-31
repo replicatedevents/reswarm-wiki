@@ -537,7 +537,7 @@ Each donation grants [honey](honey.md) depending on the type and amount of the i
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>36,600,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Basic Eggs</span></a>
+<td><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>10,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
@@ -552,7 +552,7 @@ Each donation grants [honey](honey.md) depending on the type and amount of the i
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Eggs</span></a>
+<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
@@ -562,7 +562,7 @@ Each donation grants [honey](honey.md) depending on the type and amount of the i
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Star Eggs</span></a>
+<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
@@ -577,7 +577,7 @@ Each donation grants [honey](honey.md) depending on the type and amount of the i
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>20,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Diamond Eggs</span></a>
+<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
@@ -1183,7 +1183,7 @@ The shrine will grant different rewards depending on the item donated. All donat
 * Granting [Galentine's Blessing](buffs-debuffs.md#From_Areas), and other rewards during Beesmas.
 * Granting 7 Candy Beans (Ready Player Two Event, although still possible as of 2025-11-28).
 
-Certain items are more likely to have certain effects. For example, donating eggs other than Basic Eggs and Nectar Bee Eggs will always grant field winds and donating Blessed Serums, Wonder Beans or Field Dice is likely to summon a Wild Gale Bee. Some items also have biases when granting field winds, such as [Purple Jams](purple-jam.md) being more likely to grant field winds for colored fields. Donating a crystal egg (or blue jams) has a higher chance of granting winds for blue fields.
+Certain items are more likely to have certain effects. For example, donating eggs other than Starter Eggs and Nectar Bee Eggs will always grant field winds and donating Blessed Serums, Wonder Beans or Field Dice is likely to summon a Wild Gale Bee. Some items also have biases when granting field winds, such as [Purple Jams](purple-jam.md) being more likely to grant field winds for colored fields. Donating a crystal egg (or blue jams) has a higher chance of granting winds for blue fields.
 
 **Keep in mind that the rewards are somewhat random, as offering the same donation twice in the same amount may have a different result. However, more items in the donation can grant better rewards.**
 

@@ -6,7 +6,7 @@ tags: ["Mobs", "M0U23 Challenge", "M0U23"]
 # Cogbeetle
 
 
-*Not to be confused with [Golden Cogmowers](golden-cogbeetle.md), the rarer, golden counterparts of Cogmowers or [Party Cogmowers](party-cogbeetle.md), the Beesmas Edition of these.*
+*Not to be confused with [Golden Cogbeetles](golden-cogbeetle.md), the rarer, golden counterparts of Cogbeetles or [Party Cogbeetles](party-cogbeetle.md), the Beesmas Edition of these.*
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Cogbeetle</h2>
@@ -23,9 +23,9 @@ A **Cogbeetle** is a mob that exclusively appears during [M0U23's Challenge](m0u
 
 This is the second mob in the M0U23 Challenge that the player encounters, appearing as early as round 5.
 
-Cogmowers rise from the field before slowly moving around the field aimlessly in a straight line, destroying layers and removing goo from flowers upon going near them. when the player switches fields, the Cogbeetle sinks in the former field and ascends to the field the player is currently/recently standing in to follow the player. Cogmowers bounce in different directions when hitting the field's borders or another cogbeetle. The higher the level of the Cogbeetle, the more pollen is drained. They only take half the damage from [Critical Hits](critical-hits.md).
+Cogbeetles rise from the field before slowly moving around the field aimlessly in a straight line, destroying layers and removing goo from flowers upon going near them. when the player switches fields, the Cogbeetle sinks in the former field and ascends to the field the player is currently/recently standing in to follow the player. Cogbeetles bounce in different directions when hitting the field's borders or another cogbeetle. The higher the level of the Cogbeetle, the more pollen is drained. They only take half the damage from [Critical Hits](critical-hits.md).
 
-In rounds 10 and 20. Cogmowers are the main target mobs, requiring to defeat 10 in Round 10 and 20 in Round 20. In these rounds, cogbeetles do not randomly spawn but will always stay in the same field and not follow the player whenever they stand in another field.
+In rounds 10 and 20. Cogbeetles are the main target mobs, requiring to defeat 10 in Round 10 and 20 in Round 20. In these rounds, cogbeetles do not randomly spawn but will always stay in the same field and not follow the player whenever they stand in another field.
 
 In round 10, cogbeetles spawn in 3 sets of fields. The first set always contains 4 cogbeetles, spawning in either [Pineapple Patch](pineapple-patch.md), [Bamboo Field](bamboo-field.md), or [Clover Field](clover-field.md). The second set contains 3 cogbeetles and will spawn in either [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), or [Strawberry Field](strawberry-field.md). The third set contains 3 cogbeetles and will spawn in either [Cactus Field](cactus-field.md), [Pumpkin Patch](pumpkin-patch.md), or [Pine Tree Forest](pine-tree-forest.md).
 
@@ -129,19 +129,19 @@ A Cogbeetle's level can range from 5-22, depending on what round of M0U23's Chal
 
 ## Strategies
 
-* Cogmowers do not aim for the player, allowing players to sidestep them easily.
+* Cogbeetles do not aim for the player, allowing players to sidestep them easily.
 * A Cogbeetle's hitbox is directly in front of it instead of over it, so you can stand inside of one to ensure your bees target them.
 * Stand near the Cogbeetle, this allows your bees to lock on to the Cogbeetle and quickly deal damage.
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Cogmowers often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Cogmowers at once, and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
-* The  *Star Blade'* Passive from the [Supreme Star Amulet](star-amulet.md#Supreme_Star_Amulet) can be useful as it circles you for 30 seconds when activated and can damage multiple Cogmowers simultaneously.
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Cogbeetles often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Cogbeetles at once, and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* The  *Star Blade'* Passive from the [Supreme Star Amulet](star-amulet.md#Supreme_Star_Amulet) can be useful as it circles you for 30 seconds when activated and can damage multiple Cogbeetles simultaneously.
 * Frogs, Pollen Mist, and multiple amounts of [Supreme Saturators](the-supreme-saturator.md) can provide great amounts of field regeneration, which can combat the flowers drained by the cogbeetles.
 
 ## Trivia
 
 * Cogbeetle is a portmanteau of "Gear" and "Lawnmower'.
-* Cogmowers have a unique golden counterpart known as a [Golden Cogbeetle](golden-cogbeetle.md).
+* Cogbeetles have a unique golden counterpart known as a [Golden Cogbeetle](golden-cogbeetle.md).
   * They also have a Beesmas variant called the [Party Cogbeetle](party-cogbeetle.md).
-* Cogmowers, [Golden Cogmowers](golden-cogbeetle.md), [Party Cogmowers](party-cogbeetle.md), [Cogturrets](bugapult.md), [Party Cogturrets](party-bugapult.md), and [Wild Gale Bee](wild-gale-bee.md) are the only mobs that are able to collect layers of flowers.
+* Cogbeetles, [Golden Cogbeetles](golden-cogbeetle.md), [Party Cogbeetles](party-cogbeetle.md), [Bugapults](bugapult.md), [Party Bugapults](party-bugapult.md), and [Wild Gale Bee](wild-gale-bee.md) are the only mobs that are able to collect layers of flowers.
 * If a Cogbeetle is stunned due to Cyber Bee's Overload, and is hit by an unaffected one, it would still bounce.
 
 <table class="mw-collapsible NavTable">

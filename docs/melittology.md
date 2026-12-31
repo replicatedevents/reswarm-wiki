@@ -56,7 +56,7 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 | Tier | Node | Cost | Effect |
 |---|---|---|---|
 | 1 | **Bubble Team** | 1 | Blue bees gain +5% Bubble chance while gathering. |
-| 2 | **Cobalt Burster** | 1 | Blue Pulses can hop to owned Bubbles and burst them for x3 power. |
+| 2 | **Cobalt Burster** | 1 | Blue Chains can hop to owned Bubbles and burst them for x3 power. |
 | 3 | **Blue Dividends** | 1 | Each unique Blessed Blue bee type grants +5% Honey Per Pollen, up to +50%. |
 | 4 | **Cobalt Boost** | 1 | Blue Bloom can stack to 15. Each stack also grants +10% Blue Pollen, up to an additional x2.5. |
 | 5 | **Bubble Compression** | 1 | Bubbles gather x2.5 Pollen and instantly convert 50% of the Pollen they gather. |

@@ -24,7 +24,7 @@ Unlike most consumables, this cannot be dragged to the hotbar. There is, however
 * As a rare drop from [Ladybugs](ladybug.md).
 * As a drop from [planters](planter.md).
   * Planters in [Blue Flower Field](blue-flower-field.md), [Rose Field](rose-field.md) and especially [Sunflower Field](sunflower-field.md) give honeysuckles more often than other fields.
-  * The [Blue Clay Planters](cobalt-cachepot.md) drops honeysuckles as a bonus drop.
+  * The [Cobalt Cachepots](cobalt-cachepot.md) drops honeysuckles as a bonus drop.
 * As a reward from the [M0U23 Challenge](m0u23-challenge.md).
 * As a reward from the [Memory Match](memory-match.md), [Mega Memory Match](memory-match.md#Mega_Memory_Match), [Night Memory Match](memory-match.md#Night_Memory_Match) or [Extreme Memory Match](memory-match.md#Extreme_Memory_Match).
 * As a Stack Reward for adding certain [stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):

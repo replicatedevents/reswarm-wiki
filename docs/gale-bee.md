@@ -323,7 +323,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This bee is the only bee to have 2 blessed bonuses, excluding other Event bees who enhance their ability.
 * Currently, this bee, Cub Bee, [Jelly Bee](jelly-bee.md), Cyber Bee and Spiked Bee are the only event bees that can't be bought in the [Ticket Tent](ticket-tent.md).
 * This is the only Event Bee to dislike 2 fields.
-* This, along with Jester Bee, are the only bees to be able to produce a White Bloom token. However Jester Bee only produces it through Surprise Parties.
+* This, along with Jester Bee, are the only bees to be able to produce a White Bloom token. However Jester Bee only produces it through Balloon Bashs.
 * The Whirlwind ability, [frogs](frog.md), [Doggy Bee's](doggy-bee.md) [Kickball](ability-tokens.md#Fetch) ability, the [Cub Buddy](cub-buddy.md) and [Star Blade](passive-abilities.md#Star_Saw) are the only entities that can pick up [items](items.md) outside of personal tokens for the player.
 * This bee and Jolly Bee are the only non-gifted bees that have tinted wings.
 * This bee was hinted at during the [Honey Bear](honey-bear.md) quest "Honey Bear, Why?" when he says this: "Spiked Bee isn't the only bee that causes trouble! One time, I saw a strange bee destroy a whole field with powerful gusts of wind! I wonder if there are any other mysterious bees roaming free out there?"

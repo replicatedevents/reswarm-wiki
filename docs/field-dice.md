@@ -37,7 +37,7 @@ As of the 2021-12-26 Update, there are currently 3 types of dice in the game, th
 * As a reward from the [M0U23 Challenge](m0u23-challenge.md).
 * As a rare drop from a [Cub Buddy](cub-buddy.md) gift.
 * As a drop from specific [planters](planter.md).
-  * The [Tacky Planters](toadstool-trunk.md) and [Petal Planters](petal-pedestal.md) drop field dice as a bonus drop.
+  * The [Toadstool Trunks](toadstool-trunk.md) and [Petal Pedestals](petal-pedestal.md) drop field dice as a bonus drop.
 * As a drop from [Mythic Meteor Shower](mythic-meteor-shower.md).
 
 * Matching a pair of field dice in [Memory Match](memory-match.md).

@@ -84,8 +84,8 @@ Main article: [Fire Ant](fire-ant.md)
 * All ants, along with the [Coconut Crab](coconut-crab.md), [Cave Monsters](cave-monster.md), [M0U23 Challenge](m0u23-challenge.md) mobs and [Snowbear](snowbear.md) are the only mobs to not drop [Honey](honey.md) upon defeat.
 * Ants and Stick Bug don't have a respawn timer or time range, unlike other mobs. The only way to spawn them is by starting a Challenge.
 * The amount and types of ants vary for each round, and it's possible to get a different score each time.
-* Ants, [aphids](aphid.md), [chicks](chicks.md), [Stick Nymphs](stick-nymph.md) ([Festive Nymphs](festive-nymph.md)), [Mechsquitos](buzzkill.md), [Cogmowers](cogbeetle.md), [Cogturrets](bugapult.md), and [Mega Mechsquitos](mega-buzzkill.md) are the only mobs that come in different varieties.
-* All types of ants, Mechsquitos, Cogmowers, Cogturrets, and Mega Mechsquitos are the only mobs to not drop any loot upon defeat.
+* Ants, [aphids](aphid.md), [chicks](chicks.md), [Stick Nymphs](stick-nymph.md) ([Festive Nymphs](festive-nymph.md)), [Buzzkills](buzzkill.md), [Cogbeetles](cogbeetle.md), [Bugapults](bugapult.md), and [Mega Buzzkills](mega-buzzkill.md) are the only mobs that come in different varieties.
+* All types of ants, Buzzkills, Cogbeetles, Bugapults, and Mega Buzzkills are the only mobs to not drop any loot upon defeat.
 * The Supreme Ant Amulet is the only Ant Amulet that resembles a Flying Ant while the others are normal Ants.
 
 <table class="mw-collapsible NavTable">

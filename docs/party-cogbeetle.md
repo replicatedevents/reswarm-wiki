@@ -17,7 +17,7 @@ tags: ["Mobs", "M0U23", "Robo Party", "Beesmas"]
 </div>
 </aside>
 
-*Not to be confused with [Cogmowers](cogbeetle.md), the normal version of these or [Golden Cogmowers](golden-cogbeetle.md), the rarer, golden counterpart of Cogmowers.*
+*Not to be confused with [Cogbeetles](cogbeetle.md), the normal version of these or [Golden Cogbeetles](golden-cogbeetle.md), the rarer, golden counterpart of Cogbeetles.*
 
 The **Party Cogbeetle** is one of the mobs exclusive to Robo Party. It functions similar to a [Golden Cogbeetle](golden-cogbeetle.md), only staying at one field until the party ends.
 
@@ -192,7 +192,7 @@ The **Party Cogbeetle** is one of the mobs exclusive to Robo Party. It functions
 
 ## Strategies
 
-* Party Cogmowers don't aim for the player, allowing players to easily sidestep them.
+* Party Cogbeetles don't aim for the player, allowing players to easily sidestep them.
 * Stand near the Party Cogbeetle, this will allow your bees to lock on to the Party Cogbeetle and quickly deal damage.
 * [Spiked Bee](spiked-bee.md) provides very strong single-target damage. [Cyber Bee](cyber-bee.md) can also stun the Party Cogbeetle in place and allow it to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 
@@ -201,7 +201,7 @@ The **Party Cogbeetle** is one of the mobs exclusive to Robo Party. It functions
 * This is one of the first mobs to appear during a Robo Party if the player is just starting at the first ranks.
 * This is the only Robo Party mob to not have the same health per level as its normal version.
   * The health per level is exactly half of its normal version's health per level.
-* When Silly Bee's Winter Beesmas 2024 quest was added, it originally referred to Party Cogmowers as "Festive Cogmowers".
+* When Silly Bee's Winter Beesmas 2024 quest was added, it originally referred to Party Cogbeetles as "Festive Cogbeetles".
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

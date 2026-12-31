@@ -26,7 +26,7 @@ A **Blessing Sweet** is a special type of [sweet](sweets.md) that, when fed to a
 * An exceptionally rare drop from the [Mondo Chick](mondo-chick.md), [Coconut Crab](coconut-crab.md), and [fireflies](fireflies.md).
 * Capturing [Commando Chick](commando-chick.md) for the 100th time guarantees a star sweet.
 * An exceptionally low chance of dropping from [Mythic Meteors](mythic-meteor-shower.md).
-* An extremely rare drop from [Festive Planters](gingerbread-garden.md).
+* An extremely rare drop from [Gingerbread Gardens](gingerbread-garden.md).
 
 ### Quests
 

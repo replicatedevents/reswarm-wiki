@@ -168,7 +168,7 @@ Allows <a href="festive-nymph.html">Festive Nymphs</a> to spawn during the Stick
 * Stick Bug's boss fight theme became part of the popular bait-and-switch meme "[Get stickbugged lol](https://www.youtube.com/watch?v=fC7oUOUEEi4)", which spread far from the BSS Community.
   * Stick Bug is aware of this meme, indicated by his Beesmas 2020 dialogue for receiving a [Gift Box](gift-box.md).
 * In [Mrs. Petalita's](mrs-petalita.md) dialogue, she states that Stick Bug scared her as a cub, which indicates that Stick Bug has been around for a long time.
-* Stick Bug's Beesmas 2022 Quest originally gave 1 [Corrosive Resin](corrosive-resin.md), no [Marbled Resins](marbled-resin.md), no [Ticket Planters](ticket-tumbler.md), and 1 [Fierce Syrup](fierce-syrup.md). This was soon buffed to 3 [Corrosive Resins](corrosive-resin.md), 1 [Marbled Resin](marbled-resin.md), 1 [Ticket Tumbler](ticket-tumbler.md), and 2 [Invigorating Vials](fierce-syrup.md).
+* Stick Bug's Beesmas 2022 Quest originally gave 1 [Corrosive Resin](corrosive-resin.md), no [Marbled Resins](marbled-resin.md), no [Ticket Tumblers](ticket-tumbler.md), and 1 [Fierce Syrup](fierce-syrup.md). This was soon buffed to 3 [Corrosive Resins](corrosive-resin.md), 1 [Marbled Resin](marbled-resin.md), 1 [Ticket Tumbler](ticket-tumbler.md), and 2 [Fierce Syrups](fierce-syrup.md).
 * As stated by [Mrs. Petalita](mrs-petalita.md), Stick Bug loves [pineapples](pineapple.md).
 * Stick Bug is the only NPC that needs a [Translator](translator.md) that isn't also a permanent quest giver.
 * During Beesmas 2024, Chicken would start a Festive [Stick Bug Challenge](stick-bug-challenge.md) at random every few days.

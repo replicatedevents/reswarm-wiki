@@ -594,7 +594,7 @@ Note: Player must own any item from the [Jelly Ant Queen's Lair](jelly-ant-queen
 <li>Collect 10,000 Battle <a href="ability-tokens.html">Tokens</a>.</li>
 <li>Complete 10 “Collect Goo” Quests in <a href="m0u23-challenge.html">M0U23's Challenge</a>.</li>
 <li>Purchase the Fluid Simulation Upgrade in M0U23's Challenge.</li>
-<li>Defeat 500 <a href="party-cogbeetle.html">Party Cogmowers</a>.</li>
+<li>Defeat 500 <a href="party-cogbeetle.html">Party Cogbeetles</a>.</li>
 <li>Summon and Defeat a Level 16 <a href="snowbear.html">Snowbear</a>.</li>
 <li>Pop 1 Legendary <a href="puffshroom.html">Puffshroom</a>.</li>
 <li>Use the <a href="blue-cannon.html">Blue Cannon</a> 25 Times.</li>

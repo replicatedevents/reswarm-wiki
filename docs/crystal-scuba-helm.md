@@ -18,7 +18,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Blue"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>
-<div class="pi-data-value pi-font">5,000,000,000 <a href="honey.html">Honey</a>, 250 <a href="blue-jam.html">Blue Jams</a>, 150 <a href="sunflower-oil.html">Sunflower Oil</a>, 100 <a href="moon-dust.html">Moon Dust</a>, 5 <a href="egg.html#Diamond_Egg">Diamond Eggs</a>, 1 <a href="soothing-syrup.html">Soothing Syrup</a>.</div>
+<div class="pi-data-value pi-font">5,000,000,000 <a href="honey.html">Honey</a>, 250 <a href="blue-jam.html">Blue Jams</a>, 150 <a href="sunflower-oil.html">Sunflower Oil</a>, 100 <a href="moon-dust.html">Moon Dust</a>, 5 <a href="egg.html#Diamond_Egg">Crystal Eggs</a>, 1 <a href="soothing-syrup.html">Soothing Syrup</a>.</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>
@@ -37,7 +37,7 @@ The **Crystal Scuba Helm** is a mask and the blue counterpart of the [Battle Fie
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>250 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>150 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>100 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Diamond Eggs</span></a><br/>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a><br/>
 <img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>1 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrup</span></a>
 </p>
 </td></tr></tbody></table>
@@ -65,7 +65,7 @@ Once the 30th blue ability token is collected, the Crystal Scuba Helm's passive 
 ## Trivia
 
 * Prior to the 2019-09-28 Update, the player was unable to jump on the moon platforms during the day, similar to the moon platforms in the [Bear Gate](bear-gate.md) and behind [Madame Velvet's Shop](madame-velvet-s-shop.md), even if they already own the Crystal Scuba Helm.
-* If the ingredients to craft this item were to be crafted, a total of 5,000,000,000 honey, 4,000 [Royal Serums](royal-serum.md), 12,500 [Blueberries](blueberry.md), 7,500 [Sunflower Seeds](sunflower-seed.md), 100 [Wonder Beans](wonder-bean.md), 2,500 Moon Cakes, and 5 [Diamond Eggs](egg.md#Diamond_Egg) are needed, or 2000 [tickets](ticket.md) if one decides to purchase all the crystal eggs from the [ticket tent](ticket-tent.md).
+* If the ingredients to craft this item were to be crafted, a total of 5,000,000,000 honey, 4,000 [Royal Serums](royal-serum.md), 12,500 [Blueberries](blueberry.md), 7,500 [Sunflower Seeds](sunflower-seed.md), 100 [Wonder Beans](wonder-bean.md), 2,500 Moon Cakes, and 5 [Crystal Eggs](egg.md#Diamond_Egg) are needed, or 2000 [tickets](ticket.md) if one decides to purchase all the crystal eggs from the [ticket tent](ticket-tent.md).
 * This and the [Nectar Visor](nectar-visor.md) are the only [items](items.md) that require [eggs](egg.md) to craft.
 * This mask and the [Battle Fiend Helm](battle-fiend-helm.md) are the only masks in the game that resemble [Legendary bees](bees-legendary.md).
   * The Crystal Scuba Helm is based on [Crystal Bee](crystal-bee.md) and uses the same face decal as it.
