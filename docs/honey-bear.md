@@ -170,7 +170,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 <td>
 <ul><li>Collect 4,000 <a href="pollen.html">Pollen</a> from the <a href="bamboo-field.html">Bamboo Field</a>.</li></ul>
 </td>
-<td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,100 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
+<td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
 <td>Red Request 2
@@ -1050,7 +1050,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a><br/>
 <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>75 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>250,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>50 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a>
+<img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>30 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a>
 </p>
 </td></tr>
 <tr>

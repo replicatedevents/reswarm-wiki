@@ -67,6 +67,8 @@ Big mobs with long respawn timers, in zone order.
 <a class="wiki-card" href="bugapult.html"><img src="img/mobs/Cogturret.png" alt="" loading="lazy"><span>Bugapult</span></a>
 <a class="wiki-card" href="buzzkill.html"><img src="img/mobs/Mechsquito.png" alt="" loading="lazy"><span>Buzzkill</span></a>
 <a class="wiki-card" href="mega-buzzkill.html"><img src="img/mobs/Mega_Mechsquito.png" alt="" loading="lazy"><span>Mega Buzzkill</span></a>
+<a class="wiki-card" href="pillbuggy.html"><img src="img/mobs/Pillbuggy.png" alt="" loading="lazy"><span>Pillbuggy</span></a>
+<a class="wiki-card" href="web-crawler.html"><img src="img/mobs/Web_Crawler.png" alt="" loading="lazy"><span>Web Crawler</span></a>
 </div>
 
 ## Stick Bug Challenge

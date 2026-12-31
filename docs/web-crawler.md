@@ -7,6 +7,9 @@ tags: ["Mobs", "Bosses", "M0U23 Challenge", "M0U23"]
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Web Crawler</h2>
+<figure class="pi-item pi-image" data-source="image">
+<img alt="Web Crawler" src="img/mobs/Web_Crawler.png"/>
+</figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
 <div class="pi-data-value pi-font">Round 40 of the <a href="m0u23-challenge.html">M0U23 Challenge</a></div>

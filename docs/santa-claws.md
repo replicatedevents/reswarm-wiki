@@ -244,11 +244,10 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 </p>
 </td></tr>
 <tr>
-<td>Slaying the Slimey Scrooges (8)
+<td>Cyan Cheer Cleanup (8)
 </td>
 <td>
-<ul><li>Deal 10,000 Damage with the <a href="slingshot.html">Slingshot</a>.</li>
-<li>Catch 50 <a href="bloom.html#Petals">Cyan Petals</a>.</li>
+<ul><li>Catch 50 <a href="bloom.html#Petals">Cyan Petals</a>.</li>
 <li>Purchase 2 <a href="santa-claws-s-catalog.html">Santa Claws's Catalog</a> items.</li>
 <li>Collect 2,000,000 <a href="pollen.html">Blue Pollen</a>.</li></ul>
 </td>

@@ -3901,11 +3901,11 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Sticker Stash in the Pineapple Patch or Pine Tree Forest (Very Rare)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Starter Spade" src="img/Scooper.png" width="70"/>
+<td><img alt="Scooper" src="img/Sticker_Scooper.png" width="70"/>
 </td>
-<td>Starter Spade
+<td>Scooper
 </td>
-<td>"A tool from out humble beginnings."
+<td>"A tool from our humble beginnings."
 </td>
 <td>​+2% Pollen From Tools
 </td>
@@ -3915,9 +3915,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Starter Spade in any field (Extremely Rare). Higher chances in the Mountain Top Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Prickly Pitchfork" src="img/Rake.png" width="70"/>
+<td><img alt="Rake" src="img/Sticker_Rake.png" width="70"/>
 </td>
-<td>Prickly Pitchfork
+<td>Rake
 </td>
 <td>"Gently scrapes pollen from flowers without harming their stems."
 </td>
@@ -3929,9 +3929,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Prickly Pitchfork in any field (Extremely Rare). Higher chances in the Coconut Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Snip-Snips" src="img/Clippers.png" width="70"/>
+<td><img alt="Clippers" src="img/Sticker_Clippers.png" width="70"/>
 </td>
-<td>Snip-Snips
+<td>Clippers
 </td>
 <td>"Don't run with these."
 </td>
@@ -3943,9 +3943,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Snip-Snips in any field (Extremely Rare). Higher chances in the Pine Tree Forest or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Big Ol' Spoon" src="img/Magnet.png" width="70"/>
+<td><img alt="Magnet" src="img/Sticker_Magnet.png" width="70"/>
 </td>
-<td>Big Ol' Spoon
+<td>Magnet
 </td>
 <td>"Exaggerated Electromagnetism."
 </td>
@@ -3957,9 +3957,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Big Ol' Spoon in any field (Extremely Rare). Higher chances in the Pineapple Patch or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Pollen Buster" src="img/Vacuum.png" width="70"/>
+<td><img alt="Vacuum" src="img/Sticker_Vacuum.png" width="70"/>
 </td>
-<td>Pollen Buster
+<td>Vacuum
 </td>
 <td>"It doesn't suck at sucking."
 </td>
@@ -3971,9 +3971,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Pollen Buster in any field (Extremely Rare). Higher chances in the Rose Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Super Spade" src="img/Super-Scooper.png" width="70"/>
+<td><img alt="Super-Scooper" src="img/Sticker_Super-Scooper.png" width="70"/>
 </td>
-<td>Super Spade
+<td>Super-Scooper
 </td>
 <td>"The blue and yellow paint job makes it more aerodynamic."
 </td>
@@ -3985,9 +3985,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Super Spade in any field (Extremely Rare). Higher chances in the Clover Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Lick-O-Pop" src="img/Pulsar.png" width="70"/>
+<td><img alt="Pulsar" src="img/Sticker_Pulsar.png" width="70"/>
 </td>
-<td>Lick-O-Pop
+<td>Pulsar
 </td>
 <td>"Might be radioactive."
 </td>
@@ -3999,9 +3999,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Lick-O-Pop in any field (Extremely Rare). Higher chances in the Spider Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Whirly Whacker" src="img/Electro-Magnet.png" width="70"/>
+<td><img alt="Electro-Magnet" src="img/Sticker_Electro-Magnet.png" width="70"/>
 </td>
-<td>Whirly Whacker
+<td>Electro-Magnet
 </td>
 <td>"Two magnets in one for twice the pollen."
 </td>
@@ -4013,9 +4013,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Whirly Whacker in any field (Extremely Rare). Higher chances in the Stump Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Super Snip-Snips" src="img/Scissors.png" width="70"/>
+<td><img alt="Scissors" src="img/Sticker_Scissors.png" width="70"/>
 </td>
-<td>Super Snip-Snips
+<td>Scissors
 </td>
 <td>"Snips and snaps."
 </td>
@@ -4027,7 +4027,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Super Snip-Snips in any field (Extremely Rare). Higher chances in the Pumpkin Patch or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Honey Dipper" src="img/Honey_Dipper.png" width="70"/>
+<td><img alt="Honey Dipper" src="img/Sticker_Honey_Dipper.png" width="70"/>
 </td>
 <td>Honey Dipper
 </td>
@@ -4041,9 +4041,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Honey Dipper in any field (Extremely Rare). Higher chances in the Pepper Patch or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Triple Bubble Blower" src="img/Bubble_Wand.png" width="70"/>
+<td><img alt="Bubble Wand" src="img/Sticker_Bubble_Wand.png" width="70"/>
 </td>
-<td>Triple Bubble Blower
+<td>Bubble Wand
 </td>
 <td>"For covering flowers in soapy water."
 </td>
@@ -4055,9 +4055,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Triple Bubble Blower in any field (Extremely Rare). Higher chances in the Strawberry Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Crimson Cutter" src="img/Scythe.png" width="70"/>
+<td><img alt="Scythe" src="img/Sticker_Scythe.png" width="70"/>
 </td>
-<td>Crimson Cutter
+<td>Scythe
 </td>
 <td>"Slices and burns."
 </td>
@@ -4069,9 +4069,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Crimson Cutter in any field (Extremely Rare). Higher chances in the Bamboo Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Diamond Rake" src="img/Golden_Rake.png" width="70"/>
+<td><img alt="Golden Rake" src="img/Sticker_Golden_Rake.png" width="70"/>
 </td>
-<td>Diamond Rake
+<td>Golden Rake
 </td>
 <td>"A superflous piece of yard work equipment."
 </td>
@@ -4083,11 +4083,11 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Diamond Rake in any field (Extremely Rare). Higher chances in the Cactus Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Zip-Zap Staff" src="img/Spark_Staff.png" width="70"/>
+<td><img alt="Spark Staff" src="img/Sticker_Spark_Staff.png" width="70"/>
 </td>
-<td>Zip-Zap Staff
+<td>Spark Staff
 </td>
-<td>"Zap zap zap."
+<td>"Zap zap zap"
 </td>
 <td>​+2% Pollen From Tools
 </td>
@@ -4097,9 +4097,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Zip-Zap Staff in any field (Extremely Rare). Higher chances in the Mountain Top Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Grandmaster's Dipper" src="img/Porcelain_Dipper.png" width="70"/>
+<td><img alt="Porcelain Dipper" src="img/Sticker_Porcelain_Dipper.png" width="70"/>
 </td>
-<td>Grandmaster's Dipper
+<td>Porcelain Dipper
 </td>
 <td>"A tool wielded by those still in the so called early-mid game."
 </td>
@@ -4111,11 +4111,11 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Grandmaster's Dipper in any field (Extremely Rare). Higher chances in the Sunflower Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Petal Parasol" src="img/Petal_Wand.png" width="70"/>
+<td><img alt="Petal Wand" src="img/Sticker_Petal_Wand.png" width="70"/>
 </td>
-<td>Petal Parasol
+<td>Petal Wand
 </td>
-<td>"Mrs. Petalita's sun shade."
+<td>"Spirit Bear's sun shade."
 </td>
 <td>​+2% Pollen From Tools
 </td>
@@ -4125,9 +4125,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Petal Parasol in any field (Extremely Rare). Higher chances in the Dandelion Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Bubble Breaker" src="img/Tide_Popper.png" width="70"/>
+<td><img alt="Tide Popper" src="img/Sticker_Tide_Popper.png" width="70"/>
 </td>
-<td>Bubble Breaker
+<td>Tide Popper
 </td>
 <td>"Waving it around creates waves."
 </td>
@@ -4139,9 +4139,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Bubble Breaker in any field (Unfathomably Rare). Higher chances in the Mushroom Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Scorching Hot Scythe" src="img/Dark_Scythe.png" width="70"/>
+<td><img alt="Dark Scythe" src="img/Sticker_Dark_Scythe.png" width="70"/>
 </td>
-<td>Scorching Hot Scythe
+<td>Dark Scythe
 </td>
 <td>"For flame reaping."
 </td>
@@ -4153,11 +4153,11 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Using the Scorching Hot Scythe in any field (Unfathomably Rare). Higher chances in the Blue Flower Field or Hub Field.</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Jelly Impactor" src="img/Gummyballer.png" width="70"/>
+<td><img alt="Gummyballer" src="img/Sticker_Gummyballer.png" width="70"/>
 </td>
-<td>Jelly Impactor
+<td>Gummyballer
 </td>
-<td>"A Jelly Soldier's weapon of choice."
+<td>"A Gummy Soldier's weapon of choice."
 </td>
 <td>​+2% Pollen From Tools
 </td>
@@ -4869,7 +4869,7 @@ Stickers, hive skins and cub skins added in Re://:Swarm. The Painter Bee set is 
 | ![Flying Mortar Bee](img/Flying_Mortar_Bee.png){ width=40 } | Flying Mortar Bee | *"Raining from the Sky."* | +5% Attack | 2 [Fierce Syrups](fierce-syrup.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 750. |
 | ![Menacing Crimbolt Bee](img/Menacing_Crimbolt_Bee.png){ width=40 } | Menacing Crimbolt Bee | *"Three Colors, One Hive."* | +1.5% Red, Blue and White Pollen | 5 [Purple Jams](purple-jam.md) | [Crimbolt Bee](crimbolt-bee.md) rockets landing in a field: 1 in 1,750. |
 | ![Red Pointing Arrow](img/Red_Pointing_Arrow.png){ width=40 } | Red Pointing Arrow | *"Bro look over here."* | +0.5% Red Pollen | 1 [Red Jam](red-jam.md) | [Hidden sticker](#hidden-stickers) (Rare). |
-| ![Nectar Hammer](img/Honey_Hammer.png){ width=40 } | Nectar Hammer | *"The ultimate collector, earned through total mastery."* | +2% Tool Pollen | 3 [Tickets](ticket.md) | Using the [Nectar Hammer](nectar-hammer.md) in any field (Unfathomably Rare). Better chances in the [Mountain Top Field](mountain-top-field.md) and [Hub Field](hub-field.md). |
+| ![Honey Hammer](img/Sticker_Honey_Hammer.png){ width=40 } | Honey Hammer | *"The ultimate collector, earned through total mastery."* | +2% Tool Pollen | 3 [Tickets](ticket.md) | Using the [Nectar Hammer](nectar-hammer.md) in any field (Unfathomably Rare). Better chances in the [Mountain Top Field](mountain-top-field.md) and [Hub Field](hub-field.md). |
 | ![Chicken Bee](img/Chicken_Bee.png){ width=40 } | Chicken Bee | *"Hatched with a blessing."* | +1% Honey At Hive | 25 [Sunflower Seeds](sunflower-seed.md) | The code **chickenbee**, which also gives x1.5 Capacity and x1.5 Honey At Hive for 15 minutes. |
 | ![Happy Mortar Bee](img/Happy_Mortar_Bee.png){ width=40 } | Happy Mortar Bee | *"Never happier than when the shells are falling."* | +5% Attack | 2 [Fierce Syrups](fierce-syrup.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 3,000. |
 | ![Explosion](img/Explosion.png){ width=40 } | Explosion | *"Everything worth doing ends with a bang."* | +2.5% Blast Pollen | 2 [Moon Dust](moon-dust.md) | Collecting any Blast token: 1 in 100,000. Mortar Bee or [Crimbolt Bee](crimbolt-bee.md) shells landing in a field: 1 in 10,000. |
