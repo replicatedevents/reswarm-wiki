@@ -5,11 +5,11 @@ tags: ["Items", "Gliding Tools", "Accessories", "Transport"]
 
 # Hang Glider
 
-![Hang Glider](img/places/Glider.png){ .wiki-photo }
+![Hang Glider](img/renders/Hang_Glider.png){ align=right width=150 }
 
 
 
-The **Hang Glider** is a gliding tool that can be purchased at the [Mountain Top Shop](mountain-top-shop.md), it is the upgraded version of the [Leaf Parachute](leaf-parachute.md).
+The **Hang Glider** is a gliding tool that can be purchased at the [Mountain Top Shop](mountain-top-shop.md), it is the upgraded version of the [Leaf Parachute](leaf-parachute.md). Despite its name, it looks like a gray, white and yellow parachute canopy.
 
 <table class="article-table">
 <tbody><tr>

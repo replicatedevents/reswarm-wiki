@@ -5,7 +5,7 @@ tags: ["Items", "Gliding Tools", "Accessories", "Transport"]
 
 # Leaf Parachute
 
-![Leaf Parachute](img/places/Parachute.png){ .wiki-photo }
+![Leaf Parachute](img/renders/Leaf_Parachute.png){ align=right width=150 }
 
 
 

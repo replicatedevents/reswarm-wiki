@@ -131,16 +131,16 @@ Tools collect pollen from flowers. Listed from cheapest to best.
 
 <div class="wiki-cards">
 <a class="wiki-card" href="sprinklers.html"><img src="img/Sprinklers.png" alt="" loading="lazy"><span>Sprinklers</span></a>
-<a class="wiki-card wiki-card--photo" href="basic-sprinkler.html"><img src="img/places/Basic_Sprinkler.png" alt="" loading="lazy"><span>Basic Sprinkler</span></a>
-<a class="wiki-card wiki-card--photo" href="silver-soakers.html"><img src="img/places/Silver_Soakers.png" alt="" loading="lazy"><span>Silver Soakers</span></a>
-<a class="wiki-card wiki-card--photo" href="golden-gushers.html"><img src="img/places/Golden_Gushers.png" alt="" loading="lazy"><span>Golden Gushers</span></a>
-<a class="wiki-card wiki-card--photo" href="diamond-drenchers.html"><img src="img/places/Diamond_Drenchers.png" alt="" loading="lazy"><span>Diamond Drenchers</span></a>
-<a class="wiki-card wiki-card--photo" href="the-supreme-saturator.html"><img src="img/places/The_Supreme_Saturator.png" alt="" loading="lazy"><span>The Supreme Saturator</span></a>
+<a class="wiki-card" href="basic-sprinkler.html"><img src="img/renders/Basic_Sprinkler.png" alt="" loading="lazy"><span>Basic Sprinkler</span></a>
+<a class="wiki-card" href="silver-soakers.html"><img src="img/renders/Silver_Soakers.png" alt="" loading="lazy"><span>Silver Soakers</span></a>
+<a class="wiki-card" href="golden-gushers.html"><img src="img/renders/Golden_Gushers.png" alt="" loading="lazy"><span>Golden Gushers</span></a>
+<a class="wiki-card" href="diamond-drenchers.html"><img src="img/renders/Diamond_Drenchers.png" alt="" loading="lazy"><span>Diamond Drenchers</span></a>
+<a class="wiki-card" href="the-supreme-saturator.html"><img src="img/renders/The_Supreme_Saturator.png" alt="" loading="lazy"><span>The Supreme Saturator</span></a>
 </div>
 
 ## Gliding
 
 <div class="wiki-cards">
-<a class="wiki-card wiki-card--photo" href="hang-glider.html"><img src="img/places/Glider.png" alt="" loading="lazy"><span>Hang Glider</span></a>
-<a class="wiki-card wiki-card--photo" href="leaf-parachute.html"><img src="img/places/Parachute.png" alt="" loading="lazy"><span>Leaf Parachute</span></a>
+<a class="wiki-card" href="hang-glider.html"><img src="img/renders/Hang_Glider.png" alt="" loading="lazy"><span>Hang Glider</span></a>
+<a class="wiki-card" href="leaf-parachute.html"><img src="img/renders/Leaf_Parachute.png" alt="" loading="lazy"><span>Leaf Parachute</span></a>
 </div>

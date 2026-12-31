@@ -11,12 +11,21 @@ tags: ["Passive Mobs", "Mobs", "Painter Bee Event", "Re://:Swarm"]
 
 ## Variants/Rarities
 
-* Common/Normal (Soft/Pale Brown Cap, Beige Yellow Stem, common).
-* Rare (Silver/Gray Cap, Gray Stem, rare).
-* Epic (Gold/Yellow Cap, Pale Yellow Stem, very rare).
-* Legendary (Light/Pale Blue Cap, Baby Blue Stem, extremely rare).
-* Mythic (Purple Cap, Pale Purple Stem, exceptionally rare).
-* [Supreme](#supreme-puffshroom) (Re://:Swarm only, above Mythic).
+* Common/Normal (brown cap with white spots, beige stem, common).
+* Rare (white cap, white stem, rare).
+* Epic (gold cap, yellow stem, very rare).
+* Legendary (light blue cap and stem with crystals, extremely rare).
+* Mythic (purple cap with pink spots, purple stem, exceptionally rare).
+* [Supreme](#supreme-puffshroom) (mint green cap with a gold trim, Re://:Swarm only, above Mythic).
+
+<div class="wiki-cards">
+<span class="wiki-card"><img src="img/mobs/Puffshroom.png" alt="" loading="lazy"><span>Common</span></span>
+<span class="wiki-card"><img src="img/mobs/Silver_Puffshroom.png" alt="" loading="lazy"><span>Rare</span></span>
+<span class="wiki-card"><img src="img/mobs/Gold_Puffshroom.png" alt="" loading="lazy"><span>Epic</span></span>
+<span class="wiki-card"><img src="img/mobs/Diamond_Puffshroom.png" alt="" loading="lazy"><span>Legendary</span></span>
+<span class="wiki-card"><img src="img/mobs/Mythic_Puffshroom.png" alt="" loading="lazy"><span>Mythic</span></span>
+<span class="wiki-card"><img src="img/mobs/Supreme_Puffshroom.png" alt="" loading="lazy"><span>Supreme</span></span>
+</div>
 
 Once spawned, the first (or the main) Puffshroom will last 5 minutes before naturally despawning — a timer is shown above the pushroom that displays the time left to defeat it. Players are required to collect a certain amount of pollen (indicated by the pollen meter) within its vicinity until the meter is full. When the Puffshroom is defeated, it drops loot and turns into concentrated spores to spread to different fields. The loot is separate for all players, meaning that one player will not have the same as the other. The quality of the loot depends on the type, level, and the damage dealt to the Puffshroom before its defeat — if the player has not dealt enough damage to it, it will only drop sweets and honey.
 

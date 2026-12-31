@@ -5,7 +5,13 @@ tags: ["Items", "Inventory", "Sprinklers"]
 
 # Sprinklers
 
-![All five sprinklers in the Badge Bearer&#x27;s Guild.](img/places/Sprinklers_on_the_Badge_Bearer's_Guild_shelf.png){ .wiki-photo }
+<div class="wiki-cards">
+<a class="wiki-card" href="basic-sprinkler.html"><img src="img/renders/Basic_Sprinkler.png" alt="" loading="lazy"><span>Basic Sprinkler</span></a>
+<a class="wiki-card" href="silver-soakers.html"><img src="img/renders/Silver_Soakers.png" alt="" loading="lazy"><span>Silver Soakers</span></a>
+<a class="wiki-card" href="golden-gushers.html"><img src="img/renders/Golden_Gushers.png" alt="" loading="lazy"><span>Golden Gushers</span></a>
+<a class="wiki-card" href="diamond-drenchers.html"><img src="img/renders/Diamond_Drenchers.png" alt="" loading="lazy"><span>Diamond Drenchers</span></a>
+<a class="wiki-card" href="the-supreme-saturator.html"><img src="img/renders/The_Supreme_Saturator.png" alt="" loading="lazy"><span>The Supreme Saturator</span></a>
+</div>
 
 Sprinklers
 

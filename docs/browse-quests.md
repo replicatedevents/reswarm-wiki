@@ -13,7 +13,7 @@ All 22 pages in Quests.
 <a class="wiki-card" href="santa-claws.html"><img src="img/bears/idle/Santa_Claws.png" alt="" loading="lazy"><span>Santa Claws</span></a>
 <a class="wiki-card" href="honey-bear.html"><img src="img/bears/idle/Honey_Bear.png" alt="" loading="lazy"><span>Honey Bear</span></a>
 <a class="wiki-card" href="ted.html"><img src="img/bears/idle/Ted.png" alt="" loading="lazy"><span>Ted</span></a>
-<a class="wiki-card" href="silly-bee.html"><img src="img/Bubble_Bee_Man.png" alt="" loading="lazy"><span>Silly Bee</span></a>
+<a class="wiki-card" href="silly-bee.html"><img src="img/renders/Silly_Bee.png" alt="" loading="lazy"><span>Silly Bee</span></a>
 <a class="wiki-card" href="madame-velvet.html"><img src="img/bears/idle/Madame_Velvet.png" alt="" loading="lazy"><span>Madame Velvet</span></a>
 <a class="wiki-card" href="blessed-cobalt-captain-bee.html"><img src="img/Gifted_Bucko_Bee.png" alt="" loading="lazy"><span>Blessed Cobalt Captain Bee</span></a>
 <a class="wiki-card" href="blessed-crimson-captain-bee.html"><img src="img/Gifted_Riley_Bee.png" alt="" loading="lazy"><span>Blessed Crimson Captain Bee</span></a>
