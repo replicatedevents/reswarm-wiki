@@ -17,12 +17,12 @@ None
 
 A **Purple Jam** is a craftable inventory item added in the 2020-04-06 update. When used, it grants the following for 15 minutes:
 
-* x1.25 [Capacity](system-page.md#Capacity_Multiplier).
-* x1.25 [Convert Rate At Hive](system-page.md#Convert_Rate_At_Hive).
-* x1.5 [Red Pollen](system-page.md#Red_Pollen).
-* x1.5 [Blue Pollen](system-page.md#Blue_Pollen).
-* x1.3 [Bee Gather Pollen](system-page.md#Bee_Gather_Pollen).
-* x1.3 [Tool Pollen](system-page.md#Tool_Pollen).
+* x1.25 [Capacity](system-page.md#capacity-multiplier).
+* x1.25 [Convert Rate At Hive](system-page.md#convert-rate-at-hive).
+* x1.5 [Red Pollen](system-page.md#red-pollen).
+* x1.5 [Blue Pollen](system-page.md#blue-pollen).
+* x1.3 [Bee Gather Pollen](system-page.md#bee-gather-pollen).
+* x1.3 [Tool Pollen](system-page.md#tool-pollen).
 
 A Purple Jam buff cannot exist simultaneously along with [Red Jam](red-jam.md), [Blue Jam](blue-jam.md), or a [Taffy](taffy.md) buff. If any of these buffs are active when a purple jam is used, they will be overridden. Using a [Mega Smoothie](mega-smoothie.md) will override the buff, due to the Purple Jam being included in its craft.
 
@@ -37,15 +37,15 @@ A Purple Jam buff cannot exist simultaneously along with [Red Jam](red-jam.md), 
 * Completing [Madame Velvet's](madame-velvet.md) 6th, 7th and 9th quest.
 * As a reward from the [M0U23 Challenge](m0u23-challenge.md).
 * 1 Purple Jam is rewarded as a bonus for adding certain [Stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):
-  * [Abstract Color Painting Sticker](sticker.md#Sticker_Index)
-  * [Purple Fleuron Sticker](sticker.md#Sticker_Index)
-  * [Royal Bear Sticker](sticker.md#Sticker_Index)
-  * [Royal Symbol Sticker](sticker.md#Sticker_Index)
+  * [Abstract Color Painting Sticker](sticker.md#sticker-index)
+  * [Purple Fleuron Sticker](sticker.md#sticker-index)
+  * [Royal Bear Sticker](sticker.md#sticker-index)
+  * [Royal Symbol Sticker](sticker.md#sticker-index)
 
 ### Drops
 
 * As a Rare drop from certain [Mobs](mobs.md):
-  * [Fury Aphid](aphid.md#Rage_Aphid)
+  * [Fury Aphid](aphid.md#fury-aphid)
   * [King Beetle](king-beetle.md)
   * [Tunnel Bear](tunnel-bear.md)
 * As a drop from certain [Planters](planter.md):
@@ -80,7 +80,7 @@ Total required for all single-purchase items: 200 **Purple Jams**
 <td><div style="text-align: center;">3</div>
 </td>
 <td><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>3 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/>
-<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>6 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a>
 </p>
 </td>
@@ -113,7 +113,7 @@ Total required for all single-purchase items: 200 **Purple Jams**
 ## Trivia
 
 * It is one of four consumables that can boost capacity, with the first being the [Pudding Bee](pudding-bee.md), the third being the [Mega Smoothie](mega-smoothie.md) and the fourth being the [Snowflake](snowflake.md)
-* Prior to the purple jam being officially added to the game, there was a glitch that caused it to be obtainable from King Beetle and Tunnel Bear early. The item could not be seen in the inventory, but could be donated to the Wind Shrine, where it had the appearance of a [starter egg](egg.md#Basic_Egg) and had no donation value.
+* Prior to the purple jam being officially added to the game, there was a glitch that caused it to be obtainable from King Beetle and Tunnel Bear early. The item could not be seen in the inventory, but could be donated to the Wind Shrine, where it had the appearance of a [starter egg](egg.md#starter-egg) and had no donation value.
 * Donating one purple jam to the wind shrine can give winds ranging from 5x-9x for 4-6 red/blue fields.
 
 * Purple Jam's raw ingredients cost:
@@ -141,7 +141,7 @@ Total required for all single-purchase items: 200 **Purple Jams**
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -161,7 +161,7 @@ Total required for all single-purchase items: 200 **Purple Jams**
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

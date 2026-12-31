@@ -145,7 +145,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Bring On The Blasts
 </td>
 <td>
-<ul><li>Collect 25 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li>
+<ul><li>Collect 25 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li>
 <li>Collect 5,000 <a href="pollen.html">Pollen</a> from the <a href="dandelion-field.html">Dandelion Field</a>.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,500 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -154,7 +154,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Boost Brilliance
 </td>
 <td>
-<ul><li>Collect 50 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<ul><li>Collect 50 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Defeat 8 <a href="ladybug.html">Ladybugs</a>.</li>
 <li>Collect 8,000 <a href="pollen.html">Red Pollen</a>.</li>
 <li>Collect 8,000 <a href="pollen.html">Blue Pollen</a>.</li></ul>
@@ -165,7 +165,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>A Need For Swiftness
 </td>
 <td>
-<ul><li>Collect 75 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
+<ul><li>Collect 75 <a href="ability-tokens.html#swiftness">Swiftness Tokens</a>.</li>
 <li>Defeat 12 <a href="rhino-beetle.html">Rhino Beetles</a>.</li>
 <li>Collect 31,000 <a href="pollen.html">Pollen</a> from the <a href="clover-field.html">Clover Field</a>.</li></ul>
 </td>
@@ -175,8 +175,8 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>B&amp;B
 </td>
 <td>
-<ul><li>Collect 150 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li>
-<li>Collect 150 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<ul><li>Collect 150 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li>
+<li>Collect 150 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Defeat 2 <a href="spider.html">Spiders</a>.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>30,500 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -195,7 +195,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Keen Eye Feature
 </td>
 <td>
-<ul><li>Collect 100 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
+<ul><li>Collect 100 <a href="ability-tokens.html#keen-eye">Keen Eye Tokens</a>.</li>
 <li>Collect 100,000 <a href="pollen.html">Pollen</a> from the <a href="cactus-field.html">Cactus Field</a>.</li>
 <li>Defeat 3 <a href="spider.html">Spiders</a>.</li></ul>
 </td>
@@ -205,7 +205,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Look At Those Links
 </td>
 <td>
-<ul><li>Collect 150 <a href="ability-tokens.html#Token_Link">Token Magnet Tokens</a>.</li>
+<ul><li>Collect 150 <a href="ability-tokens.html#token-magnet">Token Magnet Tokens</a>.</li>
 <li>Collect 80,000 <a href="pollen.html">White Pollen</a>.</li>
 <li>Collect 80,000 <a href="pollen.html">Pollen</a> from the <a href="bamboo-field.html">Bamboo Field</a>.</li></ul>
 </td>
@@ -215,7 +215,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Bring Back The Boosts
 </td>
 <td>
-<ul><li>Collect 500 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<ul><li>Collect 500 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Collect 250,000 <a href="pollen.html">Pollen</a>.</li>
 <li>Defeat 6 <a href="scorpion.html">Scorpions</a>.</li></ul>
 </td>
@@ -225,7 +225,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Non-Stop Action
 </td>
 <td>
-<ul><li>Collect 1000 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li>
+<ul><li>Collect 1000 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li>
 <li>Defeat 3 <a href="werewolf.html">Werewolves</a>.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>150,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>2 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a>
@@ -234,8 +234,8 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Fat Stacks
 </td>
 <td>
-<ul><li>Collect 500 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
-<li>Collect 1,000 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<ul><li>Collect 500 <a href="ability-tokens.html#swiftness">Swiftness Tokens</a>.</li>
+<li>Collect 1,000 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Collect 150,000 <a href="pollen.html">Pollen</a> from the <a href="pine-tree-forest.html">Pine Tree Forest</a>.</li>
 <li>Collect 125,000 <a href="pollen.html">Pollen</a> from the <a href="pumpkin-patch.html">Pumpkin Patch</a>.</li>
 <li>Collect 100,000 <a href="pollen.html">Pollen</a> from the <a href="pineapple-patch.html">Pineapple Patch</a>.</li></ul>
@@ -274,8 +274,8 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Sticking To The Staples
 </td>
 <td>
-<ul><li>Collect 20 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li>
-<li>Collect 20 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<ul><li>Collect 20 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li>
+<li>Collect 20 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Collect 5,000 <a href="pollen.html">Pollen</a>.</li></ul>
 </td>
 <td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>3 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>6,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -294,8 +294,8 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Quick Feet, Sharp Mind
 </td>
 <td>
-<ul><li>Collect 25 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
-<li>Collect 25 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
+<ul><li>Collect 25 <a href="ability-tokens.html#swiftness">Swiftness Tokens</a>.</li>
+<li>Collect 25 <a href="ability-tokens.html#keen-eye">Keen Eye Tokens</a>.</li>
 <li>Collect 25,000 <a href="pollen.html">Blue Pollen</a>.</li></ul>
 </td>
 <td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>3 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>20,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -315,7 +315,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Sprouts For Leon's Sanity
 </td>
 <td>
-<ul><li>Collect 100 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<ul><li>Collect 100 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Collect 20 <a href="sprout.html">Sprout</a> Tokens.</li></ul>
 </td>
 <td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>3 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>60,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -324,7 +324,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Thinking About Those Links
 </td>
 <td>
-<ul><li>Collect 100 <a href="ability-tokens.html#Token_Link">Token Magnet Tokens</a>.</li>
+<ul><li>Collect 100 <a href="ability-tokens.html#token-magnet">Token Magnet Tokens</a>.</li>
 <li>Defeat 4 <a href="spider.html">Spiders</a>.</li>
 <li>Collect 100,000 <a href="pollen.html">Pollen</a> from the <a href="spider-field.html">Spider Field</a>.</li></ul>
 </td>
@@ -334,7 +334,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Light Up The Night
 </td>
 <td>
-<ul><li>Collect 250 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li>
+<ul><li>Collect 250 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li>
 <li>Collect 10 <a href="moon-cake.html">Moon Cake</a> Tokens.</li></ul>
 </td>
 <td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>3 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>25 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -353,7 +353,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Battle For Boots
 </td>
 <td>
-<ul><li>Collect 500 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
+<ul><li>Collect 500 <a href="ability-tokens.html#keen-eye">Keen Eye Tokens</a>.</li>
 <li>Defeat 50 <a href="ant.html">Ants</a>.</li>
 <li>Defeat 4 <a href="werewolf.html">Werewolves</a>.</li></ul>
 </td>
@@ -368,7 +368,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <li>Collect 50 <a href="strawberry.html">Strawberry</a> Tokens.</li>
 <li>Collect 50 <a href="pineapple.html">Pineapple</a> Tokens.</li>
 <li>Collect 150 <a href="sweet.html">Sweet</a> Tokens.</li>
-<li>Collect 250 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
+<li>Collect 250 <a href="ability-tokens.html#swiftness">Swiftness Tokens</a>.</li>
 <li>Collect 100 <a href="sprout.html">Sprout</a> Tokens.</li></ul>
 </td>
 <td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>3 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a><br/><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>500 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -377,11 +377,11 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <td>Leon's Abili-Tour
 </td>
 <td>
-<ul><li>Collect 2,000 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
-<li>Collect 2,000 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li>
-<li>Collect 1,000 <a href="ability-tokens.html#Token_Link">Token Magnet Tokens</a>.</li>
-<li>Collect 1,000 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
-<li>Collect 250 <a href="ability-tokens.html#Honey_Gift">Honey Stash Tokens</a>.</li></ul>
+<ul><li>Collect 2,000 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
+<li>Collect 2,000 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li>
+<li>Collect 1,000 <a href="ability-tokens.html#token-magnet">Token Magnet Tokens</a>.</li>
+<li>Collect 1,000 <a href="ability-tokens.html#keen-eye">Keen Eye Tokens</a>.</li>
+<li>Collect 250 <a href="ability-tokens.html#honey-stash">Honey Stash Tokens</a>.</li></ul>
 </td>
 <td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a> (Upon receiving quest)<br/><br/>----<br/><br/><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>3 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>2 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
@@ -430,7 +430,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 </td>
 <td>
 <ul><li>Collect 25 Tokens from <a href="bean-bug.html">Bean Bugs</a>.</li>
-<li>Collect 50 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li>
+<li>Collect 50 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li>
 <li>Collect 5 <a href="blueberry.html">Blueberry</a> Tokens.</li></ul>
 </td>
 <td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>3 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>1 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -440,7 +440,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 </td>
 <td>
 <ul><li>Collect 50 Tokens from <a href="bean-bug.html">Bean Bugs</a>.</li>
-<li>Collect 50 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<li>Collect 50 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Collect 100 <a href="honey.html">Honey</a> Tokens.</li></ul>
 </td>
 <td><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>25 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>50,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -450,7 +450,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 </td>
 <td>
 <ul><li>Collect 100 Tokens from <a href="bean-bug.html">Bean Bugs</a>.</li>
-<li>Collect 100 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#swiftness">Swiftness Tokens</a>.</li>
 <li>Collect 100,000 <a href="pollen.html">Pollen</a> from the <a href="clover-field.html">Clover Field</a>.</li></ul>
 </td>
 <td><img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>3 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/><img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>3 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/><img alt="Honey" height="25" src="img/Honey.png" width="25"/>75,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -460,7 +460,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 </td>
 <td>
 <ul><li>Collect 200 Tokens from <a href="bean-bug.html">Bean Bugs</a>.</li>
-<li>Collect 200 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
+<li>Collect 200 <a href="ability-tokens.html#keen-eye">Keen Eye Tokens</a>.</li>
 <li>Match 5 Pairs in <a href="memory-match.html">Memory Match</a> Games.</li>
 <li>Collect 250,000 <a href="pollen.html">Pollen</a> from the <a href="pineapple-patch.html">Pineapple Patch</a>.</li></ul>
 </td>
@@ -471,7 +471,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 </td>
 <td>
 <ul><li>Collect 250 Tokens from <a href="bean-bug.html">Bean Bugs</a>.</li>
-<li>Collect 200 <a href="ability-tokens.html#Mark">Mark Tokens</a>.</li>
+<li>Collect 200 <a href="ability-tokens.html#mark">Mark Tokens</a>.</li>
 <li>Collect 30 Tokens from <a href="ladybug.html">Ladybugs</a>.</li>
 <li>Collect 500,000 <a href="pollen.html">Red Pollen</a>.</li></ul>
 </td>
@@ -901,11 +901,11 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 
 * He was the only traveling bear to not introduce his own [event bee](bees-event.md).
 * In the quest '**Keen Eye Feature'**, Leon said to defeat a [Werewolf](werewolf.md) instead of 3 [Spiders](spider.md).
-* The [Ability Badge](badges.md#Ability_Badge) is represented by him in the game's description.
+* The [Ability Badge](badges.md#ability-badges) is represented by him in the game's description.
 * After his spring visit, the satchels can be bought in [Pro Shop](pro-shop.md) ([Satchel](satchel.md)) and the [Mountain Top Shop](mountain-top-shop.md) ([Grand Explorer's Pack](grand-explorer-s-pack.md)).
 * During his spring visit, there was a [Ticket](ticket.md) behind Leon's RV. When Leon went away, the ticket stayed there for a little time, but now it's gone.
 * Leon uses the [Knight Animation Package](https://web.roblox.com/catalog/734338331/Knight-Animation-Package).
-* Leon says that only [Fury](fury-bee.md), [Exhausted](drowsy-bee.md), and [Music](melody-bee.md) Bees spawn [Token Magnet](ability-tokens.md#Token_Link), but [Jolted Bee](jolted-bee.md) does as well. This was fixed a few days later.
+* Leon says that only [Fury](fury-bee.md), [Exhausted](drowsy-bee.md), and [Music](melody-bee.md) Bees spawn [Token Magnet](ability-tokens.md#token-magnet), but [Jolted Bee](jolted-bee.md) does as well. This was fixed a few days later.
 * In his second visit (2018-09-10 Update) and his third visit (2019-09-28 Update), his RV had a [Flag of Phoenix](https://en.wikipedia.org/wiki/Flag_of_Phoenix) bumper sticker on the back.
 * During his first visit, Leon was shown to be wearing the [Grand Explorer's Pack](grand-explorer-s-pack.md), which he gave at the very end of his quests. During his second visit, he was shown to be wearing both the Grand Explorer's Pack and [Grand Explorer's Striders](grand-explorer-s-striders.md), which he gave at the end of his quests.
 * Leon gives 48 [Tickets](ticket.md) throughout all his quests with the ticket token that was behind the RV.
@@ -916,9 +916,9 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 * He and [Silly Bee](silly-bee.md) were the only NPCs to give an Accessory.
 * It was hinted that Leon is from Arizona, this is from the [Code](codes.md) "**Arizona**", and the City of Arizona flag that was on his RV the second and the third visit.
 * During the quests in his third visit, it is revealed that the reason he had Bean Bugs was that he was taking them to Orlando for an unknown reason.
-* In the quest '**Total Keen Eye'**, Leon said to collect 200 [Keen Eye Tokens](ability-tokens.md#Focus) before you received the quest, but he didn't say to collect 200 Keen Eye Tokens after you received the quest.
+* In the quest '**Total Keen Eye'**, Leon said to collect 200 [Keen Eye Tokens](ability-tokens.md#keen-eye) before you received the quest, but he didn't say to collect 200 Keen Eye Tokens after you received the quest.
 * For the '**Total Keen Eye'** quest, after you finish the dialogue with Leon, a [Memory Match](memory-match.md) game will start automatically for free.
-* He stated only [Starter Bee](starter-bee.md) doesn't generate tokens, but [Valor Bee](valor-bee.md) doesn't as well, even though both of them can generate [Rally tokens](ability-tokens.md#Inspire) when they are [blessed](blessed-bee.md).
+* He stated only [Starter Bee](starter-bee.md) doesn't generate tokens, but [Valor Bee](valor-bee.md) doesn't as well, even though both of them can generate [Rally tokens](ability-tokens.md#rally) when they are [blessed](blessed-bee.md).
 * To complete every quest on his third visit, you must collect 3835 tokens from Bean Bugs.
 * It was possible for his trapped Bean Bug to jump out of its cage.
   * It was also possible for the player to go in and out of the Bean Bug's cage.

@@ -150,7 +150,7 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
 
 
 * Coconut [Field Winds](field-wind.md) can be obtained through the [Wind Shrine](wind-shrine.md) or [codes](codes.md). They have a base of +20% Instant Coconut Field Conversion and give +5% Instant Coconut Field Conversion and +10% Coconut Field pollen for each stack. Coconut Field Winds can stack up to a total of 15 times.
-* Using the [Coconut Dispenser](coconut-dispenser.md) will always give Coconut [Field Boost](field-boost.md) x1 (if the player has [Coconut Badge](badges.md#Coconut_Badges) cadet or higher), along with coconuts depending on the player's badge.
+* Using the [Coconut Dispenser](coconut-dispenser.md) will always give Coconut [Field Boost](field-boost.md) x1 (if the player has [Coconut Badge](badges.md#coconut-badges) cadet or higher), along with coconuts depending on the player's badge.
 * Equipping the [Tropical Sneakers](tropical-sneakers.md) grants x1.15 Coconut Field pollen.
 * Equipping the [Tropic Husk Girdle](tropic-husk-girdle.md) grants x1.1 Coconut Field pollen.
 
@@ -161,7 +161,7 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
   * Gumaden10T (Gave Coconut Field Boost x1 and Coconut Field Winds x3 + other stuff)
   * DarzethDoodads (Coconut Field Code Buff + other stuff).
   * FrozenBugReboot (Coconut Field Code Buff and Coconut Field Boost x4 + other stuff
-  * Purchasing a Coconut Field [Market Boost](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md) will give x1.5 Coconut [Field Capacity](field-capacity.md), x1.25 Coconut Field Pollen, x2.5 Pollen from Coconuts, and x1.1 [White Pollen](system-page.md#White_Pollen).
+  * Purchasing a Coconut Field [Market Boost](buffs-debuffs.md#from-areas) from the [Boost Market](boost-market.md) will give x1.5 Coconut [Field Capacity](field-capacity.md), x1.25 Coconut Field Pollen, x2.5 Pollen from Coconuts, and x1.1 [White Pollen](system-page.md#white-pollen).
   * Mocito100T (Gave Coconut Field Boost x2 and Coconut Field Capacity x2 + other stuff).
 
 ## Trivia
@@ -172,7 +172,7 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
   * Furthermore, this field is the only triple-flower field dominated by white flowers.
 * Under the coconut tree opposite of the cave and closest to [Mrs. Petalita](mrs-petalita.md), there is a coconut token that can be collected to give 10 coconuts.
 * This and the Pepper Patch are the only fields where sprouts cannot naturally appear or be planted with the [Special Sprout Summoner](special-sprout-summoner.md).
-* Like the [Pepper Badge](badges.md#Pepper_Badge), the [Coconut Badge](badges.md#Coconut_Badge) requires more pollen collected than the other field badges. For example, the cadet badge for the Coconut Field requires 50,000,000 (50 million) pollen, compared to the normal requirement of 250,000 (250 thousand) pollen.
+* Like the [Pepper Badge](badges.md#pepper-badges), the [Coconut Badge](badges.md#coconut-badges) requires more pollen collected than the other field badges. For example, the cadet badge for the Coconut Field requires 50,000,000 (50 million) pollen, compared to the normal requirement of 250,000 (250 thousand) pollen.
 * It is possible to gather pollen from this field without 35 [bees](bees.md) from the ledge facing the [Ticket Tent](ticket-tent.md).
   * Players can also collect from the field by going outside the map and finding the back of the Ticket Tent. Jumping on the Ticket Tent with enough jump height will reach the field, allowing bees to farm.
 * The Coconut Dispenser used to boost this field differently based on the player's Coconut Badge, with the Junior badge giving no boost, Cadet giving a +100% pollen bloom, Hotshot giving a +200% pollen bloom, and anything Ace and above giving a +300% pollen bloom. After the Beesmas 2019 update, the Coconut Dispenser will always provide a +100% pollen bloom, regardless of the player's Coconut Badge.
@@ -220,5 +220,5 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

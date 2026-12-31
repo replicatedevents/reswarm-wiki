@@ -692,7 +692,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>25</b>
 </td>
-<td><img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
+<td><img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
 </td></tr>
 <tr>
 <td>30
@@ -717,7 +717,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>50</b>
 </td>
-<td><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<td><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>55
@@ -742,7 +742,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>75</b>
 </td>
-<td><img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<td><img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>80
@@ -757,7 +757,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>90
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </td></tr>
 <tr>
 <td>95
@@ -767,7 +767,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>100</b>
 </td>
-<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td>105
@@ -867,12 +867,12 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>195
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </td></tr>
 <tr>
 <td><b>200</b>
 </td>
-<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td>205
@@ -947,7 +947,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>275</b>
 </td>
-<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
+<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>1 <a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>280
@@ -972,7 +972,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>300</b>
 </td>
-<td><img alt="Brown Cub" height="25" src="img/Brown_Cub.png" width="25"/>1 <a href="cub-buddy.html#Skins"><span class="color-template color-template-brown-cub color-template-background-clip">Brown Cub</span></a>
+<td><img alt="Brown Cub" height="25" src="img/Brown_Cub.png" width="25"/>1 <a href="cub-buddy.html#skins"><span class="color-template color-template-brown-cub color-template-background-clip">Brown Cub</span></a>
 </td></tr>
 <tr>
 <td>305
@@ -987,7 +987,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>315
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
 </td></tr>
 <tr>
 <td>320
@@ -1017,7 +1017,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>340
 </td>
-<td><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<td><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>345
@@ -1067,7 +1067,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>390
 </td>
-<td><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<td><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>395
@@ -1077,7 +1077,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>400</b>
 </td>
-<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td>405
@@ -1102,7 +1102,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>425</b>
 </td>
-<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>430
@@ -1117,7 +1117,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>440
 </td>
-<td><img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
+<td><img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>1 <a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
 </td></tr>
 <tr>
 <td>444
@@ -1147,7 +1147,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>465
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
 </td></tr>
 <tr>
 <td>470
@@ -1177,7 +1177,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>495
 </td>
-<td><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<td><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </td></tr>
 <tr>
 <td><b>500</b>
@@ -1207,7 +1207,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>525
 </td>
-<td><img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<td><img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>530
@@ -1262,7 +1262,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td>580
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
 </td></tr>
 <tr>
 <td>585
@@ -1282,7 +1282,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>600</b>
 </td>
-<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td><b>650</b>
@@ -1292,7 +1292,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>700</b>
 </td>
-<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td><b>750</b>
@@ -1302,7 +1302,7 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 <tr>
 <td><b>800</b>
 </td>
-<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td><b>1000</b>
@@ -1412,7 +1412,7 @@ Looks like it's been over an hour since I gave you your last quest. Talk to me a
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Smooth Dice" height="25" src="img/Smooth_Dice.png" width="25"/>5 <a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a><br/>
 <img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>25 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
 Access to the <a href="stockings.html">Stockings</a>
@@ -1526,7 +1526,7 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> (20% chance)<br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a> (20% chance)<br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (2% chance)
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (2% chance)
 </p>
 </td></tr></tbody></table>
 
@@ -1558,7 +1558,7 @@ These quests had a 4-hour cooldown in between quests, as opposed to the current 
 
 * Before the 2020-04-19 Update, Ted's quests only focused on a single [Field](fields.md) and were scaled relative to the number of bees in the player's hive.
 * Prior to the 2018-09-10 update, Ted gave a "daily" quest every 16 hours. However, after the 2018-09-10 update, it changed to 4 hours. After the 2020-04-19 update, he gave a quest every hour.
-* There is a [Royal Serums](royal-serum.md) token on a hill behind Ted. The player can reach it by having high [Jump Power](system-page.md#Jump_Power) or by using the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) and glide down to it from the top of the [Blue HQ](blue-hq.md) roof.
+* There is a [Royal Serums](royal-serum.md) token on a hill behind Ted. The player can reach it by having high [Jump Power](system-page.md#jump-power) or by using the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) and glide down to it from the top of the [Blue HQ](blue-hq.md) roof.
 * He is one of the three permanent Bears that can be found in the [Starter Zone](starter-zone.md), the others being [Honey Bear](honey-bear.md) and [Miss Buttercup](miss-buttercup.md).
 * Ted, [Chef Penny](chef-penny.md), and Honey Bear are the only three bears with infinite quests.
   * Ted is typically the first bear to start giving endless quests for new players. He is also one of the six quest givers that give repeating quests.

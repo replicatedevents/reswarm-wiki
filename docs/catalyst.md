@@ -15,7 +15,7 @@ COOLDOWN
 
 10 minutes
 
-**Catalyst** are an inventory item that was added in the 2018-11-25 update. When used, it grants +10% [Instant Conversion](system-page.md#Instant_Conversion) and x1.25 [Convert Rate](system-page.md#Convert_Rate) for 10 minutes when activated. Using another **Catalyst** will not stack them, but will reset the timer. **Catalyst** can also be used for crafting other accessories or items. Using a [Mega Smoothie](mega-smoothie.md) will override the buff.
+**Catalyst** are an inventory item that was added in the 2018-11-25 update. When used, it grants +10% [Instant Conversion](system-page.md#instant-conversion) and x1.25 [Convert Rate](system-page.md#convert-rate) for 10 minutes when activated. Using another **Catalyst** will not stack them, but will reset the timer. **Catalyst** can also be used for crafting other accessories or items. Using a [Mega Smoothie](mega-smoothie.md) will override the buff.
 
 ## Ways to Obtain
 
@@ -25,7 +25,7 @@ COOLDOWN
 * As a potential match from all [Memory Matches](memory-match.md).
 * The [Stick Bug Challenge](stick-bug-challenge.md) includes other sources of **Catalyst** on top of rewarding **Catalyst** upon completion:
   * Stick Bug can drop **Catalyst**.
-  * [Defense Totems](stick-bug-challenge.md#Defense_Totem) can drop **Catalyst**.
+  * [Defense Totems](stick-bug-challenge.md#defense-totem) can drop **Catalyst**.
 * Redeeming certain valid [Codes](codes.md).
 * As a Stack Reward for adding certain [Stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):
   * Honey Bee Bear rewards 1 **Catalyst**.
@@ -39,13 +39,13 @@ COOLDOWN
 
 ### Drops
 
-* As a drop from the [Armored Aphid](aphid.md#Armored_Aphid), [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), and the [Coconut Crab](coconut-crab.md).
+* As a drop from the [Armored Aphid](aphid.md#armored-aphid), [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), and the [Coconut Crab](coconut-crab.md).
 * As a rare drop from a [scorpion](scorpion.md) and the [spider](spider.md).
 * Farming in the [Pineapple Patch](pineapple-patch.md) and the [Spider Field](spider-field.md) may rarely yield **Catalyst**.
   * Harvesting [leaves](leaves.md) in those fields may also yield **Catalyst**
 * As a rare drop from [sprouts](sprout.md) (the odds increase depending on the rarity of the sprout and if the sprout is in the Pineapple Patch).
-* As a drop from [Stick Bug](stick-bug.md), [stick nymphs](stick-nymph.md), or [defense totems](stick-bug-challenge.md#Defense_Totem).
-* As a drop from a [Jolly Gifts](ability-tokens.md#Festive_Gift) (if [Jolly Bee](jolly-bee.md) is [blessed](blessed-bee.md)) or [Jolly Zone](ability-tokens.md#Festive_Mark).
+* As a drop from [Stick Bug](stick-bug.md), [stick nymphs](stick-nymph.md), or [defense totems](stick-bug-challenge.md#defense-totem).
+* As a drop from a [Jolly Gifts](ability-tokens.md#jolly-gifts) (if [Jolly Bee](jolly-bee.md) is [blessed](blessed-bee.md)) or [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a rare gift from a [cub buddy](cub-buddy.md).
 * As a drop from [planters](planter.md).
   * Planters in [Pineapple Patch](pineapple-patch.md) may drop **Catalyst**.
@@ -73,7 +73,7 @@ COOLDOWN
 ### Token Locations
 
 * There is an **Catalyst** token in the bottom left corner of [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md).
-* Right beside [Night Memory Match](memory-match.md#Night_Memory_Match) inside the [Bear Gate](bear-gate.md).
+* Right beside [Night Memory Match](memory-match.md#night-memory-match) inside the [Bear Gate](bear-gate.md).
 * There is an **Catalyst** token in the tunnel that can be accessed through the hole above the [Coconut Dispenser](coconut-dispenser.md).
 
 ## Crafting Uses
@@ -154,7 +154,7 @@ Total required for all single-purchase items: 480 **Catalyst**
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>9,999 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>50 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
-<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
+<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
 </p>
 </td>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="nectar-visor.html"><img alt="Nectar Visor" data-image-key="Honey_Mask.png" data-image-name="Honey Mask.png" data-relevant="1" height="80" src="img/Honey_Mask.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="nectar-visor.html">Nectar Visor</a>
@@ -185,7 +185,7 @@ Total required for all single-purchase items: 480 **Catalyst**
 </div></td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="1,500,000,000">1.5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Spirit Petal" height="25" src="img/Spirit_Petal.png" width="25"/>1 <a href="spirit-petal.html"><span class="color-template color-template-spirit-petal color-template-background-clip">Spirit Petal</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>25 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </p>
 </td>
@@ -238,7 +238,7 @@ Total required for all single-purchase items: 480 **Catalyst**
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -258,7 +258,7 @@ Total required for all single-purchase items: 480 **Catalyst**
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

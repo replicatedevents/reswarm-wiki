@@ -40,14 +40,14 @@ Melody Bee likes the [Clover Field](clover-field.md) and the [Dandelion Field](d
 
 * Collects 16 [Pollen](pollen.md) in 4 seconds.
 * Makes 240 [Honey](honey.md) in 4 seconds.
-* +15% [Movespeed](stats.md#Speed), +6 [Gather Amount](stats.md#Gather_Amount), +160 [Convert Amount](system-page.md#Convert_Amount).
-* 🌟[Blessed Hive Bonus](blessed-bee.md): +25% [Pollen From Bee Gathering](system-page.md#Bee_Gather_Pollen).
+* +15% [Movespeed](stats.md#speed), +6 [Gather Amount](stats.md#gather-amount), +160 [Convert Amount](system-page.md#convert-amount).
+* 🌟[Blessed Hive Bonus](blessed-bee.md): +25% [Pollen From Bee Gathering](system-page.md#bee-gather-pollen).
 
 ### Abilities
 
-* <img alt="Crescendo" src="img/Melody.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Crescendo](ability-tokens.md#Melody)** Grants +100% [Critical Power](system-page.md#Critical_Power) for 30 seconds. Critical Power increases the pollen and damage of critical hits.
-* <img alt="Keen Eye" src="img/Focus.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Keen Eye](ability-tokens.md#Focus)** Grants +3% [Critical Chance](system-page.md#Critical_Chance) for 20 seconds. Stacks up to 10 times. Critical hits increase pollen and damage by 100%.
-* <img alt="Token Magnet" src="img/Token_Link.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Token Magnet](ability-tokens.md#Token_Link)** Collects all other [Ability Tokens](ability-tokens.md), granting 25 [Honey](honey.md) (+10 per Level) per token collected.
+* <img alt="Crescendo" src="img/Melody.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Crescendo](ability-tokens.md#crescendo)** Grants +100% [Critical Power](system-page.md#critical-power) for 30 seconds. Critical Power increases the pollen and damage of critical hits.
+* <img alt="Keen Eye" src="img/Focus.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Keen Eye](ability-tokens.md#keen-eye)** Grants +3% [Critical Chance](system-page.md#critical-chance) for 20 seconds. Stacks up to 10 times. Critical hits increase pollen and damage by 100%.
+* <img alt="Token Magnet" src="img/Token_Link.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Token Magnet](ability-tokens.md#token-magnet)** Collects all other [Ability Tokens](ability-tokens.md), granting 25 [Honey](honey.md) (+10 per Level) per token collected.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -309,23 +309,23 @@ Melody Bee likes the [Clover Field](clover-field.md) and the [Dandelion Field](d
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>5%
 </td><td>0.625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -355,7 +355,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This is the only non-blue bee to like blueberries.
 * Melody Bee and [Jolted Bee](jolted-bee.md) have the same skin pattern.
 * This is the only bee that generates a melody token without Beequips.
-* A [Special Jelly](royal-serum.md#Specific_Bee_Jelly) that changes a bee into a Melody Bee could be obtained by opening the Funky Gift Box during the Beesmas 2019 event. However, as the event has ended, the jelly was unobtainable until the Beesmas 2020 event where it could be purchased in the Beesmas Tree Bundle along with 5 [Jolly Beans](jolly-bean.md), and a [Beesmas Tree Hat](beesmas-tree-hat.md) [Beequip](beequip.md). During Beesmas Summer 2024, this jelly could be obtained from the Percussive Bundle in Santa Claws's Catalog.
+* A [Special Jelly](royal-serum.md#specific-bee-serum-variants) that changes a bee into a Melody Bee could be obtained by opening the Funky Gift Box during the Beesmas 2019 event. However, as the event has ended, the jelly was unobtainable until the Beesmas 2020 event where it could be purchased in the Beesmas Tree Bundle along with 5 [Jolly Beans](jolly-bean.md), and a [Beesmas Tree Hat](beesmas-tree-hat.md) [Beequip](beequip.md). During Beesmas Summer 2024, this jelly could be obtained from the Percussive Bundle in Santa Claws's Catalog.
   * The Melody Bee Egg could be obtained from the Musical Mega-Bundle during Beesmas Winter 2024.
 
 <table class="mw-collapsible mw-collapsed NavTable">

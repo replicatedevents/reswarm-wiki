@@ -15,7 +15,7 @@ Datamined information: How many Moon Amulets needed to max out its quality. — 
 
 The **Moon Amulet** is an [amulet](amulet.md) created by spending 100 [Moon Cakes](moon-cake.md) at the [Moon Amulet Generator](moon-amulet-generator.md).
 
-This amulet grants [buffs](buffs-debuffs.md) to the owner and allows the player to walk on the moon-shaped platforms (located at the back of Madame Velvet’s Shop, in the [Diamond Room](obstacle-courses.md#Diamond_Room), and at the [30 Bee Zone Obby](bear-gate.md)) at [night](day-night-cycle.md).
+This amulet grants [buffs](buffs-debuffs.md) to the owner and allows the player to walk on the moon-shaped platforms (located at the back of Madame Velvet’s Shop, in the [Diamond Room](obstacle-courses.md#diamond-room), and at the [30 Bee Zone Obby](bear-gate.md)) at [night](day-night-cycle.md).
 
 The quality of the amulet increases linearly with the number of Moon Amulets the player has generated, up to 40 amulets, where its quality is maxed.
 
@@ -29,7 +29,7 @@ If the player has maxed out their capacity buff, the message will instead say:
 
 ## Possible Buffs
 
-*For more information on how amulets generate, see [Amulet#Generation](amulet.md#Generation).*
+*For more information on how amulets generate, see [Amulet#Generation](amulet.md#generation).*
 
 <table class="article-table">
 <tbody><tr>
@@ -44,7 +44,7 @@ If the player has maxed out their capacity buff, the message will instead say:
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+25,000 - +250,000<br/>Intervals of 25,000
 </td>
@@ -53,7 +53,7 @@ If the player has maxed out their capacity buff, the message will instead say:
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Ticket_Chance">Ticket Chance</a>
+<td><a href="system-page.html#ticket-chance">Ticket Chance</a>
 </td>
 <td>+1% - +5%<br/>Intervals of 1%
 </td>
@@ -62,7 +62,7 @@ If the player has maxed out their capacity buff, the message will instead say:
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Movement_Collection">Movement Collection</a>
+<td><a href="system-page.html#movement-collection">Movement Collection</a>
 </td>
 <td>+1 - +3<br/>Intervals of 1
 </td>
@@ -71,14 +71,14 @@ If the player has maxed out their capacity buff, the message will instead say:
 <tr>
 <td rowspan="2">Select 1
 </td>
-<td><a href="system-page.html#Bond_From_Treats">Bond From Sweets</a>
+<td><a href="system-page.html#bond-from-sweets">Bond From Sweets</a>
 </td>
 <td>+3% - +10%<br/>Intervals of 1%
 </td>
 <td>50%
 </td></tr>
 <tr>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+20% - +50%<br/>Intervals of 1%
 </td>
@@ -87,49 +87,49 @@ If the player has maxed out their capacity buff, the message will instead say:
 <tr>
 <td rowspan="7">Select 1
 </td>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+1% - +5%<br/>Intervals of 1%
 </td>
 <td>14.2857%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a>
+<td><a href="system-page.html#honey-per-pollen">Honey Per Pollen</a>
 </td>
 <td>+2% - +8%<br/>Intervals of 1%
 </td>
 <td>14.2857%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Conversion">Instant Conversion</a>
+<td><a href="system-page.html#instant-conversion">Instant Conversion</a>
 </td>
 <td>+1% - +5%<br/>Intervals of 1%
 </td>
 <td>14.2857%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+5% - +12%<br/>Intervals of 1%
 </td>
 <td>14.2857%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+10% - +20%<br/>Intervals of 1%
 </td>
 <td>14.2857%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>
+<td><a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>
 </td>
 <td>+10% - +25%<br/>Intervals of 1%
 </td>
 <td>14.2857%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pineapple_Patch_Pollen">Pineapple Patch Pollen</a>
+<td><a href="system-page.html">Pineapple Patch Pollen</a>
 </td>
 <td>+50% - +150%<br/>Intervals of 1%
 </td>
@@ -2272,7 +2272,7 @@ Show/hide tables
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -2292,7 +2292,7 @@ Show/hide tables
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

@@ -40,17 +40,17 @@ Prism Bee likes the [Coconut Field](coconut-field.md) and the [Spider Field](spi
 
 * Collects 18 [Pollen](pollen.md) in 4 seconds.
 * Makes 144 [Honey](honey.md) in 2.72 seconds.
-* +4 [Attack](stats.md#Attack), +8 [Gather Amount](stats.md#Gather_Amount), +16% [Movespeed](stats.md#Speed), +32% Convert Speed, +64 [Convert Amount](system-page.md#Convert_Amount), +128% [Energy](energy.md).
+* +4 [Attack](stats.md#attack), +8 [Gather Amount](stats.md#gather-amount), +16% [Movespeed](stats.md#speed), +32% Convert Speed, +64 [Convert Amount](system-page.md#convert-amount), +128% [Energy](energy.md).
 * 🌟 [Blessed Hive Bonus](blessed-bee.md): +15% Zone Duration.
 
 ### Abilities
 
-* <img alt="Pollen Zone+" src="img/Pollen_Mark+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Zone+](ability-tokens.md#Mark)** Zones a large random area on the [Field](fields.md) for 8 seconds (+0.25s per Level) that increases all pollen by 50% while that player stands in it. Stacks up to 3 times.
-* <img alt="Prism Snare" src="img/Triangulate.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Prism Snare](ability-tokens.md#Triangulate)** Draws a triangle between the player, the bee, and the token. After 3s, it collects [Ability tokens](ability-tokens.md) and 10 pollen (+2 per Level) from all [Flowers](flowers.md) inside. All Zones within the triangle increase the pollen by 50%.
+* <img alt="Pollen Zone+" src="img/Pollen_Mark+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Zone+](ability-tokens.md#mark)** Zones a large random area on the [Field](fields.md) for 8 seconds (+0.25s per Level) that increases all pollen by 50% while that player stands in it. Stacks up to 3 times.
+* <img alt="Prism Snare" src="img/Triangulate.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Prism Snare](ability-tokens.md#prism-snare)** Draws a triangle between the player, the bee, and the token. After 3s, it collects [Ability tokens](ability-tokens.md) and 10 pollen (+2 per Level) from all [Flowers](flowers.md) inside. All Zones within the triangle increase the pollen by 50%.
   * If the triangle contains a Pollen Zone, it gains x2 White pollen.
   * If the triangle contains a Honey Zone or Jolly Zone, it gains 50% instant conversion.
   * If the triangle contains a Sniper Zone, it always deals critical hits.
-* <img alt="Zone Surge" src="img/Mark_Surge.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Zone Surge](ability-tokens.md#Mark_Surge)** Causes all of the player's active Zones to collect 7 Pollen (+10% per Level) from all flowers in their radius. Extends the duration of the Zones by 1s (+0.1s per Level). Each mark can perform up to 5 surges.
+* <img alt="Zone Surge" src="img/Mark_Surge.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Zone Surge](ability-tokens.md#zone-surge)** Causes all of the player's active Zones to collect 7 Pollen (+10% per Level) from all flowers in their radius. Extends the duration of the Zones by 1s (+0.1s per Level). Each mark can perform up to 5 surges.
   * When a Honey Zone or Jolly Zone surges, the Pollen is Instantly Converted.
   * When a Sniper Zone surges, it always does Critical Hits.
 
@@ -314,23 +314,23 @@ Prism Bee likes the [Coconut Field](coconut-field.md) and the [Spider Field](spi
 </td><td>Base Probability
 </td><td>Probability of getting a particular mythic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>0.1%
 </td><td>0.01667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>1%
 </td><td>0.16667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>5%
 </td><td>0.83333%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>100%
 </td><td>16.66667%
 </td></tr><tr>
@@ -364,7 +364,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Prism Bee, [Inferno Bee](inferno-bee.md), [Sniper Bee](sniper-bee.md) and [Jester Bee](jester-bee.md) emit light when they are blessed.
 * Prism Bee shares similar color schemes with [Valor Bee](valor-bee.md).
 * Prism Snare is Chicken's favorite ability, due to the fact that he thinks it's satisfying.
-* Zone Surge token is considered by the game as "mark" token despite what the ability does doesn't create mark like what all other mark tokens do. This means the collection of Zone Surge token counts toward some quests, [Honey Spill passive ability](passive-abilities.md#Coin_Scatter), and anything that requires the collection of "mark" tokens.
+* Zone Surge token is considered by the game as "mark" token despite what the ability does doesn't create mark like what all other mark tokens do. This means the collection of Zone Surge token counts toward some quests, [Honey Spill passive ability](passive-abilities.md#honey-spill), and anything that requires the collection of "mark" tokens.
   * Prism Snare, however, is not considered as "mark" ability token.
   * In a similar fashion, Fluff Balls ([Fluffy Bee](fluffy-bee.md)'s ability token), Blast Sync ([Azure Bee](azure-bee.md) and [Scarlet Bee](scarlet-bee.md)'s ability token) are not considered "bomb" ability tokens, and Honey Zone isn't considered as "honey" token.
 

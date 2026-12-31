@@ -100,7 +100,7 @@ Bugapults' level can range from 11 to 22 depending on the current round of the M
 * Bugapults aim either at the player or randomly and have a delay on attacking whenever they ascend. Because of this, moving to the side after they fire a gear will often result in Bugapults missing their attack.
 * Bugapults will always shoot straight at where they are facing so you can avoid their attacks simply by not being in front of them.
 * Stand near the Bugapults, this allows your bees to lock on to the Bugapults and quickly deal damage.
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Bugapults often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Bugapults at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Bugapults often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Bugapults at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
 
 ## Trivia
 
@@ -119,17 +119,17 @@ Bugapults' level can range from 11 to 22 depending on the current round of the M
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -149,7 +149,7 @@ Bugapults' level can range from 11 to 22 depending on the current round of the M
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <strong class="mw-selflink selflink">Bugapult</strong> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -161,5 +161,5 @@ Bugapults' level can range from 11 to 22 depending on the current round of the M
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

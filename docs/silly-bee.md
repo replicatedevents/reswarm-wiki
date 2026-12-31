@@ -49,7 +49,7 @@ Note that all dialogue is written as-is, with all misspellings and grammar mista
 
 ## 2025 Beesmas - Silly Bee's Apology
 
-Silly Bee did not have a quest for Beesmas 2025. Instead, if the player completed [Santa Claws's Beesmas 2025 questline](santa-claws.md#2025) and talks to him after the 2026-06-08 update, he will give them the Silly Bee's Apology item.
+Silly Bee did not have a quest for Beesmas 2025. Instead, if the player completed [Santa Claws's Beesmas 2025 questline](santa-claws.md#2025-quests) and talks to him after the 2026-06-08 update, he will give them the Silly Bee's Apology item.
 
 <table class="mw-collapsible mw-collapsed article-table">
 <tbody><tr>
@@ -195,8 +195,8 @@ This was removed from the game.
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>84 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>13 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Eviction" height="25" src="img/Eviction.png" width="25"/>800 <a href="eviction.html"><span class="color-template color-template-eviction">Evictions</span></a><br/>
-<img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/> 1 <a href="royal-serum.html#Royal_Jelly_Variants">Buzzy Bee Serum</a><br/>
-<img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/> 3 <a href="royal-serum.html#Royal_Jelly_Variants">Suds Bee Serum</a><br/>
+<img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/> 1 <a href="royal-serum.html#specific-bee-serum-variants">Buzzy Bee Serum</a><br/>
+<img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/> 3 <a href="royal-serum.html#specific-bee-serum-variants">Suds Bee Serum</a><br/>
 <span typeof="mw:Error mw:File"></span> Beesmas Overachiever Badge (if not awarded yet)
 </p>
 </td></tr></tbody></table>
@@ -230,7 +230,7 @@ Nice. You did it, nice. That was sorta hard. Well... uhh... Ok I guess this is i
 
 * Silly Bee originated from [Mah\_Bucket's](https://roblox.fandom.com/wiki/Player:Mah_Bucket) fan-event called "Beesmas", which [Re://:Swarm](re-swarm.md) participated in.
 * Silly Bee is the only NPC to own two different NPC pads for itself, the other being behind the Global Top Battlers Leaderboard near Bambo. However, it was removed during Beesmas 2019.
-  * During Beesmas 2018, Silly Bee also gave the player a quest after they obtained the first [Beesmas Badge](badges.md#Unobtainable) (Beesmas Believer) from [Santa Claws](santa-claws.md).
+  * During Beesmas 2018, Silly Bee also gave the player a quest after they obtained the first [Beesmas Badge](badges.md#unobtainable) (Beesmas Believer) from [Santa Claws](santa-claws.md).
 * Silly Bee is the only NPC to have deliberate grammatical errors, typos and misspellings in their dialogue.
 * Silly Bee is one of the two NPCs that rewards an Accessory as a reward for completing his quests, along with [Leon](leon.md).
 * Silly Bee is actually a [Roblox Hat](https://www.roblox.com/catalog/17735318/Bubble-Bee-Man).
@@ -242,7 +242,7 @@ Nice. You did it, nice. That was sorta hard. Well... uhh... Ok I guess this is i
 * After the 2019-02-01 Update, there is a royal serum token in front of Silly Bee and an enzyme token on the other side of the platform where one of the [present](gift-box.md) tokens was previously located.
 * Regarding the quests needed to get completed, including Santa Claws's quests, the five Blessed Crimson Captain Bee quests, the five Blessed Cobalt Captain Bee quests, and [Professor Buck's](professor-buck.md) quests to get the translators for delivering the presents, you needed to complete at least 100 quests in total in order to complete Silly Bee’s Beesmas 2018 quest (B.B.M. Mission).
 * During Beesmas 2018, if the player tried to talk to Silly Bee before making a present with Santa Claws, he would say to come back later when they have made a present with Santa Claws, meaning they would need to earn the first Beesmas 2018 Badge (Beesmas Beeliever) before being able to start his quest.
-* Silly Bee’s quest during Beesmas 2019 (B.B.M's Ornament) was originally planned to require the player to pop 3,333 [Bubbles](passive-abilities.md#Gathering_Bubbles), but this got changed before the release of the quest since Chicken thought it would be a "great meme."
+* Silly Bee’s quest during Beesmas 2019 (B.B.M's Ornament) was originally planned to require the player to pop 3,333 [Bubbles](passive-abilities.md#foam-trail), but this got changed before the release of the quest since Chicken thought it would be a "great meme."
 * He is the only quest giver that is solid.
 * When finishing his Beesmas 2020 quest, he says that you can use the Naughty List every 22 hours, but you can actually use it every 8 hours.
 * He is the NPC that gives the least and most amount of Honey when finishing a quest (14 and 40,023,627,477,283 respectively).

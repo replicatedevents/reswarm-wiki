@@ -40,13 +40,13 @@ Fury Bee likes the [Rose Field](rose-field.md), the [Spider Field](spider-field.
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 80 [Honey](honey.md) in 4 seconds.
-* +4 [Attack](stats.md#Attack), +10% [Movespeed](stats.md#Speed).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +10% [Bee Attack](system-page.md#Bee_Attack).
+* +4 [Attack](stats.md#attack), +10% [Movespeed](stats.md#speed).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +10% [Bee Attack](system-page.md#bee-attack).
 
 ### Abilities
 
-* <img alt="Fury" src="img/Rage.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fury](ability-tokens.md#Rage)** Grants your [Bees](bees.md) +1 attack for 45s. Stacks up to 4 times.
-* <img alt="Token Magnet" src="img/Token_Link.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Token Magnet](ability-tokens.md#Token_Link)** Collects all other [Ability Tokens](ability-tokens.md) (except for other token magnets), granting 25 honey (+10 per Level) per token collected.
+* <img alt="Fury" src="img/Rage.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fury](ability-tokens.md#fury)** Grants your [Bees](bees.md) +1 attack for 45s. Stacks up to 4 times.
+* <img alt="Token Magnet" src="img/Token_Link.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Token Magnet](ability-tokens.md#token-magnet)** Collects all other [Ability Tokens](ability-tokens.md) (except for other token magnets), granting 25 honey (+10 per Level) per token collected.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -376,23 +376,23 @@ Fury Bee likes the [Rose Field](rose-field.md), the [Spider Field](spider-field.
 </td><td>Base Probability
 </td><td>Probability of getting a particular epic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>2.5%
 </td><td>0.22727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>30%
 </td><td>2.72727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>79%
 </td><td>7.18182%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -419,9 +419,9 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
   * This bee is also the only non-[Event bee](bees-event.md) to do so.
 * Fury Bee and [Inferno Bee](inferno-bee.md) are the only bees that can produce rage tokens.
 * Fury Bee has three different skin colors, similar to [Newborn Bee](newborn-bee.md). When blessed, it only has two different skin colors, while blessed Newborn Bee maintains this trait.
-* A [Special Jelly](royal-serum.md#Specific_Bee_Jelly) that changes a bee into a Fury Bee could be obtained by giving [Bambo](bambo.md) a [Gift Box](gift-box.md) during the Beesmas 2018 event (no longer obtainable).
-* The [Fury Aphid](aphid.md#Rage_Aphid) and blessed Inferno Bee has a similar color scheme to Fury Bee's blessed form.
-* This is one of the only bees that can have an extra ability from [Beequips](beequip.md) (specifically [Crescendo](ability-tokens.md#Melody) from the [Toy Horn](toy-horn.md) Beequip).
+* A [Special Jelly](royal-serum.md#specific-bee-serum-variants) that changes a bee into a Fury Bee could be obtained by giving [Bambo](bambo.md) a [Gift Box](gift-box.md) during the Beesmas 2018 event (no longer obtainable).
+* The [Fury Aphid](aphid.md#fury-aphid) and blessed Inferno Bee has a similar color scheme to Fury Bee's blessed form.
+* This is one of the only bees that can have an extra ability from [Beequips](beequip.md) (specifically [Crescendo](ability-tokens.md#crescendo) from the [Toy Horn](toy-horn.md) Beequip).
 * The ability could previously stack up to only 3 times.
 * The blue counterpart for this bee is [Glacier Bee](glacier-bee.md).
 * Fury Bee's face is drawn slightly different on the Fury token.

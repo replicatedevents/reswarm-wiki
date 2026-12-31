@@ -40,16 +40,16 @@ Polliwog Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Stump Fi
 
 * Collects 10 [Pollen](pollen.md) in 6 seconds.
 * Makes 120 [Honey](honey.md) in 4 seconds.
-* +40 [Convert Amount](system-page.md#Convert_Amount), -20% [Movespeed](stats.md#Speed), -50% Gather Speed, and [Energy](energy.md).
+* +40 [Convert Amount](system-page.md#convert-amount), -20% [Movespeed](stats.md#speed), -50% Gather Speed, and [Energy](energy.md).
 * 🌟[Blessed Hive Bonus](blessed-bee.md): +25% [Bubble](bubble.md) Duration
 
 ### Abilities
 
-* <img alt="Blue Bloom" src="img/Blue_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Bloom](ability-tokens.md#Blue_Boost)** Grants x1.2 pollen from Blue [Flowers](flowers.md) for 15 seconds. Stacks up to 10 times.
-* <img alt="Call Frog" src="img/Summon_Frog.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Call Frog](ability-tokens.md#Summon_Frog)** Summons a [frog](frog.md) that lasts for 20s (+2s per Level). Frogs can make [bubbles](bubble.md) after every few hops, or after collecting a token with their tongue. They also attack nearby enemies with attack equal to 5x this bee's attack.
-  * If Blessed, this has a 10% (+2% per Level) chance to summon a Blessed Frog instead, which has increased tongue range, Token gathering and attack speed, 50% more attack, has a chance to summon [golden bubbles](bubble.md#Golden_Bubbles), and can hit [balloons](balloon.md) with its tongue to convert pollen to Honey Tokens.
-* <img alt="Cuddle" src="img/Baby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Cuddle](ability-tokens.md#Baby_Love)** Grants x2 pollen and +50% [Loot Luck](loot-luck.md) for 30 seconds. Loot Luck increases your chance of obtaining prizes from defeating enemies.
-* **[[Passive:](passive-abilities.md#Gathering_Bubbles) [Foam Trail+]](bubble.md#Gathering_Bubbles)** 65% chance (85% if Blessed) to spawn a Bubble when gathering. If any player touches it, it pops, collecting 4 Red/6 White/8 Blue pollen (+15% per Blessed blue bee type, +5% per bee level) from 29 nearby flowers and causing them to replenish.
+* <img alt="Blue Bloom" src="img/Blue_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Bloom](ability-tokens.md)** Grants x1.2 pollen from Blue [Flowers](flowers.md) for 15 seconds. Stacks up to 10 times.
+* <img alt="Call Frog" src="img/Summon_Frog.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Call Frog](ability-tokens.md#call-frog)** Summons a [frog](frog.md) that lasts for 20s (+2s per Level). Frogs can make [bubbles](bubble.md) after every few hops, or after collecting a token with their tongue. They also attack nearby enemies with attack equal to 5x this bee's attack.
+  * If Blessed, this has a 10% (+2% per Level) chance to summon a Blessed Frog instead, which has increased tongue range, Token gathering and attack speed, 50% more attack, has a chance to summon [golden bubbles](bubble.md#golden-bubbles), and can hit [balloons](balloon.md) with its tongue to convert pollen to Honey Tokens.
+* <img alt="Cuddle" src="img/Baby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Cuddle](ability-tokens.md#cuddle)** Grants x2 pollen and +50% [Loot Luck](loot-luck.md) for 30 seconds. Loot Luck increases your chance of obtaining prizes from defeating enemies.
+* **[[Passive:](passive-abilities.md#foam-trail) [Foam Trail+]](bubble.md#foam-trail)** 65% chance (85% if Blessed) to spawn a Bubble when gathering. If any player touches it, it pops, collecting 4 Red/6 White/8 Blue pollen (+15% per Blessed blue bee type, +5% per bee level) from 29 nearby flowers and causing them to replenish.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -311,23 +311,23 @@ Polliwog Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Stump Fi
 </td><td>Base Probability
 </td><td>Probability of getting a particular mythic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>0.1%
 </td><td>0.01667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>1%
 </td><td>0.16667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>5%
 </td><td>0.83333%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>100%
 </td><td>16.66667%
 </td></tr><tr>
@@ -363,7 +363,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Polliwog Bee used to be the only bee in the game that had a decimal base attack (0.5).
 * Polliwog Bee is the only Mythic bee that has its Gifted-exclusive ability token shared with another bee.
 * Along with [Prism Bee](prism-bee.md) and [Inferno Bee](inferno-bee.md), Polliwog Bee was one of the first [Mythic Bees](bees-mythic.md) to be introduced to the game.
-* A [Polliwog Bee Egg](egg.md#Specific_Bee_Eggs) could be obtained by giving [Silly Bee](silly-bee.md) a [Gift Box](gift-box.md) during the Beesmas 2020 event.
+* A [Polliwog Bee Egg](egg.md#specific-non-event-bee-eggs) could be obtained by giving [Silly Bee](silly-bee.md) a [Gift Box](gift-box.md) during the Beesmas 2020 event.
   * Polliwog Bee is the second mythic bee to have an egg of its own, the first being [Fluffy Bee](fluffy-bee.md).
 * Polliwog Bee is one of the 8 other bees with a unique trail.
 * Polliwog Bee is the blue counterpart of [Inferno Bee](inferno-bee.md).

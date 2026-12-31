@@ -121,7 +121,7 @@ They are by far the least threatening of the five ant types, as they are often e
 
 * Ants move in predetermined straight lines and are quite slow. This enables to player to easily dodge any coming their way.
 * Standing near the ant will allow your bees to quickly target the ant to quickly deal damage and defeat it.
-* Ants will come out in groups and they could overwhelm the player if they are collecting pollen quickly to advance to the next waves. [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control with their [Spike Trap](ability-tokens.md#Impale) and [Whirlwind](ability-tokens.md#Tornado) abilities which could greatly help counter the large amounts of Regular Ants landing on the field. [Cyber Bee](cyber-bee.md) can also stun many ants at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* Ants will come out in groups and they could overwhelm the player if they are collecting pollen quickly to advance to the next waves. [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control with their [Spike Trap](ability-tokens.md#spike-trap) and [Whirlwind](ability-tokens.md#whirlwind) abilities which could greatly help counter the large amounts of Regular Ants landing on the field. [Cyber Bee](cyber-bee.md) can also stun many ants at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
 
 ## Trivia
 
@@ -148,17 +148,17 @@ They are by far the least threatening of the five ant types, as they are often e
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -178,7 +178,7 @@ They are by far the least threatening of the five ant types, as they are often e
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -190,5 +190,5 @@ They are by far the least threatening of the five ant types, as they are often e
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

@@ -45,7 +45,7 @@ It doesn't require a [Translator](translator.md) to give quests, making it diffe
 
 ## General Quest - Nectar Bee's Honey Hunt
 
-Nectar Bee only gives one single, repeatable quest that solely revolve around collecting [Honey Tokens](ability-tokens.md#Honey_Gift).
+Nectar Bee only gives one single, repeatable quest that solely revolve around collecting [Honey Tokens](ability-tokens.md#honey-stash).
 
 <table class="article-table mw-collapsible">
 <tbody><tr>
@@ -60,7 +60,7 @@ Nectar Bee only gives one single, repeatable quest that solely revolve around co
 </p>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span class="arithmatex">\(1,000\times n^{2}+10,000\)</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
-<p><img alt="Conversion Boost" height="35" src="img/Conversion_Boost.png" width="35"/> <a href="buffs-debuffs.html#From_NPCs">Conversion Boost</a> (30 minutes) <br/>
+<p><img alt="Conversion Boost" height="35" src="img/Conversion_Boost.png" width="35"/> <a href="buffs-debuffs.html#from-npcs">Conversion Boost</a> (30 minutes) <br/>
 Other items (see #Rewards)
 </p>
 </td></tr></tbody></table>
@@ -101,7 +101,7 @@ An extra reward is chosen based on this table:
 <td>~2.439%
 </td></tr></tbody></table>
 
-For every 10th quest completed between the 10th and 100th quest, 1 [Blessed Serum](royal-serum.md#Star_Jelly) is rewarded instead.
+For every 10th quest completed between the 10th and 100th quest, 1 [Blessed Serum](royal-serum.md#blessed-serum) is rewarded instead.
 
 ## Dialogue
 
@@ -140,7 +140,7 @@ You need to be equipping the [Nectar Visor](nectar-visor.md) and have completed 
 <li>Collect 9,999 Tokens from <a href="honeystorm.html">Honeystorms</a>.</li>
 <li>Collect 999 Honey Tokens in the <a href="hub-field.html">Hub Field</a>.</li>
 <li>Collect 999 Honey Tokens in the <a href="sunflower-field.html">Sunflower Field</a>.</li>
-<li>Collect 999 <a href="ability-tokens.html#Honey_Gift">Honey Stash</a> Tokens.</li>
+<li>Collect 999 <a href="ability-tokens.html#honey-stash">Honey Stash</a> Tokens.</li>
 <li>Collect 99 Tokens from the <a href="honey-wreath.html">Honey Wreath</a>.</li>
 <li>Catch 99 Merigold Bloom Petals.</li></ul>
 </td>
@@ -239,14 +239,14 @@ Buzz buzz!
 * Fighting [Stick Bug](stick-bug.md) and [Stick Nymphs](stick-nymph.md) and/or the [Mondo Chick](mondo-chick.md) are very effective for completing its quests, as they spawn many honey tokens. Defeating normal [mobs](mobs.md) for their token rewards can also help with Nectar Bee's quests.
 * Defeating many [Wild Gale Bees](wild-gale-bee.md) is another way of completing this quest faster.
 * Farming [sprouts](sprout.md) is a viable way, as they spawn many honey tokens.
-* [Honey Spill](passive-abilities.md#Coin_Scatter) is also an effective way of collecting honey tokens quickly.
+* [Honey Spill](passive-abilities.md#honey-spill) is also an effective way of collecting honey tokens quickly.
   * Honey Spill can be easily triggered by having multiple [Grumpy Bees](grumpy-bee.md), [Nectar Bees](nectar-bee.md), [Timber Bees](timber-bee.md) and [Prism Bees](prism-bee.md).
   * Use Honey Spill on fields where there aren't many decorations blocking them, such as the [Mountain Top Field](mountain-top-field.md).
 * Catching [coconuts](coconut.md) and [meteors](mythic-meteor-shower.md) produces many honey tokens.
   * Summoning a [honeystorm](honeystorm.md) is also an option.
 * Lower level [fields](fields.md) such as the [Sunflower Field](sunflower-field.md) spawn more honey tokens than higher-level fields such as the Mountain Top Field.
-* Have bees that can spawn [honey stash](ability-tokens.md#Honey_Gift) tokens in your hive in order to complete the quests faster.
-* Using the [Jelly Star](passive-abilities.md#Gummy_Star) passive would be effective as it spawns many honey tokens.
+* Have bees that can spawn [honey stash](ability-tokens.md#honey-stash) tokens in your hive in order to complete the quests faster.
+* Using the [Jelly Star](passive-abilities.md#jelly-star) passive would be effective as it spawns many honey tokens.
 * When the quest is finished, claim it **ONLY** when you're about to boost due to its 2x conversion.
 
 ## Trivia

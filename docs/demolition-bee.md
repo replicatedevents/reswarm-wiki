@@ -40,12 +40,12 @@ Demolition Bee likes the [Dandelion Field](dandelion-field.md) and the [Cactus F
 
 * Collects 10 [pollen](pollen.md) in 4 seconds.
 * Makes 120 [honey](honey.md) in 4 seconds.
-* +10% [Movespeed](stats.md#Speed), +40 [convert amount](system-page.md#Convert_Amount), +1 [attack](stats.md#Attack).
-* 🌟[Blessed Hive Bonus](blessed-bee.md): x1.1 [Blast Pollen](system-page.md#Bomb_Pollen).
+* +10% [Movespeed](stats.md#speed), +40 [convert amount](system-page.md#convert-amount), +1 [attack](stats.md#attack).
+* 🌟[Blessed Hive Bonus](blessed-bee.md): x1.1 [Blast Pollen](system-page.md#blast-pollen).
 
 ### Abilities
 
-* <img alt="Pollen Blast" src="img/Buzz_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast](ability-tokens.md#Bomb)** Collects 7 pollen from 13 surrounding [flowers](flowers.md) (+10% pollen per [level](bond.md)). Combo with other bombs to increase power and stacks up to 10 times.
+* <img alt="Pollen Blast" src="img/Buzz_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast](ability-tokens.md#blast)** Collects 7 pollen from 13 surrounding [flowers](flowers.md) (+10% pollen per [level](bond.md)). Combo with other bombs to increase power and stacks up to 10 times.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -307,23 +307,23 @@ Demolition Bee likes the [Dandelion Field](dandelion-field.md) and the [Cactus F
 </td><td>Base Probability
 </td><td>Probability of getting a particular rare bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>10%
 </td><td>1.11111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>64.9%
 </td><td>7.21111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>

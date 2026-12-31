@@ -31,7 +31,7 @@ tags: ["Machines", "Locations", "Dispenser"]
 
 The **Coconut Dispenser** is a dispenser located on the right side of the [Coconut Cave](coconut-cave.md). The player will need to defeat the [Coconut Crab](coconut-crab.md) to gain access to it, similar to the rest of the content in the Coconut Cave.
 
-The dispenser has a cooldown of 4 hours. When used, the player will receive a certain number of [coconuts](coconut.md), based on the quality of their [Coconut Badge](badges.md#Coconut_Badges). They will also be granted a x1 [Coconut Field](coconut-field.md) [Boost](field-boost.md). This remains static, meaning the Coconut Badge will not affect the field boost multiplier.
+The dispenser has a cooldown of 4 hours. When used, the player will receive a certain number of [coconuts](coconut.md), based on the quality of their [Coconut Badge](badges.md#coconut-badges). They will also be granted a x1 [Coconut Field](coconut-field.md) [Boost](field-boost.md). This remains static, meaning the Coconut Badge will not affect the field boost multiplier.
 
 <table class="article-table">
 <tbody><tr>
@@ -74,7 +74,7 @@ There is a secret entrance that leads to a tunnel that can be entered by jumping
 
 ## Trivia
 
-* This, the [Free Ant Pass Dispenser](free-ant-pass-dispenser.md), the [Ant Pass Dispenser](ant-pass-dispenser.md), the [Taffy Dispenser](taffy-dispenser.md), the [Free Robo Pass Dispenser](free-robo-pass-dispenser.md), and the [Robo Pass Dispenser](robo-pass-dispenser.md) are the only dispensers that don't grant [Swiftness](ability-tokens.md#Haste).
+* This, the [Free Ant Pass Dispenser](free-ant-pass-dispenser.md), the [Ant Pass Dispenser](ant-pass-dispenser.md), the [Taffy Dispenser](taffy-dispenser.md), the [Free Robo Pass Dispenser](free-robo-pass-dispenser.md), and the [Robo Pass Dispenser](robo-pass-dispenser.md) are the only dispensers that don't grant [Swiftness](ability-tokens.md#swiftness).
 * This, the Free Ant Pass Dispenser, the Ant Pass Dispenser, the Free Robo Pass Dispenser and the Robo Pass Dispenser are the only dispensers that grant [items](items.md) with a capacity limit.
 * This is the only dispenser that grants a Field Boost.
 * This is the second mechanic that guarantees a certain field boost, the first one being [moon dust](moon-dust.md).
@@ -167,5 +167,5 @@ There is a secret entrance that leads to a tunnel that can be entered by jumping
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

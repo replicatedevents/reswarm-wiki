@@ -40,7 +40,7 @@ Main article: [Energy](energy.md)
 **Energy** represents the number of times a bee will gather pollen from a flower and attack [mobs](mobs.md) before returning to the [hive](hive.md) to rest (30 seconds to fully recharge upon entering the hive)
 
 * Spawning [Ability Tokens](ability-tokens.md) does not cost a bee any energy
-* The energy of all bees in a swarm can be increased with stacks of *[Polar Power](buffs-debuffs.md#From_NPCs)* from [Chef Penny](chef-penny.md)'s quests, or from an energy [mutation](mutation.md)
+* The energy of all bees in a swarm can be increased with stacks of *[Polar Power](buffs-debuffs.md#from-npcs)* from [Chef Penny](chef-penny.md)'s quests, or from an energy [mutation](mutation.md)
 * Energy is increased by 5% for each level above 1
 * Resetting yourself will cause bees to go back to the hive, but they will not recharge their energy
 * An *energy reset* can be achieved by reseting again when bees are inside of the hive after a prior reset
@@ -56,13 +56,13 @@ The formula for energy is: *Base Energy \* (1 + .05 \* (Level - 1)) \* Polar Pow
 * Sipping nectar in a planter
 * Converting at hive.
 
-Bees move at approximately 1.5 times their move speed when not close to their owner and 0.5 of their move speed when returning to the hive to rest. The speed of all bees in a swarm can be increased by [Blessed](blessed-bee.md) [Shinobi Bee's](shinobi-bee.md) hive bonus, [Beesmas Cheer](ability-tokens.md#Beesmas_Cheer), [Playtime Badge](badges.md#Playtime_Badge), [oil](sunflower-oil.md), [mega smoothies](mega-smoothie.md), and activating [Coconut Rush](passive-abilities.md#Coconut_Haste).
+Bees move at approximately 1.5 times their move speed when not close to their owner and 0.5 of their move speed when returning to the hive to rest. The speed of all bees in a swarm can be increased by [Blessed](blessed-bee.md) [Shinobi Bee's](shinobi-bee.md) hive bonus, [Beesmas Cheer](ability-tokens.md#beesmas-cheer), [Playtime Badge](badges.md#playtime-badges), [oil](sunflower-oil.md), [mega smoothies](mega-smoothie.md), and activating [Coconut Rush](passive-abilities.md#coconut-rush).
 
 The formula for Bee Movespeed is: *Base Bee Movespeed \* (1 + .03 \* (Level - 1)) \* (1 + Shinobi Bee Hive Bonus + Playtime Badge Bonus)*
 
 ## Attack
 
-**Attack** is how much damage the bee will do when fighting mobs. Attack remains constant at all levels, but can be boosted through various accessories, [items](items.md), [amulets](amulet.md), certain [blessed hive bonuses](blessed-bee.md#List_of_Hive_Bonuses) and ability tokens. Blessed bees have 50% more attack.
+**Attack** is how much damage the bee will do when fighting mobs. Attack remains constant at all levels, but can be boosted through various accessories, [items](items.md), [amulets](amulet.md), certain [blessed hive bonuses](blessed-bee.md#list-of-hive-bonuses) and ability tokens. Blessed bees have 50% more attack.
 
 The formula for a bee's Attack is: (Base Attack Damage + Attack Buffs) \* Attack multiplier (\* 1.5 If the bee is blessed)
 

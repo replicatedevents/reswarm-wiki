@@ -12,11 +12,11 @@ tags: ["Machines", "Locations", "Dispenser", "Goo"]
 <h2 class="pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background">Information</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="usage">
 <h3 class="pi-data-label pi-secondary-font">Usage</h3>
-<div class="pi-data-value pi-font">Grants <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a> based on goo badge rank and the <a href="buffs-debuffs.html#From_Areas">Unlimited Fruit Drops buff</a></div>
+<div class="pi-data-value pi-font">Grants <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a> based on goo badge rank and the <a href="buffs-debuffs.html#from-areas">Unlimited Fruit Drops buff</a></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="requirement">
 <h3 class="pi-data-label pi-secondary-font">Requirement(s)</h3>
-<div class="pi-data-value pi-font">Access to <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a> (Requires <a href="badges.html#Goo_Badges">goo hotshot badge</a>)</div>
+<div class="pi-data-value pi-font">Access to <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a> (Requires <a href="badges.html#goo-badges">goo hotshot badge</a>)</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cooldown">
 <h3 class="pi-data-label pi-secondary-font">Cooldown</h3>
@@ -29,7 +29,7 @@ tags: ["Machines", "Locations", "Dispenser", "Goo"]
 </section>
 </aside>
 
-The **Taffy Dispenser** is a dispenser located in [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md), behind the location where the player teleports to. It can be used every 22 hours and dispenses [glue](taffy.md) (number given depends on what [goo badge](badges.md#Goo_Badges) the player has) along with the [Unlimited Fruit Drops buff](buffs-debuffs.md#From_Areas) for 3 minutes. The type of goo badge doesn't affect the duration of the buff.
+The **Taffy Dispenser** is a dispenser located in [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md), behind the location where the player teleports to. It can be used every 22 hours and dispenses [glue](taffy.md) (number given depends on what [goo badge](badges.md#goo-badges) the player has) along with the [Unlimited Fruit Drops buff](buffs-debuffs.md#from-areas) for 3 minutes. The type of goo badge doesn't affect the duration of the buff.
 
 <table class="article-table">
 <tbody><tr>
@@ -66,8 +66,8 @@ The **Taffy Dispenser** is a dispenser located in [Jelly Ant Queen's Lair](jelly
 
 
 
-* It is the only dispenser that requires the player to have a certain badge to access, as the Jelly Ant Queen's Lair requires the player to have [Goo Hotshot](badges.md#Goo_Badge) or above to enter.
-* This, the [Free Ant Pass Dispenser](free-ant-pass-dispenser.md), [Ant Pass Dispenser](ant-pass-dispenser.md), [Free Robo Pass Dispenser](free-robo-pass-dispenser.md), [Robo Pass Dispenser](robo-pass-dispenser.md), and the [Coconut Dispenser](coconut-dispenser.md) are the only dispensers to not grant [haste](ability-tokens.md#Haste).
+* It is the only dispenser that requires the player to have a certain badge to access, as the Jelly Ant Queen's Lair requires the player to have [Goo Hotshot](badges.md#goo-badges) or above to enter.
+* This, the [Free Ant Pass Dispenser](free-ant-pass-dispenser.md), [Ant Pass Dispenser](ant-pass-dispenser.md), [Free Robo Pass Dispenser](free-robo-pass-dispenser.md), [Robo Pass Dispenser](robo-pass-dispenser.md), and the [Coconut Dispenser](coconut-dispenser.md) are the only dispensers to not grant [haste](ability-tokens.md#swiftness).
 * This is the only dispenser that can give a [passive ability](passive-abilities.md).
 * This, the Free Robo Pass Dispenser, and the [Free Royal Serum Dispenser](free-royal-serum-dispenser.md) are the only dispensers with a 22-hour cooldown, the longest in the game.
 * This and the Coconut Dispenser are the only dispensers to give more items based on the rank of a badge.
@@ -115,5 +115,5 @@ The **Taffy Dispenser** is a dispenser located in [Jelly Ant Queen's Lair](jelly
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

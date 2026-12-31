@@ -18,7 +18,7 @@ tags: ["Items", "Accessories", "Belts", "Crafted"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>
-<div class="pi-data-value pi-font">15,000,000,000 <a href="honey.html">Honey</a>, 1 <a href="spirit-petal.html">Spirit Petal</a>, 25 <a href="royal-serum.html#Royal_Jelly_Variants">Blessed Serums</a>, 50 <a href="moon-dust.html">Moon Dust</a>, and 100 <a href="taffy.html">Taffy</a>.</div>
+<div class="pi-data-value pi-font">15,000,000,000 <a href="honey.html">Honey</a>, 1 <a href="spirit-petal.html">Spirit Petal</a>, 25 <a href="royal-serum.html#specific-bee-serum-variants">Blessed Serums</a>, 50 <a href="moon-dust.html">Moon Dust</a>, and 100 <a href="taffy.html">Taffy</a>.</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>
@@ -34,7 +34,7 @@ The **Petal** **Belt** is a belt accessory located in the [Petal Shop](petal-sho
 </th></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="15,000,000,000">15B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>25 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>25 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>50 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>100 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
 <img alt="Spirit Petal" height="25" src="img/Spirit_Petal.png" width="25"/>1 <a href="spirit-petal.html"><span class="color-template color-template-spirit-petal color-template-background-clip">Spirit Petal</span></a>
@@ -45,13 +45,13 @@ The **Petal** **Belt** is a belt accessory located in the [Petal Shop](petal-sho
 
 * +250,000 [Capacity](capacity.md).
 * +50% Capacity.
-* +100 [Convert Amount](system-page.md#Convert_Amount).
+* +100 [Convert Amount](system-page.md#convert-amount).
 * +101% [Loot Luck](loot-luck.md).
-* +30% [Pollen Blast Pollen](system-page.md#Buzz_Bomb_Pollen).
-* +75% [Honey From Tokens](system-page.md#Honey_From_Tokens).
-* +1 [Colorless Bee Attack](system-page.md#Colorless_Attack).
-* [+Passive: Petal Barrage](passive-abilities.md#Petal_Storm).
-  * Every 30th [boost](ability-tokens.md#Boost) token collected fires 30 Petal Darts around you. Every [bee](bees.md) hit will instantly convert 10,000 (+6% of their [Convert Amount](system-page.md#Convert_Amount), +4% per [Field Boost](field-boost.md) stack) [pollen](pollen.md) into honey. It has a 30-second cooldown before another usage.
+* +30% [Pollen Blast Pollen](system-page.md#pollen-blast-pollen).
+* +75% [Honey From Tokens](system-page.md#honey-from-tokens).
+* +1 [Colorless Bee Attack](system-page.md#colorless-attack).
+* [+Passive: Petal Barrage](passive-abilities.md#petal-barrage).
+  * Every 30th [boost](ability-tokens.md#boost) token collected fires 30 Petal Darts around you. Every [bee](bees.md) hit will instantly convert 10,000 (+6% of their [Convert Amount](system-page.md#convert-amount), +4% per [Field Boost](field-boost.md) stack) [pollen](pollen.md) into honey. It has a 30-second cooldown before another usage.
 
 ## Gallery
 
@@ -65,7 +65,7 @@ The **Petal** **Belt** is a belt accessory located in the [Petal Shop](petal-sho
 * This is one of the three belt accessories that were not obtainable from [Leon](leon.md).
 * This is one of many accessories to be worn by an NPC, following the [Grand Explorer's Pack](grand-explorer-s-pack.md) and the [Grand Explorer's Striders](grand-explorer-s-striders.md) (both worn by [Leon](leon.md) and [Chicken](chicken.md)), and the [Grandmaster's Backpack](grandmaster-s-backpack.md), [Crimson Captain](briar-pauldron.md) and [Cobalt Captain guards](bramble-guard.md) and also the [Beekeeper's mask](apiarist-s-veil.md) worn by Chicken.
 * The Blossom Weaver's Sash worn by [Mrs. Petalita](mrs-petalita.md) is much bigger than the one worn by a player.
-* The Petal Darts can pop [bubbles](passive-abilities.md#Gathering_Bubbles), [fluff balls](ability-tokens.md#Fuzz_Bombs), and also spawn a petal when they hit [blooms](bloom.md).
+* The Petal Darts can pop [bubbles](passive-abilities.md#foam-trail), [fluff balls](ability-tokens.md#fluff-balls), and also spawn a petal when they hit [blooms](bloom.md).
 * This is the only belt on display which doesn't have a hitbox.
 * This is one of two belts to have a [passive](passive-abilities.md), the other being the [Tropic Husk Girdle](tropic-husk-girdle.md).
 * Although the Blossom Weaver's Sash's passive in-game states that a Petal Shuriken converts 10,000 pollen +7% of the bee's convert amount, Onett has stated in the change log during the 2024-05-23 update that it was changed to its current state.
@@ -89,7 +89,7 @@ The **Petal** **Belt** is a belt accessory located in the [Petal Shop](petal-sho
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -109,7 +109,7 @@ The **Petal** **Belt** is a belt accessory located in the [Petal Shop](petal-sho
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

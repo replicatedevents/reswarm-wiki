@@ -81,9 +81,9 @@ tags: ["NPC", "Bears", "Quest Giver", "Starter Zone"]
 
 **Honey Bear** is a [quest giver](quest-givers.md) located at the very beginning of the game. He is one of the eight permanent Quest Bears that can be accessed in the game, with the others being [Ted](ted.md), [Miss Buttercup](miss-buttercup.md), [Bambo](bambo.md), [Professor Buck](professor-buck.md), [Madame Velvet](madame-velvet.md), [Chef Penny](chef-penny.md), and [Mrs. Petalita](mrs-petalita.md). After the player has completed all of Honey Bear's main questlines, the player can obtain repetitive [quests](quests.md) every hour, similar to Ted.
 
-He is usually the first quest bear to be accessed, along with Miss Buttercup, Ted, and [Traveling Bears](quest-givers.md#Traveling/Other_NPCs) (only during special events). He provides quests to players to help them progress in the game and to provide extra goals to reach for. This particular bear focuses on [pollen](pollen.md) collecting. He is located near the [Ticket Tent](ticket-tent.md) and the [Red Cannon](red-cannon.md), but he is also near the [Sunflower Field](sunflower-field.md) and the [Hives](hive.md). Honey Bear was a quest giver for the Egg Hunt 2019 and Egg Hunt 2020 events and was one of the NPCs to give an Ornament quest for Beesmas 2019. He also had a quest during Beesmas (2020 and beyond) for the [Honey Wreath](honey-wreath.md).
+He is usually the first quest bear to be accessed, along with Miss Buttercup, Ted, and [Traveling Bears](quest-givers.md#travelingother-npcs) (only during special events). He provides quests to players to help them progress in the game and to provide extra goals to reach for. This particular bear focuses on [pollen](pollen.md) collecting. He is located near the [Ticket Tent](ticket-tent.md) and the [Red Cannon](red-cannon.md), but he is also near the [Sunflower Field](sunflower-field.md) and the [Hives](hive.md). Honey Bear was a quest giver for the Egg Hunt 2019 and Egg Hunt 2020 events and was one of the NPCs to give an Ornament quest for Beesmas 2019. He also had a quest during Beesmas (2020 and beyond) for the [Honey Wreath](honey-wreath.md).
 
-Honey Bear's quests require collecting pollen for him. In return, he will give the player various rewards, including [Honey](honey.md), [Royal Serum](royal-serum.md), a [Silver Egg](egg.md#Silver_Egg), a [Gold Egg](egg.md#Gold_Egg), a [Crystal Egg](egg.md#Diamond_Egg), a [Blessed Serum](royal-serum.md#Star_Jelly), and eventually gives a [Mythic Egg](egg.md#Mythic_Egg). He also gives many side rewards in the later quests.
+Honey Bear's quests require collecting pollen for him. In return, he will give the player various rewards, including [Honey](honey.md), [Royal Serum](royal-serum.md), a [Silver Egg](egg.md#silver-egg), a [Gold Egg](egg.md#gold-egg), a [Crystal Egg](egg.md#crystal-egg), a [Blessed Serum](royal-serum.md#blessed-serum), and eventually gives a [Mythic Egg](egg.md#mythic-egg). He also gives many side rewards in the later quests.
 
 Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests for the Crystal Egg, he will give1 [Royal Serum](royal-serum.md) every 4 quests for a total of 5 royal serums, and a Crystal Egg. When doing quests for the Blessed Serum, he'll reward 5 [Tickets](ticket.md) and a[Royal Serum](royal-serum.md) for every quest completed except the quest "Solo On The Stump,” for which Honey Bear gives 10 [Tickets](ticket.md) instead of the usual 5 Tickets.
 
@@ -150,7 +150,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 <li>Collect 1,000 <a href="pollen.html">Pollen</a> from the <a href="clover-field.html">Clover Field</a>.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
+<p><img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -241,7 +241,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 <li>Collect 25,000 <a href="pollen.html">Red Pollen</a>.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<p><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -447,7 +447,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 <li>Collect 500,000 Blue Pollen.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<p><img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -739,7 +739,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 </td>
 <td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>1,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </p>
 </td></tr></tbody></table>
@@ -829,7 +829,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>3,500 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>75 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a><br/>
 <img alt="Box-O-Frogs" height="25" src="img/Box-O-Frogs.png" width="25"/>1 <a href="box-o-frogs.html"><span class="color-template color-template-box-o-frogs color-template-background-clip">Box-O-Frogs</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </p>
 </td></tr>
@@ -913,7 +913,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>7,500 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>75 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>75 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>75,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </p>
 </td></tr>
@@ -997,7 +997,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>50 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/>
-<img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a><br/>
+<img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>1 <a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>150,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </p>
 </td></tr>
@@ -1096,7 +1096,7 @@ Through all of his quests, he rewards 2,352,532,300 Honey. When doing the quests
 </td>
 <td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>50,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
-<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a><br/>
+<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>500,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </p>
 </td></tr></tbody></table>
@@ -1267,7 +1267,7 @@ After completing his Mythic Egg questline, Honey Bear will randomly assign quest
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>2,500 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a> (20% chance)<br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (1% chance)
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (1% chance)
 </p>
 </td></tr>
 <tr>
@@ -1534,7 +1534,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a> (20% chance)<br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (1% chance)
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (1% chance)
 </p>
 </td></tr>
 <tr>
@@ -2472,10 +2472,10 @@ Access to the <a href="honey-wreath.html">Honey Wreath</a>
 * He is the only quest giver to have normal quests and repeatable quests.
 * The repeatable quests used to be given one after another, with no cooldown.
   * As of now, the repeatable quests have a cooldown of one hour.
-* After the 2020-04-06 Update, where Honey Bear got his [Mythic Egg](egg.md#Mythic_Egg) quests, if the player already had a repeatable quest, it was unable to be turned in until they had completed all of Honey Bear's Mythic Egg quests.
+* After the 2020-04-06 Update, where Honey Bear got his [Mythic Egg](egg.md#mythic-egg) quests, if the player already had a repeatable quest, it was unable to be turned in until they had completed all of Honey Bear's Mythic Egg quests.
 * Honey Bear is one of the twelve [Cub Buddy](cub-buddy.md) skins.
 * He is self-aware that he is in a [Roblox game](re-swarm.md), along with [Bambo](bambo.md), [Miss Buttercup](miss-buttercup.md), [Santa Claws](santa-claws.md), [Professor Buck](professor-buck.md), and [Mrs. Petalita](mrs-petalita.md), as he says, “But this is ROBLOX! Anything goes!” He also says "the 'luck' stat in the game," mentions waiting for an update to happen, and mentions that he's a 'virtual bear.'
-* He was the first bear to give a [Crystal Egg](egg.md#Diamond_Egg), with Bambo being the second, Ted being the third, and [Madame Velvet](madame-velvet.md) being the fourth.
+* He was the first bear to give a [Crystal Egg](egg.md#crystal-egg), with Bambo being the second, Ted being the third, and [Madame Velvet](madame-velvet.md) being the fourth.
 * He was the second bear to give a Mythic Egg, with Ted being the first and Madame Velvet being the third.
 * He, Miss Buttercup, and Ted were "nice" in 2018, as stated by [Santa Claws](santa-claws.md) during the Beesmas 2018 Event.
 * In "Pretty Pumpkins" during dialogue, originally it was only "Test.". This was a mistake, and the actual dialogue was added sometime later.
@@ -2498,7 +2498,7 @@ Access to the <a href="honey-wreath.html">Honey Wreath</a>
 * In “Azure Adventure” Honey Bear explains to the player that would pick Shinobi Bee to lead the Blue HQ, as opposed to Cobalt Captain Bee.
 * In his 'During' dialogue for "Pollen Fetcher 4", Honey Bear asks for 375,000 pollen from the Mushroom and Blue Flower fields, even though the quest is 375,000 of any pollen from any field.
 * Honey Bear's quests from Sunflower Start to Myth in the Making in total requires 10,203,376,458 pollen. Out of this, 5,694,179,858 pollen can be from any field or specific fields, 2,079,010,600 is Red Pollen, 775,360,000 is White Pollen, and 1,654,826,000 is Blue Pollen.
-* In total, Honey Bear rewards 2,339,381,200 [Honey](honey.md), 288 [Royal Serums](royal-serum.md), 30 [Field Dice](field-dice.md), 1 [Silver Egg](egg.md#Silver_Egg), 1 [Gold Egg](egg.md#Gold_Egg), 1 [Crystal Egg](egg.md#Diamond_Egg), 1 [Mythic Egg](egg.md#Mythic_Egg), 1 [Blessed Silver Egg](egg.md#Gifted_Silver_Egg), 205 [Tickets](ticket.md), 130 [Blueberries](blueberry.md), 165 [Strawberries](strawberry.md), 160 [Sunflower Seeds](sunflower-seed.md), 255 [Pineapples](pineapple.md), 130 [Fruit Drops](fruit-drops.md), 13 [Wonder Beans](wonder-bean.md), 23 [Pocket Converters](pocket-converter.md), 3 [Red Jams](red-jam.md), 3 [Blue Jams](blue-jam.md), 1 [Taffy](taffy.md), 198,000 [Sweets](sweet.md), 2 [Moon Dust](moon-dust.md), 20 [Stingers](stinger.md), 3 [Blessed Serums](royal-serum.md#Star_Jelly), 30 [Ant Passes](ant-pass.md), 1 [Catalyst](catalyst.md), 4 [Boxes-O-Frogs](box-o-frogs.md), 50 [Sourberries](sourberry.md), 76 [Moon Cakes](moon-cake.md), 10 [Coconuts](coconut.md), 1 [Purple Jam](purple-jam.md), and 3 [Piña Coladas](pina-colada.md).
+* In total, Honey Bear rewards 2,339,381,200 [Honey](honey.md), 288 [Royal Serums](royal-serum.md), 30 [Field Dice](field-dice.md), 1 [Silver Egg](egg.md#silver-egg), 1 [Gold Egg](egg.md#gold-egg), 1 [Crystal Egg](egg.md#crystal-egg), 1 [Mythic Egg](egg.md#mythic-egg), 1 [Blessed Silver Egg](egg.md#blessed-silver-egg), 205 [Tickets](ticket.md), 130 [Blueberries](blueberry.md), 165 [Strawberries](strawberry.md), 160 [Sunflower Seeds](sunflower-seed.md), 255 [Pineapples](pineapple.md), 130 [Fruit Drops](fruit-drops.md), 13 [Wonder Beans](wonder-bean.md), 23 [Pocket Converters](pocket-converter.md), 3 [Red Jams](red-jam.md), 3 [Blue Jams](blue-jam.md), 1 [Taffy](taffy.md), 198,000 [Sweets](sweet.md), 2 [Moon Dust](moon-dust.md), 20 [Stingers](stinger.md), 3 [Blessed Serums](royal-serum.md#blessed-serum), 30 [Ant Passes](ant-pass.md), 1 [Catalyst](catalyst.md), 4 [Boxes-O-Frogs](box-o-frogs.md), 50 [Sourberries](sourberry.md), 76 [Moon Cakes](moon-cake.md), 10 [Coconuts](coconut.md), 1 [Purple Jam](purple-jam.md), and 3 [Piña Coladas](pina-colada.md).
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

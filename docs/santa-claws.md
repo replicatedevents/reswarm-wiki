@@ -86,19 +86,19 @@ tags: ["NPC", "Bears", "Traveling Bears", "Quest Giver", "Beesmas", "Events"]
 
 In 2018, his [quests](quests.md) were focused on creating [Gift Boxes](gift-box.md), which could be later given to NPCs. At the end of his quests, he gave players a special bee, [Jolly Bee](jolly-bee.md). Alternatively, if the player already had one by buying the [Jolly Bee Pack](robux-shop.md) or from the [Ticket Tent](ticket-tent.md), he gave 500 [Tickets](ticket.md) instead. He was located in front of the [Ant Gate](ant-gate.md) between December 19, 2018, to January 31, 2019.
 
-His second visit was from December 22, 2019, to February 10, 2020. Santa Claws rewarded the player a [Cub Buddy](cub-buddy.md#Skins) after the 10 quests that a player completed, and the [Bee Cub](cub-buddy.md#Skins) after another 5 quests. His quests consisted of a variety of different requirements. Some included collecting [Pollen](pollen.md), [Tokens](ability-tokens.md), [Goo](goo.md), defeating [mobs](mobs.md), putting [Ornaments](ornaments.md) on the [Beesmas Tree](beesmas-tree.md), and more. He stood in front of the [Dandelion Field](dandelion-field.md), next to the Festive Gift Box, the first time that a traveling Bear was not located in front of the Ant Gate.
+His second visit was from December 22, 2019, to February 10, 2020. Santa Claws rewarded the player a [Cub Buddy](cub-buddy.md#skins) after the 10 quests that a player completed, and the [Bee Cub](cub-buddy.md#skins) after another 5 quests. His quests consisted of a variety of different requirements. Some included collecting [Pollen](pollen.md), [Tokens](ability-tokens.md), [Goo](goo.md), defeating [mobs](mobs.md), putting [Ornaments](ornaments.md) on the [Beesmas Tree](beesmas-tree.md), and more. He stood in front of the [Dandelion Field](dandelion-field.md), next to the Festive Gift Box, the first time that a traveling Bear was not located in front of the Ant Gate.
 
 His third visit was from December 25, 2020, to March 1, 2021. His quests were used to help introduce [Beequips](beequip.md). His quests also required completing and using Beesmas Decorations from multiple NPCs, collecting [Snowflakes](snowflake.md), purchasing items from his [Catalog](santa-claws-s-catalog.md), and delivering [Gift Boxes](gift-box.md). He rewarded players with a Jolly Bee ( or 500 [Tickets](ticket.md) if [Jolly Bee](jolly-bee.md) was already owned by the player) when his first 15 quests were completed, and rewarded a [Festive Wreath](festive-wreath.md) [Beequip](beequip.md) for the Jolly Bee when all his quests were completed.
 
-His fourth visit was from December 26, 2021, to April 1, 2022. His quests were used to help introduce the new [planters](planter.md), rewarded a special type of his own ([Gingerbread Gardens](gingerbread-garden.md)), alongside giving players the opportunity to obtain a [Cub Buddy](cub-buddy.md#Skins) (or a [Blessing Sweet](blessing-sweet.md) if already owned) by completing his first 15 quests once again. In the second part of Beesmas, he rewards players a [Snow Cub](cub-buddy.md#Skins) after all of his quests (new ones included) were completed.
+His fourth visit was from December 26, 2021, to April 1, 2022. His quests were used to help introduce the new [planters](planter.md), rewarded a special type of his own ([Gingerbread Gardens](gingerbread-garden.md)), alongside giving players the opportunity to obtain a [Cub Buddy](cub-buddy.md#skins) (or a [Blessing Sweet](blessing-sweet.md) if already owned) by completing his first 15 quests once again. In the second part of Beesmas, he rewards players a [Snow Cub](cub-buddy.md#skins) after all of his quests (new ones included) were completed.
 
-His fifth visit was from December 26, 2022, to May 7, 2023. His quests were used to help introduce the [M0U23 Challenge](m0u23-challenge.md) and [drives](chips.md), another new addition in the update. He rewarded players with a [Cub Buddy](cub-buddy.md#Skins) (or a [Blessing Sweet](blessing-sweet.md) if Cub Buddy was already owned by the player) when his first 15 quests were completed. In the second part of Beesmas, he rewarded players a [Peppermint Robo Cub](cub-buddy.md#Skins) after all of his quests (new ones included) were completed.
+His fifth visit was from December 26, 2022, to May 7, 2023. His quests were used to help introduce the [M0U23 Challenge](m0u23-challenge.md) and [drives](chips.md), another new addition in the update. He rewarded players with a [Cub Buddy](cub-buddy.md#skins) (or a [Blessing Sweet](blessing-sweet.md) if Cub Buddy was already owned by the player) when his first 15 quests were completed. In the second part of Beesmas, he rewarded players a [Peppermint Robo Cub](cub-buddy.md#skins) after all of his quests (new ones included) were completed.
 
-His sixth visit was from July 17, 2024, to October 29, 2024 (confirmed with an in-game timer). His quests were used to help introduce [stickers](sticker.md). After 5 of his quests were completed, he rewarded players a [Sticker Stash](sticker-stash.md) and a [Blessed Serum](royal-serum.md#Star_Jelly). After 10 of his quests were completed, he rewarded players a [Wavy Festive Hive Skin](sticker.md#Sticker_Index). Upon completing a further 5 quests, he rewarded players a [Cub Buddy](cub-buddy.md#Skins) ([Cub Buddy Voucher](sticker.md#Sticker_Index) if the player already owns a Cub Buddy). When completing the final 5 quests, he rewarded players with a [Doodle Cub](cub-buddy.md#Skins).
+His sixth visit was from July 17, 2024, to October 29, 2024 (confirmed with an in-game timer). His quests were used to help introduce [stickers](sticker.md). After 5 of his quests were completed, he rewarded players a [Sticker Stash](sticker-stash.md) and a [Blessed Serum](royal-serum.md#blessed-serum). After 10 of his quests were completed, he rewarded players a [Wavy Festive Hive Skin](sticker.md#sticker-index). Upon completing a further 5 quests, he rewarded players a [Cub Buddy](cub-buddy.md#skins) ([Cub Buddy Voucher](sticker.md#sticker-index) if the player already owns a Cub Buddy). When completing the final 5 quests, he rewarded players with a [Doodle Cub](cub-buddy.md#skins).
 
-His seventh visit was originally for a Roblox event, the Winter Spotlight; however, he remained in the game for a few more months even though the event had ended. His visit lasted from December 17, 2024, at 9-10 pm 2024 to May 1, 2025. The focus was on almost everything in the game, not just one specific concept. The rewards included a [Gingerbread Garden](gingerbread-garden.md), a [Cub Buddy](cub-buddy.md#Skins), and a [Gloomy Cub](cub-buddy.md#Skins).
+His seventh visit was originally for a Roblox event, the Winter Spotlight; however, he remained in the game for a few more months even though the event had ended. His visit lasted from December 17, 2024, at 9-10 pm 2024 to May 1, 2025. The focus was on almost everything in the game, not just one specific concept. The rewards included a [Gingerbread Garden](gingerbread-garden.md), a [Cub Buddy](cub-buddy.md#skins), and a [Gloomy Cub](cub-buddy.md#skins).
 
-His eighth visit started on December 25, 2025; however, none of his quests were introduced until December 27, 2025, where he gave out ten quests for rewards including a [Gingerbread Garden](gingerbread-garden.md). On January 16, 2026, 5 more quests were introduced for a [Cub Buddy](cub-buddy.md#Skins) ([Cub Buddy Voucher](sticker.md#Sticker_Index) if the player already owns a Cub Buddy). On April 23, 2026, the last 5 quests were released, rewarding the player with the [Petal Cub](cub-buddy.md#Skins) skin on completion. The main focus on his quests were [Blooms](bloom.md). His visit ended on June 8, 2026, at midnight EST (GMT-5).
+His eighth visit started on December 25, 2025; however, none of his quests were introduced until December 27, 2025, where he gave out ten quests for rewards including a [Gingerbread Garden](gingerbread-garden.md). On January 16, 2026, 5 more quests were introduced for a [Cub Buddy](cub-buddy.md#skins) ([Cub Buddy Voucher](sticker.md#sticker-index) if the player already owns a Cub Buddy). On April 23, 2026, the last 5 quests were released, rewarding the player with the [Petal Cub](cub-buddy.md#skins) skin on completion. The main focus on his quests were [Blooms](bloom.md). His visit ended on June 8, 2026, at midnight EST (GMT-5).
 
 ## 2025 Quests
 
@@ -134,7 +134,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <td>
 <ul><li>Collect 2,500 <a href="pollen.html">Blue Pollen</a>.</li>
 <li>Collect 25 <a href="ability-tokens.html">Ability Tokens</a>.</li>
-<li>Catch 50 <a href="bloom.html#Petals">Petals</a>.</li></ul>
+<li>Catch 50 <a href="bloom.html#petals">Petals</a>.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>20,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
@@ -149,7 +149,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <ul><li>Collect 20,000 <a href="pollen.html">Pollen</a> from the <a href="clover-field.html">Clover Field</a>.</li>
 <li>Collect 10,000 <a href="pollen.html">White Pollen</a>.</li>
 <li>Pop 10 Level 3+ <a href="bloom.html">Blooms</a>.</li>
-<li>Catch 10 <a href="bloom.html#Petals">Green Bloom Petals</a>.</li>
+<li>Catch 10 <a href="bloom.html#petals">Green Bloom Petals</a>.</li>
 <li>Defeat 1 <a href="spider.html">Spider</a>.</li>
 <li>Give 1 <a href="gift-box.html">Gift Box</a> to NPCs.</li></ul>
 </td>
@@ -164,13 +164,13 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <td>A Season For Stickers (4)
 </td>
 <td>
-<ul><li>Catch 250 <a href="bloom.html#Petals">Bloom Petals</a>.</li>
-<li>Catch 50 <a href="bloom.html#Petals">Pink Bloom Petals</a>.</li>
+<ul><li>Catch 250 <a href="bloom.html#petals">Bloom Petals</a>.</li>
+<li>Catch 50 <a href="bloom.html#petals">Pink Bloom Petals</a>.</li>
 <li>Collect 50 Strawberries.</li>
 <li>Collect a <a href="sticker.html">Sticker</a> (without Trading).</li>
 <li>Stick a <a href="sticker.html">Sticker</a> to your Hive.</li>
 <li>Collect 100,000 <a href="pollen.html">Red Pollen</a>.</li>
-<li>Collect 100 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li></ul>
+<li>Collect 100 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li></ul>
 </td>
 <td><img alt="Gift Box" height="25" src="img/Present.png" width="25"/>1 <a href="gift-box.html"><span class="color-template color-template-present color-template-background-clip">Gift Box</span></a><br/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -184,8 +184,8 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 </td>
 <td>
 <ul><li>Pop 10 Level 4+ <a href="bloom.html">Blooms</a>.</li>
-<li>Catch 50 <a href="bloom.html#Petals">Petals</a> in the <a href="spider-field.html">Spider Field</a>.</li>
-<li>Catch 50 <a href="bloom.html#Petals">Petals</a> in the <a href="pineapple-patch.html">Pineapple Patch</a>.</li>
+<li>Catch 50 <a href="bloom.html#petals">Petals</a> in the <a href="spider-field.html">Spider Field</a>.</li>
+<li>Catch 50 <a href="bloom.html#petals">Petals</a> in the <a href="pineapple-patch.html">Pineapple Patch</a>.</li>
 <li>Collect 100 <a href="snowflake.html">Snowflakes</a>.</li>
 <li>Defeat 3 <a href="mantis.html">Mantis</a>.</li>
 <li>Open 2 <a href="gift-boxes.html">Gift Boxes</a>.</li>
@@ -205,8 +205,8 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <td>Let Beesmas Joy Sprout (6)
 </td>
 <td>
-<ul><li>Catch 300 <a href="bloom.html#Petals">Yellow Bloom Petals</a>.</li>
-<li>Catch 50 <a href="bloom.html#Petals">Violet Bloom Petals</a>.</li>
+<ul><li>Catch 300 <a href="bloom.html#petals">Yellow Bloom Petals</a>.</li>
+<li>Catch 50 <a href="bloom.html#petals">Violet Bloom Petals</a>.</li>
 <li>Collect 10 <a href="fruit-drops.html">Fruit Drops</a>.</li>
 <li>Defeat 3 <a href="spider.html">Spiders</a>.</li>
 <li>Summon and Defeat a Level 5 <a href="snowbear.html">Snowbear</a>.</li>
@@ -247,7 +247,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <td>Cyan Cheer Cleanup (8)
 </td>
 <td>
-<ul><li>Catch 50 <a href="bloom.html#Petals">Cyan Petals</a>.</li>
+<ul><li>Catch 50 <a href="bloom.html#petals">Cyan Petals</a>.</li>
 <li>Purchase 2 <a href="santa-claws-s-catalog.html">Santa Claws's Catalog</a> items.</li>
 <li>Collect 2,000,000 <a href="pollen.html">Blue Pollen</a>.</li></ul>
 </td>
@@ -262,9 +262,9 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <td>Festive Fetching Frolic (9)
 </td>
 <td>
-<ul><li>Catch 250 <a href="bloom.html#Petals">Petals</a> in the <a href="hub-field.html">Hub Field</a>.</li>
-<li>Catch 50 <a href="bloom.html#Petals">Marigold Bloom Petals</a>.</li>
-<li>Catch 25 <a href="bloom.html#Petals">Periwinkle Bloom Petals</a>.</li>
+<ul><li>Catch 250 <a href="bloom.html#petals">Petals</a> in the <a href="hub-field.html">Hub Field</a>.</li>
+<li>Catch 50 <a href="bloom.html#petals">Marigold Bloom Petals</a>.</li>
+<li>Catch 25 <a href="bloom.html#petals">Periwinkle Bloom Petals</a>.</li>
 <li>Collect 100 <a href="snowflake.html">Snowflake</a> Tokens.</li>
 <li>Collect 100 <a href="sunflower-seed.html">Sunflower Seeds</a>.</li>
 <li>Collect 10 <a href="wonder-bean.html">Wonder Beans</a>.</li>
@@ -287,9 +287,9 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <ul><li>Collect 15,000,000 <a href="pollen.html">White Pollen</a>.</li>
 <li>Collect 10,000,000 <a href="pollen.html">Pollen</a> from the <a href="strawberry-field.html">Strawberry Field</a>.</li>
 <li>Pop a Level 7+ <a href="bloom.html">Bloom</a>.</li>
-<li>Catch 500 <a href="bloom.html#Petals">Red Bloom Petals</a>.</li>
-<li>Catch 100 <a href="bloom.html#Petals">Scarlet Bloom Petals</a>.</li>
-<li>Collect 100 Tokens from <a href="ability-tokens.html#Festive_Gift">Festive Gifts</a>.</li>
+<li>Catch 500 <a href="bloom.html#petals">Red Bloom Petals</a>.</li>
+<li>Catch 100 <a href="bloom.html#petals">Scarlet Bloom Petals</a>.</li>
+<li>Collect 100 Tokens from <a href="ability-tokens.html#jolly-gifts">Festive Gifts</a>.</li>
 <li>Collect 250 Snowflakes.</li>
 <li>Collect 10 <a href="honeysuckle.html">Honeysuckles</a>.</li>
 <li>Feed 100 <a href="sweets.html">Sweets</a>.</li>
@@ -301,7 +301,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <li>Summon and Defeat a Level 7 <a href="snowbear.html">Snowbear</a>.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>50,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>1 <a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Garden</span></a><br/>
 <img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>2 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
 <img alt="Gift Box" height="25" src="img/Present.png" width="25"/>1 <a href="gift-box.html"><span class="color-template color-template-present color-template-background-clip">Gift Box</span></a>
@@ -338,11 +338,11 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 </td>
 <td>
 <ul><li>Collect 40,000,000 Pollen from the <a href="pumpkin-patch.html">Pumpkin Patch</a>.</li>
-<li>Collect 40,000,000 Pollen with <a href="ability-tokens.html#Bomb">Blast</a>.</li>
+<li>Collect 40,000,000 Pollen with <a href="ability-tokens.html#blast">Blast</a>.</li>
 <li>Catch 750 <a href="bloom.html">Yellow Bloom Petals</a>.</li>
 <li>Boost the Pumpkin Patch 3 times.</li>
 <li>Collect 100 <a href="sunflower-seed.html">Sunflower Seeds</a> from <a href="planter.html">Planters</a>.</li>
-<li>Collect 500 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
+<li>Collect 500 <a href="ability-tokens.html#keen-eye">Keen Eye Tokens</a>.</li>
 <li>Share 100 <a href="candy-beans.html">Candy Bean Tokens</a>.</li>
 <li>Pop 10 <a href="puffshroom.html">Puffshrooms</a> in the Pumpkin Patch.</li>
 <li>Complete 6 <a href="chef-penny.html">Chef Penny</a> Quests.</li>
@@ -352,7 +352,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <p><img alt="Gift Box" height="25" src="img/Present.png" width="25"/>1 <a href="gift-box.html"><span class="color-template color-template-present color-template-background-clip">Gift Box</span></a><br/>
 <img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>3 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>3 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </p>
 </td></tr>
@@ -424,8 +424,8 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <li>Catch 25 <a href="bloom.html">Red Bloom Petals</a> in the <a href="spider-field.html">Spider Field</a>.</li>
 <li>Catch 5 <a href="bloom.html">Merigold Bloom Petals</a> in the <a href="mountain-top-field.html">Mountain Top Field</a>.</li>
 <li>Collect 150,000,000 <a href="pollen.html">Red Pollen</a>.</li>
-<li>Collect 1000 <a href="ability-tokens.html#Bomb">Red Blast Tokens</a>.</li>
-<li>Collect 100 Tokens from <a href="ability-tokens.html#Festive_Gift">Festive Gifts</a>.</li>
+<li>Collect 1000 <a href="ability-tokens.html#blast">Red Blast Tokens</a>.</li>
+<li>Collect 100 Tokens from <a href="ability-tokens.html#jolly-gifts">Festive Gifts</a>.</li>
 <li>Collect 250 Tokens from <a href="snowbear.html">Snowbear</a>.</li>
 <li>Collect 10 <a href="pocket-converter.html">Pocket Converters</a>.</li>
 <li>Collect 10 <a href="moon-dust.html">Moon Dusts</a>.</li>
@@ -439,7 +439,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>3 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
 <img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>5 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
-<img alt="Cub Buddy" height="25" src="img/Cub_Buddy.png" width="25"/>1 <a href="cub-buddy.html#Skins"><span class="color-template color-template-cub-buddy color-template-background-clip">Cub Buddy</span></a> or <img alt="Cub Buddy Voucher" height="25" src="img/Cub_Buddy_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-cub-buddy-voucher color-template-background-clip">Cub Buddy Voucher</span></a>
+<img alt="Cub Buddy" height="25" src="img/Cub_Buddy.png" width="25"/>1 <a href="cub-buddy.html#skins"><span class="color-template color-template-cub-buddy color-template-background-clip">Cub Buddy</span></a> or <img alt="Cub Buddy Voucher" height="25" src="img/Cub_Buddy_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-cub-buddy-voucher color-template-background-clip">Cub Buddy Voucher</span></a>
 </p>
 </td></tr>
 <tr>
@@ -463,7 +463,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <li>Obtain 1 Small White Daisy Sticker to give to Petal Cub.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>2 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>5 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>5 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
@@ -498,7 +498,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <li>1 Small Dandelion Sticker</li></ul></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>4 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>5 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
@@ -528,7 +528,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <li>Obtain a Small Pink Tulip sticker to give to Petal Cub.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>6 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
 <img alt="Syrup Shower" height="25" src="img/Nectar_Shower_Vial.png" width="25"/>3 <a href="syrup-shower.html"><span class="color-template color-template-nectar-shower-vial color-template-background-clip">Syrup Showers</span></a><br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>10 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
@@ -565,7 +565,7 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <li>1 Banana Painting Sticker</li></ul></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>8 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>5 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>25 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a><br/>
@@ -618,13 +618,13 @@ His eighth visit started on December 25, 2025; however, none of his quests were 
 <li>Obtain a Small Tickseed sticker to give to Petal Cub.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>250,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>10 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
 <img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>1 <a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Garden</span></a><br/>
 <img alt="Jolly Bean" height="25" src="img/Festive_Bean.png" width="25"/>1 <a href="jolly-bean.html"><span class="color-template color-template-festive-bean color-template-background-clip">Jolly Bean</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>5 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
 <img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>10 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
-<img alt="Petal Cub" height="25" src="img/Petal_Cub.png" width="25"/>1 <a href="cub-buddy.html#Skins"><span class="color-template color-template-petal-cub color-template-background-clip">Petal Cub</span></a><br/>
+<img alt="Petal Cub" height="25" src="img/Petal_Cub.png" width="25"/>1 <a href="cub-buddy.html#skins"><span class="color-template color-template-petal-cub color-template-background-clip">Petal Cub</span></a><br/>
 Summons nighttime
 </p>
 </td></tr></tbody></table>
@@ -879,7 +879,7 @@ Oh ho ho. That's a nice [Sticker] you stuck up there. I think you deserve anothe
 
 * **Use [field boosters](field-boost.md) whenever possible**. They help with collecting pollen, these can also be stacked using present rewards or codes. If necessary, using crafting material boosts can also help.
 * **Collect honey tokens from [sprouts](sprout.md), [honeystorms](honeystorm.md), and the [Stick Bug Challenge](stick-bug-challenge.md)**. Players can summon a honey storm using the [Honey Storm Summoner](honeystorm.md) near Ted every 4 hours or use the [Special Sprout Summoner](special-sprout-summoner.md) every 16 hours near the [Red HQ](red-hq.md). [Stick Bug](stick-bug.md), [Stick Nymphs](stick-nymph.md), and Stick Bug's Defense Totems also drop honey tokens so collect those too. This applies to A Pinch Of Magic and Honeyday Harvest. Many of Santa Claws's quests (All I want for Beesmas is Goo, Unsilent Night, and A Beesmas Miracle) also require special tokens ([Fruit Drops](fruit-drops.md)/[Moon Cakes](moon-cake.md)) that require active [firefly](fireflies.md) hunting or sprout planting.
-* **Use the [Taffy Dispenser](taffy-dispenser.md)**. If the player doesn't have a [Jelly Bee](jelly-bee.md) but has a Goo Hotshot badge, use a Field Booster and then the Taffy Dispenser in [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md). Using it gives the player the [Unlimited Fruit Drops buff](buffs-debuffs.md#From_Areas) that, when coupled with a field booster, would help the player with the goo requirements in Jolly Bee Workshops 1 and 3, as well as in All I Want for Beesmas is Goo.
+* **Use the [Taffy Dispenser](taffy-dispenser.md)**. If the player doesn't have a [Jelly Bee](jelly-bee.md) but has a Goo Hotshot badge, use a Field Booster and then the Taffy Dispenser in [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md). Using it gives the player the [Unlimited Fruit Drops buff](buffs-debuffs.md#from-areas) that, when coupled with a field booster, would help the player with the goo requirements in Jolly Bee Workshops 1 and 3, as well as in All I Want for Beesmas is Goo.
 * **Give [presents](gift-box.md) to NPCs.** If an NPC gives a [Field Boost](field-boost.md) that the player needs for a quest, they should give them a present if they haven't yet. In 2018, players could only give a present to [Chicken](chicken.md) after completing all of his Star Journey quests. [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), and Stick Bug require a [Translator](translator.md) before a present can be given to them.
 * **Use [Wonder Beans](wonder-bean.md) to summon Sprouts**. In some of Santa Claws's quests, it is required to collect special sweets such as strawberries. Sprouts are the best way to collect special sweets. Sprout drops are varied towards the [field](fields.md) it is in. For example, a sprout found in the [Strawberry Field](strawberry-field.md) will drop more strawberry tokens than any other sweet. Sprouts are especially useful for Jolly Bee Workshop 3. Some of Santa Claws's 2019 quests also required tokens from sprouts.
 * **Avoid defeating any mobs that take a long time to respawn** if one of Santa Claws's upcoming quests requires completing [Chef Penny](chef-penny.md) quests. This includes [mantises](mantis.md), [scorpions](scorpion.md), [spiders](spider.md), and [werewolves](werewolf.md). Otherwise, the player may have to wait longer to complete these quests due to their cooldowns.
@@ -918,7 +918,7 @@ Oh ho ho. That's a nice [Sticker] you stuck up there. I think you deserve anothe
   * On his fourth visit, he stayed for 96 days, from December 26, 2021, to April 1, 2022.
   * On his fifth visit, he stayed for 133 days, from December 26, 2022, to May 7, 2023.
   * On his sixth visit, he stayed for 104 days, from July 17, 2024, to October 29, 2024.
-* The [Flying Bee Bear Sticker](sticker.md#Sticker_Index)'s description implies that he can fly at speeds at least 25,000 miles per hour.
+* The [Flying Bee Bear Sticker](sticker.md#sticker-index)'s description implies that he can fly at speeds at least 25,000 miles per hour.
 * Santa Claws is the first and only seasonal traveling Bear in the game.
 * A server-wide message appeared in his last 1 hour, and another in his last 10 minutes.
 * Santa Claws has his own [Cub Buddy](cub-buddy.md) skin.

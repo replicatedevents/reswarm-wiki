@@ -54,7 +54,7 @@ The player can increase their Honey Per Pollen from the following sources.
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td><a href="badges.html#Goo_Badges">Goo Badge</a>
+<td><a href="badges.html#goo-badges">Goo Badge</a>
 </td>
 <td>+2-10%
 </td>
@@ -65,7 +65,7 @@ The player can increase their Honey Per Pollen from the following sources.
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td><a href="ability-tokens.html#Festive_Mark">Jolly Zone</a>
+<td><a href="ability-tokens.html#jolly-zone">Jolly Zone</a>
 </td>
 <td>+10%
 </td>
@@ -259,7 +259,7 @@ Each Honey per Pollen variant stacks multiplicatively with Honey per Pollen, and
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td><a href="badges.html#Dandelion_Badges">Dandelion Badge</a>
+<td><a href="badges.html#dandelion-badges">Dandelion Badge</a>
 </td>
 <td>+3-15%
 </td>

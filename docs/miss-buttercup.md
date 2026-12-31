@@ -81,7 +81,7 @@ tags: ["NPC", "Bears", "Quest Giver", "Starter Zone"]
 
 **Miss Buttercup** is a [quest giver](quest-givers.md), and one of the eight permanent quest bears that can be accessed, the others being [Honey Bear](honey-bear.md), [Ted](ted.md), [Bambo](bambo.md), [Professor Buck](professor-buck.md), [Madame Velvet](madame-velvet.md), [Chef Penny](chef-penny.md), and [Mrs. Petalita](mrs-petalita.md). Her quests are focused on [leveling](bond.md) up the player's [bees](bees.md) and feeding them [sweets](sweets.md). She is located below the red-and-white-striped awning at the far end of the [Sunflower Field](sunflower-field.md), next to the [Strawberry Field](strawberry-field.md) and [Mushroom Field](mushroom-field.md).
 
-Each time she introduces a new sweet to feed to the player's bees, she tells them which bees love the sweet. Miss Buttercup gives a [Blessed Egg](egg.md#Star_Egg) near the end of the questline and a [Blessing Sweet](blessing-sweet.md) at the end.
+Each time she introduces a new sweet to feed to the player's bees, she tells them which bees love the sweet. Miss Buttercup gives a [Blessed Egg](egg.md#blessed-egg) near the end of the questline and a [Blessing Sweet](blessing-sweet.md) at the end.
 
 ## Quests
 
@@ -226,7 +226,7 @@ Each time she introduces a new sweet to feed to the player's bees, she tells the
 <li>Feed 25 Blueberries to your Bees.</li>
 <li>Feed 25 Strawberries to your Bees.</li></ul>
 </td>
-<td><img alt="Blessed Egg" height="25" src="img/Star_Egg.png" width="25"/>1 <a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a><br/>
+<td><img alt="Blessed Egg" height="25" src="img/Star_Egg.png" width="25"/>1 <a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a><br/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>50 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>6 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
@@ -552,7 +552,7 @@ Access to the <a href="gingerbread-house.html">Gingerbread House</a>
 * She is self-aware that she is in a [Roblox game](re-swarm.md), along with Bambo, [Santa Claws](santa-claws.md), Honey Bear, Professor Buck, and Mrs. Petalita, stating in “Miss Buttercup's Midterm", that the quest-giving Onett is the developer of the game.
 * She, Honey Bear, and Ted were "nice" during the 2018 Beesmas Event, as stated by Santa Claws.
 * She is the only quest bear who (outside of event quests) never asks the player to collect pollen OR defeat mobs. [Honey](honey.md) Bee and Egg Hunt Info are the only other quest-givers who do not require these.
-* Like [Madame Velvet](madame-velvet.md) and [Jelly Bee](jelly-bee.md), Miss Buttercup's face decal emits light. This is most noticeable if the player looks at the glass behind Miss Buttercup at night or if they transform into Miss Buttercup using a [Blessed Cub Bee's](cub-bee.md) [Bear Suit](ability-tokens.md#Bear_Morph) or a code and walk into a dark place such as the [Werewolf's Cave](werewolf-s-cave.md).
+* Like [Madame Velvet](madame-velvet.md) and [Jelly Bee](jelly-bee.md), Miss Buttercup's face decal emits light. This is most noticeable if the player looks at the glass behind Miss Buttercup at night or if they transform into Miss Buttercup using a [Blessed Cub Bee's](cub-bee.md) [Bear Suit](ability-tokens.md#bear-suit) or a code and walk into a dark place such as the [Werewolf's Cave](werewolf-s-cave.md).
 * She is the only quest bear in the [Starter Zone](starter-zone.md) to not have any extensions/changes to their permanent quests.
 
 <table class="mw-collapsible NavTable">

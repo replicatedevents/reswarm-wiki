@@ -14,17 +14,17 @@ tags: ["Locations", "Gates"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="extras">
 <h3 class="pi-data-label pi-secondary-font">Extras</h3>
-<div class="pi-data-value pi-font"><ul><li><a href="shadow-bear.html">Shadow Bear</a></li><li><a href="memory-match.html#Night_Memory_Match">Night Memory Match</a></li><li><a href="obstacle-courses.html#30_Bee_Zone_Obby">30 Bee Zone Obby</a></li><li><a href="nectar-pot.html">Nectar Pot</a></li><li><a href="chicken-s-lid-art.html">Chicken's Lid Art</a></li><li><a href="gift-boxes.html">Jolly Gifts Box</a></li><li><a href="naughty-list.html">Naughty List</a></li><li><a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a></li><li><a href="robo-pass-dispenser.html">Robo Pass Dispenser</a></li></ul></div>
+<div class="pi-data-value pi-font"><ul><li><a href="shadow-bear.html">Shadow Bear</a></li><li><a href="memory-match.html#night-memory-match">Night Memory Match</a></li><li><a href="obstacle-courses.html#30-bee-zone-obby">30 Bee Zone Obby</a></li><li><a href="nectar-pot.html">Nectar Pot</a></li><li><a href="chicken-s-lid-art.html">Chicken's Lid Art</a></li><li><a href="gift-boxes.html">Jolly Gifts Box</a></li><li><a href="naughty-list.html">Naughty List</a></li><li><a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a></li><li><a href="robo-pass-dispenser.html">Robo Pass Dispenser</a></li></ul></div>
 </div>
 </aside>
 
 The **Bear Gate**, also known as the **30 Bee Gate**, is a gate added in the 2018-7-11 update that requires 30 [bees](bees.md) to pass through. It is located past the [Mountain Top Field](mountain-top-field.md), between the [Ticket Shop](ticket-shop.md) and the Mountain Top [Instant Converter](instant-converter.md). Two quest-giving NPCs reside here, that being [Chicken](chicken.md) and [Silly Bee](silly-bee.md).
 
-Underneath the platform in the gate, there is a [Crystal Egg](egg.md#Diamond_Egg) token and [Shadow Bear](shadow-bear.md) behind it. To reach the egg token, equip either the [Leaf Parachute](leaf-parachute.md) or the [Hang Glider](hang-glider.md). Touching the floor kills the player, so it is advised to have an empty container before attempting to reach the [Crystal Egg](egg.md#Diamond_Egg).
+Underneath the platform in the gate, there is a [Crystal Egg](egg.md#crystal-egg) token and [Shadow Bear](shadow-bear.md) behind it. To reach the egg token, equip either the [Leaf Parachute](leaf-parachute.md) or the [Hang Glider](hang-glider.md). Touching the floor kills the player, so it is advised to have an empty container before attempting to reach the [Crystal Egg](egg.md#crystal-egg).
 
 ## Music
 
-The soundtrack "[overflowin4](music.md#Overflowin4)" plays in this area.
+The soundtrack "[overflowin4](music.md)" plays in this area.
 
 ## Trivia
 
@@ -83,5 +83,5 @@ The soundtrack "[overflowin4](music.md#Overflowin4)" plays in this area.
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

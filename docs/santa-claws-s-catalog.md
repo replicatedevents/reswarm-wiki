@@ -93,7 +93,7 @@ Can't afford {Item/Bundle}
 <td><img alt="Dusk Bell" height="25" src="img/Night_Bell.png" width="25"/>1 <a href="dusk-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a><br/>
 <p><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>10 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a><br/>
-<img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Exhausted_Bee_Egg">Blessed Drowsy Bee Egg</a>
+<img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#blessed-drowsy-bee-egg">Blessed Drowsy Bee Egg</a>
 </p>
 </td></tr>
 <tr>
@@ -104,7 +104,7 @@ Can't afford {Item/Bundle}
 <td><img alt="Snowglobe" height="35" src="img/Snowglobe.png" width="35"/><a href="snowglobe.html"><span class="color-template color-template-snowglobe color-template-background-clip">Snowglobes</span></a><br/>
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>25 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>25 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
-<img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Frosty_Bee_Egg">Blessed Glacier Bee Egg</a>
+<img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#blessed-glacier-bee-egg">Blessed Glacier Bee Egg</a>
 </p>
 </td></tr>
 <tr>
@@ -138,8 +138,8 @@ Can't afford {Item/Bundle}
 </div></td>
 <td><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>50 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a>
 </td>
-<td><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-festive-pufferfish-sticker color-template-background-clip">Festive Pufferfish Sticker</span></a><br/>
-<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<td><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-festive-pufferfish-sticker color-template-background-clip">Festive Pufferfish Sticker</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a><br/>
 <img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a><br/>
 <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>10 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
@@ -195,7 +195,7 @@ Can't afford {Item/Bundle}
 <p><img alt="Jolly Bean" height="25" src="img/Festive_Bean.png" width="25"/>1 <a href="jolly-bean.html"><span class="color-template color-template-festive-bean color-template-background-clip">Jolly Bean</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>5 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>25 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
-<img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Diamond_Bee_Egg"><span class="color-template color-template-gifted-diamond-bee-egg color-template-background-clip">Blessed Crystal Bee Egg</span></a>
+<img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#blessed-crystal-bee-egg"><span class="color-template color-template-gifted-diamond-bee-egg color-template-background-clip">Blessed Crystal Bee Egg</span></a>
 </p>
 </td></tr>
 <tr>
@@ -215,7 +215,7 @@ Can't afford {Item/Bundle}
 </div></td>
 <td><img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>55,555 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a>
 </td>
-<td><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<td><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <p><img alt="Jolly Bean" height="25" src="img/Festive_Bean.png" width="25"/>5 <a href="jolly-bean.html"><span class="color-template color-template-festive-bean color-template-background-clip">Jolly Beans</span></a><br/>
 <img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>5 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumblers</span></a><br/>
 <img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>5 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a><br/>
@@ -248,7 +248,7 @@ Can't afford {Item/Bundle}
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Silver Egg" src="img/Silver_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
+<td><figure class="mw-halign-center"><img alt="Silver Egg" src="img/Silver_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
 </div></td>
 <td><img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>25 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
 <p><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>5 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a>
@@ -257,21 +257,21 @@ Can't afford {Item/Bundle}
 <td>Hatches into a Rare, <a href="bees-epic.html">Epic</a>, <a href="bees-legendary.html">Legendary</a>, or <a href="bees-mythic.html">Mythic Bee</a>!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Gold Egg" src="img/Gold_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<td><figure class="mw-halign-center"><img alt="Gold Egg" src="img/Gold_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </div></td>
 <td><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>10 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a>
 </td>
 <td>Hatches into a Epic, <a href="bees-legendary.html">Legendary</a>, or <a href="bees-mythic.html">Mythic Bee</a>!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Crystal Egg" src="img/Diamond_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<td><figure class="mw-halign-center"><img alt="Crystal Egg" src="img/Diamond_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </div></td>
 <td><img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>1,000 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a>
 </td>
 <td>Always hatches into a Legendary or Mythic Bee!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Mythic Egg" src="img/Mythic_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><figure class="mw-halign-center"><img alt="Mythic Egg" src="img/Mythic_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </div></td>
 <td><img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>500 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
 <p><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>100 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a>
@@ -280,7 +280,7 @@ Can't afford {Item/Bundle}
 <td>Always hatches into a random Mythic bee!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Blessed Silver Egg" src="img/Gifted_Silver_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
+<td><figure class="mw-halign-center"><img alt="Blessed Silver Egg" src="img/Gifted_Silver_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
 </div></td>
 <td><img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>2,500 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
 <p><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>10 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a>
@@ -289,21 +289,21 @@ Can't afford {Item/Bundle}
 <td>Always hatches into a random Blessed Rare, Epic, Legendary or Mythic bee!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Blessed Gold Egg" src="img/Gifted_Gold_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
+<td><figure class="mw-halign-center"><img alt="Blessed Gold Egg" src="img/Gifted_Gold_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
 </div></td>
 <td><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>100 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a>
 </td>
 <td>Always hatches into a random Blessed Epic, Legendary or Mythic bee!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Blessed Crystal Egg" src="img/Gifted_Diamond_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
+<td><figure class="mw-halign-center"><img alt="Blessed Crystal Egg" src="img/Gifted_Diamond_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </div></td>
 <td><img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>15,000 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a>
 </td>
 <td>Always hatches into a random Blessed Legendary or Mythic bee!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Blessed Mythic Egg" src="img/Gifted_Mythic_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
+<td><figure class="mw-halign-center"><img alt="Blessed Mythic Egg" src="img/Gifted_Mythic_Egg.png" width="60"/></figure><div style="text-align: center;"><a href="egg.html#blessed-mythic-egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
 </div></td>
 <td><img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>10,000 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
 <p><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>150 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a>
@@ -479,6 +479,6 @@ Can't afford {Item/Bundle}
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

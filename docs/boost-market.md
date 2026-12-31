@@ -38,7 +38,7 @@ Every 30 minutes, the shop allows the player to purchase a market boost at a cer
 <td>x1.5 Sunflower <a href="field-capacity.html">Field Capacity</a><br/>
 <p>x1.25 Sunflower Field Pollen<br/>
 x1.05 <a href="pollen.html">Pollen</a><br/>
-x1.25 <a href="system-page.html#Hive_Convert_Rate">Convert Rate At Hive</a>
+x1.25 <a href="system-page.html#convert-rate-at-hive">Convert Rate At Hive</a>
 </p>
 </td>
 <td><figure class="mw-halign-center"><img alt="Sunflower Field" src="img/Sunflower_Field_Stamp.png" width="50"/></figure>
@@ -48,7 +48,7 @@ x1.25 <a href="system-page.html#Hive_Convert_Rate">Convert Rate At Hive</a>
 </td>
 <td>x1.5 Dandelion Field Capacity<br/>
 <p>x1.25 Dandelion Field Pollen<br/>
-+10% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a><br/>
++10% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a><br/>
 x1.25 Convert Rate At Hive
 </p>
 </td>
@@ -59,7 +59,7 @@ x1.25 Convert Rate At Hive
 </td>
 <td>x1.5 Mushroom Field Capacity<br/>
 <p>x1.25 Mushroom Field Pollen<br/>
-x1.1 <a href="system-page.html#Red_Pollen">Red Pollen</a><br/>
+x1.1 <a href="system-page.html#red-pollen">Red Pollen</a><br/>
 x1.25 Convert Rate At Hive
 </p>
 </td>
@@ -70,7 +70,7 @@ x1.25 Convert Rate At Hive
 </td>
 <td>x1.5 Blue Flower Field Capacity<br/>
 <p>x1.25 Blue Flower Field Pollen<br/>
-x1.5 <a href="system-page.html#Pollen_From_Bubbles">Bubble Pollen</a><br/>
+x1.5 <a href="system-page.html">Bubble Pollen</a><br/>
 x1.25 Convert Rate At Hive
 </p>
 </td>
@@ -81,8 +81,8 @@ x1.25 Convert Rate At Hive
 </td>
 <td>x1.5 Clover Field Capacity<br/>
 <p>x1.25 Clover Field Pollen<br/>
-x1.25 <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a><br/>
-+15% <a href="system-page.html#Loot_Luck">Loot Luck</a>
+x1.25 <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a><br/>
++15% <a href="system-page.html#loot-luck">Loot Luck</a>
 </p>
 </td>
 <td><figure class="mw-halign-center"><img alt="Clover Field" src="img/Clover_Field_Stamp.png" width="50"/></figure>
@@ -103,7 +103,7 @@ x1.25 Convert Rate At Hive
 </td>
 <td>x1.5 Strawberry Field Capacity<br/>
 <p>x1.25 Strawberry Field Pollen<br/>
-x1.25 <a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a><br/>
+x1.25 <a href="system-page.html#red-blast-pollen">Red Blast Pollen</a><br/>
 x1.25 Convert Rate At Hive
 </p>
 </td>
@@ -114,7 +114,7 @@ x1.25 Convert Rate At Hive
 </td>
 <td>x1.5 Bamboo Field Capacity<br/>
 <p>x1.25 Bamboo Field Pollen<br/>
-x1.1 <a href="system-page.html#Blue_Pollen">Blue Pollen</a><br/>
+x1.1 <a href="system-page.html#blue-pollen">Blue Pollen</a><br/>
 x1.25 Convert Rate At Hive
 </p>
 </td>
@@ -147,8 +147,8 @@ x1.25 Convert Rate At Hive
 </td>
 <td>x1.5 Pumpkin Patch Capacity<br/>
 <p>x1.25 Pumpkin Patch Pollen<br/>
-x1.25 <a href="system-page.html#Capacity_Multiplier">Capacity</a><br/>
-+50 <a href="system-page.html#Convert_Amount">Convert Amount</a>
+x1.25 <a href="system-page.html#capacity-multiplier">Capacity</a><br/>
++50 <a href="system-page.html#convert-amount">Convert Amount</a>
 </p>
 </td>
 <td><figure class="mw-halign-center"><img alt="Pumpkin Patch" src="img/Pumpkin_Patch_Stamp.png" width="50"/></figure>
@@ -169,7 +169,7 @@ x1.5 Pollen Blast Pollen<br/>
 </td>
 <td>x1.5 Rose Field Capacity<br/>
 <p>x1.25 Rose Field Pollen<br/>
-+10% <a href="system-page.html#Attack_Multiplier">Bee Attack</a><br/>
++10% <a href="system-page.html#attack-multiplier">Bee Attack</a><br/>
 +50 Convert Amount
 </p>
 </td>
@@ -180,7 +180,7 @@ x1.5 Pollen Blast Pollen<br/>
 </td>
 <td>x1.5 Pine Tree Forest Capacity<br/>
 <p>x1.25 Pine Tree Forest Pollen<br/>
-x1.25 <a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a><br/>
+x1.25 <a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a><br/>
 x1.25 Convert Rate At Hive
 </p>
 </td>
@@ -191,7 +191,7 @@ x1.25 Convert Rate At Hive
 </td>
 <td>x1.5 Mountain Top Field Capacity<br/>
 <p>x1.25 Mountain Top Field Pollen<br/>
-+25% <a href="system-page.html#Tool_Pollen">Tool Pollen</a><br/>
++25% <a href="system-page.html#tool-pollen">Tool Pollen</a><br/>
 x1.25 Convert Rate At Hive
 </p>
 </td>
@@ -213,7 +213,7 @@ x1.1 White Pollen
 </td>
 <td>x1.5 Pepper Patch Capacity<br/>
 <p>x1.25 Pepper Patch Pollen<br/>
-x1.25 <a href="system-page.html#Pollen_From_Flames">Flame Pollen</a><br/>
+x1.25 <a href="system-page.html">Flame Pollen</a><br/>
 x1.25 Convert Rate At Hive
 </p>
 </td>
@@ -271,5 +271,5 @@ x1.25 Convert Rate At Hive
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

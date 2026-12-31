@@ -15,7 +15,7 @@ COOLDOWN
 
 10 minutes
 
-**Taffy** is a craftable inventory item added in the 2018-11-25 update. Its purpose is as a creating material for accessories, or as a 10-minute boost that grants x1.25 [Bee Gather Pollen](system-page.md#Bee_Gather_Pollen) and [tools](system-page.md#Tool_Pollen) when used directly. The [buff](buffs-debuffs.md) cannot stack and will only reset its timer when another glue is used when one is currently active. Using a [Purple Jam](purple-jam.md) or [Mega Smoothie](mega-smoothie.md) will override the buff.
+**Taffy** is a craftable inventory item added in the 2018-11-25 update. Its purpose is as a creating material for accessories, or as a 10-minute boost that grants x1.25 [Bee Gather Pollen](system-page.md#bee-gather-pollen) and [tools](system-page.md#tool-pollen) when used directly. The [buff](buffs-debuffs.md) cannot stack and will only reset its timer when another glue is used when one is currently active. Using a [Purple Jam](purple-jam.md) or [Mega Smoothie](mega-smoothie.md) will override the buff.
 
 ## Ways to Obtain
 
@@ -33,15 +33,15 @@ COOLDOWN
   * Epistemological Endeavor gives 4 glues and other items.
 * As a rare drop from [mobs](mobs.md) such as the [Spider](spider.md), [Werewolf](werewolf.md), [Puffshroom](puffshroom.md), [King Beetle](king-beetle.md), and [Coconut Crab](coconut-crab.md), or guaranteed from the [Mossback Turtle](mossback-turtle.md).
 * As a drop from [M0U23 Challenge](m0u23-challenge.md) (The chances are affected by the round the challenge ends at)
-* A drop from [Armored aphids](aphid.md#Armored_Aphids).
+* A drop from [Armored aphids](aphid.md#armored-aphid).
 * Small chance of dropping from the [Dandelion Field](dandelion-field.md), [Pumpkin Patch](pumpkin-patch.md), and the [Stump Field](stump-field.md) in place of a honey token.
 * A rare drop from [leaves](leaves.md) that appear in the [Pineapple Patch](pineapple-patch.md), [Dandelion Field](dandelion-field.md), [Pumpkin Patch](pumpkin-patch.md), [Stump Field](stump-field.md), or [Spider Field](spider-field.md).
 * A rare drop when collecting [pollen](pollen.md) in the [Pineapple Patch](pineapple-patch.md), [Spider Field](spider-field.md), or the [Pumpkin Patch](pumpkin-patch.md).
 * Rarely, a glue token can appear from collecting [goo](goo.md) from [flowers](flowers.md).
 * You can claim 2-5 Taffies from the [Taffy Dispenser](taffy-dispenser.md) depending on your Goo [Badge](badges.md). Hotshot rewards 2, Ace rewards 3, Master rewards 4, and Grandmaster rewards 5 Taffies. The Taffy Dispenser is located inside [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md).
 * As a drop from [Jelly Sprouts](sprout.md).
-* As a rare drop from [Festive Gifts](ability-tokens.md#Festive_Gift) (if [Jolly Bee](jolly-bee.md) is [blessed](blessed-bee.md)).
-* As a rare drop from [Jolly Zone](ability-tokens.md#Festive_Mark).
+* As a rare drop from [Festive Gifts](ability-tokens.md#jolly-gifts) (if [Jolly Bee](jolly-bee.md) is [blessed](blessed-bee.md)).
+* As a rare drop from [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a badge reward by donating to the [Wind Shrine](wind-shrine.md).
 * Matching a pair of glue in [Memory Match](memory-match.md).
 * Capturing [Commando Chick](commando-chick.md) the 5th time drops 1 Taffy.
@@ -158,7 +158,7 @@ Total required for all single-purchase items: 2,629 **Taffies**
 </div></td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="15,000,000,000">15B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Spirit Petal" height="25" src="img/Spirit_Petal.png" width="25"/>1 <a href="spirit-petal.html"><span class="color-template color-template-spirit-petal color-template-background-clip">Spirit Petal</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>25 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>25 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>50 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </p>
 </td>
@@ -240,7 +240,7 @@ Total required for all single-purchase items: 2,629 **Taffies**
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -260,7 +260,7 @@ Total required for all single-purchase items: 2,629 **Taffies**
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

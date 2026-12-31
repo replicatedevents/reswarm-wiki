@@ -30,7 +30,7 @@ tags: ["Machines", "Locations", "Beesmas", "Beesmas Decorations"]
 
 The **Beesmas Feast** is a Beesmas-exclusive machine which can be unlocked after completing [Chef Penny](chef-penny.md)'s Beesmas [quest](quests.md).
 
-It can be used every 90 minutes. When used, it grants the player [bond](bond.md) for all of their [bees](bees.md) and a variety of [sweets](sweets.md). It is positioned behind Chef Penny. The amount of bond and rewards are affected by the amount of [Polar Power](buffs-debuffs.md#From_NPCs) the player currently has.
+It can be used every 90 minutes. When used, it grants the player [bond](bond.md) for all of their [bees](bees.md) and a variety of [sweets](sweets.md). It is positioned behind Chef Penny. The amount of bond and rewards are affected by the amount of [Polar Power](buffs-debuffs.md#from-npcs) the player currently has.
 
 Upon digging into the feast, two notifications appear:  
 🍴 Serving up some Beesmas Dinner 🍴  

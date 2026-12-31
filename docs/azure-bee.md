@@ -30,7 +30,7 @@ tags: ["Bees", "Event", "Blue"]
 </div>
 </div>
 
-**Azure Bee** is a Blue [Event bee](bees-event.md). It can be obtained by purchasing a [Azure Bee Egg](egg.md#Cobalt_Bee_Egg) in the [Ticket Tent](ticket-tent.md) for 250 [Tickets](ticket.md).
+**Azure Bee** is a Blue [Event bee](bees-event.md). It can be obtained by purchasing a [Azure Bee Egg](egg.md#azure-bee-egg) in the [Ticket Tent](ticket-tent.md) for 250 [Tickets](ticket.md).
 
 Its abilities are enhanced when [Scarlet Bee](scarlet-bee.md) is also in the hive.
 
@@ -42,14 +42,14 @@ Azure Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Clover Fiel
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 140 [Honey](honey.md) in 3 seconds.
-* +75% [Energy](energy.md), +30% [Movespeed](stats.md#Speed), +25% Convert Speed, +60 [Convert Amount](system-page.md#Convert_Amount), 10% [Instant Conversion](instant-conversion.md), +6 [Attack](stats.md#Attack), 5% [Critical Chance](critical-hits.md).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Blue Pollen](system-page.md#Blue_Pollen).
+* +75% [Energy](energy.md), +30% [Movespeed](stats.md#speed), +25% Convert Speed, +60 [Convert Amount](system-page.md#convert-amount), 10% [Instant Conversion](instant-conversion.md), +6 [Attack](stats.md#attack), 5% [Critical Chance](critical-hits.md).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Blue Pollen](system-page.md#blue-pollen).
 
 ### Abilities
 
-* <img alt="Blue Chain" src="img/Blue_Pulse.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Chain](ability-tokens.md#Pulse)** Fires a pulse that hops between your blue bees, collecting pollen around them (+10% per Level). Power increases with each hop. If you own a Scarlet Bee, fires a [Red Chain](ability-tokens.md#Pulse) as well.
+* <img alt="Blue Chain" src="img/Blue_Pulse.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Chain](ability-tokens.md#pulse)** Fires a pulse that hops between your blue bees, collecting pollen around them (+10% per Level). Power increases with each hop. If you own a Scarlet Bee, fires a [Red Chain](ability-tokens.md#pulse) as well.
   * If Blessed, the pulse also causes bees to instantly convert pollen equal to 25% of the bee's Convert Amount (+25% per Field Boost stack).
-* <img alt="Blue Blast Sync" src="img/Blue_Bomb_Sync.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast Sync](ability-tokens.md#Bomb_Sync)** Grants 10% Blue Pollen and Instant Blue Conversion allows [Blue Blasts](ability-tokens.md#Bomb) to collect from white [Flowers](flowers.md) for 30 sec. If red blast sync is active, this applies to red flowers as well.
+* <img alt="Blue Blast Sync" src="img/Blue_Bomb_Sync.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast Sync](ability-tokens.md#blast-sync)** Grants 10% Blue Pollen and Instant Blue Conversion allows [Blue Blasts](ability-tokens.md#blast) to collect from white [Flowers](flowers.md) for 30 sec. If red blast sync is active, this applies to red flowers as well.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
@@ -392,7 +392,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
   * The [first edition](first-edition-bee.md) [Calico Bee](calico-bee.md) and [Doggy Bee](doggy-bee.md) could once be purchased with 250 tickets as well.
 * This bee, Scarlet Bee, [Sniper Bee](sniper-bee.md), [Electron Bee](electron-bee.md), [Gale Bee](gale-bee.md), [Timid Bee](timid-bee.md), [Polliwog Bee](polliwog-bee.md), and [Shinobi Bee](shinobi-bee.md) are the only bees that leave a trail.
 * The [Supreme Azure Pauldron](supreme-azure-pauldron.md), which can be crafted in the [Badge Bearer's Guild](badge-bearer-s-guild.md), has a special design, name, and stats dedicated to Azure Bee.
-  * The Supreme Azure Pauldron has a [Passive Ability](passive-abilities.md#Haste_Pulser) that looks similar to Azure Bee's blue chain ability.
+  * The Supreme Azure Pauldron has a [Passive Ability](passive-abilities.md#swift-chain) that looks similar to Azure Bee's blue chain ability.
 * This bee, Scarlet Bee, Doggy Bee, and Gale Bee are the only Event bees that don't have an 'enhanced' ability if blessed.
 * Azure Bee's original face decal had a mouth that strongly resembled that of the [Chill Bee](chill-bee.md). The decal was scrapped before the release of the bee.
 

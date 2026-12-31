@@ -30,7 +30,7 @@ tags: ["Bees", "Colorless", "Event"]
 </div>
 </div>
 
-**Calico Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Calico Bee Egg](egg.md#Tabby_Bee_Egg), which is currently available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
+**Calico Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Calico Bee Egg](egg.md#calico-bee-egg), which is currently available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
 Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
@@ -40,8 +40,8 @@ Calico Bee likes the [Clover Field](clover-field.md) and the [Spider Field](spid
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 160 [Honey](honey.md) in 3 seconds.
-* +40% [Energy](energy.md), +15% [Movespeed](stats.md#Speed), +25% Convert Speed, +3 [Attack](stats.md#Attack), up to +1680 [Convert Amount](system-page.md#Convert_Amount), up to +100 [Gather Amount](stats.md#Gather_Amount).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +50% [Critical Power](system-page.md#Critical_Power).
+* +40% [Energy](energy.md), +15% [Movespeed](stats.md#speed), +25% Convert Speed, +3 [Attack](stats.md#attack), up to +1680 [Convert Amount](system-page.md#convert-amount), up to +100 [Gather Amount](stats.md#gather-amount).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +50% [Critical Power](system-page.md#critical-power).
 
 Unlike other bees, this bee has a unique perk: its stats increase permanently with the collection of Calico Pride [tokens](ability-tokens.md). At the cap of 1,000 Calico Pride, this bee's maximum stats are:
 
@@ -51,8 +51,8 @@ Unlike other bees, this bee has a unique perk: its stats increase permanently wi
 
 ### Abilities
 
-* <img alt="Claw Swipe" src="img/Scratch.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Claw Swipe](ability-tokens.md#Scratch)** Collects 7 (+1 per lvl) Pollen from 3 lines of 4 [Flowers](flowers.md). If Blessed, Claw Swipe always does Critical hits.
-* <img alt="Calico Pride" src="img/Tabby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Calico Pride](ability-tokens.md#Tabby_Love)** Permanently grants Calico Bee +1% Gather Amount, Convert Amount, and pollen from Claw Swipe. Stacks up to 1,000 times.
+* <img alt="Claw Swipe" src="img/Scratch.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Claw Swipe](ability-tokens.md#claw-swipe)** Collects 7 (+1 per lvl) Pollen from 3 lines of 4 [Flowers](flowers.md). If Blessed, Claw Swipe always does Critical hits.
+* <img alt="Calico Pride" src="img/Tabby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Calico Pride](ability-tokens.md#calico-pride)** Permanently grants Calico Bee +1% Gather Amount, Convert Amount, and pollen from Claw Swipe. Stacks up to 1,000 times.
   * If at max stacks, Calico Pride grants Calico Pride Bonus, giving +1% Critical Chance and +25% Critical Power for 20 seconds (+2s per level). If Blessed, it grants Calico Pride Bonus+, which adds +1% Super-Crit Chance as well.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
@@ -321,7 +321,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 * When Calico Bee was added, the maximum Calico Pride stack was mistakenly set to 500. This mistake was fixed in a later update.
 * Calico Bee cost 250 [Tickets](ticket.md) when it was originally released.
-* There used to be an [Easter Egg](easter-eggs.md#Tabby_Bee_Block_(Removed)) behind the hives, which was a block with a distorted photo of Calico Bee on it. It was removed around 2 June 2018. This was possibly a hint for one of the [codes](codes.md), more specifically, "Meow", which gave five tickets before it expired.
+* There used to be an [Easter Egg](easter-eggs.md)) behind the hives, which was a block with a distorted photo of Calico Bee on it. It was removed around 2 June 2018. This was possibly a hint for one of the [codes](codes.md), more specifically, "Meow", which gave five tickets before it expired.
 * Calico Bee is one of three bees to have an official plush on the [Official Bee Swarm Simulator Website](https://shop.beeswarm.com/), the others being [Starter Bee](starter-bee.md) and [Spiked Bee](spiked-bee.md).
 * Because of a timer glitch that stopped players from buying it early, Calico Bee returned on sale between June 2 and June 6, 2018.
 * Calico Bee was the third Event bee to be added to the game, after [Electron Bee](electron-bee.md) and [Cub Bee](cub-bee.md) respectively.

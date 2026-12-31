@@ -50,7 +50,7 @@ Ways to obtain a Silver Egg:
 * An extremely rare chance from [leaves](leaves.md) when collecting [pollen](pollen.md) in the [Clover Field](clover-field.md).
 * As a drop from a [Gingerbread Garden](gingerbread-garden.md).
 * A rare chance to drop from [stockings](stockings.md).
-* A rare reward from the [Winter Memory Match](memory-match.md#Winter_Memory_Match).
+* A rare reward from the [Winter Memory Match](memory-match.md#winter-memory-match).
 
 ### Blessed Silver Egg
 
@@ -84,7 +84,7 @@ Ways to obtain a Gold Egg:
 * Purchasing from the [Ticket Tent](ticket-tent.md) for 100 [Tickets](ticket.md) each.
 * Purchasing from the [Robux Shop](robux-shop.md) for 200 Robux each.
 * A rare reward from the [M0U23 Challenge](m0u23-challenge.md).
-* A rare reward from the [Extreme Memory Match](memory-match.md#Extreme_Memory_Match).
+* A rare reward from the [Extreme Memory Match](memory-match.md#extreme-memory-match).
 * In token form in the [Werewolf's Cave](werewolf-s-cave.md), which is guarded by two [cave monsters](cave-monster.md).
 * Completing [Honey Bear's](honey-bear.md) and [Bambo's](bambo.md) Gold Egg [questline](quests.md).
 * As a reward from [Ted's](ted.md) 50th, 340th and 390th quest.
@@ -97,7 +97,7 @@ Ways to obtain a Gold Egg:
 * A rare drop from a [Ticket Tumbler](ticket-tumbler.md), [Bonbon Bowl](bonbon-bowl.md), [Crimson Crackpot](crimson-crackpot.md), [Gingerbread Garden](gingerbread-garden.md), [Venom Vat](venom-vat.md) and [Petal Pedestal](petal-pedestal.md).
 * A rare drop from the [Stockings](stockings.md).
 * A low chance to drop from a [Festive Nymph](festive-nymph.md).
-* As a rare reward from the [Winter Memory Match](memory-match.md#Winter_Memory_Match).
+* As a rare reward from the [Winter Memory Match](memory-match.md#winter-memory-match).
 
 ### Blessed Gold Egg
 
@@ -132,20 +132,20 @@ Ways to obtain a Crystal Egg:
 * Purchasing from the [Robux Shop](robux-shop.md) for 400 Robux each.
 * Purchasing from the [Ticket Tent](ticket-tent.md) for 400 [Tickets](ticket.md) each.
 * A rare reward from [M0U23 Challenge](m0u23-challenge.md).
-* A rare reward from the [Extreme Memory Match](memory-match.md#Extreme_Memory_Match).
+* A rare reward from the [Extreme Memory Match](memory-match.md#extreme-memory-match).
 * Completing [Honey Bear's](honey-bear.md) Crystal Egg questline.
 * Completing [Bambo's](bambo.md) fifth [star sweet](blessing-sweet.md)/[ant](ants.md) quest, "Colossal Combat".
 * Completing [Madame Velvet's](madame-velvet.md) tenth quest, "The Long Haul".
 * Completing [Ted's](ted.md) 75th and 525th quest.
 * Completing [Sticker-Seeker Quest Machine](sticker-seeker-quest-machine.md) 75th quest.
-* A rare chance of dropping upon defeating the [Mossback Turtle](mossback-turtle.md), [Diamond Aphids](aphid.md#Diamond_Aphid), [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), and [Coconut Crab](coconut-crab.md).
+* A rare chance of dropping upon defeating the [Mossback Turtle](mossback-turtle.md), [Diamond Aphids](aphid.md#diamond-aphid), [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), and [Coconut Crab](coconut-crab.md).
 * A very rare chance of dropping upon defeating [Spiders](spider.md), [Mantises](mantis.md), and [Werewolves](werewolf.md).
 * A rare chance to drop from [Legendary sprouts](sprout.md).
 * A guaranteed drop from [Supreme sprouts](sprout.md).
 * An extremely rare chance of dropping from [leaves](leaves.md) while collecting pollen from the [Clover Field](clover-field.md).
 * A very rare reward from catching a [meteor](mythic-meteor-shower.md).
 * A rare drop from a [Gingerbread Garden](gingerbread-garden.md).
-* A rare reward from [Winter Memory Match](memory-match.md#Winter_Memory_Match).
+* A rare reward from [Winter Memory Match](memory-match.md#winter-memory-match).
 
 ### Blessed Crystal Egg
 
@@ -177,7 +177,7 @@ Ways to obtain a Mythic Egg:
 * Purchasing from the [Robux Shop](robux-shop.md) for 1,200 Robux each (limited to 3 eggs per player).
 * Purchasing from the [Ticket Tent](ticket-tent.md) for 2,500 [Tickets](ticket.md) each.
 * As a very rare reward from [M0U23 Challenge](m0u23-challenge.md).
-* An extremely rare chance of getting from [Extreme Memory Match](memory-match.md#Extreme_Memory_Match).
+* An extremely rare chance of getting from [Extreme Memory Match](memory-match.md#extreme-memory-match).
 * Completing [Honey Bear's](honey-bear.md) 75th quest, "Myth in The Making".
 * Completing [Madame Velvet's](madame-velvet.md) 15th quest, "More Than Myth".
 * As a reward from [Ted's](ted.md) 100th, 200th, and 400th quests.
@@ -433,7 +433,7 @@ Ways to obtain a Blessed Glacier Bee Egg:
 
 ## Re://:Swarm Bee Eggs
 
-Every bee has its own egg, jelly and Blessed egg. These use the [Starter Egg](#basic-egg) and [Royal Serum](royal-serum.md) icons.
+Every bee has its own egg, jelly and Blessed egg. These use the [Starter Egg](#starter-egg) and [Royal Serum](royal-serum.md) icons.
 
 ### Crimbolt Bee Egg
 
@@ -469,7 +469,7 @@ Always hatches into a 1st Edition [Mortar Bee](mortar-bee.md). "Only ever sold i
 
 ## Specific Event Bee Eggs
 
-[Event bee](bees-event.md) eggs are a special type of egg that will always hatch into a specific type of Event bee. After an Event bee egg is hatched, the player will receive an exclusive type of [permanent royal serum](royal-serum.md#Royal_Jelly_Variants) for that specific Event bee. The Event bee royal serum will turn any bee into that kind of Event bee. It cannot be applied if the player currently has that Event bee in their hive though.
+[Event bee](bees-event.md) eggs are a special type of egg that will always hatch into a specific type of Event bee. After an Event bee egg is hatched, the player will receive an exclusive type of [permanent royal serum](royal-serum.md#specific-bee-serum-variants) for that specific Event bee. The Event bee royal serum will turn any bee into that kind of Event bee. It cannot be applied if the player currently has that Event bee in their hive though.
 And instead of hatching into a random bee of a particular rarity, **specific event bee eggs** will always hatch into the egg's respective event bee. All of these eggs share the same appearance of the starter egg.
 
 ### Cub Bee Egg
@@ -482,7 +482,7 @@ The Cub Bee Egg will always hatch into a Cub Bee (100%)
 
 Ways to obtain a Cub Bee Egg:
 
-* A Cub Bee Egg can be obtained in the Robux Shop for 800 Robux This once cost 1,000 Robux, and on the game's release and certain events, it was reduced to 650/600 Robux for a short while (discount expired January 2, 2019). You can also obtain a [Cub Bee Voucher](sticker.md#Sticker_Index) from players who have bought the Cub Bee Egg.
+* A Cub Bee Egg can be obtained in the Robux Shop for 800 Robux This once cost 1,000 Robux, and on the game's release and certain events, it was reduced to 650/600 Robux for a short while (discount expired January 2, 2019). You can also obtain a [Cub Bee Voucher](sticker.md#sticker-index) from players who have bought the Cub Bee Egg.
 
 ### Azure Bee Egg
 
@@ -646,7 +646,7 @@ Ways to obtain a Gale Bee Egg:
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <strong class="mw-selflink selflink">Eggs</strong> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <strong class="mw-selflink selflink">Eggs</strong> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -666,7 +666,7 @@ Ways to obtain a Gale Bee Egg:
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

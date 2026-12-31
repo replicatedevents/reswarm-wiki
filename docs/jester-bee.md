@@ -40,18 +40,18 @@ Jester Bee likes the [Bamboo Field](bamboo-field.md), the [Blue Flower Field](bl
 
 * Collects 15 [Pollen](pollen.md) in 5 seconds.
 * Makes 150 [Honey](honey.md) in 3 seconds.
-* +3 [Attack](stats.md#Attack), -25% Gather Speed, +5 [Gather Amount](stats.md#Gather_Amount), +25% Convert Speed, +70 [Convert Amount](system-page.md#Convert_Amount), +200% [Energy](energy.md).
+* +3 [Attack](stats.md#attack), -25% Gather Speed, +5 [Gather Amount](stats.md#gather-amount), +25% Convert Speed, +70 [Convert Amount](system-page.md#convert-amount), +200% [Energy](energy.md).
 * 🌟[Blessed Hive Bonus](blessed-bee.md): x1.2 [Capacity](capacity.md).
 
 ### Abilities
 
-* <img alt="Blue Blast" src="img/Blue_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast](ability-tokens.md#Bomb)** Collects 10 pollen from 13 surrounding Blue [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
-* <img alt="Pump Up" src="img/Inflate_Balloons.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pump Up](ability-tokens.md#Inflate_Balloons)** Increases the pollen in [Balloons](balloon.md) on your field by 5% (+0.01% per Level), then spawns a Blue Balloon for 20s (+2s per level) with capacity that scales with bee level and your capacity.
-  * Pollen collected from flowers near (the shaded ones) the balloon is increased by 10% (20% if blue) and added to the balloon instead of your [Container](items.md#Bags). Upon filling up or timing out, the balloon floats back to your [Hive](hive.md). Converting from a balloon at your hive grants bonus Capacity and [Honey at Hive](system-page.md#Honey_At_Hive) for 1 hour.
+* <img alt="Blue Blast" src="img/Blue_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast](ability-tokens.md#blast)** Collects 10 pollen from 13 surrounding Blue [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
+* <img alt="Pump Up" src="img/Inflate_Balloons.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pump Up](ability-tokens.md#pump-up)** Increases the pollen in [Balloons](balloon.md) on your field by 5% (+0.01% per Level), then spawns a Blue Balloon for 20s (+2s per level) with capacity that scales with bee level and your capacity.
+  * Pollen collected from flowers near (the shaded ones) the balloon is increased by 10% (20% if blue) and added to the balloon instead of your [Container](items.md#bags). Upon filling up or timing out, the balloon floats back to your [Hive](hive.md). Converting from a balloon at your hive grants bonus Capacity and [Honey at Hive](system-page.md#honey-at-hive) for 1 hour.
   * Standing near a balloon grants a small bonus to Pollen, Blue Pollen, and [Honey](honey.md) from Tokens which stacks up to 10 times.
   * If Blessed, this has a 5% (+0.5% per level, doubled when the field is boosted) chance to summon a Gold Balloon instead, which has x2 Capacity and an additional x1.25 Pollen instead.
-* <img alt="Balloon Bash" src="img/Surprise_Party.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Balloon Bash](ability-tokens.md#Surprise_Party)** Summons a Gold Balloon (+1 every 5 levels) for all players, then causes all Balloons to spawn random ability tokens for a few seconds. Gold Balloons gain bonus pollen (increases with bee level) and transform nearby [Bubbles](bubble.md) into Gold Bubbles, which collect 50% more pollen and have a chance to spawn [Honey Tokens](ability-tokens.md#Honey_Gift). If you have triggered a Balloon Bash within the last 8 minutes, performs "Pump Up" instead (always spawns a Gold Balloon). When a Balloon Bash is activated, a server wide message will say "🎉Surprise Balloons from [Player's Display Name]."
-* **[Passive: Party Animal](passive-abilities.md#Balloon_Enthusiast)** When converting from Balloons, this bee has x3 convert amount. Additionally, this bee's base attack scales up to x3 with [Balloon Boon](buffs-debuffs.md#From_Areas).
+* <img alt="Balloon Bash" src="img/Surprise_Party.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Balloon Bash](ability-tokens.md#balloon-bash)** Summons a Gold Balloon (+1 every 5 levels) for all players, then causes all Balloons to spawn random ability tokens for a few seconds. Gold Balloons gain bonus pollen (increases with bee level) and transform nearby [Bubbles](bubble.md) into Gold Bubbles, which collect 50% more pollen and have a chance to spawn [Honey Tokens](ability-tokens.md#honey-stash). If you have triggered a Balloon Bash within the last 8 minutes, performs "Pump Up" instead (always spawns a Gold Balloon). When a Balloon Bash is activated, a server wide message will say "🎉Surprise Balloons from [Player's Display Name]."
+* **[Passive: Party Animal](passive-abilities.md#party-animal)** When converting from Balloons, this bee has x3 convert amount. Additionally, this bee's base attack scales up to x3 with [Balloon Boon](buffs-debuffs.md#from-areas).
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
@@ -381,23 +381,23 @@ Jester Bee likes the [Bamboo Field](bamboo-field.md), the [Blue Flower Field](bl
 </td><td>Base Probability
 </td><td>Probability of getting a particular mythic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>0.1%
 </td><td>0.01667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>1%
 </td><td>0.16667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>5%
 </td><td>0.83333%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>100%
 </td><td>16.66667%
 </td></tr><tr>

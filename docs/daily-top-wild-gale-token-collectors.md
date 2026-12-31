@@ -11,7 +11,7 @@ The **Daily Top Wild Gale Token Collectors** is one of the 64 [leaderboards](lea
 
 ## Prizes
 
-If the player has reached the top 10 by the end of the day, they will be awarded with the [Whirlwind Sticker](sticker.md#Sticker_Index).
+If the player has reached the top 10 by the end of the day, they will be awarded with the [Whirlwind Sticker](sticker.md#sticker-index).
 
 If the player has reached the top 100 by the end of the day, they will be awarded with 25 [Tickets](ticket.md).
 

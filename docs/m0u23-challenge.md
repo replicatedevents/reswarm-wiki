@@ -13,7 +13,7 @@ tags: ["Challenges", "M0U23 Challenge", "M0U23"]
 
 The **M0U23 Challenge** is a 5-minute challenge that can be started by talking to [M0U23](m0u23.md).
 
-Upon entering the challenge, the player receives 2 quests, which can be rerolled once for free in the whole run. Then, the player picks 3 bees from their hive, which can also be rerolled. After the 3 bees are chosen, all other bees that aren't picked in prior rounds or the current round are locked. The player is then allowed to purchase buffs/upgrades that cost [Gears](gear.md). After this, the player has 5 minutes to complete the quest that they have chosen. [Buzzkills](buzzkill.md), [Mega Buzzkills](mega-buzzkill.md), [Cogbeetles](cogbeetle.md), [Bugapults](bugapult.md), are mainly spawned and [Golden Cogbeetles](golden-cogbeetle.md) spawns at random fields during the challenge. Each 5 rounds completed gets to earn a new tier of [Gear Amulet](amulet.md#Cog_Amulet).
+Upon entering the challenge, the player receives 2 quests, which can be rerolled once for free in the whole run. Then, the player picks 3 bees from their hive, which can also be rerolled. After the 3 bees are chosen, all other bees that aren't picked in prior rounds or the current round are locked. The player is then allowed to purchase buffs/upgrades that cost [Gears](gear.md). After this, the player has 5 minutes to complete the quest that they have chosen. [Buzzkills](buzzkill.md), [Mega Buzzkills](mega-buzzkill.md), [Cogbeetles](cogbeetle.md), [Bugapults](bugapult.md), are mainly spawned and [Golden Cogbeetles](golden-cogbeetle.md) spawns at random fields during the challenge. Each 5 rounds completed gets to earn a new tier of [Gear Amulet](amulet.md).
 
 ## Gameplay
 
@@ -40,11 +40,11 @@ Upon completion of the quest, the round ends, and the player will receive gears 
 
 After a round is finished or if the challenge ends, all mobs exclusive in the challenge will be gone along with the upgrades and the M0U23 Challenge Debuff. This process will repeat again in subsequent rounds, but the player can only select two bees to add on to the bees they already selected.
 
-* **Upon reaching Round 5**, there is a guaranteed quest to that requires the Player to defeat 25 Buzzkills and collect 1,600,000 of a certain color of Pollen. This Round grants the Player a [Bronze Gear Amulet](gear-amulet.md#Bronze_Cog_Amulet) upon completion.
-* **Upon reaching Round 10**, there is a guaranteed quest that requires the Player to defeat 10 Cogbeetles that are spread out throughout the mountain and collect 60,000,000 of a certain color of Pollen. This Round grants the Player a [Silver Gear Amulet](gear-amulet.md#Silver_Cog_Amulet) upon completion.
-* **Upon reaching Round 15**, there is a guaranteed quest that requires the Player to defeat 10 Mega Buzzkills and collect 2,000,000,000 of a certain color of Pollen. This Round grants the Player a [Gold Gear Amulet](gear-amulet.md#Gold_Cog_Amulet) upon completion.
-* **Upon reaching Round 20**, there is a guaranteed quest that requires the Player to defeat 20 Cogbeetles and collect 60,000,000,000 of a certain color of Pollen. This Round grants the Player a [Diamond Gear Amulet](gear-amulet.md#Diamond_Cog_Amulet) upon completion.
-* **Upon completing Round 25**, the Player is granted the Player a [Supreme Gear Amulet](gear-amulet.md#Supreme_Cog_Amulet) and the [Robo Bear Cub Buddy](cub-buddy.md) (If not already owned) upon completion.
+* **Upon reaching Round 5**, there is a guaranteed quest to that requires the Player to defeat 25 Buzzkills and collect 1,600,000 of a certain color of Pollen. This Round grants the Player a [Bronze Gear Amulet](gear-amulet.md) upon completion.
+* **Upon reaching Round 10**, there is a guaranteed quest that requires the Player to defeat 10 Cogbeetles that are spread out throughout the mountain and collect 60,000,000 of a certain color of Pollen. This Round grants the Player a [Silver Gear Amulet](gear-amulet.md) upon completion.
+* **Upon reaching Round 15**, there is a guaranteed quest that requires the Player to defeat 10 Mega Buzzkills and collect 2,000,000,000 of a certain color of Pollen. This Round grants the Player a [Gold Gear Amulet](gear-amulet.md) upon completion.
+* **Upon reaching Round 20**, there is a guaranteed quest that requires the Player to defeat 20 Cogbeetles and collect 60,000,000,000 of a certain color of Pollen. This Round grants the Player a [Diamond Gear Amulet](gear-amulet.md) upon completion.
+* **Upon completing Round 25**, the Player is granted the Player a [Supreme Gear Amulet](gear-amulet.md) and the [Robo Bear Cub Buddy](cub-buddy.md) (If not already owned) upon completion.
 
 ### Endless Rounds
 
@@ -54,7 +54,7 @@ Round 25 is no longer the end. After it, and again after every fifth round (30, 
 * **Robots on the field:** up to 26 robots are alive at once in round 26 and 50 from round 50 on. The rest come as you defeat them.
 * **Tougher robots:** robots get 5% more health for each round after 25. Their level stays at 22, so bees don't miss more often.
 * **Quests:** pollen goals grow by 12% a round, every fifth round asks for robots, and quests pay a few more Gears.
-* **Rewards:** every five endless rounds you finish add a [Glitched Chip](chips.md#Glitched_Drive) and, up to three times, one more material. One [Golden Cogbeetle](golden-cogbeetle.md) comes in every five rounds.
+* **Rewards:** every five endless rounds you finish add a [Glitched Chip](chips.md#glitched-chip) and, up to three times, one more material. One [Golden Cogbeetle](golden-cogbeetle.md) comes in every five rounds.
 * **Round 40:** the [Web Crawler](web-crawler.md) boss appears. He takes 300 of the round's 422 Enemy Points, so fewer other robots come, and the round's quests ask for half the usual pollen and pay 20 more Gears.
 
 The [Loot Multiplier](loot-luck.md) does not count in the M0U23 Challenge, so Gears, Golden Cogbeetle Gears and the end rewards are exactly what the screen shows. The [Robo Party](robo-party-cake.md) still uses it.
@@ -805,14 +805,14 @@ After the challenge ends, a message box displays the rewards. The number of rewa
 <td>
 <ul><li><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a></li>
 <li>Potentially 1-2 items of the following types (has a chance to reward one more type of drive when completing the challenge):
-<ul><li><img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/><a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a></li>
-<li><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/><a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
-<li><img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/><a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a></li>
-<li><img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/><a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chips</span></a> (Past completing round 10, chance increases the higher the round the challenge ended).
-<ul><li>Beating Round 20 guarantees <img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a> with a cooldown of 1 day (22 hours).</li>
-<li>Beating Round 25 guarantees 1 more <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/><a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a>.</li></ul></li></ul></li>
+<ul><li><img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/><a href="chips.html#red-chip"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a></li>
+<li><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/><a href="chips.html#white-chip"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
+<li><img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/><a href="chips.html#blue-chip"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a></li>
+<li><img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/><a href="chips.html#glitched-chip"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chips</span></a> (Past completing round 10, chance increases the higher the round the challenge ended).
+<ul><li>Beating Round 20 guarantees <img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#glitched-chip"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a> with a cooldown of 1 day (22 hours).</li>
+<li>Beating Round 25 guarantees 1 more <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/><a href="chips.html#glitched-chip"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a>.</li></ul></li></ul></li>
 <li>Three of the following (The chance of getting certain items are affected by the round the challenge ended):
-<ul><li><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a></li>
+<ul><li><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a></li>
 <li><img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a></li>
 <li><img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a></li>
 <li><img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a></li>
@@ -829,21 +829,21 @@ After the challenge ends, a message box displays the rewards. The number of rewa
 <li><img alt="Mega Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/><a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a> (Common).</li>
 <li><img alt="Mutation Sweet" height="35" src="img/Atomic_Treat.png" width="35"/><a href="mutation-sweet.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweets</span></a> (Rare)</li>
 <li><img alt="Bang Snap" height="35" src="img/Bang_Snap.png" width="35"/><a href="bang-snap.html"><span class="color-template color-template-bang-snap color-template-background-clip">Bang Snaps</span></a> (Rare)</li>
-<li><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> (Rare).</li>
+<li><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> (Rare).</li>
 <li><img alt="Whistle" height="35" src="img/Whistle.png" width="35"/><a href="whistle.html"><span class="color-template color-template-whistle color-template-background-clip">Whistle</span></a> (Rare).</li>
-<li><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-small-shield-sticker color-template-background-clip">Small Shield Sticker</span></a> (Very Rare).</li>
-<li><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (Extremely Rare).</li>
-<li><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a> (Extremely Rare).</li>
+<li><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-small-shield-sticker color-template-background-clip">Small Shield Sticker</span></a> (Very Rare).</li>
+<li><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (Extremely Rare).</li>
+<li><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a> (Extremely Rare).</li>
 <li><img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/><a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentine</span></a> (Very Rare).</li>
-<li><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a> (Extremely Rare).</li>
-<li><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a> (Extremely Rare).</li>
-<li><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a> (Extremely Rare).</li>
-<li><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-robot-head-sticker color-template-background-clip">Robot Head Sticker</span></a> (Extremely rare).</li>
+<li><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a> (Extremely Rare).</li>
+<li><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a> (Extremely Rare).</li>
+<li><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a> (Extremely Rare).</li>
+<li><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-robot-head-sticker color-template-background-clip">Robot Head Sticker</span></a> (Extremely rare).</li>
 <li><img alt="Pink Shades" height="35" src="img/Pink_Shades.png" width="35"/><a href="pink-shades.html"><span class="color-template color-template-pink-shades color-template-background-clip">Pink Shades</span></a> (Exceptionally Rare).</li>
 <li><img alt="Demon Talisman" height="35" src="img/Demon_Talisman.png" width="35"/><a href="demon-talisman.html"><span class="color-template color-template-demon-talisman color-template-background-clip">Demon Talisman</span></a> (Exceptionally Rare)</li>
-<li><img alt="Cub Buddy Voucher" height="35" src="img/Cub_Buddy_Voucher.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-cub-buddy-voucher color-template-background-clip">Cub Buddy Voucher</span></a> (Unfathomably Rare).</li>
-<li><img alt="Offline Voucher" height="35" src="img/Offline_Voucher.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-offline-voucher color-template-background-clip">Offline Voucher</span></a> (Unfathomably Rare).</li>
-<li><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a> (Nearly Impossible)</li>
+<li><img alt="Cub Buddy Voucher" height="35" src="img/Cub_Buddy_Voucher.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-cub-buddy-voucher color-template-background-clip">Cub Buddy Voucher</span></a> (Unfathomably Rare).</li>
+<li><img alt="Offline Voucher" height="35" src="img/Offline_Voucher.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-offline-voucher color-template-background-clip">Offline Voucher</span></a> (Unfathomably Rare).</li>
+<li><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#blessed-mythic-egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a> (Nearly Impossible)</li>
 <li><img alt="Pink Eraser" height="35" src="img/Pink_Eraser.png" width="35"/><a href="pink-eraser.html"><span class="color-template color-template-pink-eraser color-template-background-clip">Pink Eraser</span></a> (Unknown)</li>
 <li><img alt="Candy Ring" height="35" src="img/Candy_Ring.png" width="35"/><a href="candy-ring.html"><span class="color-template color-template-candy-ring color-template-background-clip">Candy Ring</span></a> (Unknown)</li>
 <li><img alt="Camphor Lip Balm" height="35" src="img/Camphor_Lip_Balm.png" width="35"/><a href="camphor-lip-balm.html"><span class="color-template color-template-camphor-lip-balm color-template-background-clip">Camphor Lip Balm</span></a> (Unknown)</li></ul></li></ul>
@@ -874,7 +874,7 @@ After the challenge ends, a message box displays the rewards. The number of rewa
 </td>
 <td><span typeof="mw:Error mw:File"></span> Gold <a href="gear-amulet.html">Gear Amulet</a>
 </td>
-<td>Access to crafting <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/><a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chips</span></a>
+<td>Access to crafting <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/><a href="chips.html#glitched-chip"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chips</span></a>
 </td></tr>
 <tr>
 <td>Round 20 - 24
@@ -888,7 +888,7 @@ After the challenge ends, a message box displays the rewards. The number of rewa
 </td>
 <td><span typeof="mw:Error mw:File"></span> Supreme <a href="gear-amulet.html">Gear Amulet</a>
 </td>
-<td>Challenge Completion and <img alt="Robo Cub" height="35" src="img/Robo_Cub.png" width="35"/><a href="cub-buddy.html#Skins"><span class="color-template color-template-robo-cub color-template-background-clip">Robo Cub</span></a> skin (first time only)
+<td>Challenge Completion and <img alt="Robo Cub" height="35" src="img/Robo_Cub.png" width="35"/><a href="cub-buddy.html#skins"><span class="color-template color-template-robo-cub color-template-background-clip">Robo Cub</span></a> skin (first time only)
 </td></tr></tbody></table>
 
 ## Trivia

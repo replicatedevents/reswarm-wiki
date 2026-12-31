@@ -40,13 +40,13 @@ Marshal Bee likes the [Cactus Field](cactus-field.md), the [Spider Field](spider
 
 * Collects 15 [Pollen](pollen.md) in 4 seconds.
 * Makes 80 [Honey](honey.md) in 4 seconds.
-* +50% [Energy](energy.md), +5 [Gather Amount](stats.md#Gather_Amount), +5% [Critical Chance](critical-hits.md), +3 [Attack](stats.md#Attack).
+* +50% [Energy](energy.md), +5 [Gather Amount](stats.md#gather-amount), +5% [Critical Chance](critical-hits.md), +3 [Attack](stats.md#attack).
 * 🌟 [Blessed Hive Bonus](blessed-bee.md): +3% Critical Chance.
 
 ### Abilities
 
-* <img alt="Keen Eye" src="img/Focus.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Keen Eye](ability-tokens.md#Focus)** Grants +3% Critical Chance for 20 seconds. Stacks up to 10 times. [Critical hits](critical-hits.md) increase pollen and damage by 100%.
-* <img alt="Pollen Blast" src="img/Buzz_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast](ability-tokens.md#Bomb)** Collects 7 pollen from 13 surrounding [Flowers](flowers.md) (+10% pollen per [Level](bond.md)). Combo with other bombs to increase power.
+* <img alt="Keen Eye" src="img/Focus.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Keen Eye](ability-tokens.md#keen-eye)** Grants +3% Critical Chance for 20 seconds. Stacks up to 10 times. [Critical hits](critical-hits.md) increase pollen and damage by 100%.
+* <img alt="Pollen Blast" src="img/Buzz_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast](ability-tokens.md#blast)** Collects 7 pollen from 13 surrounding [Flowers](flowers.md) (+10% pollen per [Level](bond.md)). Combo with other bombs to increase power.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -308,23 +308,23 @@ Marshal Bee likes the [Cactus Field](cactus-field.md), the [Spider Field](spider
 </td><td>Base Probability
 </td><td>Probability of getting a particular epic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>2.5%
 </td><td>0.22727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>30%
 </td><td>2.72727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>79%
 </td><td>7.18182%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -353,9 +353,9 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
   * [Jolly Bee](jolly-bee.md) and [Doggy Bee](doggy-bee.md), however, can have an accessory by using the [Festive Wreath](festive-wreath.md) and [Reindeer Antlers](reindeer-antlers.md) respectively.
 * This bee is one of the 3 bees that have the Keen Eye ability by default, the other 2 are Observant Bee, and [Melody Bee](melody-bee.md).
 * Marshal Bee is the only epic bee added in an update.
-* A [Marshal Bee Egg](egg.md#Commander_Bee_Egg) can be obtained by capturing [Commando Chick](commando-chick.md) 200 times.
+* A [Marshal Bee Egg](egg.md#marshal-bee-egg) can be obtained by capturing [Commando Chick](commando-chick.md) 200 times.
 * As the name and model suggest, this bee is likely inspired by the eponymous video game protagonist known as Commander Keen.
-  * This point is further supported by the expired [code](codes.md) "Keen4", which yielded a [Marshal Bee Serum](egg.md#Commander_Bee_Jelly).
+  * This point is further supported by the expired [code](codes.md) "Keen4", which yielded a [Marshal Bee Serum](egg.md).
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

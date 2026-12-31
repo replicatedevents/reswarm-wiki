@@ -11,11 +11,11 @@ tags: ["Locations", "Egg Claims"]
 
 The **Jelly Bee Claimer** (called the Jelly Bee Egg Claim in Bee Swarm Simulator) is a platform that can be found beyond the [Ant Gate](ant-gate.md). It's located on a ledge near the [Ant Challenge](ant-challenge.md) and the [hives](hive.md). It can be reached by going through the gap behind the Top Ant Exterminators Leaderboard, going on top of the Ant Gate, or by walking on top of the hives to the egg claim.
 
-The player can combine 2,500 [Fruit Drops](fruit-drops.md) here in order to receive a [Jelly Bee Egg](egg.md#Gummy_Bee_Egg), once.
+The player can combine 2,500 [Fruit Drops](fruit-drops.md) here in order to receive a [Jelly Bee Egg](egg.md#jelly-bee-egg), once.
 
 ## Claiming the Egg
 
-Standing on the white platform prompts players with a message saying, "Combine 2500 [Fruit Drops](fruit-drops.md) into a [Jelly Bee](jelly-bee.md)" if they haven't claimed a [Jelly Bee Egg](egg.md#Gummy_Bee_Egg). If the player already owns one, the text saying, "You Already Own a Jelly Bee" is displayed.
+Standing on the white platform prompts players with a message saying, "Combine 2500 [Fruit Drops](fruit-drops.md) into a [Jelly Bee](jelly-bee.md)" if they haven't claimed a [Jelly Bee Egg](egg.md#jelly-bee-egg). If the player already owns one, the text saying, "You Already Own a Jelly Bee" is displayed.
 
 Whenever a player forms a Jelly Bee Egg, a slight remix of "[gbtune1](music.md)" (the music played around the Jelly Bee Claimer and in [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md)) is played throughout the map and a server-wide announcement is made reading:
 🎉 {Username} has formed a Jelly Bee 🎉
@@ -34,7 +34,7 @@ Using Fruit Drops while standing on the model with Goo Hotshot teleports the pla
 
 Jelly Bee Claimer's theme:
 
-The sound that plays when the player combines 2500 fruit drops into a [Jelly Bee Egg](egg.md#Gummy_Bee_Egg):
+The sound that plays when the player combines 2500 fruit drops into a [Jelly Bee Egg](egg.md#jelly-bee-egg):
 
 ## Trivia
 
@@ -88,5 +88,5 @@ The sound that plays when the player combines 2500 fruit drops into a [Jelly Bee
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

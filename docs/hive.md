@@ -11,11 +11,11 @@ The **Hive** is where the player's [bees](bees.md) go to rest when they run out 
 
 There are 6 hives in a server. A basic hive contains 25 slots for bees. The player can expand their hive by buying additional [hive slots](hive-slot.md) at the [Mountain Top Shop](mountain-top-shop.md). The maximum number of bees a hive can contain is 50, but the price of that many hive slots is quite high.
 
-On top of the 6th hive, there is a [statue of Onett](easter-eggs.md#Statue_of_Onett), the game's creator. This statue can very rarely fall off and land in the rightmost hive.
+On top of the 6th hive, there is a [statue of Onett](easter-eggs.md), the game's creator. This statue can very rarely fall off and land in the rightmost hive.
 
 Each bee's hive slot has the face of the bee icon in the bee's color. The background color of the hive slot is based on the bee's rarity; bronze for [Common](bees-common.md), white for [Rare](bees-rare.md), bright yellow for [Epic](bees-epic.md), aqua blue for [Legendary](bees-legendary.md), light purple for [Mythic](bees-mythic.md), and green for [Event](bees-event.md). If a bee is [blessed](blessed-bee.md), then a thin yellow glowing line will trace the hive slot border. If a bee is [mutated](mutation.md), then the bee's [level](bond.md) will turn a different color depending on the mutation.
 
-The player can also customize their hive putting [stickers](sticker.md) on it, as well as changing the color of the hive using hive Skin Stickers, they may also change the appearance of their [Cub Buddy](cub-buddy.md#Skins) by placing Cub Buddy Skin Stickers in their hive.
+The player can also customize their hive putting [stickers](sticker.md) on it, as well as changing the color of the hive using hive Skin Stickers, they may also change the appearance of their [Cub Buddy](cub-buddy.md#skins) by placing Cub Buddy Skin Stickers in their hive.
 
 ## Hive Combos
 
@@ -86,5 +86,5 @@ The combos are on the **Combos** tab of the hive page. Each combo has a tile and
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

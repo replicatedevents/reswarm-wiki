@@ -74,7 +74,7 @@ Upon hiding, Stick Bug leveling up, or during a level 12+ Stick Bug. Stick Bug s
 When a player is trapped in twigs, they will receive a message in the chat, saying:  
 
 You've been trapped in twigs! Collect pollen to remove them.
-Note that the splinter trap icon is the same as the [Swiftness+](ability-tokens.md#Haste) icon.
+Note that the splinter trap icon is the same as the [Swiftness+](ability-tokens.md#swiftness) icon.
 
 ### Defense Totem
 
@@ -190,7 +190,7 @@ Pumpkin Patch
 
 In this section, there will be some tips to progress further in the Stick Bug Challenge.
 
-* Make sure there are no mobs to distract the players' bees, like the [Mondo Chick](chicks.md#Mondo_Chick), before starting the challenge.
+* Make sure there are no mobs to distract the players' bees, like the [Mondo Chick](chicks.md#mondo-chick), before starting the challenge.
 * Level up your bees. Bees with a lower level than Stick Bug would most likely miss its attacks.
 * Try to get as many strong players on the server as possible. A way of communicating with other players, like voice chat, can be used. The more players that are doing the challenge, the faster Stick Bug will level up.
 * Stickbug has a pattern after landing on a field, which is Flailing sticks then attacking the player.
@@ -210,8 +210,8 @@ In this section, there will be some tips to progress further in the Stick Bug Ch
 * There are many bees that are recommended for the Stick Bug Challenge.
   * Some bees, like [Lionel Bee](lionel-bee.md), [Sniper Bee](sniper-bee.md), [Inferno Bee](inferno-bee.md), [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) have high attack stats, passive or abilities that do lots of damage.
     * Spiked Bee, Gale Bee and Inferno Bee abilities are helpful for dealing with both Stick Bug and Stick Nymphs as they deal damage to every mob within their range.
-      * [Spike Trap](ability-tokens.md#Impale) ability can be used the moment Stick Nymphs are summoned to increase it's efficiency.
-      * [Whirlwind](ability-tokens.md#Tornado) pathing can't be controlled, but you still can lure Sticks Nymphs into it.
+      * [Spike Trap](ability-tokens.md#spike-trap) ability can be used the moment Stick Nymphs are summoned to increase it's efficiency.
+      * [Whirlwind](ability-tokens.md#whirlwind) pathing can't be controlled, but you still can lure Sticks Nymphs into it.
   * Bees with helpful blessed hive bonuses like [Valor Bee](valor-bee.md), [Observant Bee](observant-bee.md), [Marshal Bee](marshal-bee.md), [Fury Bee](fury-bee.md) or [Sniper Bee](sniper-bee.md) will increase damage output.
   * Certain abilities from bees can grant useful buffs.
     * Sniper Bee's Shooting Range can boost Super-Crit Chance.
@@ -444,15 +444,15 @@ All regular rewards are also available in token form.
 <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
 <img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (at least 10,000,000 score)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (at least 10,000,000 score)<br/>
 <img alt="Smiley Sticker" height="35" src="img/Smiley_Sticker.png" width="35"/><a href="smiley-sticker.html"><span class="color-template color-template-smiley-sticker color-template-background-clip">Smiley Sticker</span></a> (Rare)<br/>
 <img alt="Kazoo" height="35" src="img/Kazoo.png" width="35"/><a href="kazoo.html"><span class="color-template color-template-kazoo color-template-background-clip">Kazoo</span></a> (Rare)<br/>
 <img alt="Thumbtack" height="35" src="img/Thumbtack.png" width="35"/><a href="thumbtack.html"><span class="color-template color-template-thumbtack color-template-background-clip">Thumbtack</span></a> (Rare)<br/>
 <img alt="Camo Bandana" height="35" src="img/Camo_Bandana.png" width="35"/><a href="camo-bandana.html"><span class="color-template color-template-camo-bandana color-template-background-clip">Camo Bandana</span></a> (Rare)<br/>
 <img alt="Autumn Sunhat" height="35" src="img/Autumn_Sunhat.png" width="35"/><a href="autumn-sunhat.html"><span class="color-template color-template-autumn-sunhat color-template-background-clip">Autumn Sunhat</span></a> (Extremely Rare)<br/>
-<img alt="Stick Cub" height="35" src="img/Stick_Cub.png" width="35"/><a href="cub-buddy.html#Skins"><span class="color-template color-template-stick-cub color-template-background-clip">Stick Cub</span></a> (Unbelievably Rare)<br/>
+<img alt="Stick Cub" height="35" src="img/Stick_Cub.png" width="35"/><a href="cub-buddy.html#skins"><span class="color-template color-template-stick-cub color-template-background-clip">Stick Cub</span></a> (Unbelievably Rare)<br/>
 <img alt="Pink Shades" height="35" src="img/Pink_Shades.png" width="35"/><a href="pink-shades.html"><span class="color-template color-template-pink-shades color-template-background-clip">Pink Shades</span></a> (Unbelievably Rare)<br/>
-<img alt="Offline Voucher" height="35" src="img/Offline_Voucher.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-offline-voucher color-template-background-clip">Offline Voucher</span></a> (Unfathomably Rare)<br/>
+<img alt="Offline Voucher" height="35" src="img/Offline_Voucher.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-offline-voucher color-template-background-clip">Offline Voucher</span></a> (Unfathomably Rare)<br/>
 <img alt="Paper Angel" height="35" src="img/Paper_Angel.png" width="35"/><a href="paper-angel.html"><span class="color-template color-template-paper-angel color-template-background-clip">Paper Angel</span></a> (Only During Beesmas)<br/>
 <img alt="Pinecone" height="35" src="img/Pinecone.png" width="35"/><a href="pinecone.html"><span class="color-template color-template-pinecone color-template-background-clip">Pinecone</span></a> (Only During Beesmas)
 </p>

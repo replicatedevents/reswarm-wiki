@@ -94,7 +94,7 @@ Professor Buck is located under the [Red Teleporter](red-teleporter.md) destinat
 
 ## Quests
 
-Professor Buck's quests require defeating [Mobs](mobs.md), discovering bees, and collecting [Pollen](pollen.md), [Goo](goo.md), [Ability Tokens](ability-tokens.md), and [Badges](badges.md). In return, he will give [Honey](honey.md) and a stack of *[Science Enhancement](buffs-debuffs.md#From_NPCs)*, which increases the player's bees' honey production rate by 25%. He may also give other items and crafting resources.
+Professor Buck's quests require defeating [Mobs](mobs.md), discovering bees, and collecting [Pollen](pollen.md), [Goo](goo.md), [Ability Tokens](ability-tokens.md), and [Badges](badges.md). In return, he will give [Honey](honey.md) and a stack of *[Science Enhancement](buffs-debuffs.md#from-npcs)*, which increases the player's bees' honey production rate by 25%. He may also give other items and crafting resources.
 
 There are 16 quests in the initial series and 15 in the [Translator](translator.md) series which is a total of 31 different quests. He gives a translator on the 21st, 26th, and 31st quest.
 
@@ -454,7 +454,7 @@ The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 <li>Collect 240,000 Red Pollen.</li>
 <li>Collect 240,000 Blue Pollen.</li>
 <li>Collect 240,000 Pollen from the Clover Field.</li>
-<li>Collect 100 Red <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<li>Collect 100 Red <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Collect 100 Blue Bloom Tokens.</li></ul>
 </td>
 <td>229,558 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -502,8 +502,8 @@ The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 <li>Collect 820,020 Blue Pollen.</li>
 <li>Collect 720,020 White Pollen.</li>
 <li>Collect 320,020 Pollen from the Sunflower Field.</li>
-<li>Collect 100 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
-<li>Collect 100 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#swiftness">Swiftness Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#keen-eye">Keen Eye Tokens</a>.</li>
 <li>Defeat 3 Spiders.</li></ul>
 </td>
 <td>453,236 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -737,7 +737,7 @@ The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 </td>
 <td>25,600,000 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>15x  <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-1x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+1x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 1x <img alt="Translator" height="35" src="img/Translator.png" width="35"/><a href="translator.html"><span class="color-template color-template-translator color-template-background-clip">Translator</span></a><br/>
 1x <i>Science Enhancement</i>
 </p>
@@ -847,7 +847,7 @@ The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 20x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 1x <img alt="Translator" height="35" src="img/Translator.png" width="35"/><a href="translator.html"><span class="color-template color-template-translator color-template-background-clip">Translator</span></a><br/>
 10,000x <img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
-2x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+2x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 4x <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 4x <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
 <br/>
@@ -881,7 +881,7 @@ The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 20x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 1x <img alt="Translator" height="35" src="img/Translator.png" width="35"/><a href="translator.html"><span class="color-template color-template-translator color-template-background-clip">Translator</span></a><br/>
 10,000x <img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
-3x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+3x <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 5x <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 5x <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
 5x <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
@@ -917,7 +917,7 @@ The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="mutation-sweet.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a><br/>
 <img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a><br/>
-<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a><br/>
+<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="chips.html#white-chip"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a><br/>
 </p>
 <hr/>
 <p>(Lost upon turning in quest)<br/>
@@ -946,10 +946,10 @@ The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>268,435,459 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>50 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a><br/>
-<img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a><br/>
+<img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#glitched-chip"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a><br/>
 </p>
 <hr/>
 <p>(Lost upon turning in quest)<br/>
@@ -974,10 +974,10 @@ The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>268,435,459 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>50 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a><br/>
-<img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a><br/>
+<img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#glitched-chip"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a><br/>
 </p>
 <hr/>
 <p>(Lost upon turning in quest)<br/>
@@ -1471,7 +1471,7 @@ Fantastic! With these, I believe I should be able to get the lights working. Jus
 * Many of the [honey](honey.md) rewards for Professor Buck's quests are based around important mathematical constants, such as pi (quests 1 & 31), e (quest 13), powers of 2 (quest 26), the square root of 2 (quests 7 & 25), phi (quest 10) and the square root of 3 (quest 11).
 * He is the first bear to require the player to collect pollen from the [Ant Field](ant-field.md), the second being Honey Bear.
 * 'Beesperanto' (quest) is a portmanteau of the words *bee* and *Esperanto*, which is a language made in the 19th century with the intention of being easy to learn and a way for people of different cultures to communicate easily.
-* In the quest "Breaking Down Badges", Professor Buck says that [Sunflower Field Badges](badges.md#Sunflower_Badge) give more [Honey Per Pollen](honey-per-pollen.md). However, as of the 2019-04-17 Update, Sunflower Field badges grant capacity bonuses.
+* In the quest "Breaking Down Badges", Professor Buck says that [Sunflower Field Badges](badges.md#sunflower-badges) give more [Honey Per Pollen](honey-per-pollen.md). However, as of the 2019-04-17 Update, Sunflower Field badges grant capacity bonuses.
 * He is the first bear to wear accessories, with his glasses and lab coat. Other bears that also do this include [Leon](leon.md) with his sunglasses, his [Grand Explorer's Pack](grand-explorer-s-pack.md), and his [Beekeeper Boots](grand-explorer-s-striders.md), and [Mrs. Petalita](mrs-petalita.md), with her [Petal Parasol](petal-parasol.md) and her [Blossom Weaver's Sash](blossom-weaver-s-sash.md).
 * He, Bambo, Honey Bear and [Mrs. Petalita](mrs-petalita.md) are the only bears to mention/have a code.
 * In total, he gives 210 [Tickets](ticket.md) in his quests.

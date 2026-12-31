@@ -11,12 +11,12 @@ tags: ["Locations", "Machines"]
 
 The **Moon Amulet Generator** is a machine located between [Spider Field](spider-field.md) and [Bamboo Field](bamboo-field.md) that allows the player to generate and/or replace a [Moon Amulet](moon-amulet.md). It costs 100 [Moon Cakes](moon-cake.md) to use.
 
-It can be reached by traversing the [obstacle course](obstacle-courses.md#Bamboo_Field_Obby) between the Spider Field and [Bamboo Field](bamboo-field.md), by dropping in from above by cannon and using a gliding tool or by falling off the ramp leading to the [Lionel Bee Gate](lionel-bee-gate.md) and onto the platform.
+It can be reached by traversing the [obstacle course](obstacle-courses.md#bamboo-field-obby) between the Spider Field and [Bamboo Field](bamboo-field.md), by dropping in from above by cannon and using a gliding tool or by falling off the ramp leading to the [Lionel Bee Gate](lionel-bee-gate.md) and onto the platform.
 
 Every time the player uses the generator, the capacity buff increases, starting at 25k and increasing by 25k each. This buff stops at the maximum of 250k capacity. However, to obtain the Moon Amulet at its highest potential, the player would have to use the generator 25 times, being when the other (potential) stat boosts max out.
 
 When using the generator, it will say:
-🌙 The moon seems to grow brighter... 🌙 If the player has reached the maximum [capacity](system-page.md#Capacity_Multiplier) [buff](buffs-debuffs.md) (+250k), the chat instead states: 
+🌙 The moon seems to grow brighter... 🌙 If the player has reached the maximum [capacity](system-page.md#capacity-multiplier) [buff](buffs-debuffs.md) (+250k), the chat instead states: 
 🌙 The moon seems happy! 🌙
 
 
@@ -71,5 +71,5 @@ When using the generator, it will say:
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

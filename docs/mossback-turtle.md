@@ -46,7 +46,7 @@ If you fall off the stump he waits 10 seconds, so you can climb back and carry o
 <td><a href="shell-amulet.html">Shell Amulet</a> (at least bronze)<br/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>30,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <span typeof="mw:Error mw:File"></span>1-100 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
-<span typeof="mw:Error mw:File"></span>1-10 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<span typeof="mw:Error mw:File"></span>1-10 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <span typeof="mw:Error mw:File"></span>5-25 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a> (Beesmas only)
 </p>
 </td></tr></tbody></table>
@@ -67,17 +67,17 @@ If you fall off the stump he waits 10 seconds, so you can climb back and carry o
 <span typeof="mw:Error mw:File"></span>100-2,500 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <span typeof="mw:Error mw:File"></span>1-25 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <span typeof="mw:Error mw:File"></span>1-100 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/>
-<img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> (Rare)<br/>
-<img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (Rare)<br/>
-<img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a> (Very Rare)<br/>
-<img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a> (Very Rare)<br/>
-<img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a> (Very Rare)<br/>
-<img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a> (Nearly Impossible)<br/>
-<img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a> (Extremely Rare)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-right-facing-stump-snail-sticker color-template-background-clip">Right Facing Mossback Turtle Sticker</span></a> (Rare)<br/>
-<img alt="Basic Green Hive Skin" height="35" src="img/Basic_Green_Hive_Skin.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-green-hive-skin color-template-background-clip">Basic Green Hive Skin</span></a> (Extremely Rare)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-left-gold-swirl-fleuron-sticker color-template-background-clip">Left Gold Swirl Fleuron Sticker</span></a> (Unfathomably Rare)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-right-gold-swirl-fleuron-sticker color-template-background-clip">Right Gold Swirl Fleuron Sticker</span></a> (Unfathomably Rare)
+<img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> (Rare)<br/>
+<img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (Rare)<br/>
+<img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a> (Very Rare)<br/>
+<img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a> (Very Rare)<br/>
+<img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a> (Very Rare)<br/>
+<img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a> (Nearly Impossible)<br/>
+<img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a> (Extremely Rare)<br/>
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-right-facing-stump-snail-sticker color-template-background-clip">Right Facing Mossback Turtle Sticker</span></a> (Rare)<br/>
+<img alt="Basic Green Hive Skin" height="35" src="img/Basic_Green_Hive_Skin.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-basic-green-hive-skin color-template-background-clip">Basic Green Hive Skin</span></a> (Extremely Rare)<br/>
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-left-gold-swirl-fleuron-sticker color-template-background-clip">Left Gold Swirl Fleuron Sticker</span></a> (Unfathomably Rare)<br/>
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-right-gold-swirl-fleuron-sticker color-template-background-clip">Right Gold Swirl Fleuron Sticker</span></a> (Unfathomably Rare)
 </p>
 </td></tr></tbody></table>
 
@@ -85,23 +85,23 @@ If you fall off the stump he waits 10 seconds, so you can climb back and carry o
 
 * Having bees oriented toward fighting, such as [Fury Bee](fury-bee.md), [Fiend Bee](fiend-bee.md), [Lionel Bee](lionel-bee.md), [Spiked Bee](spiked-bee.md), [Sniper Bee](sniper-bee.md) and [Inferno Bee](inferno-bee.md) will help defeat the Mossback Turtle faster.
 
-* Two additional [Ember Bees](ember-bee.md) from [Inferno Bee](inferno-bee.md)'s [Blaze Ring](ability-tokens.md#Inferno) and [Frogs](frog.md) from [Polliwog Bee](polliwog-bee.md)'s [Call Frog](ability-tokens.md#Summon_Frog) may be summoned to deal further damage.
-* [Sniper Bee](sniper-bee.md) can deal more damage and provides [Critical](system-page.md#Critical_Chance) and [Super-Crit chance](critical-hits.md#Super-Crit_Chance) to increase bee damage.
+* Two additional [Ember Bees](ember-bee.md) from [Inferno Bee](inferno-bee.md)'s [Blaze Ring](ability-tokens.md#blaze-ring) and [Frogs](frog.md) from [Polliwog Bee](polliwog-bee.md)'s [Call Frog](ability-tokens.md#call-frog) may be summoned to deal further damage.
+* [Sniper Bee](sniper-bee.md) can deal more damage and provides [Critical](system-page.md#critical-chance) and [Super-Crit chance](critical-hits.md#super-crit-chance) to increase bee damage.
 * The player should wear equipment that boosts the bee attack, notably the [Fire mask](scorching-visor.md) or [Demon mask](battle-fiend-helm.md).
-  * If the player has the [Jelly mask](jelly-royal-helm.md), they can intentionally trigger [Jelly Bear Form](passive-abilities.md#Gummy_Morph) to boost [Jelly Bee](jelly-bee.md)'s attack for 10 seconds.
-* A player with the [Coconut Delight Canister](coconut-delight-canister.md) can intentionally trigger the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield) to receive 10 seconds of ×1.25 Bee Attack.
+  * If the player has the [Jelly mask](jelly-royal-helm.md), they can intentionally trigger [Jelly Bear Form](passive-abilities.md#jelly-bear-form) to boost [Jelly Bee](jelly-bee.md)'s attack for 10 seconds.
+* A player with the [Coconut Delight Canister](coconut-delight-canister.md) can intentionally trigger the [Coconut Guard](passive-abilities.md#coconut-guard) to receive 10 seconds of ×1.25 Bee Attack.
 * When AFK, a [cub buddy](cub-buddy.md) is recommended as it is capable of collecting tokens the player would otherwise miss.
-* [Stingers](stinger.md) greatly boost attack, [Sunflower Oil](sunflower-oil.md) increases [Bee Movespeed](stats.md#Speed), and [Piña Coladas](pina-colada.md) increase critical chance by 5%.
+* [Stingers](stinger.md) greatly boost attack, [Sunflower Oil](sunflower-oil.md) increases [Bee Movespeed](stats.md#speed), and [Piña Coladas](pina-colada.md) increase critical chance by 5%.
 * During the Beesmas 2020, 2021, 2022, summer 2024 events, and 2025, the summoned bees from [Chicken's Lid Art](chicken-s-lid-art.md), [Honeyday Candles](honeyday-candles.md), and Jelly Siege could be used to attack the Mossback Turtle.
 
 ## Trivia
 
-* It is one of two mobs where the damage dealt to it is saved over multiple sessions, the other being [Commando Chick](chicks.md#Commando_Chick).
+* It is one of two mobs where the damage dealt to it is saved over multiple sessions, the other being [Commando Chick](chicks.md#commando-chick).
 * Mossback Turtle, [King Beetle](king-beetle.md), and [Stick Bug](stick-bug.md) are the only mobs that can drop [amulets](amulet.md).
   * Mossback Turtle is the only mob that is guaranteed to drop an amulet.
 * This is the only mob that guarantees to drop [glue](taffy.md) upon defeat.
 * As of the 2019-01-02 update, the Mossback Turtle, [Rogue Spiked Bee](rogue-spiked-bee.md), King Beetle (only if it drops a [King Beetle Amulet](king-beetle-amulet.md)), and [ants](ants.md) are the only mobs that do not drop tokens when defeat; instead the loot directly goes to the player's inventory.
-  * Even though the Mossback Turtle does not drop tokens, the total amount of honey rewarded is still increased by [Honey From Tokens](system-page.md#Honey_From_Tokens).
+  * Even though the Mossback Turtle does not drop tokens, the total amount of honey rewarded is still increased by [Honey From Tokens](system-page.md#honey-from-tokens).
 * [Mrs. Petalita](mrs-petalita.md) refers to the Mossback Turtle as "Ol' Stumpy," which may be a reference to YouTuber [ThnxCya](https://www.youtube.com/user/ThnxCya) as he is also known to refer to the Mossback Turtle as "Ol' Stumpy."
 * It is possible to damage other players' turtles with [flames](flame.md).
 * Mossback Turtle has the longest respawn time among all mobs.
@@ -125,17 +125,17 @@ If you fall off the stump he waits 10 seconds, so you can climb back and carry o
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <strong class="mw-selflink selflink">Mossback Turtle</strong> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <strong class="mw-selflink selflink">Mossback Turtle</strong> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -155,7 +155,7 @@ If you fall off the stump he waits 10 seconds, so you can climb back and carry o
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -167,5 +167,5 @@ If you fall off the stump he waits 10 seconds, so you can climb back and carry o
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

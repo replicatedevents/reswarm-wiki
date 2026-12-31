@@ -37,7 +37,7 @@ DISLIKE
 
 The **Strawberry Field** is a field located past the [Starter Bee Gate](starter-bee-gate.md), to the left of the [Spider Field](spider-field.md), and beside the [Spiked Bee Claimer](spiked-bee-claimer.md). This field is protected by 2 [ladybugs](ladybug.md); one of which is level 2 and the other level 3.
 
-This field can spawn [honey](honey.md), [Strawberry](strawberry.md), [Red Bloom](ability-tokens.md#Boost), [Red Jam](red-jam.md), [Sourberry](sourberry.md), [Ticket](ticket.md) and [Royal Serum](royal-serum.md) tokens while collecting [pollen](pollen.md).
+This field can spawn [honey](honey.md), [Strawberry](strawberry.md), [Red Bloom](ability-tokens.md#boost), [Red Jam](red-jam.md), [Sourberry](sourberry.md), [Ticket](ticket.md) and [Royal Serum](royal-serum.md) tokens while collecting [pollen](pollen.md).
 
 [Bees](bees.md) that like the Strawberry Field are [Ember Bee](ember-bee.md), [Crimson Captain Bee](crimson-captain-bee.md), and [Timid Bee](timid-bee.md). Bees that dislike the Strawberry Field are [Chill Bee](chill-bee.md), [Suds Bee](suds-bee.md), [Cobalt Captain Bee](cobalt-captain-bee.md), and [Gale Bee](gale-bee.md).
 
@@ -154,7 +154,7 @@ It is a 22x26 field, containing 572 [flowers](flowers.md). The flowers are red a
 * Giving a [present](gift-box.md) to certain NPCs:
   * [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) gave Strawberry Field Boost x3 and other boosts and [items](items.md).
   * [Chicken](chicken.md) gave Strawberry Field Boost x1 and other boosts and items.
-* Purchasing a Strawberry Field [Market Boost](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md) will give x1.5 Strawberry [Field Capacity](field-capacity.md), x1.25 Strawberry Field Pollen, x1.25 [Red Blast Pollen](system-page.md#Red_Bomb_Pollen), and x1.25 [Convert Rate At Hive](system-page.md#Hive_Convert_Rate).
+* Purchasing a Strawberry Field [Market Boost](buffs-debuffs.md#from-areas) from the [Boost Market](boost-market.md) will give x1.5 Strawberry [Field Capacity](field-capacity.md), x1.25 Strawberry Field Pollen, x1.25 [Red Blast Pollen](system-page.md#red-blast-pollen), and x1.25 [Convert Rate At Hive](system-page.md#convert-rate-at-hive).
 * Redeeming certain expired codes:
   * Friday (Gave Strawberry Field Boost x5 + other stuff).
   * SugarRush (Gave Strawberry Field Boost x3 + other stuff).
@@ -218,5 +218,5 @@ It is a 22x26 field, containing 572 [flowers](flowers.md). The flowers are red a
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

@@ -17,7 +17,7 @@ Upon being summoned, a golden-yellow fog will appear along with a multitude of [
 A Honeystorm has been summoned!  
 When a honeystorm is summoned, the honey tokens make raindrop-like popping noises when they appear. Like with the [Mythic Meteor Shower](mythic-meteor-shower.md), there's an audio of a distorted voice clip from IcedTeaLatte, a staff member for the game, saying "Honeystorm" to indicate that a honeystorm has been summoned.[1]
 
-Fields with bigger [flowers](flowers.md) give higher amounts of honey per token, with their totals being increased by the [Honey from Tokens](system-page.md#Honey_From_Tokens) stat. These honey tokens also despawn faster than normal honey tokens.
+Fields with bigger [flowers](flowers.md) give higher amounts of honey per token, with their totals being increased by the [Honey from Tokens](system-page.md#honey-from-tokens) stat. These honey tokens also despawn faster than normal honey tokens.
 
 ## Trivia
 
@@ -79,5 +79,5 @@ Fields with bigger [flowers](flowers.md) give higher amounts of honey per token,
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

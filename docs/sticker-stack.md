@@ -166,7 +166,7 @@ x3 Common Bee Pollen<br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>2 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Sack-O-Soil" height="25" src="img/Paper_Planter.png" width="25"/>5 <a href="sack-o-soil.html"><span class="color-template color-template-paper-planter color-template-background-clip">Sack-O-Soils</span></a><br/>
 <img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>2 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumblers</span></a><br/>
-<img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a><br/>
+<img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a><br/>
 <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>5 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a>
 </p>
 </td></tr></tbody></table>
@@ -197,7 +197,7 @@ Scorpio Star Sign<br/>
 Sagittarius Star Sign
 </p>
 </td>
-<td><img alt="Star Cub" height="35" src="img/Star_Cub.png" width="35"/><a href="cub-buddy.html#Skins"><span class="color-template color-template-star-cub color-template-background-clip">Star Cub</span></a>
+<td><img alt="Star Cub" height="35" src="img/Star_Cub.png" width="35"/><a href="cub-buddy.html#skins"><span class="color-template color-template-star-cub color-template-background-clip">Star Cub</span></a>
 </td></tr>
 <tr>
 <td>White Button Mushroom<br/>
@@ -210,7 +210,7 @@ Shiitake Mushroom<br/>
 Black Truffle Mushroom
 </p>
 </td>
-<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-prismatic-mushroom-sticker color-template-background-clip">Prismatic Mushroom Sticker</span></a>
+<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-prismatic-mushroom-sticker color-template-background-clip">Prismatic Mushroom Sticker</span></a>
 </td></tr></tbody></table>
 
 An audio example of multiple stickers being stacked:
@@ -266,5 +266,5 @@ An audio example of multiple stickers being stacked:
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

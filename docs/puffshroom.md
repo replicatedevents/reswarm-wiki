@@ -543,11 +543,11 @@ A planter that will spawn a Puffshroom is indicated by clouds of brown smoke (sp
 
 Puffshrooms have daily loot limits, similarly to [Wild Gale Bee](wild-gale-bee.md). The loot drops decrease the more you get and resets every day. They have their own specific loot, specific to each player, meaning loot cannot be stolen from other players. Puffshroom loot is also determined based on how much the player has contributed to defeating the Puffshroom. If a Puffshroom has been defeated and the player has not contributed to its pollen meter, it will only drop Honey tokens and [Sweets](sweets.md). On the contrary, however, more plentiful and rare rewards will be given the more the player contributes to the Puffshroom's pollen meter.
 
-All abilities that can collect tokens except for [Token Magnet](ability-tokens.md#Token_Link) and [Shooting Range](ability-tokens.md#Target_Practice) can collect Puffshroom loot. Not all items dropped by the Puffshroom can be dropped by all types; some of them can only be dropped by a specific rarity.
+All abilities that can collect tokens except for [Token Magnet](ability-tokens.md#token-magnet) and [Shooting Range](ability-tokens.md#shooting-range) can collect Puffshroom loot. Not all items dropped by the Puffshroom can be dropped by all types; some of them can only be dropped by a specific rarity.
 
 ### Guaranteed Drops
 
-* [Honey](honey.md) (Increased with [Honey From Tokens](system-page.md#Honey_From_Tokens) and rarity).
+* [Honey](honey.md) (Increased with [Honey From Tokens](system-page.md#honey-from-tokens) and rarity).
 * Sweets (Increments are based on the level).
 
 ### Possible Drops
@@ -599,7 +599,7 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Uncommon)<br/>
 <img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/>
 <img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a> (Common) Limited per day<br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Rare)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Rare)<br/>
 </p>
 </td></tr></tbody></table>
 
@@ -614,7 +614,7 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <p>All common drops.<br/>
 <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> (Common)<br/>
 <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Common)<br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Rare)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Rare)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Common)<br/>
 <img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a> (Rare)<br/>
@@ -638,7 +638,7 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <p>All common drops.<br/>
 <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> (Common)<br/>
 <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Common)<br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Common)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Common)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Common)<br/>
 <img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a> (Common)<br/>
@@ -665,7 +665,7 @@ The types and quality of the drops depend on the rarity, level, and the damage d
 <p>All common drops.<br/>
 <img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> (Common)<br/>
 <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Common)<br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Common)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Common)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Common)<br/>
 <img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a> (Common)<br/>
@@ -701,7 +701,7 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 * [Unique Instant Conversion](instant-conversion.md)
 * [Pollen](pollen.md)
 * [Capacity](capacity.md)
-* [Honey from Tokens](system-page.md#Honey_From_Tokens)
+* [Honey from Tokens](system-page.md#honey-from-tokens)
 
 ## Strategies
 
@@ -711,7 +711,7 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 * If the player has many materials, but does not wish to use more expensive ones like the [Mega Smoothie](mega-smoothie.md), the recommended materials are: [Sunflower Oil](sunflower-oil.md), [Piña Colada](pina-colada.md), [Blue Jam](blue-jam.md) and [Red Jam](red-jam.md).
 * Using the [Red Field Booster](red-field-booster.md), [Blue Field Booster](blue-field-booster.md), [Mountain Top Field Booster](field-booster.md), and the [Coconut Dispenser](coconut-dispenser.md).
 * Using [Moon Dust](moon-dust.md) or [Field Dice](field-dice.md) in fields where they spawn in can increase efficiency.
-* When the [Tropical Sneakers](tropical-sneakers.md) or [Jelly Sneakers](jelly-sneakers.md) are equipped, using [Coconuts](coconut.md) will grant [Coconut Rush](passive-abilities.md#Coconut_Haste) and an additional stack of [Swiftness](ability-tokens.md#Haste), which helps when following spore clouds.
+* When the [Tropical Sneakers](tropical-sneakers.md) or [Jelly Sneakers](jelly-sneakers.md) are equipped, using [Coconuts](coconut.md) will grant [Coconut Rush](passive-abilities.md#coconut-rush) and an additional stack of [Swiftness](ability-tokens.md#swiftness), which helps when following spore clouds.
 * Using [Gale Bee](gale-bee.md)'s Whirlwind Ability can help collect heavy amounts of pollen from large groups of Puffshrooms.
 * Setting up [Sprinklers](sprinklers.md) near the Puffshrooms helps the flowers near the Puffshroom to regrow faster.
 * Puffshrooms that go to fields where the previous eight "generations" of that Puffshroom didn't travel to has a greater chance to level up.
@@ -752,17 +752,17 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -782,7 +782,7 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -794,6 +794,6 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>
 

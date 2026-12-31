@@ -32,7 +32,7 @@ tags: ["Bees", "Colorless", "Event"]
 
 *This page is for the tamed version of Gale Bee. For the hostile version, see [Wild Gale Bee](wild-gale-bee.md).*
 
-**Gale Bee** is a Colorless [Event bee](bees-event.md) that hatches from a [Gale Bee Egg](egg.md#Windy_Bee_Egg), which can be obtained from donating [Cloud Jars](cloud-jar.md) after having previously donated a [Spirit Petal](spirit-petal.md) to the [Wind Shrine](wind-shrine.md).
+**Gale Bee** is a Colorless [Event bee](bees-event.md) that hatches from a [Gale Bee Egg](egg.md#gale-bee-egg), which can be obtained from donating [Cloud Jars](cloud-jar.md) after having previously donated a [Spirit Petal](spirit-petal.md) to the [Wind Shrine](wind-shrine.md).
 
 Like all other Event bees, this bee does not have a favorite Sweet, and the only ways to make it blessed are by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
@@ -42,14 +42,14 @@ Gale Bee likes the [Dandelion Field](dandelion-field.md) and the [Coconut Field]
 
 * Collects 10 [Pollen](pollen.md) in 3 seconds.
 * Makes 180 [Honey](honey.md) in 2 seconds.
-* +40% [Movespeed](stats.md#Speed), +50% Convert Speed, +25% Gather Speed, +100 [Convert Amount](system-page.md#Convert_Amount), +3 [Attack](stats.md#Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md#List_of_Hive_Bonuses): +15% [Instant White Conversion](system-page.md#Instant_White_Conversion), x2 Boosts From Clouds.
+* +40% [Movespeed](stats.md#speed), +50% Convert Speed, +25% Gather Speed, +100 [Convert Amount](system-page.md#convert-amount), +3 [Attack](stats.md#attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md#list-of-hive-bonuses): +15% [Instant White Conversion](system-page.md#instant-white-conversion), x2 Boosts From Clouds.
 
 ### Abilities
 
-* <img alt="White Bloom" src="img/White_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[White Bloom](ability-tokens.md#Boost)** Grants x1.2 pollen from White [Flowers](flowers.md) for 15s. Stacks up to 10 times.
-* <img alt="Rain Cloud" src="img/Rain_Cloud.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Rain Cloud](ability-tokens.md#Rain_Cloud)** Summons a Cloud in a different field that lasts for 60s (+10s per level). Clouds make flowers grow and grant +25% Pollen and 10% Unique Instant Conversion to nearby players (50% Pollen and 20% Unique IC if the player has a blessed Gale Bee). If another player's Gale Bee spawns a cloud in the field the player is on, a message will appear announcing "🌧️ [Username]'s Gale Bee summoned a Cloud in this field. 🌧️"
-* <img alt="Whirlwind" src="img/Tornado.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Whirlwind](ability-tokens.md#Tornado)** Consumes your "[Swiftness](ability-tokens.md#Haste)" stacks to summon a Whirlwind which damages enemies and collects Tokens and Pollen as it roams the field. Lifespan, speed, and damage are increased by the number of Swiftness stacks spent and bee level.
+* <img alt="White Bloom" src="img/White_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[White Bloom](ability-tokens.md#boost)** Grants x1.2 pollen from White [Flowers](flowers.md) for 15s. Stacks up to 10 times.
+* <img alt="Rain Cloud" src="img/Rain_Cloud.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Rain Cloud](ability-tokens.md#rain-cloud)** Summons a Cloud in a different field that lasts for 60s (+10s per level). Clouds make flowers grow and grant +25% Pollen and 10% Unique Instant Conversion to nearby players (50% Pollen and 20% Unique IC if the player has a blessed Gale Bee). If another player's Gale Bee spawns a cloud in the field the player is on, a message will appear announcing "🌧️ [Username]'s Gale Bee summoned a Cloud in this field. 🌧️"
+* <img alt="Whirlwind" src="img/Tornado.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Whirlwind](ability-tokens.md#whirlwind)** Consumes your "[Swiftness](ability-tokens.md#swiftness)" stacks to summon a Whirlwind which damages enemies and collects Tokens and Pollen as it roams the field. Lifespan, speed, and damage are increased by the number of Swiftness stacks spent and bee level.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -324,7 +324,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Currently, this bee, Cub Bee, [Jelly Bee](jelly-bee.md), Cyber Bee and Spiked Bee are the only event bees that can't be bought in the [Ticket Tent](ticket-tent.md).
 * This is the only Event Bee to dislike 2 fields.
 * This, along with Jester Bee, are the only bees to be able to produce a White Bloom token. However Jester Bee only produces it through Balloon Bashs.
-* The Whirlwind ability, [frogs](frog.md), [Doggy Bee's](doggy-bee.md) [Kickball](ability-tokens.md#Fetch) ability, the [Cub Buddy](cub-buddy.md) and [Star Blade](passive-abilities.md#Star_Saw) are the only entities that can pick up [items](items.md) outside of personal tokens for the player.
+* The Whirlwind ability, [frogs](frog.md), [Doggy Bee's](doggy-bee.md) [Kickball](ability-tokens.md#kickball) ability, the [Cub Buddy](cub-buddy.md) and [Star Blade](passive-abilities.md#star-blade) are the only entities that can pick up [items](items.md) outside of personal tokens for the player.
 * This bee and Jolly Bee are the only non-gifted bees that have tinted wings.
 * This bee was hinted at during the [Honey Bear](honey-bear.md) quest "Honey Bear, Why?" when he says this: "Spiked Bee isn't the only bee that causes trouble! One time, I saw a strange bee destroy a whole field with powerful gusts of wind! I wonder if there are any other mysterious bees roaming free out there?"
 * At one point, a model of a Gale Bee could be found outside the map, alongside with a model of a Spiked Bee.

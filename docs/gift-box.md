@@ -30,7 +30,7 @@ Gift Boxes are available during the Beesmas event. Their main function is adding
 * Multiple quests from [Santa Claws](santa-claws.md) award a total of 10 **Gift Boxes**, along with other rewards.
 * [Santa Claws's Catalog](santa-claws-s-catalog.md) sold 1 **Gift Box** for 250 [Snowflakes](snowflake.md) and 10 [Gingerbread Cubs](gingerbread-cub.md).
 * [Chicken](chicken.md) gives 1 **Gift Box** (along with other items) upon claiming a hive for the first time during the event's period.
-* Donating [Strawberries](strawberry.md) to the [Galentine Shrine](wind-shrine.md#Galentine_Shrine) has a chance to give 1 **Gift Box**, along with other rewards.
+* Donating [Strawberries](strawberry.md) to the [Galentine Shrine](wind-shrine.md#galentine-shrine) has a chance to give 1 **Gift Box**, along with other rewards.
 * Completing Robo Party's rank 25 for the first time gives 1 **Gift Box**, along with other rewards.
 
 ## Recipients
@@ -82,7 +82,7 @@ Gift Boxes are available during the Beesmas event. Their main function is adding
 <li>+25% <a href="clover-field.html">Clover Field</a> Capacity</li>
 <li>+20% Blast Pollen</li></ul>
 <p><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>1 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cub</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Clover Field" height="25" src="img/Clover_Field_Stamp.png" width="25"/>x3 <a href="clover-field.html">Clover Field</a> Boost
 </p>
 </td></tr>
@@ -179,7 +179,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 <tr>
 <td><a href="m0u23.html">M0U23</a>
 </td>
-<td>Completing <a href="m0u23.html#Main_Quest_-_Repairing_Robo_Bear">M0U23's Repairing M0U23</a>.
+<td>Completing <a href="m0u23.html">M0U23's Repairing M0U23</a>.
 </td>
 <td><span typeof="mw:Error mw:File"></span> Digital Pet Ornament:
 <ul><li>+10% Capacity</li>
@@ -256,20 +256,20 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>3 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Honeysuckle" height="25" src="img/Honeysuckle.png" width="25"/>33 <a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a><br/>
 <img alt="Pine Tree Forest" height="25" src="img/Pine_Tree_Forest_Stamp.png" width="25"/>x3 <a href="pine-tree-forest.html">Pine Tree Forest</a> Boost<br/>
-<img alt="Conversion Boost" height="35" src="img/Conversion_Boost.png" width="35"/> <a href="buffs-debuffs.html#From_NPCs">Conversion Boost</a> (1 hour)<br/>
+<img alt="Conversion Boost" height="35" src="img/Conversion_Boost.png" width="35"/> <a href="buffs-debuffs.html#from-npcs">Conversion Boost</a> (1 hour)<br/>
 <sub>Nectar Bee also takes <img alt="Honey" height="25" src="img/Honey.png" width="25"/>4,500 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> from the player upon giving it a present</sub>
 </p>
 </td></tr>
 <tr>
 <td><a href="jelly-ant-queen.html">Jelly Ant Queen</a>
 </td>
-<td>Player must have completed <a href="jelly-ant-queen.html#Beesmas_Quest_-_Goo_Years_Beacon">Jelly Ant Queen's Goo Years Beacon</a>.
+<td>Player must have completed <a href="jelly-ant-queen.html">Jelly Ant Queen's Goo Years Beacon</a>.
 </td>
 <td><span typeof="mw:Error mw:File"></span> Jelly Globe Ornament:
-<ul><li>+10% <a href="system-page.html#Capacity">Capacity</a></li>
+<ul><li>+10% <a href="system-page.html">Capacity</a></li>
 <li>+25% <a href="coconut-field.html">Coconut Field</a> Capacity</li>
-<li>+10% <a href="system-page.html#Goo">Goo</a></li>
-<li>+1% <a href="system-page.html#Super-Crit_Chance">Super-Crit Chance</a></li></ul>
+<li>+10% <a href="system-page.html#goo">Goo</a></li>
+<li>+1% <a href="system-page.html#super-crit-chance">Super-Crit Chance</a></li></ul>
 <p><img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>5 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
 <img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>5 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a><br/>
 <img alt="Coconut Field" height="25" src="img/Coconut_Field_Stamp.png" width="25"/> x3 <a href="coconut-field.html">Coconut Field</a> Boost
@@ -440,7 +440,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -460,7 +460,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

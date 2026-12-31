@@ -144,7 +144,7 @@ As a result, the exact chance of a pair appearing is significantly higher than t
 * [Moon Dust](moon-dust.md) (~0.77%)
 * 1 [Taffy](taffy.md) (~0.77%)
 * 3 [Coconuts](coconut.md) (~0.77%)
-* 1 [Blessed Serum](royal-serum.md#Star_Jelly) (~0.192%)
+* 1 [Blessed Serum](royal-serum.md#blessed-serum) (~0.192%)
 * 10 [Tickets](ticket.md) (~0.077%)
 * 5 [Wonder Beans](wonder-bean.md) (~0.0383%)
 * Cyan Decorative Border [sticker](sticker.md) (~0.0192%)
@@ -189,7 +189,7 @@ As a result, the exact chance of a pair appearing is significantly higher than t
 * 1 [Sunflower Oil](sunflower-oil.md) (~1.27%)
 * 1 [Catalyst](catalyst.md) (~1.27%)
 * 3 [Pocket Converters](pocket-converter.md) (~1.27%)
-* 1 [Blessed Serum](royal-serum.md#Star_Jelly) (~0.64%)
+* 1 [Blessed Serum](royal-serum.md#blessed-serum) (~0.64%)
 * 5 [Stingers](stinger.md) (~0.64%)
 * 5 [Tickets](ticket.md) (~0.64%)
 * 500 [Sweets](sweet.md) (~0.64%)
@@ -232,7 +232,7 @@ The size of the board is 4x5 cards. The base number of chances is 5, increasing 
 10 pairs are picked from the following pool. When a pair is picked, it is removed from the pool, improving the odds for every other pair.  
 As a result, the exact chance of a pair appearing is significantly higher than the given percentages. Because of that, they should only serve as an estimate, not as exact values.
 
-* 1 [Blessed Serum](royal-serum.md#Star_Jelly) (~26.37%)
+* 1 [Blessed Serum](royal-serum.md#blessed-serum) (~26.37%)
 * 2 pairs of 25 [Royal Serums](royal-serum.md) (~26.37%)
 * 5 [Tickets](ticket.md) (~13.19%)
 * 1 [Wonder Bean](wonder-bean.md) (~13.19%)
@@ -256,10 +256,10 @@ As a result, the exact chance of a pair appearing is significantly higher than t
 * 2,500 [Sweets](sweet.md) (~0.26%)
 * 15 [Tickets](ticket.md) (~0.026%)
 * 5 [Moon Dust](moon-dust.md) (~0.0132%)
-* 1 [Gold Egg](egg.md#Gold_Egg) (~0.0132%)
-* 3 [Blessed Serums](royal-serum.md#Star_Jelly) (~0.0053%)
+* 1 [Gold Egg](egg.md#gold-egg) (~0.0132%)
+* 3 [Blessed Serums](royal-serum.md#blessed-serum) (~0.0053%)
 * [Sideways Spirit Bear Sticker](sticker.md) (~0.0053%)
-* 1 [Crystal Egg](egg.md#Diamond_Egg) (~0.0026%)
+* 1 [Crystal Egg](egg.md#crystal-egg) (~0.0026%)
 * 1 [Blessing Sweet](blessing-sweet.md) (~2.6E-5%)
 
 ### Limited or Event
@@ -286,7 +286,7 @@ As a result, the exact chance of a pair appearing is significantly higher than t
 </div>
 </aside>
 
-The **Winter Memory Match** was a limited-time memory match added in the Beesmas 2020 update and reintroduced in every Beesmas event since. It is located near the [Pine Tree Forest](pine-tree-forest.md) and the [Sticker Stack](sticker-stack.md). It costs 100 [Snowflakes](snowflake.md) to use and has a 4-hour cooldown. The player can only play it after completing [Mrs. Petalita's quest for that Beesmas](mrs-petalita.md#Beesmas_Quests).   
+The **Winter Memory Match** was a limited-time memory match added in the Beesmas 2020 update and reintroduced in every Beesmas event since. It is located near the [Pine Tree Forest](pine-tree-forest.md) and the [Sticker Stack](sticker-stack.md). It costs 100 [Snowflakes](snowflake.md) to use and has a 4-hour cooldown. The player can only play it after completing [Mrs. Petalita's quest for that Beesmas](mrs-petalita.md#beesmas-quests-galentine-shrine).   
 The size of the board is 4x5 cards. The base number of chances is 5, increasing by 1 for owning each of the badges listed below:   
 
 * [Pine Tree](pine-tree-forest.md) - Master
@@ -308,7 +308,7 @@ As a result, the exact chance of a pair appearing is significantly higher than t
 * 1 [Wonder Bean](wonder-bean.md) (~1.99%)
 * 1 [Moon Dust](moon-dust.md) (~1.99%)
 * 15 [Honeysuckles](honeysuckle.md) (~1.99%)
-* 1 [Blessed Serum](royal-serum.md#Star_Jelly) (~1.2%)
+* 1 [Blessed Serum](royal-serum.md#blessed-serum) (~1.2%)
 * 3 [Sunflower Oils](sunflower-oil.md) (~0.8%)
 * 3 [Soft Resins](soft-resin.md) (~0.8%)
 * 3 [Catalyst](catalyst.md) (~0.8%)
@@ -318,12 +318,12 @@ As a result, the exact chance of a pair appearing is significantly higher than t
 * 1 [Hard Resin](hard-resin.md) (~0.8%)
 * 1 [Smooth Dice](smooth-dice.md) (~0.8%)
 * 1 [Marbled Resin](marbled-resin.md) (~0.4%)
-* 1 [Gold Egg](egg.md#Gold_Egg) (~0.16%)
+* 1 [Gold Egg](egg.md#gold-egg) (~0.16%)
 * 1 [Dusk Bell](dusk-bell.md) (~0.06%)
-* 1 [Silver Egg](egg.md#Silver_Egg) (~0.04%)
-* 1 [Crystal Egg](egg.md#Diamond_Egg) (~0.02%)
+* 1 [Silver Egg](egg.md#silver-egg) (~0.04%)
+* 1 [Crystal Egg](egg.md#crystal-egg) (~0.02%)
 * 1 [Mega Smoothie](mega-smoothie.md) (~0.008%)
-* 1 [Mythic Egg](egg.md#Mythic_Egg) (~0.0016%)
+* 1 [Mythic Egg](egg.md#mythic-egg) (~0.0016%)
 * 1 [Jolly Bean](jolly-bean.md) (~0.0016%)
 * 1 [Blessing Sweet](blessing-sweet.md) (~0.00032%)
 
@@ -380,7 +380,7 @@ As a result, the exact chance of a pair appearing is significantly higher than t
 * The Extreme Memory Match is the biggest Memory Match machine in terms of the "computer" model size. It is also the most expensive machine in terms of honey.
 * If the player started a new memory match game while one was already active, the new game would not have started, but the player still had to pay the fee and wait for the cooldown. This is no longer possible because the player's movespeed is set to zero during a memory match game.
   * The player can still move during the minigame by using the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md).
-* The Winter Memory Match is the only machine that can only be accessed during an event and requires the completion of a quest to use, namely [Mrs. Petalita's quest for that Beesmas](mrs-petalita.md#Beesmas_Quests).
+* The Winter Memory Match is the only machine that can only be accessed during an event and requires the completion of a quest to use, namely [Mrs. Petalita's quest for that Beesmas](mrs-petalita.md#beesmas-quests-galentine-shrine).
 * The Winter Memory Match had an unusual bug where if the player did not have enough snowflakes, trying to use the machine displayed the message:
 
 and Complete 1 Quest to You need 100 Snowflakes to play Winter Memory Match.
@@ -431,5 +431,5 @@ and Complete 1 Quest to You need 100 Snowflakes to play Winter Memory Match.
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • Winter Memory Match • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • Winter Memory Match • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

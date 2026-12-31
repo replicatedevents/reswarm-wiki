@@ -332,15 +332,15 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 <img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a> (Common)<br/>
 <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a> (Common)<br/>
 <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Uncommon)<br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Uncommon)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Uncommon)<br/>
 <img alt="Piña Colada" height="35" src="img/Tropical_Drink.png" width="35"/><a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Colada</span></a> (Very Rare; higher chance in <a href="coconut-field.html">Coconut Field</a>)<br/>
 <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/><a href="dusk-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a> (Extremely Rare)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-simple-cloud-sticker color-template-background-clip">Simple Cloud Sticker</span></a>  (Uncommon)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-blowing-leaf-sticker color-template-background-clip">Blowing Leaf Sticker</span></a> (Rare)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-grey-raining-cloud-sticker color-template-background-clip">Grey Raining Cloud Sticker</span></a> (Very Rare)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-tornado-sticker color-template-background-clip">Whirlwind Sticker</span></a> (Extremely Rare)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-stretched-head-bear-sticker color-template-background-clip">Stretched Head Bear Sticker</span></a> (Extremely Rare)<br/>
-<img alt="x2 Bee Gather Voucher" height="35" src="img/x2_Bee_Gather_Voucher.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-x2-bee-gather-voucher color-template-background-clip">x2 Bee Gather Voucher</span></a> (Nearly Impossible)
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-simple-cloud-sticker color-template-background-clip">Simple Cloud Sticker</span></a>  (Uncommon)<br/>
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-blowing-leaf-sticker color-template-background-clip">Blowing Leaf Sticker</span></a> (Rare)<br/>
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-grey-raining-cloud-sticker color-template-background-clip">Grey Raining Cloud Sticker</span></a> (Very Rare)<br/>
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-tornado-sticker color-template-background-clip">Whirlwind Sticker</span></a> (Extremely Rare)<br/>
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-stretched-head-bear-sticker color-template-background-clip">Stretched Head Bear Sticker</span></a> (Extremely Rare)<br/>
+<img alt="x2 Bee Gather Voucher" height="35" src="img/x2_Bee_Gather_Voucher.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-x2-bee-gather-voucher color-template-background-clip">x2 Bee Gather Voucher</span></a> (Nearly Impossible)
 </p>
 </td></tr></tbody></table>
 
@@ -354,15 +354,15 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
   * You can use [Stingers](stinger.md) for an extra 1.5x bee attack, though if you don't have a Spiked Bee it is not recommended.
 * Use [Sunflower Oils](sunflower-oil.md) and/or [Piña Coladas](pina-colada.md) for 1.2x player and Bee Movespeed and +5% [Critical Chance](critical-hits.md).
   * Use [Mega Smoothies](mega-smoothie.md) for both improved Movespeed, Bee Movespeed, Critical Chance and Super-Crit Chance. Though it's not recommended due to its expensive crafting recipe and its rarity.
-* Try and build up a [Keen Eye](ability-tokens.md#Focus) stack before starting the battle as critical chance improves the chances of a critical hit, increasing attack damage.
+* Try and build up a [Keen Eye](ability-tokens.md#keen-eye) stack before starting the battle as critical chance improves the chances of a critical hit, increasing attack damage.
   * Try and build up a precision stack before starting the battle as precision grants Super-Crit chance that are 33% stronger than a critical hit and also reduces the cooldown for your Sniper Bees to attack again by 75%.
-  * You can also collect [Crescendo](ability-tokens.md#Melody) to gain 100% critical power for 30 seconds.
+  * You can also collect [Crescendo](ability-tokens.md#crescendo) to gain 100% critical power for 30 seconds.
 * The player can use the sound effects created by the Wild Gale Bee to tell what attack it is going to execute next.
   * It will also start using a wind gust attack after summoning three tornadoes.
 * During the wind gust attack, the player should go into an open space to avoid the attack easily.
 * If possible, stand on decorations and ramps around the field to gain some height. This makes the Gale Bee think there is no one in the field and it won't target the player.
   * Going out of the field but near the Wild Gale Bee prevents its tornadoes from causing damage to the player although its wind gust attack still works.
-* Since the tokens from Wild Gale Bee have a relatively long lifespan, the player should follow the Gale Bee to its next field first, and then collect the rewards using a [Token Magnet](ability-tokens.md#Token_Link) or get hit by a bullet or hitting all targets from [Sniper Bee's](sniper-bee.md) shooting range.
+* Since the tokens from Wild Gale Bee have a relatively long lifespan, the player should follow the Gale Bee to its next field first, and then collect the rewards using a [Token Magnet](ability-tokens.md#token-magnet) or get hit by a bullet or hitting all targets from [Sniper Bee's](sniper-bee.md) shooting range.
 * Use the Transportation Devices to get to certain fields quicker.
 
 ## Trivia
@@ -372,7 +372,7 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 * Like [Mythic Meteor Showers](mythic-meteor-shower.md) and [Puffshrooms](puffshroom.md), the quality of its rewards are affected by the law of diminishing marginal utility. The more times the player receives loot from Wild Gale Bees in one day, the worse the rewards gradually get.
 * Gale Bee and [Spiked Bee](spiked-bee.md) are the only bosses/mobs that are [bees](bees.md), Spiked Bee's counterpart being [Rogue Spiked Bee](rogue-spiked-bee.md).
   * Unlike Rogue Spiked Bee, the Wild Gale Bee does not have a blessed variant.
-* Similar to Rogue Spiked Bee's [Spike Trap](ability-tokens.md#Impale) attack, the tornado can deal damage to other mobs.
+* Similar to Rogue Spiked Bee's [Spike Trap](ability-tokens.md#spike-trap) attack, the tornado can deal damage to other mobs.
 * Chicken would sometimes spawn Wild Gale Bee in fields, including fields where it wouldn't naturally appear, usually to help grow [sprouts](sprout.md) that he also spawns.
   * If Chicken spawns them in the [Stump Field](stump-field.md), the Gale Bees freeze in the air upon defeat until the timer is up, as they are not programmed to fly to any other field from Stump Field.
   * At the end of Beesmas 2020, Chicken spawned a couple of Wild Gale Bees called "The Gale Gang".
@@ -400,17 +400,17 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <strong class="mw-selflink selflink">Wild Gale Bee</strong> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <strong class="mw-selflink selflink">Wild Gale Bee</strong> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -430,7 +430,7 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -442,5 +442,5 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

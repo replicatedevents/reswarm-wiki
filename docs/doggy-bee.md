@@ -30,7 +30,7 @@ tags: ["Bees", "Event", "Colorless"]
 </div>
 </div>
 
-**Doggy Bee** is a Colorless [Event bee](bees-event.md). It hatches out of a [Doggy Bee Egg](egg.md#Puppy_Bee_Egg), which is available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
+**Doggy Bee** is a Colorless [Event bee](bees-event.md). It hatches out of a [Doggy Bee Egg](egg.md#doggy-bee-egg), which is available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
 Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
@@ -40,13 +40,13 @@ Doggy Bee likes the [Clover Field](clover-field.md) and the [Pumpkin Patch](pump
 
 * Collects 25 [Pollen](pollen.md) in 4 seconds.
 * Makes 280 [Honey](honey.md) in 4 seconds.
-* +100% [Energy](energy.md), +15% [Movespeed](stats.md#Speed), +15 Gather Amount, +200 [Convert Amount](system-page.md#Convert_Amount), +1 [Attack](stats.md#Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +20% [Bond from Sweets](system-page.md#Bond_From_Treats).
+* +100% [Energy](energy.md), +15% [Movespeed](stats.md#speed), +15 Gather Amount, +200 [Convert Amount](system-page.md#convert-amount), +1 [Attack](stats.md#attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +20% [Bond from Sweets](system-page.md#bond-from-sweets).
 
 ### Abilities
 
-* <img alt="Kickball" src="img/Fetch.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Kickball](ability-tokens.md#Fetch)** Creates a ball that collects tokens and increases pollen by 100% (+15% per [Level](bond.md)) as you and Doggy Bee kick it to each other. Collection increases per kick. Combo hits to win [Sweets](sweet.md).
-* <img alt="Belly Rub" src="img/Puppy_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Belly Rub](ability-tokens.md#Puppy_Love)** Increases your bond with up to 10 nearby bees by 60 (+20 per lvl). Grants +10% Bee Movespeed and +50% Bee Gather Amount for 10 seconds (+1s per lvl).
+* <img alt="Kickball" src="img/Fetch.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Kickball](ability-tokens.md#kickball)** Creates a ball that collects tokens and increases pollen by 100% (+15% per [Level](bond.md)) as you and Doggy Bee kick it to each other. Collection increases per kick. Combo hits to win [Sweets](sweet.md).
+* <img alt="Belly Rub" src="img/Puppy_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Belly Rub](ability-tokens.md#belly-rub)** Increases your bond with up to 10 nearby bees by 60 (+20 per lvl). Grants +10% Bee Movespeed and +50% Bee Gather Amount for 10 seconds (+1s per lvl).
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -317,14 +317,14 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
   * Once the sweet token reaches the capped amount of sweets, the ball will permanently stay light green and will not be able to produce any more sweet tokens.
   * It takes a total of 54 hits to reach the max amount of sweets, and 60 to get 10x Reindeer Cheer.
   * When a sweet token of this kind is collected, even if more than 1 sweet is earned from the sweet token, it will always count as 1 sweet token collected in quests.
-* Doggy Bee was the first bee to be able to create sweet tokens, the second being [Jolly Bee](jolly-bee.md) with its [jolly gifts](ability-tokens.md#Festive_Gift) ability.
+* Doggy Bee was the first bee to be able to create sweet tokens, the second being [Jolly Bee](jolly-bee.md) with its [jolly gifts](ability-tokens.md#jolly-gifts) ability.
 * Doggy Bee was likely made to be [Calico Bee's](calico-bee.md) canine counterpart.
 * Sometimes, the ball spawned by the fetch token can get stuck, allowing the player and Doggy Bee to easily pass it back and forth.
 * Doggy Bee was the first [bee](bees.md) that has a 3D model on its face (its tongue).
 * Doggy Bee, [Cub Bee](cub-bee.md), and Calico Bee are currently the only bees that were sold at a discount for a limited amount of time.
 * This bee, Cub Bee, [Jelly Bee](jelly-bee.md), Calico Bee, Jolly Bee, [Cyber Bee](cyber-bee.md), and [Gale Bee](gale-bee.md) are the only Event bees that can be a [First Edition Bee](first-edition-bee.md).
   * First Edition Doggy Bee could have been obtained by buying it before September 22, 2018.
-* Sweet tokens produced by Doggy Bee's fetch can be collected with a Token Magnet, similar to [Honey Stashs](ability-tokens.md#Honey_Gift).
+* Sweet tokens produced by Doggy Bee's fetch can be collected with a Token Magnet, similar to [Honey Stashs](ability-tokens.md#honey-stash).
 * Doggy Bee is the third bee to produce a token that has its face on it, the second being Calico Bee, and the first being [Fury Bee](fury-bee.md).
 * This is the only bee that is able to raise the bond of other bees, through its belly rub token.
 * This bee, [Spiked Bee](spiked-bee.md), [Scarlet Bee](scarlet-bee.md), [Azure Bee](azure-bee.md), and Gale Bee are the only Event bees that don't have an 'enhanced' ability if blessed.
@@ -333,7 +333,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Santa Claws's Doggy Bee is male.
 * This and Jolly Bee are the only bees that can produce gingerbread cubs.
 * This bee, Jolly Bee, and [Fiend Bee](fiend-bee.md) are the only bees that have an exclusive beequip for themselves.
-* During the Beesmas 2020 Event, players could purchase a special bundle for 800 Robux in the [Robux Shop](robux-shop.md) that would grant them a [Doggy Bee Egg](egg.md#Puppy_Bee_Egg), the special [Reindeer Antlers](reindeer-antlers.md) Beequip specifically made for the Doggy Bee, and 50 [Gingerbread Cubs](gingerbread-cub.md) as a bonus.
+* During the Beesmas 2020 Event, players could purchase a special bundle for 800 Robux in the [Robux Shop](robux-shop.md) that would grant them a [Doggy Bee Egg](egg.md#doggy-bee-egg), the special [Reindeer Antlers](reindeer-antlers.md) Beequip specifically made for the Doggy Bee, and 50 [Gingerbread Cubs](gingerbread-cub.md) as a bonus.
   * If the player already had a Doggy Bee when they bought the bundle, they would get 500 tickets instead.
   * This makes Doggy Bee the only bee available to purchase in the Robux Shop twice.
 * This bee, along with [Polliwog Bee](polliwog-bee.md), Calico Bee, [Lionel Bee](lionel-bee.md), and Cub Bee are the only bees based on real animals.

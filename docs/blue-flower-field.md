@@ -41,7 +41,7 @@ On the north-east side of the field, a glass-like panel can be seen in the wall,
 
 You can find the [Blue HQ](blue-hq.md) on the other side of the field.
 
-This field can spawn [honey](honey.md), [blueberry](blueberry.md), [glowberry](glowberry.md), [ticket](ticket.md), [blue bloom](ability-tokens.md#Boost), [blue jam](blue-jam.md), and [wonder bean](wonder-bean.md) tokens when collecting [pollen](pollen.md).
+This field can spawn [honey](honey.md), [blueberry](blueberry.md), [glowberry](glowberry.md), [ticket](ticket.md), [blue bloom](ability-tokens.md#boost), [blue jam](blue-jam.md), and [wonder bean](wonder-bean.md) tokens when collecting [pollen](pollen.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -165,7 +165,7 @@ This is a 17×43 field made up of 731 [flowers](flowers.md). The flowers are blu
 * Giving a [present](gift-box.md) to certain NPCs:
   * [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md) gave Blue Flower Field Boost x3 and other boosts and [items](items.md).
   * [Chicken](chicken.md) gave Blue Flower Field Boost x1 and other boosts and items.
-* Completing [Blessed Cobalt Captain Bee's Egg Hunt 2019 Quest](blessed-cobalt-captain-bee.md#Egg_Hunt_Quest_2019) gave Blue Flower Field Boost x7 (although the boost only went up to x5) and other items.
+* Completing [Blessed Cobalt Captain Bee's Egg Hunt 2019 Quest](blessed-cobalt-captain-bee.md) gave Blue Flower Field Boost x7 (although the boost only went up to x5) and other items.
 * Redeeming certain expired codes:
   * AccentMaster (Gave Blue Flower Field Boost x1 + other stuff).
   * Xanthan (Gave Blue Flower Field Boost x5 + other stuff).
@@ -181,7 +181,7 @@ This is a 17×43 field made up of 731 [flowers](flowers.md). The flowers are blu
   * ClubBasket (Gave Blue Flower Field Boost x2 + other stuff).
   * Gumaden10T (Gave Blue Flower Field Boost x2 and Blue Flower Field Winds x3 + other stuff).
   * Jester (Gave Blue Flower Field Boost x3, Blue Flower Capacity x3, and Blue Flower Field Market Boost x3 + other stuff).
-* Purchasing a Blue Flower Field [Market Boost](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md) and codes will give x1.5 Blue Flower [Field Capacity](field-capacity.md), x1.25 Blue Flower Field Pollen, x1.5 [Bubble Pollen](system-page.md#Pollen_From_Bubbles), and x1.25 [Convert Rate At Hive](system-page.md#Hive_Convert_Rate).
+* Purchasing a Blue Flower Field [Market Boost](buffs-debuffs.md#from-areas) from the [Boost Market](boost-market.md) and codes will give x1.5 Blue Flower [Field Capacity](field-capacity.md), x1.25 Blue Flower Field Pollen, x1.5 [Bubble Pollen](system-page.md), and x1.25 [Convert Rate At Hive](system-page.md#convert-rate-at-hive).
 
 ## Trivia
 
@@ -238,5 +238,5 @@ This is a 17×43 field made up of 731 [flowers](flowers.md). The flowers are blu
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

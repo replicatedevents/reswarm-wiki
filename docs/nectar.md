@@ -40,9 +40,9 @@ The table below shows the 5 different Nectar types, the fields where a player ca
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Comforting
 </td>
-<td>x1.2 - x2 Colorless Bee <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.1 - x1.5 <a href="system-page.html#Blue_Pollen">Blue Pollen</a> <br/>
-x1.1 - x2 <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate At Hive</a>
+<td>x1.2 - x2 Colorless Bee <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.1 - x1.5 <a href="system-page.html#blue-pollen">Blue Pollen</a> <br/>
+x1.1 - x2 <a href="system-page.html#convert-rate-at-hive">Convert Rate At Hive</a>
 </p>
 </td>
 <td><a href="dandelion-field.html">Dandelion Field</a><br/>
@@ -59,9 +59,9 @@ x1.5 from <a href="petal-pedestal.html">Petal Pedestal</a>
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Motivating
 </td>
-<td>x1.1 - x1.5 <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.1 - x1.5 <a href="system-page.html#Blue_Pollen">Blue Pollen</a><br/>
-+1% - +5% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>
+<td>x1.1 - x1.5 <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.1 - x1.5 <a href="system-page.html#blue-pollen">Blue Pollen</a><br/>
++1% - +5% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a>
 </p>
 </td>
 <td><a href="mushroom-field.html">Mushroom Field</a><br/>
@@ -78,9 +78,9 @@ x1.4 from <a href="molten-melting-pot.html">Molten Melting Pot</a>
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Satisfying
 </td>
-<td>x1.2 - x2 <u>Red</u> <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.2 - x2 <a href="system-page.html#White_Pollen">White Pollen</a><br/>
-x1.05 - x1.5 <a href="system-page.html#Honey_At_Hive">Honey at Hive</a>
+<td>x1.2 - x2 <u>Red</u> <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.2 - x2 <a href="system-page.html#white-pollen">White Pollen</a><br/>
+x1.05 - x1.5 <a href="system-page.html#honey-at-hive">Honey at Hive</a>
 </p>
 </td>
 <td><a href="sunflower-field.html">Sunflower Field</a><br/>
@@ -97,9 +97,9 @@ x1.5 from <a href="petal-pedestal.html">Petal Pedestal</a>
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Refreshing
 </td>
-<td>x1.2 - x2 <u>Blue</u> <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.1 - x1.5 <a href="system-page.html#Red_Pollen">Red Pollen</a><br/>
-+5% - +20% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>x1.2 - x2 <u>Blue</u> <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.1 - x1.5 <a href="system-page.html#red-pollen">Red Pollen</a><br/>
++5% - +20% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
 <td><a href="blue-flower-field.html">Blue Flower Field</a><br/>
@@ -114,9 +114,9 @@ x1.5 from <a href="petal-pedestal.html">Petal Pedestal</a>
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Invigorating
 </td>
-<td>x1.1 - x1.5 <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.1 - x1.5 <a href="system-page.html#Red_Pollen">Red Pollen</a><br/>
-x1.02 - x1.10 <a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td>x1.1 - x1.5 <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.1 - x1.5 <a href="system-page.html#red-pollen">Red Pollen</a><br/>
+x1.02 - x1.10 <a href="system-page.html#bee-attack">Bee Attack</a>
 </p>
 </td>
 <td><a href="clover-field.html">Clover Field</a><br/>
@@ -130,7 +130,7 @@ x1.02 - x1.10 <a href="system-page.html#Bee_Attack">Bee Attack</a>
 </p>
 </td></tr>
 <tr>
-<td colspan="4"><small>* In addition to these buffs, each nectar grants x1.01 - x1.05 <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a>.</small>
+<td colspan="4"><small>* In addition to these buffs, each nectar grants x1.01 - x1.05 <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a>.</small>
 </td></tr></tbody></table>
 
 ## Scaling
@@ -156,7 +156,7 @@ For example, let's calculate the amount of Blue Pollen a player gets from 18 hou
   * Satisfying has the letter 'S' resembling the lightning bolt in its decal.
   * Motivating has the letter 'M' in the lightbulb resembling the filament.
   * Invigorating has the lower part of 'I' or a small capital 'I' at the bottom of the fire.
-* [Timid Bee](timid-bee.md) has the passive [Syrup Lover](passive-abilities.md#Nectar_Lover), where it is twice as likely to sip nectar and gather twice as much nectar. It also contributes twice as much to the planter's growth.
+* [Timid Bee](timid-bee.md) has the passive [Syrup Lover](passive-abilities.md#syrup-lover), where it is twice as likely to sip nectar and gather twice as much nectar. It also contributes twice as much to the planter's growth.
 * Nectar cannot be collected from the [Ant Field](ant-field.md) although Chicken announced that Ant Field contains Invigorating Nectar.
   * Likewise, nectar cannot be collected from the [Hub Field](hub-field.md), though a glitch allowed planters to be placed there.
     * As such, harvesting a planter in this field grants Comforting Nectar, though abusing this glitch may result in having your account flagged.

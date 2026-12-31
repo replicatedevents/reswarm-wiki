@@ -167,7 +167,7 @@ Each possible stat on the beequip has a chance of being in this new set of base 
 
 Usually, the better the beequip's potential is, the more likely the beequip is to have the base stat, and the base stat is more likely to have a higher value. However, due to some quirks with the generation, this may not be the case, and the probability of the beequip having the base stat is randomized.
 
-Interally, this process is done using a complex function. For more information on how this function works, visit the linked module page. For more information on how this function is used, visit [the linked subsection.](beequip-generation.md#Base)
+Interally, this process is done using a complex function. For more information on how this function works, visit the linked module page. For more information on how this function is used, visit [the linked subsection.](beequip-generation.md#base)
 
 *Note that the base stats are not dependent on [Corrosive Resins](corrosive-resin.md), so it is possible to have an otherwise Caustic-only stat on a beequip as its base stats.*
 
@@ -214,7 +214,7 @@ A stat may only be upgraded a certain number of times. When a stat reaches its m
 
 Usually, the better the beequip's potential is, the more likely the wax point is to choose rarer stats, and the wax point is more likely to upgrade the chosen stat by a higher amount. However, due to some quirks with the generation, this may not be the case, and the probability of a wax point picking a stat is randomized.
 
-Interally, this process is done using a complex function. For more information on how this function works, visit the linked module page. For more information on how this function is used, visit [the linked subsection.](beequip-generation.md#Upgrade)
+Interally, this process is done using a complex function. For more information on how this function works, visit the linked module page. For more information on how this function is used, visit [the linked subsection.](beequip-generation.md#upgrade)
 
 ## Beequips
 

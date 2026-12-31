@@ -14,13 +14,13 @@ tags: ["Bees", "Gameplay", "Re://:Swarm"]
 
 Bees gather pollen, fight Mobs, and consume [sweets](sweets.md) and other items. The bees' [bond](bond.md) with their Beekeeper grows, increasing their level after reaching a certain threshold. Higher-level bees are capable of collecting and converting more pollen into honey and having more energy to work longer (except for [Electron Bee](electron-bee.md) and [Drowsy Bee](drowsy-bee.md), who both have unlimited energy), and being able to attack higher-level mobs.
 
-Bees are hatched from [eggs](egg.md), with the probability of hatching a bee of a particular rarity or type depending on the rarity of the egg (i.e., a [Gold Egg](egg.md#Gold_Egg) can hatch into an [Epic](bees-epic.md), [Legendary](bees-legendary.md), or [Mythic](bees-mythic.md)). The player can change the type of an already-hatched bee by applying a [Royal Serum](royal-serum.md) or another egg. Once the 25 default [Hive Slots](hive-slot.md) are filled up with bees, the player can expand their hive by buying extra hive slots from the [Mountain Top Shop](mountain-top-shop.md). While hive slots increase in price exponentially, this allows the player to have 25 different hive slots for a maximum of 50 bees. However, it is now possible to exceed the limit of 50 bees using mechanics that allow the player to have temporary bees, such as [Chicken's Lid Art](chicken-s-lid-art.md), [Honeyday Candles](honeyday-candles.md), and Jelly Siege. It is also possible through [Inferno Bee's](inferno-bee.md) [Blaze Ring](ability-tokens.md#Inferno).
+Bees are hatched from [eggs](egg.md), with the probability of hatching a bee of a particular rarity or type depending on the rarity of the egg (i.e., a [Gold Egg](egg.md#gold-egg) can hatch into an [Epic](bees-epic.md), [Legendary](bees-legendary.md), or [Mythic](bees-mythic.md)). The player can change the type of an already-hatched bee by applying a [Royal Serum](royal-serum.md) or another egg. Once the 25 default [Hive Slots](hive-slot.md) are filled up with bees, the player can expand their hive by buying extra hive slots from the [Mountain Top Shop](mountain-top-shop.md). While hive slots increase in price exponentially, this allows the player to have 25 different hive slots for a maximum of 50 bees. However, it is now possible to exceed the limit of 50 bees using mechanics that allow the player to have temporary bees, such as [Chicken's Lid Art](chicken-s-lid-art.md), [Honeyday Candles](honeyday-candles.md), and Jelly Siege. It is also possible through [Inferno Bee's](inferno-bee.md) [Blaze Ring](ability-tokens.md#blaze-ring).
 
-The eight types of eggs are [Starter Eggs](egg.md#Basic_Egg), [Silver Eggs](egg.md#Silver_Egg), [Gold Eggs](egg.md#Gold_Egg), [Crystal Eggs](egg.md#Diamond_Egg), [Blessed Eggs](egg.md#Star_Egg), [Mythic Eggs](egg.md#Mythic_Egg), specific bee eggs, and event bee [eggs](egg.md), along with blessed variants of silver/gold/diamond/mythic eggs and the [Mythic Pick Egg](egg.md#Choose-A-Mythic_Egg).
+The eight types of eggs are [Starter Eggs](egg.md#starter-egg), [Silver Eggs](egg.md#silver-egg), [Gold Eggs](egg.md#gold-egg), [Crystal Eggs](egg.md#crystal-egg), [Blessed Eggs](egg.md#blessed-egg), [Mythic Eggs](egg.md#mythic-egg), specific bee eggs, and event bee [eggs](egg.md), along with blessed variants of silver/gold/diamond/mythic eggs and the [Mythic Pick Egg](egg.md#mythic-pick-egg).
 
-Re://:Swarm's game data has 50 bee types. Four of them are not in Bee Swarm Simulator: [Crimbolt Bee](crimbolt-bee.md), [Mortar Bee](mortar-bee.md), [Painter Bee](painter-bee.md) and Hell Bee (Hell Bee still has placeholder text). [Cub Bee](cub-bee.md) used to only be obtainable by spending Robux, but ever since the July 2024 update, you can now obtain a [voucher](sticker.md) for the [Cub Bee Egg](egg.md#Bear_Bee_Egg) by killing the [Tunnel Bear](tunnel-bear.md), or by trading for it.
+Re://:Swarm's game data has 50 bee types. Four of them are not in Bee Swarm Simulator: [Crimbolt Bee](crimbolt-bee.md), [Mortar Bee](mortar-bee.md), [Painter Bee](painter-bee.md) and Hell Bee (Hell Bee still has placeholder text). [Cub Bee](cub-bee.md) used to only be obtainable by spending Robux, but ever since the July 2024 update, you can now obtain a [voucher](sticker.md) for the [Cub Bee Egg](egg.md#cub-bee-egg) by killing the [Tunnel Bear](tunnel-bear.md), or by trading for it.
 
-A [blessed bee](blessed-bee.md) is a type of bee that has improved stats and gives the entire hive or the player a bonus which varies from bee to bee and cannot stack. Some blessed bees have their blessed abilities, and most Blessed Event bees have enhanced abilities, such as Electron Bee's [beamstorm](ability-tokens.md#Beamstorm). There is a 1/8000 (0.0125%) chance that feeding a [Rare bee](bees-rare.md) its favorite sweet will make it blessed, a 1/10000 (0.01%) chance for [Epic bees](bees-epic.md), a 1/12000 (0.0083%) chance for both [Legendary bees](bees-legendary.md) and [Common bees](bees-common.md), and a 1/24000 (0.004%) chance for [Mythic bees](bees-mythic.md). In addition, there is a 1/287 chance of getting a blessed bee by using royal serum or by hatching it from a [Starter Egg](egg.md#Basic_Egg). There is also a guaranteed chance of getting a blessed bee from a [Blessed Serum](royal-serum.md#Star_Jelly), feeding them a [Blessing Sweet](blessing-sweet.md), or hatching one from a blessed egg. There is also a 1% chance of getting a blessed bee from [Gingerbread Cubs](gingerbread-cub.md), which is available in the Beesmas 2020+ event for a limited time. and a 1.1% chance from [Aged Gingerbread Bears](aged-gingerbread-bear.md) is also available when they have not used the gingerbread cubs in previous Beesmas events.
+A [blessed bee](blessed-bee.md) is a type of bee that has improved stats and gives the entire hive or the player a bonus which varies from bee to bee and cannot stack. Some blessed bees have their blessed abilities, and most Blessed Event bees have enhanced abilities, such as Electron Bee's [beamstorm](ability-tokens.md#ion-storm). There is a 1/8000 (0.0125%) chance that feeding a [Rare bee](bees-rare.md) its favorite sweet will make it blessed, a 1/10000 (0.01%) chance for [Epic bees](bees-epic.md), a 1/12000 (0.0083%) chance for both [Legendary bees](bees-legendary.md) and [Common bees](bees-common.md), and a 1/24000 (0.004%) chance for [Mythic bees](bees-mythic.md). In addition, there is a 1/287 chance of getting a blessed bee by using royal serum or by hatching it from a [Starter Egg](egg.md#starter-egg). There is also a guaranteed chance of getting a blessed bee from a [Blessed Serum](royal-serum.md#blessed-serum), feeding them a [Blessing Sweet](blessing-sweet.md), or hatching one from a blessed egg. There is also a 1% chance of getting a blessed bee from [Gingerbread Cubs](gingerbread-cub.md), which is available in the Beesmas 2020+ event for a limited time. and a 1.1% chance from [Aged Gingerbread Bears](aged-gingerbread-bear.md) is also available when they have not used the gingerbread cubs in previous Beesmas events.
 
 ## Bee Rarities and Types
 
@@ -160,7 +160,7 @@ Bees/Event|Event||
 </td>
 <td>x1.1 Capacity
 </td>
-<td><li><img alt="Blue Blast" height="35" src="img/Blue_Bomb.png" width="35"/> <a href="ability-tokens.html#Bomb">Blue Blast</a></li></td>
+<td><li><img alt="Blue Blast" height="35" src="img/Blue_Bomb.png" width="35"/> <a href="ability-tokens.html#blast">Blue Blast</a></li></td>
 <td>-
 </td>
 <td><li>Blue Flower Field</li> <li>Pine Tree Forest</li> <li>Stump Field</li></td>
@@ -184,7 +184,7 @@ Bees/Event|Event||
 </td>
 <td>x1.1 Blue Pollen
 </td>
-<td><li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#Boost">Blue Bloom</a></li></td>
+<td><li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#boost">Blue Bloom</a></li></td>
 <td>-
 </td>
 <td><li>Bamboo Field</li> <li>Pine Tree Field</li></td>
@@ -256,7 +256,7 @@ Bees/Event|Event||
 </td>
 <td>x1.1 Red Pollen
 </td>
-<td><li><img alt="Red Bloom" height="35" src="img/Red_Boost.png" width="35"/> <a href="ability-tokens.html#Boost">Red Bloom</a></li></td>
+<td><li><img alt="Red Bloom" height="35" src="img/Red_Boost.png" width="35"/> <a href="ability-tokens.html#boost">Red Bloom</a></li></td>
 <td>-
 </td>
 <td><li>Rose Field</li> <li>Mushroom Field</li></td>
@@ -280,7 +280,7 @@ Bees/Event|Event||
 </td>
 <td>x1.25 Red Blast Pollen
 </td>
-<td><li><img alt="Red Blast" height="35" src="img/Red_Bomb.png" width="35"/> <a href="ability-tokens.html#Bomb">Red Blast</a></li></td>
+<td><li><img alt="Red Blast" height="35" src="img/Red_Bomb.png" width="35"/> <a href="ability-tokens.html#blast">Red Blast</a></li></td>
 <td>-
 </td>
 <td><li>Rose Field</li> <li>Mushroom Field</li></td>
@@ -304,7 +304,7 @@ Bees/Event|Event||
 </td>
 <td>+15% Ability Token Lifespan
 </td>
-<td><li><img alt="Pollen Zone" height="35" src="img/Pollen_Mark.png" width="35"/> <a href="ability-tokens.html#Mark">Pollen Zone</a></li></td>
+<td><li><img alt="Pollen Zone" height="35" src="img/Pollen_Mark.png" width="35"/> <a href="ability-tokens.html#mark">Pollen Zone</a></li></td>
 <td>-
 </td>
 <td><li>Dandelion Field</li> <li>Pineapple patch</li></td>
@@ -328,9 +328,9 @@ Bees/Event|Event||
 </td>
 <td>x1.25 Bubble Pollen
 </td>
-<td><li><img alt="Blue Blast" height="35" src="img/Blue_Bomb.png" width="35"/> <a href="ability-tokens.html#Bomb">Blue Blast</a></li>
+<td><li><img alt="Blue Blast" height="35" src="img/Blue_Bomb.png" width="35"/> <a href="ability-tokens.html#blast">Blue Blast</a></li>
 </td>
-<td><a href="passive-abilities.html#Gathering_Bubbles">Foam Trail</a>
+<td><a href="passive-abilities.html#foam-trail">Foam Trail</a>
 </td>
 <td><li>Blue Flower Field</li> <li>Pine Tree Forest</li></td>
 <td><li>Strawberry Field</li>
@@ -353,7 +353,7 @@ Bees/Event|Event||
 </td>
 <td>+20% Blue Field Capacity
 </td>
-<td><li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#Boost">Blue Bloom</a></li>
+<td><li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#boost">Blue Bloom</a></li>
 </td>
 <td>-
 </td>
@@ -378,7 +378,7 @@ Bees/Event|Event||
 </td>
 <td>+3% Critical Chance
 </td>
-<td><li><img alt="Pollen Blast" height="35" src="img/Buzz_Bomb.png" width="35"/> <a href="ability-tokens.html#Bomb">Pollen Blast</a></li> <li><span typeof="mw:Error mw:File"></span> Keen Eye</li>
+<td><li><img alt="Pollen Blast" height="35" src="img/Buzz_Bomb.png" width="35"/> <a href="ability-tokens.html#blast">Pollen Blast</a></li> <li><span typeof="mw:Error mw:File"></span> Keen Eye</li>
 </td>
 <td>-
 </td>
@@ -403,7 +403,7 @@ Bees/Event|Event||
 </td>
 <td>x1.25 Pollen Blast Pollen
 </td>
-<td><li><img alt="Pollen Blast+" height="35" src="img/Buzz_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Pollen Blast+</a></li>
+<td><li><img alt="Pollen Blast+" height="35" src="img/Buzz_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Pollen Blast+</a></li>
 </td>
 <td>-
 </td>
@@ -428,7 +428,7 @@ Bees/Event|Event||
 </td>
 <td>+20% White Field Capacity
 </td>
-<td><li><img alt="Pollen Blast" height="35" src="img/Buzz_Bomb.png" width="35"/> <a href="ability-tokens.html#Bomb">Pollen Blast</a></li> <li><span typeof="mw:Error mw:File"></span> Token Magnet</li>
+<td><li><img alt="Pollen Blast" height="35" src="img/Buzz_Bomb.png" width="35"/> <a href="ability-tokens.html#blast">Pollen Blast</a></li> <li><span typeof="mw:Error mw:File"></span> Token Magnet</li>
 </td>
 <td>-
 </td>
@@ -453,9 +453,9 @@ Bees/Event|Event||
 </td>
 <td>x1.25 Flame Pollen
 </td>
-<td><li><img alt="Red Blast+" height="35" src="img/Red_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Red Blast+</a></li>
+<td><li><img alt="Red Blast+" height="35" src="img/Red_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Red Blast+</a></li>
 </td>
-<td><a href="passive-abilities.html#Gathering_Flames">Ember Trail</a>
+<td><a href="passive-abilities.html#ember-trail">Ember Trail</a>
 </td>
 <td><li>Mushroom Field</li> <li>Strawberry Field</li></td>
 <td><li>Pine Tree Forest</li>
@@ -478,7 +478,7 @@ Bees/Event|Event||
 </td>
 <td>x1.25 Blue Blast Pollen
 </td>
-<td><li><img alt="Blue Blast+" height="35" src="img/Blue_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Blue Blast+</a></li> <li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#Bomb">Blue Bloom</a></li>
+<td><li><img alt="Blue Blast+" height="35" src="img/Blue_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Blue Blast+</a></li> <li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#blast">Blue Bloom</a></li>
 </td>
 <td>-
 </td>
@@ -503,7 +503,7 @@ Bees/Event|Event||
 </td>
 <td>x1.5 Honey From Tokens
 </td>
-<td><li><span typeof="mw:Error mw:File"></span> Honey Stash</li> <li><img alt="Honey Zone" height="35" src="img/Honey_Mark.png" width="35"/> <a href="ability-tokens.html#Mark">Honey Zone</a></li>
+<td><li><span typeof="mw:Error mw:File"></span> Honey Stash</li> <li><img alt="Honey Zone" height="35" src="img/Honey_Mark.png" width="35"/> <a href="ability-tokens.html#mark">Honey Zone</a></li>
 </td>
 <td>-
 </td>
@@ -553,7 +553,7 @@ Bees/Event|Event||
 </td>
 <td>+20% Red Field Capacity
 </td>
-<td><li><img alt="Red Bloom" height="35" src="img/Red_Boost.png" width="35"/> <a href="ability-tokens.html#Bomb">Red Bloom</a></li>
+<td><li><img alt="Red Bloom" height="35" src="img/Red_Boost.png" width="35"/> <a href="ability-tokens.html#blast">Red Bloom</a></li>
 </td>
 <td>-
 </td>
@@ -628,7 +628,7 @@ Bees/Event|Event||
 </td>
 <td>+25% Tool Pollen
 </td>
-<td><li><img alt="Pollen Zone" height="35" src="img/Pollen_Mark.png" width="35"/> <a href="ability-tokens.html#Mark">Pollen Zone</a></li> <li><img alt="Honey Zone+" height="35" src="img/Honey_Mark+.png" width="35"/> <a href="ability-tokens.html#Mark">Honey Zone+</a></li>
+<td><li><img alt="Pollen Zone" height="35" src="img/Pollen_Mark.png" width="35"/> <a href="ability-tokens.html#mark">Pollen Zone</a></li> <li><img alt="Honey Zone+" height="35" src="img/Honey_Mark+.png" width="35"/> <a href="ability-tokens.html#mark">Honey Zone+</a></li>
 </td>
 <td>-
 </td>
@@ -653,9 +653,9 @@ Bees/Event|Event||
 </td>
 <td>+20% Instant Blast Conversion
 </td>
-<td><li><img alt="Red Blast" height="35" src="img/Red_Bomb.png" width="35"/> <a href="ability-tokens.html#Bomb">Red Blast</a></li> <li><img alt="Red Blast+" height="35" src="img/Red_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Red Blast+</a></li>
+<td><li><img alt="Red Blast" height="35" src="img/Red_Bomb.png" width="35"/> <a href="ability-tokens.html#blast">Red Blast</a></li> <li><img alt="Red Blast+" height="35" src="img/Red_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Red Blast+</a></li>
 </td>
-<td><a href="passive-abilities.html#Gathering_Flames">Ember Trail+</a>
+<td><a href="passive-abilities.html#ember-trail">Ember Trail+</a>
 </td>
 <td><li>Spider Field</li> <li>Mushroom Field</li></td>
 <td><li>Mountain Top Field</li>
@@ -678,9 +678,9 @@ Bees/Event|Event||
 </td>
 <td>x1.2 Convert Rate
 </td>
-<td><li><span typeof="mw:Error mw:File"></span> Honey Stash+</li> <li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#Boost">Blue Bloom</a></li>
+<td><li><span typeof="mw:Error mw:File"></span> Honey Stash+</li> <li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#boost">Blue Bloom</a></li>
 </td>
-<td><a href="passive-abilities.html#Shimmering_Honey">Golden Glaze</a>
+<td><a href="passive-abilities.html#golden-glaze">Golden Glaze</a>
 </td>
 <td><li>Blue Flower Field</li> <li>Pineapple Patch</li></td>
 <td><li>Rose Field</li>
@@ -703,7 +703,7 @@ Bees/Event|Event||
 </td>
 <td>+5% Blessed Bee Pollen
 </td>
-<td><li><img alt="Pollen Blast+" height="35" src="img/Buzz_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Pollen Blast+</a></li>
+<td><li><img alt="Pollen Blast+" height="35" src="img/Buzz_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Pollen Blast+</a></li>
 </td>
 <td>-
 </td>
@@ -753,7 +753,7 @@ Bees/Event|Event||
 </td>
 <td>+5% Bee Movespeed
 </td>
-<td><li><img alt="Blue Blast+" height="35" src="img/Blue_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Blue Blast+</a></li> <li><span typeof="mw:Error mw:File"></span> Swiftness</li>
+<td><li><img alt="Blue Blast+" height="35" src="img/Blue_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Blue Blast+</a></li> <li><span typeof="mw:Error mw:File"></span> Swiftness</li>
 </td>
 <td>-
 </td>
@@ -778,9 +778,9 @@ Bees/Event|Event||
 </td>
 <td>+5% Bee Ability Pollen
 </td>
-<td><li><img alt="Red Blast" height="35" src="img/Red_Bomb.png" width="35"/> <a href="ability-tokens.html#Bomb">Red Blast</a></li> <li><img alt="Red Bloom" height="35" src="img/Red_Boost.png" width="35"/> <a href="ability-tokens.html#Boost">Red Bloom</a></li>
+<td><li><img alt="Red Blast" height="35" src="img/Red_Bomb.png" width="35"/> <a href="ability-tokens.html#blast">Red Blast</a></li> <li><img alt="Red Bloom" height="35" src="img/Red_Boost.png" width="35"/> <a href="ability-tokens.html#boost">Red Bloom</a></li>
 </td>
-<td><a href="passive-abilities.html#Nectar_Lover">Syrup Lover</a>
+<td><a href="passive-abilities.html#syrup-lover">Syrup Lover</a>
 </td>
 <td><li>Strawberry Field</li> <li>Pumpkin Patch</li></td>
 <td><li>Pine Tree Forest</li>
@@ -803,9 +803,9 @@ Bees/Event|Event||
 </td>
 <td>x1.2 Capacity
 </td>
-<td><li><img alt="Blue Blast" height="35" src="img/Blue_Bomb.png" width="35"/> <a href="ability-tokens.html#Bomb">Blue Blast</a></li> <li><img alt="Pump Up" height="35" src="img/Inflate_Balloons.png" width="35"/> <a href="ability-tokens.html#Inflate_Balloon">Pump Up</a></li> <li><img alt="Balloon Bash" height="35" src="img/Surprise_Party.png" width="35"/> <a href="ability-tokens.html#Surprise_Party">Balloon Bash</a> (Blessed)</li>
+<td><li><img alt="Blue Blast" height="35" src="img/Blue_Bomb.png" width="35"/> <a href="ability-tokens.html#blast">Blue Blast</a></li> <li><img alt="Pump Up" height="35" src="img/Inflate_Balloons.png" width="35"/> <a href="ability-tokens.html">Pump Up</a></li> <li><img alt="Balloon Bash" height="35" src="img/Surprise_Party.png" width="35"/> <a href="ability-tokens.html#balloon-bash">Balloon Bash</a> (Blessed)</li>
 </td>
-<td><a href="passive-abilities.html#Balloon_Enthusiast">Party Animal</a>
+<td><a href="passive-abilities.html#party-animal">Party Animal</a>
 </td>
 <td><li>Coconut Field</li> <li>Mountain Top Field</li> <li>Bamboo Field</li> <li>Blue Flower Field</li></td>
 <td>-
@@ -828,9 +828,9 @@ Bees/Event|Event||
 </td>
 <td>x1.1 Blast Power
 </td>
-<td><li><img alt="Pollen Blast+" height="35" src="img/Buzz_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Pollen Blast+</a></li> <li><img alt="Fluff Balls" height="35" src="img/Fuzz_Bombs.png" width="35"/> <a href="ability-tokens.html#Fuzz_Bombs">Fluff Balls</a></li> <li><img alt="Pollen Mist" height="35" src="img/Pollen_Haze.png" width="35"/> <a href="ability-tokens.html#Pollen_Haze">Pollen Mist</a> (Blessed)</li>
+<td><li><img alt="Pollen Blast+" height="35" src="img/Buzz_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Pollen Blast+</a></li> <li><img alt="Fluff Balls" height="35" src="img/Fuzz_Bombs.png" width="35"/> <a href="ability-tokens.html#fluff-balls">Fluff Balls</a></li> <li><img alt="Pollen Mist" height="35" src="img/Pollen_Haze.png" width="35"/> <a href="ability-tokens.html#pollen-mist">Pollen Mist</a> (Blessed)</li>
 </td>
-<td><a href="passive-abilities.html#Fuzzy_Coat">Fluffy Coat</a>
+<td><a href="passive-abilities.html#fluffy-coat">Fluffy Coat</a>
 </td>
 <td><li>Pine Tree Forest</li> <li>Dandelion Field</li></td>
 <td><li>Pepper Patch</li>
@@ -853,9 +853,9 @@ Bees/Event|Event||
 </td>
 <td>+3% Super-Crit Chance
 </td>
-<td><li><img alt="Shooting Range" height="35" src="img/Target_Practice.png" width="35"/> <a href="ability-tokens.html#Target_Practice">Shooting Range</a></li>
+<td><li><img alt="Shooting Range" height="35" src="img/Target_Practice.png" width="35"/> <a href="ability-tokens.html#shooting-range">Shooting Range</a></li>
 </td>
-<td><a href="passive-abilities.html#Sniper">Sniper</a>
+<td><a href="passive-abilities.html#sniper">Sniper</a>
 </td>
 <td><li>Rose Field</li> <li>Mountain Top Field</li></td>
 <td><li>Pine Tree Forest</li> <li>Bamboo Field</li>
@@ -878,9 +878,9 @@ Bees/Event|Event||
 </td>
 <td>+25% Flame Duration
 </td>
-<td><li><span typeof="mw:Error mw:File"></span> Fury</li> <li><img alt="Blaze Ring" height="35" src="img/Inferno.png" width="35"/> <a href="ability-tokens.html#Inferno">Blaze Ring</a></li> <li><img alt="Kindling" height="35" src="img/Flame_Fuel.png" width="35"/> <a href="ability-tokens.html#Flame_Fuel">Kindling</a> (Blessed)</li>
+<td><li><span typeof="mw:Error mw:File"></span> Fury</li> <li><img alt="Blaze Ring" height="35" src="img/Inferno.png" width="35"/> <a href="ability-tokens.html#blaze-ring">Blaze Ring</a></li> <li><img alt="Kindling" height="35" src="img/Flame_Fuel.png" width="35"/> <a href="ability-tokens.html#kindling">Kindling</a> (Blessed)</li>
 </td>
-<td><a href="passive-abilities.html#Steam_Engine">Steam Engine</a>
+<td><a href="passive-abilities.html#steam-engine">Steam Engine</a>
 </td>
 <td><li>Pepper Patch</li></td>
 <td><li>Stump Field</li>
@@ -903,9 +903,9 @@ Bees/Event|Event||
 </td>
 <td>+25% Bubble Duration
 </td>
-<td><li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#Bomb">Blue Bloom</a></li> <li><span typeof="mw:Error mw:File"></span> Cuddle (Blessed)</li> <li><img alt="Call Frog" height="35" src="img/Summon_Frog.png" width="35"/> <a href="ability-tokens.html#Summon_Frog">Call Frog</a></li>
+<td><li><img alt="Blue Bloom" height="35" src="img/Blue_Boost.png" width="35"/> <a href="ability-tokens.html#blast">Blue Bloom</a></li> <li><span typeof="mw:Error mw:File"></span> Cuddle (Blessed)</li> <li><img alt="Call Frog" height="35" src="img/Summon_Frog.png" width="35"/> <a href="ability-tokens.html#call-frog">Call Frog</a></li>
 </td>
-<td><a href="passive-abilities.html#Gathering_Bubbles">Foam Trail+</a>
+<td><a href="passive-abilities.html#foam-trail">Foam Trail+</a>
 </td>
 <td><li>Pine Tree Forest</li> <li>Stump Field</li></td>
 <td><li>Cactus Field</li>
@@ -928,7 +928,7 @@ Bees/Event|Event||
 </td>
 <td>+15% Zone Duration
 </td>
-<td><li><img alt="Pollen Zone+" height="35" src="img/Pollen_Mark+.png" width="35"/> <a href="ability-tokens.html#Mark">Pollen Zone+</a></li> <li><img alt="Prism Snare" height="35" src="img/Triangulate.png" width="35"/> <a href="ability-tokens.html#Triangulate">Prism Snare</a></li> <li><img alt="Zone Surge" height="35" src="img/Mark_Surge.png" width="35"/> <a href="ability-tokens.html#Mark_Surge">Zone Surge</a> (Blessed)</li>
+<td><li><img alt="Pollen Zone+" height="35" src="img/Pollen_Mark+.png" width="35"/> <a href="ability-tokens.html#mark">Pollen Zone+</a></li> <li><img alt="Prism Snare" height="35" src="img/Triangulate.png" width="35"/> <a href="ability-tokens.html#prism-snare">Prism Snare</a></li> <li><img alt="Zone Surge" height="35" src="img/Mark_Surge.png" width="35"/> <a href="ability-tokens.html#zone-surge">Zone Surge</a> (Blessed)</li>
 </td>
 <td>-
 </td>
@@ -1028,9 +1028,9 @@ Bees/Event|Event||
 </td>
 <td>+1% Ability Duplication Chance
 </td>
-<td><li><img alt="Copy Paste" height="35" src="img/Glitch.png" width="35"/> <a href="ability-tokens.html#Glitch">Copy Paste</a></li> <li><img alt="Overload" height="35" src="img/Mind_Hack.png" width="35"/> <a href="ability-tokens.html#Mind_Hack">Overload</a></li> <li><img alt="Field Virus" height="35" src="img/Map_Corruption.png" width="35"/> <a href="ability-tokens.html#Map_Corruption">Field Virus</a> (Blessed)</li>
+<td><li><img alt="Copy Paste" height="35" src="img/Glitch.png" width="35"/> <a href="ability-tokens.html#copy-paste">Copy Paste</a></li> <li><img alt="Overload" height="35" src="img/Mind_Hack.png" width="35"/> <a href="ability-tokens.html#overload">Overload</a></li> <li><img alt="Field Virus" height="35" src="img/Map_Corruption.png" width="35"/> <a href="ability-tokens.html#field-virus">Field Virus</a> (Blessed)</li>
 </td>
-<td><a href="passive-abilities.html#Drive_Expansion">Chip Upgrade</a>
+<td><a href="passive-abilities.html#chip-upgrade">Chip Upgrade</a>
 </td>
 <td><li>Coconut Field</li> <li>Mountain Top Field</li> <li>Dandelion Field</li></td>
 <td><li>Pine Tree Forest</li>
@@ -1053,7 +1053,7 @@ Bees/Event|Event||
 </td>
 <td>x1.25 Convert Rate at Hive
 </td>
-<td><li><img alt="Honey Zone" height="35" src="img/Honey_Mark.png" width="35"/> <a href="ability-tokens.html#Mark">Honey Zone</a></li> <li><img alt="Red Blast+" height="35" src="img/Red_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Red Blast+</a></li> <li><img alt="Jolly Gifts" height="35" src="img/Festive_Gift.png" width="35"/> <a href="ability-tokens.html#Festive_Gift">Jolly Gifts</a></li> <li><img alt="Jolly Zone" height="35" src="img/Festive_Mark.png" width="35"/> <a href="ability-tokens.html#Festive_Mark">Jolly Zone</a> (Festive Wreath)</li>
+<td><li><img alt="Honey Zone" height="35" src="img/Honey_Mark.png" width="35"/> <a href="ability-tokens.html#mark">Honey Zone</a></li> <li><img alt="Red Blast+" height="35" src="img/Red_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Red Blast+</a></li> <li><img alt="Jolly Gifts" height="35" src="img/Festive_Gift.png" width="35"/> <a href="ability-tokens.html#jolly-gifts">Jolly Gifts</a></li> <li><img alt="Jolly Zone" height="35" src="img/Festive_Mark.png" width="35"/> <a href="ability-tokens.html#jolly-zone">Jolly Zone</a> (Festive Wreath)</li>
 </td>
 <td>-
 </td>
@@ -1128,7 +1128,7 @@ Bees/Event|Event||
 </td>
 <td>+20% Bond From Sweets
 </td>
-<td><li><img alt="Belly Rub" height="35" src="img/Puppy_Love.png" width="35"/> <a href="ability-tokens.html#Puppy_Love">Belly Rub</a></li> <li><img alt="Kickball" height="35" src="img/Fetch.png" width="35"/> <a href="ability-tokens.html#Fetch">Kickball</a> / <a href="ability-tokens.html#Fetch">Reindeer Kickball</a> (Reindeer Antlers)</li> <li><span typeof="mw:Error mw:File"></span> Keen Eye (Reindeer Antlers)</li>
+<td><li><img alt="Belly Rub" height="35" src="img/Puppy_Love.png" width="35"/> <a href="ability-tokens.html#belly-rub">Belly Rub</a></li> <li><img alt="Kickball" height="35" src="img/Fetch.png" width="35"/> <a href="ability-tokens.html#kickball">Kickball</a> / <a href="ability-tokens.html#kickball">Reindeer Kickball</a> (Reindeer Antlers)</li> <li><span typeof="mw:Error mw:File"></span> Keen Eye (Reindeer Antlers)</li>
 </td>
 <td>-
 </td>
@@ -1178,7 +1178,7 @@ Bees/Event|Event||
 </td>
 <td>-15% Monster Respawn Time
 </td>
-<td><li><img alt="Blue Blast+" height="35" src="img/Blue_Bomb+.png" width="35"/> <a href="ability-tokens.html#Bomb">Blue Blast+</a></li> <li><img alt="Spike Trap" height="35" src="img/Impale.png" width="35"/> <a href="ability-tokens.html#Impale">Spike Trap</a></li>
+<td><li><img alt="Blue Blast+" height="35" src="img/Blue_Bomb+.png" width="35"/> <a href="ability-tokens.html#blast">Blue Blast+</a></li> <li><img alt="Spike Trap" height="35" src="img/Impale.png" width="35"/> <a href="ability-tokens.html#spike-trap">Spike Trap</a></li>
 </td>
 <td>-
 </td>
@@ -1203,7 +1203,7 @@ Bees/Event|Event||
 </td>
 <td>+15% Instant White Conversion, x2 Boosts From Clouds
 </td>
-<td><li><img alt="White Bloom" height="35" src="img/White_Boost.png" width="35"/> <a href="ability-tokens.html#Boost">White Bloom</a></li> <li><img alt="Rain Cloud" height="35" src="img/Rain_Cloud.png" width="35"/> <a href="ability-tokens.html#Rain_Cloud">Rain Cloud</a></li> <li><img alt="Whirlwind" height="35" src="img/Tornado.png" width="35"/> <a href="ability-tokens.html#Tornado">Whirlwind</a></li>
+<td><li><img alt="White Bloom" height="35" src="img/White_Boost.png" width="35"/> <a href="ability-tokens.html#boost">White Bloom</a></li> <li><img alt="Rain Cloud" height="35" src="img/Rain_Cloud.png" width="35"/> <a href="ability-tokens.html#rain-cloud">Rain Cloud</a></li> <li><img alt="Whirlwind" height="35" src="img/Tornado.png" width="35"/> <a href="ability-tokens.html#whirlwind">Whirlwind</a></li>
 </td>
 <td>-
 </td>
@@ -1290,7 +1290,7 @@ The following table contains all the ways to obtain summoned bees.
 * Moving closer to the hive will cause bees to convert [honey](honey.md) faster as they will not need to fly as far to get to the player and back.
 * If the player gets too far from their bees, they will fly to the player, ignoring every [flower](flowers.md) and [mob](mobs.md) in the way.
 * When bees are sleeping in their [hive slot](hive-slot.md), they emit faint "Z" particles for a little while until they wake.
-* If the player jumps with over 20 [jump power](system-page.md#Jump_Power) while their bees are making honey, they will stop converting.
+* If the player jumps with over 20 [jump power](system-page.md#jump-power) while their bees are making honey, they will stop converting.
 * The higher the player's bees' level, the more effective they are at attacking, converting, and collecting.
 * The average attack of a bee is approximately 3.
 * All event bees have only one disliked field (except for [Gale Bee](gale-bee.md), which dislikes two).
@@ -1319,7 +1319,7 @@ The following table contains all the ways to obtain summoned bees.
 The bee(s) with the most:
 
 * Base Attack: [Lionel Bee](lionel-bee.md) (10).
-* Attack: [Sniper Bee](sniper-bee.md) and [Cyber Bee](cyber-bee.md) [Max [Red Chips](chips.md#Red_Drive)] (16)
+* Attack: [Sniper Bee](sniper-bee.md) and [Cyber Bee](cyber-bee.md) [Max [Red Chips](chips.md#red-chip)] (16)
 * Base Speed: [Shinobi Bee](shinobi-bee.md) and Electron Bee (21).
 * Speed: [Cyber Bee](cyber-bee.md) [Max [Chips](chips.md)] (21.9).
 * Base Conversion: [Crystal Bee](crystal-bee.md) (250/sec).
@@ -1327,7 +1327,7 @@ The bee(s) with the most:
 * Base Energy Excluding Unlimited: Lionel Bee and [Jester Bee](jester-bee.md) (60)
 * Base Gather Amount: [Fluffy Bee](fluffy-bee.md) (16.7/sec).
 * Conversion: [Calico Bee](calico-bee.md) [1000x Calico Pride] (533/sec).
-* Gather Amount: [Cyber Bee](cyber-bee.md) [Max [White Chips](chips.md#White_Drive)] (33.75/sec).
+* Gather Amount: [Cyber Bee](cyber-bee.md) [Max [White Chips](chips.md#white-chip)] (33.75/sec).
 * Abilities: Fluffy Bee, [Inferno Bee](inferno-bee.md), Polliwog Bee, [Jester Bee](jester-bee.md) (4).
 
 The bee(s) with the least:

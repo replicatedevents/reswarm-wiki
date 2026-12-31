@@ -43,14 +43,14 @@ The **Scorching Visor** is a mask that can be bought at the [Red HQ](red-hq.md).
 
 ## Stats
 
-* x1.5 [Red Pollen](system-page.md#Red_Pollen)
-* +15% [Instant Red Conversion](system-page.md#Instant_Red_Conversion)
+* x1.5 [Red Pollen](system-page.md#red-pollen)
+* +15% [Instant Red Conversion](system-page.md#instant-red-conversion)
 * x1.5 [Capacity](capacity.md)
-* +50% [Instant Flame Conversion](flame.md#Instant_Flame_Conversion)
+* +50% [Instant Flame Conversion](flame.md#instant-flame-conversion)
 * +15% [Bee Attack](bee-attack.md)
-* +35% [Defense](system-page.md#Defense)
-* +15% [Bee Ability Rate](system-page.md#Bee_Ability_Rate)
-* [+Passive: Ember Burst](passive-abilities.md#Ignite):
+* +35% [Defense](system-page.md#defense)
+* +15% [Bee Ability Rate](system-page.md#bee-ability-rate)
+* [+Passive: Ember Burst](passive-abilities.md#ember-burst):
   * Every 15th Red Ability token creates 5 spires of [flames](flame.md) in a "+" formation that collects 6 Red, 3 White or 1 Blue pollen from 9 surrounding [flowers](flowers.md), increased by 2% for every red bee and 4% for each [Blessed](blessed-bee.md) Red [Bee](bees.md). Does 15 damage per second if touched by a [mob](mobs.md), and lasts 4 seconds. The passive has no cooldown.
 
 ## Gallery
@@ -63,15 +63,15 @@ The **Scorching Visor** is a mask that can be bought at the [Red HQ](red-hq.md).
 * The Scorching Visor, the [Foam Visor](foam-visor.md), [Briar Pauldron](briar-pauldron.md), [Bramble Guard](bramble-guard.md) and the [Nectar Visor](nectar-visor.md) all represent [Epic Bees](bees-epic.md).
 * Before the 2019-09-28 Update, the Scorching Visor's stats were:
   * x1.7 Red Pollen
-  * +2 [Red Bee Attack Power](system-page.md#Attack_Multiplier)
+  * +2 [Red Bee Attack Power](system-page.md#attack-multiplier)
   * +35% Defense
   * +15% Bee Ability Rate
 * Before the 2019-04-05 Update, the Scorching Visor's stats were:
-  * +25% [Bee Gather Pollen](system-page.md#Bee_Gather_Pollen)
-  * +25% [Instant Conversion](system-page.md#Instant_Conversion)
+  * +25% [Bee Gather Pollen](system-page.md#bee-gather-pollen)
+  * +25% [Instant Conversion](system-page.md#instant-conversion)
   * +35% Defense
   * +11% Bee Ability Rate
-  * +115% [Loot Luck](system-page.md#Loot_Luck)
+  * +115% [Loot Luck](system-page.md#loot-luck)
   * +2 [Red Bee Attack Power](bee-attack.md)
   * x1.15 Red Pollen
 * Before the 2019-09-28 update, it didn't have any [passive ability](passive-abilities.md).
@@ -99,7 +99,7 @@ The **Scorching Visor** is a mask that can be bought at the [Red HQ](red-hq.md).
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -119,7 +119,7 @@ The **Scorching Visor** is a mask that can be bought at the [Red HQ](red-hq.md).
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

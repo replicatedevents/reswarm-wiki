@@ -40,13 +40,13 @@ Drowsy Bee likes the [Sunflower Field](sunflower-field.md), the [Dandelion Field
 
 * Collects 10 [Pollen](pollen.md) in 4.6 seconds.
 * Makes 240 [Honey](honey.md) in 4 seconds.
-* -25% [Move Speed](stats.md#Speed), -15% gather speed, +1 [Attack](stats.md#Attack). +160 [Convert Amount](system-page.md#Convert_Amount). Doesn't require [Sleep](energy.md).
+* -25% [Move Speed](stats.md#speed), -15% gather speed, +1 [Attack](stats.md#attack). +160 [Convert Amount](system-page.md#convert-amount). Doesn't require [Sleep](energy.md).
 * 🌟 [Blessed Hive Bonus](blessed-bee.md): +20% White Field Capacity.
 
 ### Abilities
 
-* <img alt="Pollen Blast" src="img/Buzz_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast](ability-tokens.md#Bomb)** Collects 7 pollen from 13 surrounding [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
-* <img alt="Token Magnet" src="img/Token_Link.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Token Magnet](ability-tokens.md#Token_Link)** Collects all other ability tokens, granting 25 [Honey](honey.md) (+10 per Level) per token collected.
+* <img alt="Pollen Blast" src="img/Buzz_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast](ability-tokens.md#blast)** Collects 7 pollen from 13 surrounding [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
+* <img alt="Token Magnet" src="img/Token_Link.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Token Magnet](ability-tokens.md#token-magnet)** Collects all other ability tokens, granting 25 [Honey](honey.md) (+10 per Level) per token collected.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -308,23 +308,23 @@ Drowsy Bee likes the [Sunflower Field](sunflower-field.md), the [Dandelion Field
 </td><td>Base Probability
 </td><td>Probability of getting a particular epic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>2.5%
 </td><td>0.22727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>30%
 </td><td>2.72727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>79%
 </td><td>7.18182%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -348,7 +348,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 ## Trivia
 
 * Drowsy Bee's energy is set to 999,999,999,999.
-* Drowsy Bee is the third [bee](bees.md) to have a [Royal Serum](royal-serum.md#Royal_Jelly_Variants) dedicated to it.
+* Drowsy Bee is the third [bee](bees.md) to have a [Royal Serum](royal-serum.md#specific-bee-serum-variants) dedicated to it.
 * This bee was the first bee to be implemented with unlimited energy, a feature only shared with [Electron Bee](electron-bee.md).
   * This makes the Drowsy Bee the only non-[Event bee](bees-event.md) that has unlimited energy.
   * If a player dies, any Drowsy Bees in their hive will go to sleep no matter what.

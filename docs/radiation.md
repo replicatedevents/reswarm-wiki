@@ -11,7 +11,7 @@ tags: ["Mechanics"]
 
 **Radiation** is a [mechanic](mechanics.md) that gives a temporary “radioactive” status to a [bee](bees.md) that lasts for 11 minutes. Bees will stay radioactive regardless of any changes to their [hive slots](hive-slot.md) during these 11 minutes.
 
-When a bee is radioactive, it has a higher chance of gaining a [mutation](mutation.md) when using [Sourberries](sourberry.md), [Royal Serums](royal-serum.md), [Moon Cakes](moon-cake.md), or [Blessed Serums](royal-serum.md#Star_Jelly). It also allows the chance of a bee gaining a mutation by feeding it special sweets. Certain radioactive bees can find [stickers](sticker.md) in some fields.
+When a bee is radioactive, it has a higher chance of gaining a [mutation](mutation.md) when using [Sourberries](sourberry.md), [Royal Serums](royal-serum.md), [Moon Cakes](moon-cake.md), or [Blessed Serums](royal-serum.md#blessed-serum). It also allows the chance of a bee gaining a mutation by feeding it special sweets. Certain radioactive bees can find [stickers](sticker.md) in some fields.
 
 Bees glow green when radioactive. The brightness of the bee is based on how much longer the radioactivity will last: the brighter the bee, the longer until the radioactivity ends. A radioactive bee's hive slot will also emit green particles.
 

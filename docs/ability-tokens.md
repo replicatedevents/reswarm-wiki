@@ -35,7 +35,7 @@ Each ability token has 3 variables that dictate how often the ability token can 
 
 When a bee attempts to spawn its ability tokens, it goes through every token ability it can spawn and check if its use cooldown and attempt cooldown has expired. If it has, the bee attempts to spawn the token. If this attempt succeeds, the token is added to a pool. Once every ability has been checked, the bee looks in its pool and picks a random token to spawn, removing that token while keeping every other token in the pool for the next spawn attempt. The spawned token then starts its use cooldown again.
 
-A bee can spawn at most one ability token per action (gathering, attacking or idling), and none while it is converting at the hive or fetching. [Blessed](blessed-bee.md) bees also roll [Rally](#inspire) when they gather.
+A bee can spawn at most one ability token per action (gathering, attacking or idling), and none while it is converting at the hive or fetching. [Blessed](blessed-bee.md) bees also roll [Rally](#rally) when they gather.
 
 The average time between two tokens of the same ability can be found using the formula: \(time=useCooldown+attemptCooldown\times ({\frac {1}{attemptSuccessRate}}-1)\). The first attempt happens as soon as the use cooldown ends, and each failed attempt adds one attempt cooldown. If the attempt cooldown is longer than the use cooldown, use the attempt cooldown in place of the use cooldown.
 
@@ -43,7 +43,7 @@ The average time between two tokens of the same ability can be found using the f
 
 These are stats which affect the characteristics of ability tokens.
 
-### [Bee Ability Rate](system-page.md#Bee_Ability_Rate)
+### [Bee Ability Rate](system-page.md#bee-ability-rate)
 
 Bee Ability Rate increases or decreases how often bees spawn their ability tokens, by dividing the use cooldown and attempt cooldown, as well as multiplying the attempt success rate. Note that because of this, Bee Ability Rate increases or decreases ability tokens' spawn rate by much more than its stated amount. Ability rate can't go below 0.1, and the success rate is capped at 100%.
 
@@ -61,7 +61,7 @@ When there is a chance, ability tokens will spawn its duplicated/duped variants 
 
 Ability duplication chance can be increased by [field corruption](buffs-debuffs.md) from Cyber Bee's Copy Paste and Field Virus ability tokens. It also can be increased from [Blessed](blessed-bee.md) Cyber Bee. Other than from Cyber Bees, ability duplication chance can also be increased by the 'Corrupt' upgrade purchasable from the [M0U23 Challenge](m0u23-challenge.md) and only applies during that challenge. It can also be provided by [Professor Buck](professor-buck.md) during his "Corrupting The Glitched Chip" quest, where he corrupts the [Clover](clover-field.md), [Spider](spider.md), [Pineapple](pineapple-patch.md), [Rose](rose-field.md), [Pine Tree](pine-tree-forest.md) and [Mountain Top](mountain-top-field.md) fields at random.
 
-### [Bee Movespeed](stats.md#Speed)
+### [Bee Movespeed](stats.md#speed)
 
 Bee Movespeed affects how fast bees move and perform actions.
 
@@ -181,7 +181,7 @@ There are 2 types of Honey Stash tokens in the game, visually identical to each 
 * **Honey Stash** tokens are worth 100 [honey](honey.md) multiplied by bee [level](bond.md) squared.
 * **Honey Stash+** tokens are worth 250 honey multiplied by bee level squared.
 
-These amounts can be increased by having a higher [Honey from Tokens](system-page.md#Honey_From_Tokens) percentage.
+These amounts can be increased by having a higher [Honey from Tokens](system-page.md#honey-from-tokens) percentage.
 
 [Nectar Bee](nectar-bee.md) is the only bee to have the Honey Stash ability, and [Crystal Bee](crystal-bee.md) is the only bee to have the Honey Stash+ ability. There are no other sources of Honey Stash nor Honey Stash+ in the game.
 
@@ -195,7 +195,7 @@ The token lasts for 10 seconds before despawning, without any Ability Token Life
 
 <div class="ability-token-row"><figure class="ability-token"><img alt="Keen Eye" src="img/Focus.png" width="60"/><figcaption>Keen Eye</figcaption></figure></div>
 
-**Keen Eye** gives the player the [Keen Eye](buffs-debuffs.md#Focus) buff, which grants extra [Critical Chance](system-page.md#Critical_Chance). When collected, green and white sparkles appear on the player's bees and their character.
+**Keen Eye** gives the player the [Keen Eye](buffs-debuffs.md#Focus) buff, which grants extra [Critical Chance](system-page.md#critical-chance). When collected, green and white sparkles appear on the player's bees and their character.
 
 [Looker](observant-bee.md), [Commander](marshal-bee.md), and [Music](melody-bee.md) bees have the ability. Other sources of Keen Eye tokens include:
 
@@ -216,7 +216,7 @@ A **Token Magnet** collects all other ability tokens (except for other Token Mag
 
 For stacking purposes, note that the ability tokens are collected based on how early they were spawned. If two or more link tokens are collected at the same time, they may link the same tokens. The other tokens activate once, but the player gets two sets of honey from link tokens.
 
-A Token Magnet can also collect Honey Stash tokens generated by [Nectar Bee](nectar-bee.md), [Crystal Bee](crystal-bee.md), honey tokens from [Spiked Bee's](spiked-bee.md) Spike Trap, [sweet](sweet.md) tokens from [Doggy Bee's](doggy-bee.md) Kickball ability, tokens from [Jolly Bee's](jolly-bee.md) Jolly Gifts ability, tokens from Cub Buddy gifts, and tokens from mobs. However, it does not collect honey tokens generated by [Honey Spill](passive-abilities.md#Coin_Scatter), [Jelly Star](passive-abilities.md) or Shooting Range.
+A Token Magnet can also collect Honey Stash tokens generated by [Nectar Bee](nectar-bee.md), [Crystal Bee](crystal-bee.md), honey tokens from [Spiked Bee's](spiked-bee.md) Spike Trap, [sweet](sweet.md) tokens from [Doggy Bee's](doggy-bee.md) Kickball ability, tokens from [Jolly Bee's](jolly-bee.md) Jolly Gifts ability, tokens from Cub Buddy gifts, and tokens from mobs. However, it does not collect honey tokens generated by [Honey Spill](passive-abilities.md#honey-spill), [Jelly Star](passive-abilities.md) or Shooting Range.
 
 [Exhausted](drowsy-bee.md), [Fury](fury-bee.md), [Shocked](jolted-bee.md), [Music](melody-bee.md) and [Crimbolt](crimbolt-bee.md) bees have the ability. Other sources of Token Magnet tokens include:
 
@@ -276,7 +276,7 @@ The player can see other people's Zones, but they can't see those Zones' range, 
 
 <div class="ability-token-row"><figure class="ability-token"><img alt="Fury" src="img/Rage.png" width="60"/><figcaption>Fury</figcaption></figure></div>
 
-**Fury** gives the player the [Fury](buffs-debuffs.md#Rage) buff, which grant bees extra [attack](system-page.md#Bee_Attack). When collected, an angry war scream can be heard, which happens in increasing pitch with higher stacks of Fury.
+**Fury** gives the player the [Fury](buffs-debuffs.md#Rage) buff, which grant bees extra [attack](system-page.md#bee-attack). When collected, an angry war scream can be heard, which happens in increasing pitch with higher stacks of Fury.
 
 Only [Fury Bee](fury-bee.md) and [Inferno Bee](inferno-bee.md) have the Fury ability. There are no other sources of Fury in the game.
 
@@ -290,7 +290,7 @@ The token lasts for 24 seconds before despawning, without any Ability Token Life
 
 <div class="ability-token-row"><figure class="ability-token"><img alt="Cuddle" src="img/Baby_Love.png" width="60"/><figcaption>Cuddle</figcaption></figure></div>
 
-**Cuddle** gives the player the [Cuddle](buffs-debuffs.md#Baby_Love) buff, which grants extra pollen and [loot luck](system-page.md#Loot_Luck). When collected, a baby's laugh can be heard, and pink and white sparkles appear on the player's character.
+**Cuddle** gives the player the [Cuddle](buffs-debuffs.md#Baby_Love) buff, which grants extra pollen and [loot luck](system-page.md#loot-luck). When collected, a baby's laugh can be heard, and pink and white sparkles appear on the player's character.
 
 Only [Newborn Bee](newborn-bee.md) and [Blessed Polliwog Bee](polliwog-bee.md) have the Cuddle ability. [Reindeer Antlers](reindeer-antlers.md) can also give the bee that equipped it the Cuddle ability, if the beequip has it.
 
@@ -343,7 +343,7 @@ The token lasts for 8 seconds before despawning, without any Ability Token Lifes
 
 When collected, Jester Bee increases the pollen stored inside the player's [balloons](balloon.md) on the field the player is in by +5%, which increases by +0.01% per level. It then summons a Blue Balloon that floats around the field for 20 seconds (+2s per level), with capacity that scales with the player's capacity, the bee that summoned the token's level, and currently active field boost stacks.
 
-If Jester Bee is [blessed](blessed-bee.md), there is a 5% (+0.5% per lvl, doubled if the field is boosted) chance to summon a [Gold Balloon](balloon.md#Gold_Balloon) instead.
+If Jester Bee is [blessed](blessed-bee.md), there is a 5% (+0.5% per lvl, doubled if the field is boosted) chance to summon a [Gold Balloon](balloon.md#gold-balloon) instead.
 
 Standing under a balloon gives the [Balloon Aura](buffs-debuffs.md#Balloon_Aura) buff, which increases Pollen and Honey From Tokens.
 
@@ -390,7 +390,7 @@ The token lasts for 24 seconds before despawning, without any Ability Token Life
 
 **Fluff Balls** is an ability exclusive to [Fluffy Bee](fluffy-bee.md).
 
-When activated, 2 fluff balls (+1 every 5 levels) are summoned. Fuzz bombs wander around the field in a zigzag path on which they are spawned for 8 seconds. When touched by players, tornadoes, or [Petal Darts](petal-parasol.md), it collects pollen from 29 surrounding flowers and may [pollinate](pollination.md) nearby [flowers](flowers.md). It also grants the [Blast Combo](buffs-debuffs.md#Bomb_Combo) buff, which increases Blast Power. The amount of pollen collected scales with [Pollen Blast multiplier](system-page.md#Buzz_Bomb_Pollen) and bee level.
+When activated, 2 fluff balls (+1 every 5 levels) are summoned. Fuzz bombs wander around the field in a zigzag path on which they are spawned for 8 seconds. When touched by players, tornadoes, or [Petal Darts](petal-parasol.md), it collects pollen from 29 surrounding flowers and may [pollinate](pollination.md) nearby [flowers](flowers.md). It also grants the [Blast Combo](buffs-debuffs.md#Bomb_Combo) buff, which increases Blast Power. The amount of pollen collected scales with [Pollen Blast multiplier](system-page.md#pollen-blast-pollen) and bee level.
 
 Fluff Balls falls into the Gather category, meaning it spawns while gathering from flowers.
 
@@ -429,9 +429,9 @@ After a few seconds:
   * With [Flame Heat](buffs-debuffs.md#Flame_Heat), the shot gains up to x4 pollen and up to +50% instant conversion.
 * All of the inactive targets spawn Red Bloom tokens instead.
 
-If the player is shot while standing on a target, all ability tokens are collected, and all of the player's current [Flame Heat](buffs-debuffs.md#Flame_Heat) buff is used to instantly convert pollen from the player's container, with half of that turning into 5 honey tokens around the shot target. The amount of pollen converted is equal to 50% [total conversion](system-page.md#Total_Convert) + x10 Sniper Bee's convert amount, and increased by up to x10 with consumed Flame Heat and up to x3 with field boost stacks.
+If the player is shot while standing on a target, all ability tokens are collected, and all of the player's current [Flame Heat](buffs-debuffs.md#Flame_Heat) buff is used to instantly convert pollen from the player's container, with half of that turning into 5 honey tokens around the shot target. The amount of pollen converted is equal to 50% [total conversion](system-page.md#convert-total) + x10 Sniper Bee's convert amount, and increased by up to x10 with consumed Flame Heat and up to x3 with field boost stacks.
 
-When all 3 targets are activated, all ability tokens are collected and the player is granted a stack of [Steady Aim](buffs-debuffs.md#Precision), which grants extra [super-crit chance](system-page.md#Super-Crit_Chance).
+When all 3 targets are activated, all ability tokens are collected and the player is granted a stack of [Steady Aim](buffs-debuffs.md#Precision), which grants extra [super-crit chance](system-page.md#super-crit-chance).
 
 If the player collects a Shooting Range token that is outside of a field, or when the bee that summoned the token is outside the field, they will immediately be granted either the Steady Aim or Keen Eye buff. The chances of getting the Steady Aim buff are 20%, and 80% for Keen Eye buff.
 
@@ -469,7 +469,7 @@ The token lasts for 4 seconds before despawning, without any Ability Token Lifes
 
 **Kindling** is an ability exclusive to [Blessed Inferno Bee](inferno-bee.md).
 
-When collected, the player is given the [Buffs & Debuffs#Kindling](buffs-debuffs.md#Flame_Fuel) buff, which increases flame duration. During the buff's uptime, oil will be tossed to every newly created [flame](flame.md), causing them to convert 50,000 pollen + 10% of the player's total [hive convert](system-page.md#Convert_Rate). Sunflower Oil will also be tossed to every newly created [dark flames](flame.md#Dark_Flames) even if they were from the same flames.
+When collected, the player is given the [Buffs & Debuffs#Kindling](buffs-debuffs.md#Flame_Fuel) buff, which increases flame duration. During the buff's uptime, oil will be tossed to every newly created [flame](flame.md), causing them to convert 50,000 pollen + 10% of the player's total [hive convert](system-page.md#convert-rate). Sunflower Oil will also be tossed to every newly created [dark flames](flame.md#dark-flames) even if they were from the same flames.
 
 Triggering Kindling while an ability is spawning flames will only prolong part of the ability's flames, due to Token Magnets not activating tokens instantaneously.
 
@@ -521,7 +521,7 @@ The token lasts for 4 seconds before despawning, without any Ability Token Lifes
 
 <div class="ability-token-row"><figure class="ability-token"><img alt="Zone Surge" src="img/Mark_Surge.png" width="60"/><figcaption>Zone Surge</figcaption></figure></div>
 
-**Zone Surge** is an ability exclusive to [Blessed Prism Bee](prism-bee.md#Gifted).
+**Zone Surge** is an ability exclusive to [Blessed Prism Bee](prism-bee.md).
 
 When collected, all active marks collect 7 pollen (+10% per level) from all flowers inside their radius, and extends their duration by 1 second (+0.1 seconds per level). There are extra effects for specific types of marks:
 
@@ -544,7 +544,7 @@ The token lasts for 4 seconds before despawning, without any Ability Token Lifes
 
 **Bear Suit** is an ability exclusive to [Cub Bee](cub-bee.md).
 
-When collected, the player is granted the [Bear Suit](buffs-debuffs.md#Bear_Morph) buff, which transforms the player into the bear on the token (either [Honey Bear](honey-bear.md), [Ted](ted.md), [Bambo](bambo.md) or [Chef Penny](chef-penny.md)). This gives the player a buff in pollen gain, and sets the player's base [movement speed](system-page.md#Movespeed) and [base jump power](system-page.md#Jump_Power) to a higher value than normal.
+When collected, the player is granted the [Bear Suit](buffs-debuffs.md#Bear_Morph) buff, which transforms the player into the bear on the token (either [Honey Bear](honey-bear.md), [Ted](ted.md), [Bambo](bambo.md) or [Chef Penny](chef-penny.md)). This gives the player a buff in pollen gain, and sets the player's base [movement speed](system-page.md#movespeed) and [base jump power](system-page.md#jump-power) to a higher value than normal.
 
 If Cub Bee is Blessed, it has a 20% chance to produce a morph for [Miss Buttercup](miss-buttercup.md) or [Professor Buck](professor-buck.md), which enhances on the base buff:
 
@@ -579,7 +579,7 @@ Without any Bee Ability Rate modifiers, Pulse has a use cooldown of 12 seconds, 
 
 The token lasts for 12 seconds before despawning, without any Ability Token Lifespan modifiers.
 
-Two [Passive Abilities](passive-abilities.md), [Swift Chain](passive-abilities.md#Haste_Pulser) and [Keen Chain](passive-abilities.md#Focus_Pulser), can fire a pulse. However, neither fires two Pulses if the player has both of the guards or bees.
+Two [Passive Abilities](passive-abilities.md), [Swift Chain](passive-abilities.md#swift-chain) and [Keen Chain](passive-abilities.md#keen-chain), can fire a pulse. However, neither fires two Pulses if the player has both of the guards or bees.
 
 ### Blast Sync
 
@@ -631,7 +631,7 @@ Notably, this and [Festive Sprouts](sprout.md) are the only renewable methods to
 <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a> (Rare)<br/>
 <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/><a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converter</span></a> (Rare)<br/>
 <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/><a href="jolly-bean.html"><span class="color-template color-template-festive-bean color-template-background-clip">Jolly Bean</span></a> (Exceptionally rare)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-flying-festive-bee-sticker color-template-background-clip">Flying Jolly Bee Sticker</span></a> (Beesmas only, Unbelievably rare, odds increase with bee's level)
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-flying-festive-bee-sticker color-template-background-clip">Flying Jolly Bee Sticker</span></a> (Beesmas only, Unbelievably rare, odds increase with bee's level)
 </p>
 </td>
 <td><span class="color-template color-template-beesmas-cheer color-template-background-clip">Beesmas Cheer Token</span><br/>
@@ -639,7 +639,7 @@ Notably, this and [Festive Sprouts](sprout.md) are the only renewable methods to
 <img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a> (Rare)<br/>
 <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a> (Rare)<br/>
 <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Rare)<br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Rare)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Rare)<br/>
 <img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a> (Rare)
 </p>
 </td></tr></tbody></table>
@@ -656,7 +656,7 @@ The gifts (tokens) fade away in 8 seconds, ignoring any Ability Token Lifespan m
 
 <div class="ability-token-row"><figure class="ability-token"><img alt="Jolly Cheer" src="img/Festive_Blessing.png" width="60"/><figcaption>Jolly Cheer</figcaption></figure></div>
 
-**Jolly Cheer** grants the player the [Jolly Cheer](buffs-debuffs.md#Festive_Blessing) buff, which gives [Instant Conversion](system-page.md#Instant_Conversion) and [Conversion Rate](system-page.md#Convert_Rate).
+**Jolly Cheer** grants the player the [Jolly Cheer](buffs-debuffs.md#Festive_Blessing) buff, which gives [Instant Conversion](system-page.md#instant-conversion) and [Conversion Rate](system-page.md#convert-rate).
 
 Jolly Cheer tokens are granted by Festive Gifts and [Festive Sprouts](sprout.md). When collecting this token, a message appears: 
 Activated "Jolly Cheer" (Duration: [Time])
@@ -665,7 +665,7 @@ Activated "Jolly Cheer" (Duration: [Time])
 
 <div class="ability-token-row"><figure class="ability-token"><img alt="Beesmas Cheer" src="img/Beesmas_Cheer.png" width="60"/><figcaption>Beesmas Cheer</figcaption></figure></div>
 
-**Beesmas Cheer** grants the player the [Jolly Cheer](buffs-debuffs.md#Festive_Blessing) buff, which gives extra [bee movespeed](stats.md#Speed) and pollen.
+**Beesmas Cheer** grants the player the [Jolly Cheer](buffs-debuffs.md#Festive_Blessing) buff, which gives extra [bee movespeed](stats.md#speed) and pollen.
 
 Beesmas Cheer tokens are granted by Festive Gifts (if Jolly Bee is blessed) and Festive Sprouts. When collecting this token, a message appears: 
 Activated "Beesmas Cheer" (Duration: [Time])
@@ -684,7 +684,7 @@ Without any Bee Ability Rate modifiers, Jelly Splat has a use cooldown of 6 seco
 
 The token lasts for 4 seconds before despawning, without any Ability Token Lifespan modifiers.
 
-This and Fruit Drop Barrage can be used to activate [Jelly Bear Form](passive-abilities.md#Gummy_Morph).
+This and Fruit Drop Barrage can be used to activate [Jelly Bear Form](passive-abilities.md#jelly-bear-form).
 
 Jelly Splat makes a splatter noise when collected.
 
@@ -724,7 +724,7 @@ The token lasts for 12 seconds before despawning, without any Ability Token Life
 
 **Belly Rub** is an ability exclusive to [Doggy Bee](doggy-bee.md).
 
-When collected, the [bond](bond.md) of the nearest 10 bees is increased by 30 (+10 bond per average level of all bees in the player's hive), It also grants the player the [Belly Rub](buffs-debuffs.md#Puppy_Love) buff, which grants extra [bee movespeed](stats.md#Speed) and [bee gather amount](system-page.md#Bee_Gather_Pollen).
+When collected, the [bond](bond.md) of the nearest 10 bees is increased by 30 (+10 bond per average level of all bees in the player's hive), It also grants the player the [Belly Rub](buffs-debuffs.md#Puppy_Love) buff, which grants extra [bee movespeed](stats.md#speed) and [bee gather amount](system-page.md#bee-gather-pollen).
 
 Visually, a dog bark can be heard, a light is emitted, and a tiny heart appears.
 
@@ -1660,7 +1660,7 @@ The token lasts for 24 seconds before despawning, without any Ability Token Life
 
 **Overload** is an ability exclusive to [Cyber Bee](cyber-bee.md).
 
-When collected, the minds of up to 3 nearby [enemies](mobs.md) (+1 per 3 lvls) are "hacked", stunning them for 3 seconds (+0.1s per lvl). While hacked, the enemies take 25% more damage (+0.1% per [Glitched Chip](chips.md#Glitched_Drive) Cyber Bee has been enhanced with). Hacking is only half as effective against bosses.
+When collected, the minds of up to 3 nearby [enemies](mobs.md) (+1 per 3 lvls) are "hacked", stunning them for 3 seconds (+0.1s per lvl). While hacked, the enemies take 25% more damage (+0.1% per [Glitched Chip](chips.md#glitched-chip) Cyber Bee has been enhanced with). Hacking is only half as effective against bosses.
 
 This token also spawns a ☺︎ token if collected inside the field.
 
@@ -1681,7 +1681,7 @@ The token can only be generated as a duped token, while inside a corrupted field
 * and collect and double pollen equal to 50% of Cyber Bee's gather amount (+50% pollen multiplier per duped token activated) in a "☺", "&", "\*", "~" or "?" arrangement of flowers, with 50% of the pollen being instantly converted.
   * The flowers collected by this are also stamped for 10 seconds, causing them to yield x2 pollen.
 
-The frequency for this token to be generated increases with the number of [Glitched Chips](chips.md#Glitched_Drive) Cyber Bee has been enhanced with. Bee Swarm Simulator's patch notes give these timings (not checked in Re://:Swarm's code):
+The frequency for this token to be generated increases with the number of [Glitched Chips](chips.md#glitched-chip) Cyber Bee has been enhanced with. Bee Swarm Simulator's patch notes give these timings (not checked in Re://:Swarm's code):
 
 * The average base delay between Smile Tokens is 22 seconds.
 * At maxed Glitched Chips, this average is 14 seconds.
@@ -1745,7 +1745,7 @@ The token lasts for 8 seconds before despawning, without any Ability Token Lifes
 
 **Snow Day** is an ability exclusive to bees that have the [Snowglobe](snowglobe.md) beequip equipped.
 
-When collected, they give all players in the server the [Cool Breeze](buffs-debuffs.md#From_Ability_Tokens) for 20 seconds, granting a plethora of stats.
+When collected, they give all players in the server the [Cool Breeze](buffs-debuffs.md#from-ability-tokens) for 20 seconds, granting a plethora of stats.
 
 The same buff can also be obtained from using [Snowflakes](snowflake.md) during the Beesmas event, which add 10 seconds of Cool Breeze per use.
 
@@ -1778,7 +1778,7 @@ When Jolly Zone is active, it summons random gifts within its range that can be 
 * [Royal Serum](royal-serum.md).
 * [Ticket](ticket.md).
 * [Fruit Drops](fruit-drops.md).
-* [Blessed Serum](royal-serum.md#Star_Jelly) (Rare).
+* [Blessed Serum](royal-serum.md#blessed-serum) (Rare).
 * [Wonder Bean](wonder-bean.md) (Rare).
 * [Blue Jam](blue-jam.md) (Rare).
 * [Red Jam](red-jam.md) (Rare).
@@ -1791,7 +1791,7 @@ When Jolly Zone is active, it summons random gifts within its range that can be 
 * [Pocket Converter](pocket-converter.md) (Rare).
 * [Gingerbread Cub](gingerbread-cub.md) (Very rare).
 * [Jolly Bean](jolly-bean.md) (Exceptionally rare).
-* [Flying Jolly Bee Sticker](sticker.md#Sticker_Index) (Beesmas only, Unbelievably rare in red fields, odds increase with bee's level)
+* [Flying Jolly Bee Sticker](sticker.md#sticker-index) (Beesmas only, Unbelievably rare in red fields, odds increase with bee's level)
 
 Jolly Zone falls into the Gather category, meaning it spawns while gathering from flowers.
 

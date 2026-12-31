@@ -11,7 +11,7 @@ tags: ["Locations", "Shops", "Goo"]
 
 
 
-**Jelly Ant Queen's Lair** is a location that can only be accessed by having a [Goo Hotshot Badge](badges.md#Goo_Badge) or above.
+**Jelly Ant Queen's Lair** is a location that can only be accessed by having a [Goo Hotshot Badge](badges.md#goo-badges) or above.
 
 
 
@@ -53,16 +53,16 @@ The lair contains [Jelly Ant Queen](jelly-ant-queen.md) and Jelly Bee. It also h
 <td>
 <p>"The official mask of a Jelly Soldier."
 </p>
-<ul><li>+75% <a href="system-page.html#Goo">Goo</a>.</li>
-<li>+10% <a href="system-page.html#Goo_Conversion">Goo Conversion</a>.</li>
-<li>x1.25 <a href="system-page.html#White_Pollen">White Pollen</a>.</li>
-<li>+25% <a href="system-page.html#Pollen">Pollen</a>.</li>
-<li>x1.5 <a href="system-page.html#Capacity_Multiplier">Capacity</a>.</li>
+<ul><li>+75% <a href="system-page.html#goo">Goo</a>.</li>
+<li>+10% <a href="system-page.html#goo-conversion">Goo Conversion</a>.</li>
+<li>x1.25 <a href="system-page.html#white-pollen">White Pollen</a>.</li>
+<li>+25% <a href="system-page.html#pollen">Pollen</a>.</li>
+<li>x1.5 <a href="system-page.html#capacity-multiplier">Capacity</a>.</li>
 <li>x1.5 <a href="field-capacity.html">White Field Capacity</a>.</li>
-<li>+30% <a href="system-page.html#Defense">Defense</a>.</li>
-<li>+20% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>.</li>
-<li><a href="passive-abilities.html#Coin_Scatter">+Passive: Honey Spill</a> (see <a href="nectar-visor.html">Nectar Visor</a>, needs <a href="nectar-visor.html">Nectar Visor</a> in order to use).</li>
-<li><a href="passive-abilities.html#Gummy_Morph">+Passive: Jelly Bear Form</a>.</li></ul>
+<li>+30% <a href="system-page.html#defense">Defense</a>.</li>
+<li>+20% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a>.</li>
+<li><a href="passive-abilities.html#honey-spill">+Passive: Honey Spill</a> (see <a href="nectar-visor.html">Nectar Visor</a>, needs <a href="nectar-visor.html">Nectar Visor</a> in order to use).</li>
+<li><a href="passive-abilities.html#jelly-bear-form">+Passive: Jelly Bear Form</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Jelly Sneakers" data-image-key="Gummy_Boots.png" data-image-name="Gummy Boots.png" data-relevant="1" height="50" src="img/Gummy_Boots.png" width="50"/><figcaption></figcaption></figure><br/>
@@ -82,13 +82,13 @@ The lair contains [Jelly Ant Queen](jelly-ant-queen.md) and Jelly Bee. It also h
 </p>
 <ul><li>+25% <a href="goo.html">Goo</a>.</li>
 <li>+20% <a href="pollen.html">Pollen</a>.</li>
-<li>+3 <a href="system-page.html#Attack_Multiplier">Bee Attack</a>.</li>
-<li>+50% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>.</li>
-<li>+8 <a href="system-page.html#Movespeed">Player Movespeed</a>.</li>
-<li>+22 <a href="system-page.html#Jump_Power">Jump Power</a>.</li>
+<li>+3 <a href="system-page.html#attack-multiplier">Bee Attack</a>.</li>
+<li>+50% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a>.</li>
+<li>+8 <a href="system-page.html#movespeed">Player Movespeed</a>.</li>
+<li>+22 <a href="system-page.html#jump-power">Jump Power</a>.</li>
 <li>+16 <a href="movement-collection.html">Movement Collection</a>.</li>
-<li><a href="passive-abilities.html#Coconut_Haste">+Passive: Coconut Rush</a> (does not require <a href="tropical-sneakers.html">Tropical Sneakers</a> purchased in order to use).</li>
-<li><a href="passive-abilities.html#Goo_Trail">+Passive: Goo Trail</a>.</li></ul>
+<li><a href="passive-abilities.html#coconut-rush">+Passive: Coconut Rush</a> (does not require <a href="tropical-sneakers.html">Tropical Sneakers</a> purchased in order to use).</li>
+<li><a href="passive-abilities.html#goo-trail">+Passive: Goo Trail</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><br/>
@@ -160,7 +160,7 @@ If the player has bought the Jelly Royal Helm after Beesmas 2021, only the dialo
 ## Token locations
 
 * 1 [Moon Dust](moon-dust.md) behind the Jelly Sneakers case.
-* 1 [Blessed Serum](royal-serum.md#Star_Jelly) in front of Jelly Ant Queen.
+* 1 [Blessed Serum](royal-serum.md#blessed-serum) in front of Jelly Ant Queen.
 * 1 [Catalyst](catalyst.md) in the corner of the lair.
 
 ## Trivia
@@ -224,5 +224,5 @@ If the player has bought the Jelly Royal Helm after Beesmas 2021, only the dialo
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

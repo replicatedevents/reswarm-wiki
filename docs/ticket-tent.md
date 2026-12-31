@@ -16,7 +16,7 @@ tags: ["Shops", "Locations", "Starter Zone"]
 
 *This page is for the shop that sells items for tickets. For the shop that sells tickets, see the [Ticket Shop](ticket-shop.md) page.*
 
-The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-cannon.md) and near the [Hives](hive.md). It sells six types of [Event Bees](bees-event.md), [Silver Eggs](egg.md#Silver_Egg), [Gold Eggs](egg.md#Gold_Egg), [Crystal Eggs](egg.md#Diamond_Egg), [Mythic Eggs](egg.md#Mythic_Egg), and [Blessing Sweets](blessing-sweet.md). They can only be purchased with [Tickets](ticket.md), hence its name. There is also a [Royal Serum](royal-serum.md) token on top of the Ticket Tent.
+The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-cannon.md) and near the [Hives](hive.md). It sells six types of [Event Bees](bees-event.md), [Silver Eggs](egg.md#silver-egg), [Gold Eggs](egg.md#gold-egg), [Crystal Eggs](egg.md#crystal-egg), [Mythic Eggs](egg.md#mythic-egg), and [Blessing Sweets](blessing-sweet.md). They can only be purchased with [Tickets](ticket.md), hence its name. There is also a [Royal Serum](royal-serum.md) token on top of the Ticket Tent.
 
 ## Prices
 
@@ -31,28 +31,28 @@ The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-ca
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a></div>
 </td>
 <td>50
 </td>
 <td>Usually hatches into a <a href="bees-rare.html">Rare Bee</a> (64.9% chance). May be <a href="bees-epic.html">Epic</a> (30%), <a href="bees-legendary.html">Legendary</a> (5%), or <a href="bees-mythic.html">Mythic</a> (0.1%).
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a></div>
 </td>
 <td>100 (Originally 50)
 </td>
 <td>Usually hatches into an <a href="bees-epic.html">Epic Bee</a> (79% chance). May be <a href="bees-legendary.html">Legendary</a> (20%) or <a href="bees-mythic.html">Mythic</a> (1%).
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a></div>
 </td>
 <td>400
 </td>
 <td>Usually hatches into a <a href="bees-legendary.html">Legendary Bee</a> (95% chance). Has a 5% chance to be <a href="bees-mythic.html">Mythic</a>.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a></div>
 </td>
 <td>2500
 </td>
@@ -70,42 +70,42 @@ The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-ca
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Puppy_Bee_Egg"><span class="color-template color-template-puppy-bee-egg color-template-background-clip">Doggy Bee Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#doggy-bee-egg"><span class="color-template color-template-puppy-bee-egg color-template-background-clip">Doggy Bee Egg</span></a></div>
 </td>
 <td>500 (Originally 250)
 </td>
 <td>This bee loves to play! Throw it's <i>[sic]</i> tennis ball around to collect <a href="pollen.html">pollen</a>! Keep the ball going to win <a href="sweet.html">Sweets</a>!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Photon_Bee_Egg"><span class="color-template color-template-photon-bee-egg color-template-background-clip">Electron Bee Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#electron-bee-egg"><span class="color-template color-template-photon-bee-egg color-template-background-clip">Electron Bee Egg</span></a></div>
 </td>
 <td>500
 </td>
 <td>An entity made of pure light! Fires beams from the sky to collect massive amounts of pollen at once.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Tabby_Bee_Egg"><span class="color-template color-template-tabby-bee-egg color-template-background-clip">Calico Bee Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#calico-bee-egg"><span class="color-template color-template-tabby-bee-egg color-template-background-clip">Calico Bee Egg</span></a></div>
 </td>
 <td>500 (Originally 250)
 </td>
 <td>An affectionate bee who becomes a harder worker as it warms up to you.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Festive_Bee_Egg"><span class="color-template color-template-festive-bee-egg color-template-background-clip">Jolly Bee Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#jolly-bee-egg"><span class="color-template color-template-festive-bee-egg color-template-background-clip">Jolly Bee Egg</span></a></div>
 </td>
 <td>500
 </td>
 <td>A generous bee who hands out random gifts to every player on your server!
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Crimson_Bee_Egg"><span class="color-template color-template-crimson-bee-egg color-template-background-clip">Scarlet Bee Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#scarlet-bee-egg"><span class="color-template color-template-crimson-bee-egg color-template-background-clip">Scarlet Bee Egg</span></a></div>
 </td>
 <td>250
 </td>
 <td>Defender of all things Red! Excels in hives with many Red Bees. Has enhanced abilities when working with Azure Bee.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Cobalt_Bee_Egg"><span class="color-template color-template-cobalt-bee-egg color-template-background-clip">Azure Bee Egg</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#azure-bee-egg"><span class="color-template color-template-cobalt-bee-egg color-template-background-clip">Azure Bee Egg</span></a></div>
 </td>
 <td>250
 </td>
@@ -136,12 +136,12 @@ The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-ca
   * This used to also apply to [Jelly Bee](jelly-bee.md), which is now permanently available for 2500 [fruit drops](fruit-drops.md).
 * The Royal Serum token on top of the Ticket Tent was mentioned by [Leon](leon.md) in his dialogue.
 * Buying a [star sweet](blessing-sweet.md) from here is one of the only ways to obtain star sweets without Robux.
-* Before the 2019-04-05 update, if the player had the [Goo Hotshot Badge](badges.md#Goo_Badge), they could go up to the Jelly Bee on top of the tent and use fruit drops to enter [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md). However, this mechanic was moved to the [Jelly Bee Claimer](jelly-bee-claimer.md) when it was added.
+* Before the 2019-04-05 update, if the player had the [Goo Hotshot Badge](badges.md#goo-badges), they could go up to the Jelly Bee on top of the tent and use fruit drops to enter [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md). However, this mechanic was moved to the [Jelly Bee Claimer](jelly-bee-claimer.md) when it was added.
 * The wings on the blessed Electron Bee's model are not transparent, while the giant Jolly Bee and Doggy Bees' wings are.
   * Additionally, the wings of the Jolly Bee model aren't solid, while the wings of the Doggy Bee and Blessed Electron Bee models are.
   * The Electron Bee is also the only model that is in [blessed](blessed-bee.md) form.
 * When the Ticket Tent was implemented, the most expensive item was the star sweet, costing 1,000 tickets. However, after the Beesmas 2019 event ended, the most expensive item was the Cub Buddy, costing 2,000 tickets. After the 2024-05-23 update, Mythic Eggs now cost the most, at 2,500 tickets.
-* Like the [Barnaby's Shop](barnaby-s-shop.md) or [Pro Shop](pro-shop.md), [Spotted chicks](chicks.md#Spotted_Chick) could spawn here during the Egg Hunt 2020 event.
+* Like the [Barnaby's Shop](barnaby-s-shop.md) or [Pro Shop](pro-shop.md), [Spotted chicks](chicks.md#spotted-chick) could spawn here during the Egg Hunt 2020 event.
 * [Cub Buddies](cub-buddy.md) used to be sold in this shop for 2,000 Tickets, but after the 2024-05-23 update, this is no longer the case.
 * It is possible to see the back of the Ticket Tent by going out of bounds behind the [Coconut Field](coconut-field.md).
 
@@ -187,6 +187,6 @@ The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-ca
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

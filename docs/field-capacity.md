@@ -14,9 +14,9 @@ tags: ["Mechanics"]
 ## Ways to Obtain
 
 * Donating certain stickers to the sticker stack can grant field capacity.
-* Red Field Capacity can be obtained from [Crimson Captain Bee's](crimson-captain-bee.md) blessed hive bonus, the [Battle Fiend Helm](battle-fiend-helm.md) and [Blaze Star](passive-abilities.md#Scorching_Star).
-* Blue Field Capacity can be obtained from [Cobalt Captain Bee's](cobalt-captain-bee.md) blessed hive bonus and [Foam Swell](buffs-debuffs.md#From_Passives) (Foam Swell can only be obtained if the player has [Foam Star](passive-abilities.md) passive on [Supreme Star Amulet](star-amulet.md)).
-* White Field Capacity can be obtained from [Drowsy Bee's](drowsy-bee.md) blessed hive bonus, the [Jelly Royal Helm](jelly-royal-helm.md) and [Jelly Star](passive-abilities.md#Gummy_Star).
+* Red Field Capacity can be obtained from [Crimson Captain Bee's](crimson-captain-bee.md) blessed hive bonus, the [Battle Fiend Helm](battle-fiend-helm.md) and [Blaze Star](passive-abilities.md#blaze-star).
+* Blue Field Capacity can be obtained from [Cobalt Captain Bee's](cobalt-captain-bee.md) blessed hive bonus and [Foam Swell](buffs-debuffs.md#from-passives) (Foam Swell can only be obtained if the player has [Foam Star](passive-abilities.md) passive on [Supreme Star Amulet](star-amulet.md)).
+* White Field Capacity can be obtained from [Drowsy Bee's](drowsy-bee.md) blessed hive bonus, the [Jelly Royal Helm](jelly-royal-helm.md) and [Jelly Star](passive-abilities.md#jelly-star).
 * Coconut Field Capacity can be obtained from the Coconut Delight Canister (x1.25).
 * Redeeming certain valid [codes](codes.md):
   * ThreeBeeVee (gives [Mountain Top Field](mountain-top-field.md) Code Buff, granting +100% Mountain Top Field Capacity).

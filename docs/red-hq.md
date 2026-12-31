@@ -94,8 +94,8 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 </td>
 <td>A Port-O-Jar dipped in shiney <i>[sic]</i> red paint.
 <ul><li>+375,000 Capacity.</li>
-<li>+150% <a href="system-page.html#Convert_Rate">Convert Rate</a>.</li>
-<li>+10% <a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a>.</li>
+<li>+150% <a href="system-page.html#convert-rate">Convert Rate</a>.</li>
+<li>+10% <a href="system-page.html#instant-red-conversion">Instant Red Conversion</a>.</li>
 <li>+10% Red Pollen.</li>
 <li>+1 Red Bee Attack.</li></ul>
 </td></tr></tbody></table>
@@ -124,12 +124,12 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <ul><li>[Hat]</li>
 <li>x1.5 Red Pollen.</li>
 <li>+15% Instant Red Conversion.</li>
-<li>x1.5 <a href="system-page.html#Capacity_Multiplier">Capacity</a>.</li>
+<li>x1.5 <a href="system-page.html#capacity-multiplier">Capacity</a>.</li>
 <li>+50% Instant Flame Conversion.</li>
 <li>+15% Red Bee Attack.</li>
 <li>+35% Defense.</li>
-<li>+15% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>.</li>
-<li><a href="passive-abilities.html#Ignite">+Passive: Ember Burst</a>.</li></ul>
+<li>+15% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a>.</li>
+<li><a href="passive-abilities.html#ember-burst">+Passive: Ember Burst</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Scarlet Pauldron" data-image-key="Red_Guard.png" data-image-name="Red Guard.png" data-relevant="1" height="80" src="img/Red_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="scarlet-pauldron.html">Scarlet Pauldron</a></div>
@@ -143,9 +143,9 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <td>A durable pad worn on the left shoulder of Red Beekeepers.
 <ul><li>[Left Shoulder]</li>
 <li>+25,000 Capacity.</li>
-<li>+10% <a href="system-page.html#Red_Pollen">Red Pollen</a>.</li>
-<li>+5% <a href="system-page.html#Defense">Defense</a>.</li>
-<li>+1 <a href="system-page.html#Red_Attack">Red Bee Attack</a>.</li></ul>
+<li>+10% <a href="system-page.html#red-pollen">Red Pollen</a>.</li>
+<li>+5% <a href="system-page.html#defense">Defense</a>.</li>
+<li>+1 <a href="system-page.html#red-attack">Red Bee Attack</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Royal Scarlet Pauldron" data-image-key="Elite_Red_Guard.png" data-image-name="Elite Red Guard.png" data-relevant="1" height="80" src="img/Elite_Red_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="royal-scarlet-pauldron.html">Royal Scarlet Pauldron</a></div>
@@ -162,7 +162,7 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 <li>+75,000 Capacity.</li>
 <li>+25% Red Pollen.</li>
 <li>+7% Defense.</li>
-<li>+5% <a href="system-page.html#Critical_Chance">Critical Chance</a>.</li>
+<li>+5% <a href="system-page.html#critical-chance">Critical Chance</a>.</li>
 <li>+1 Red Bee Attack.</li></ul>
 </td></tr>
 <tr>
@@ -231,7 +231,7 @@ There is a store in the Red HQ that sells nine [items](items.md). To open the st
 ## Music
 
 
-The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Mountain Top Shop](mountain-top-shop.md), [Badge Bearer's Guild](badge-bearer-s-guild.md), [Blue HQ](blue-hq.md), Red HQ, [Petal Shop](petal-shop.md), [Hive Hub](hive-hub.md), and in the [Blue Maze](mazes.md#Blue_Maze).
+The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Mountain Top Shop](mountain-top-shop.md), [Badge Bearer's Guild](badge-bearer-s-guild.md), [Blue HQ](blue-hq.md), Red HQ, [Petal Shop](petal-shop.md), [Hive Hub](hive-hub.md), and in the [Blue Maze](mazes.md#blue-maze).
 
 ## Trivia
 
@@ -288,5 +288,5 @@ The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's S
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

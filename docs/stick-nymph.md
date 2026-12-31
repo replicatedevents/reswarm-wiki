@@ -170,13 +170,13 @@ Rewards can include:
 * [Sunflower Oil](sunflower-oil.md) (Rare).
 * [Wonder Bean](wonder-bean.md) (Rare).
 * [Catalyst](catalyst.md) (Rare).
-* [Blessed Serums](royal-serum.md#Star_Jelly) (Very Rare).
+* [Blessed Serums](royal-serum.md#blessed-serum) (Very Rare).
 * [Walking Stick Nymph Sticker](sticker.md) (Extremely Rare)
 
 ## Trivia
 
 * Stick Nymphs can follow the player out of the [Field](fields.md) and can either go through some objects, be obstructed by them, or go into certain locations, such as the King Beetle's Lair, which is not always the same as what the player cannot go through. This can allow the player to exploit them and deal damage from afar.
-* Stick Nymphs, just like [Mondo Chick](chicks.md#Mondo_Chick) and the [Festive Nymphs](festive-nymph.md), lose health every second, Mondo Chick always loses 333 health per second, but Stick Nymphs and Festive Nymph's health devours faster when their level is higher, and is possible to be defeated naturally unlike Mondo Chick who only has 300 health left when reaching 15 minutes. If their health drains to 0 without the players, they still will drop rewards.
+* Stick Nymphs, just like [Mondo Chick](chicks.md#mondo-chick) and the [Festive Nymphs](festive-nymph.md), lose health every second, Mondo Chick always loses 333 health per second, but Stick Nymphs and Festive Nymph's health devours faster when their level is higher, and is possible to be defeated naturally unlike Mondo Chick who only has 300 health left when reaching 15 minutes. If their health drains to 0 without the players, they still will drop rewards.
 * Stick Nymphs can jump, but if you get on a platform higher enough where they couldn't reach you and away enough from them, they cannot jump into you.
 * Stick Nymphs and Festive Nymph are the only mobs that can be summoned by another mob.
   * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Stick Bug, the five [M0U23 Challenge](m0u23-challenge.md) Mobs, and the four Robo Party mobs.
@@ -197,17 +197,17 @@ Rewards can include:
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -227,7 +227,7 @@ Rewards can include:
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -239,5 +239,5 @@ Rewards can include:
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

@@ -40,7 +40,7 @@ where *n* represents the *n*th drive of that type to purchase (1st is 250,000, 2
 <tr>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>
 </td>
-<td><a href="chips.html#Red_Drive">Red Chip</a>
+<td><a href="chips.html#red-chip">Red Chip</a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>250,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Gear" height="25" src="img/Cog.png" width="25"/>50 <a href="gear.html"><span class="color-template color-template-cog color-template-background-clip">Gears</span></a>
@@ -56,7 +56,7 @@ where *n* represents the *n*th drive of that type to purchase (1st is 250,000, 2
 <tr>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>
 </td>
-<td><a href="chips.html#White_Drive">White Chip</a>
+<td><a href="chips.html#white-chip">White Chip</a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>250,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Gear" height="25" src="img/Cog.png" width="25"/>50 <a href="gear.html"><span class="color-template color-template-cog color-template-background-clip">Gears</span></a>
@@ -72,7 +72,7 @@ where *n* represents the *n*th drive of that type to purchase (1st is 250,000, 2
 <tr>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>
 </td>
-<td><a href="chips.html#Blue_Drive">Blue Chip</a>
+<td><a href="chips.html#blue-chip">Blue Chip</a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>250,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Gear" height="25" src="img/Cog.png" width="25"/>50 <a href="gear.html"><span class="color-template color-template-cog color-template-background-clip">Gears</span></a>
@@ -88,13 +88,13 @@ where *n* represents the *n*th drive of that type to purchase (1st is 250,000, 2
 <tr>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>
 </td>
-<td><a href="chips.html#Glitched_Drive">Glitched Chip</a>
+<td><a href="chips.html#glitched-chip">Glitched Chip</a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Gear" height="25" src="img/Cog.png" width="25"/>100 <a href="gear.html"><span class="color-template color-template-cog color-template-background-clip">Gears</span></a><br/>
-<img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>5 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a><br/>
-<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>5 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a><br/>
-<img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>5 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a>
+<img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>5 <a href="chips.html#red-chip"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a><br/>
+<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>5 <a href="chips.html#white-chip"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a><br/>
+<img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>5 <a href="chips.html#blue-chip"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a>
 </p>
 </td>
 <td>Grants the following boosts during a single round of M0U23's Challenge:
@@ -110,10 +110,10 @@ where *n* represents the *n*th drive of that type to purchase (1st is 250,000, 2
 <td><a href="cyber-bee.html">Cyber Bee</a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>7,777,777 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>5 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a><br/>
-<img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>5 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a><br/>
-<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>5 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a><br/>
-<img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>5 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chips</span></a>
+<p><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>5 <a href="chips.html#red-chip"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a><br/>
+<img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>5 <a href="chips.html#blue-chip"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a><br/>
+<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>5 <a href="chips.html#white-chip"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a><br/>
+<img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>5 <a href="chips.html#glitched-chip"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chips</span></a>
 </p>
 </td>
 <td>A virtual bee with a malfunctioning AI. Corrupts fields, hacks enemies, and duplicates the abilities of your hive!
@@ -168,5 +168,5 @@ where *n* represents the *n*th drive of that type to purchase (1st is 250,000, 2
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

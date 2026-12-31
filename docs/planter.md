@@ -174,7 +174,7 @@ Planters drop items and nectars upon harvesting, the quality and amount of items
 <li>The <img alt="Petal Pedestal" height="35" src="img/Petal_Planter.png" width="35"/><a href="petal-pedestal.html"><span class="color-template color-template-petal-planter color-template-background-clip">Petal Pedestal</span></a> has an approximately 2% chance to drop a Mega Smoothie.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a></div>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a></div>
 </td>
 <td>
 <ul><li>Planting the <img alt="Petal Pedestal" height="35" src="img/Petal_Planter.png" width="35"/><a href="petal-pedestal.html"><span class="color-template color-template-petal-planter color-template-background-clip">Petal Pedestal</span></a> in any white field makes it drop 10 Blessed Serum (unknown cooldown).</li>
@@ -335,9 +335,9 @@ The Planter O' Time
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Comforting
 </td>
-<td>x1.2 - x2 Colorless Bee <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.1 - x1.5 <a href="system-page.html#Blue_Pollen">Blue Pollen</a> <br/>
-x1.1 - x2 <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate At Hive</a>
+<td>x1.2 - x2 Colorless Bee <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.1 - x1.5 <a href="system-page.html#blue-pollen">Blue Pollen</a> <br/>
+x1.1 - x2 <a href="system-page.html#convert-rate-at-hive">Convert Rate At Hive</a>
 </p>
 </td>
 <td><a href="dandelion-field.html">Dandelion Field</a><br/>
@@ -354,9 +354,9 @@ x1.5 from <a href="petal-pedestal.html">Petal Pedestal</a>
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Motivating
 </td>
-<td>x1.1 - x1.5 <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.1 - x1.5 <a href="system-page.html#Blue_Pollen">Blue Pollen</a><br/>
-+1% - +5% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>
+<td>x1.1 - x1.5 <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.1 - x1.5 <a href="system-page.html#blue-pollen">Blue Pollen</a><br/>
++1% - +5% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a>
 </p>
 </td>
 <td><a href="mushroom-field.html">Mushroom Field</a><br/>
@@ -373,9 +373,9 @@ x1.4 from <a href="molten-melting-pot.html">Molten Melting Pot</a>
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Satisfying
 </td>
-<td>x1.2 - x2 <u>Red</u> <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.2 - x2 <a href="system-page.html#White_Pollen">White Pollen</a><br/>
-x1.05 - x1.5 <a href="system-page.html#Honey_At_Hive">Honey at Hive</a>
+<td>x1.2 - x2 <u>Red</u> <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.2 - x2 <a href="system-page.html#white-pollen">White Pollen</a><br/>
+x1.05 - x1.5 <a href="system-page.html#honey-at-hive">Honey at Hive</a>
 </p>
 </td>
 <td><a href="sunflower-field.html">Sunflower Field</a><br/>
@@ -392,9 +392,9 @@ x1.5 from <a href="petal-pedestal.html">Petal Pedestal</a>
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Refreshing
 </td>
-<td>x1.2 - x2 <u>Blue</u> <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.1 - x1.5 <a href="system-page.html#Red_Pollen">Red Pollen</a><br/>
-+5% - +20% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>x1.2 - x2 <u>Blue</u> <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.1 - x1.5 <a href="system-page.html#red-pollen">Red Pollen</a><br/>
++5% - +20% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
 <td><a href="blue-flower-field.html">Blue Flower Field</a><br/>
@@ -409,9 +409,9 @@ x1.5 from <a href="petal-pedestal.html">Petal Pedestal</a>
 <tr>
 <td style="text-align: center"><span typeof="mw:Error mw:File/Frameless"></span><br/>Invigorating
 </td>
-<td>x1.1 - x1.5 <a href="system-page.html#Convert_Rate">Convert Rate</a><br/>
-<p>x1.1 - x1.5 <a href="system-page.html#Red_Pollen">Red Pollen</a><br/>
-x1.02 - x1.10 <a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td>x1.1 - x1.5 <a href="system-page.html#convert-rate">Convert Rate</a><br/>
+<p>x1.1 - x1.5 <a href="system-page.html#red-pollen">Red Pollen</a><br/>
+x1.02 - x1.10 <a href="system-page.html#bee-attack">Bee Attack</a>
 </p>
 </td>
 <td><a href="clover-field.html">Clover Field</a><br/>
@@ -425,7 +425,7 @@ x1.02 - x1.10 <a href="system-page.html#Bee_Attack">Bee Attack</a>
 </p>
 </td></tr>
 <tr>
-<td colspan="4"><small>* In addition to these buffs, each nectar grants x1.01 - x1.05 <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a>.</small>
+<td colspan="4"><small>* In addition to these buffs, each nectar grants x1.01 - x1.05 <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a>.</small>
 </td></tr></tbody></table>
 
 ## Trivia
@@ -460,7 +460,7 @@ x1.02 - x1.10 <a href="system-page.html#Bee_Attack">Bee Attack</a>
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -480,7 +480,7 @@ x1.02 - x1.10 <a href="system-page.html#Bee_Attack">Bee Attack</a>
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

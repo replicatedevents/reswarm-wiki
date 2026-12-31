@@ -11,7 +11,7 @@ The **Jelly Beacon** is a Beesmas 2020+ machine that can be unlocked after compl
 
 ## Jelly Siege
 
-Upon activating, a platform will appear with [Jelly Ant Queen](jelly-ant-queen.md) and [Jelly Bee](jelly-bee.md) in front of the Jelly Beacon, and the [Jelly Bear Form](passive-abilities.md#Gummy_Morph) tune will play. Then, it will [summon](bees.md#Summoned_Bees) three level 8-20 Jelly Bees for five minutes. Jelly Ant Queen will begin to shoot [goo](goo.md) puddles at random fields similar to the Jelly Invasion event. The targeted field will also spawn [Fruit Drops](fruit-drops.md) tokens. Jelly Ant Queen will pick five random fields (excluding the [Ant Field](ant-field.md) and [Hub Field](hub-field.md)), and shoots goo for one minute per field, making the Jelly Siege 5 minutes long. The cooldown for Jelly Siege is 45 minutes.
+Upon activating, a platform will appear with [Jelly Ant Queen](jelly-ant-queen.md) and [Jelly Bee](jelly-bee.md) in front of the Jelly Beacon, and the [Jelly Bear Form](passive-abilities.md#jelly-bear-form) tune will play. Then, it will [summon](bees.md#summoned-bees) three level 8-20 Jelly Bees for five minutes. Jelly Ant Queen will begin to shoot [goo](goo.md) puddles at random fields similar to the Jelly Invasion event. The targeted field will also spawn [Fruit Drops](fruit-drops.md) tokens. Jelly Ant Queen will pick five random fields (excluding the [Ant Field](ant-field.md) and [Hub Field](hub-field.md)), and shoots goo for one minute per field, making the Jelly Siege 5 minutes long. The cooldown for Jelly Siege is 45 minutes.
 
 
 
@@ -31,9 +31,9 @@ Jelly Ant Queen: "Sight set on {Field Name}!"
   * This is also the only way that the Jelly Cannon can appear.
 * This is one of the 4 machines that summons temporary bees, the others being the [Honeyday Candles](honeyday-candles.md), [Chicken's Lid Art](chicken-s-lid-art.md), and Nectar Bee's [Honey Wreath](honey-wreath.md).
 * This is the only way to have more than 1 Jelly Bee, though it is only for a limited amount of time.
-* The Jelly Bees given by the Jelly Beacon can help player activate the [Jelly Bear Form](passive-abilities.md#Gummy_Morph) very quickly by spawning tokens that contribute towards the passive.
+* The Jelly Bees given by the Jelly Beacon can help player activate the [Jelly Bear Form](passive-abilities.md#jelly-bear-form) very quickly by spawning tokens that contribute towards the passive.
 * This and Chicken's Lid Art are the only ways to have multiple [Event Bees](bees-event.md). However, they only last for a limited amount of time.
-* The Jelly Bees from the Jelly Siege are not affected by the [Jelly Bear Form](passive-abilities.md#Gummy_Morph) Passive from the [Jelly Royal Helm](jelly-royal-helm.md), however their [abilities](ability-tokens.md) will still contribute to activating the passive.
+* The Jelly Bees from the Jelly Siege are not affected by the [Jelly Bear Form](passive-abilities.md#jelly-bear-form) Passive from the [Jelly Royal Helm](jelly-royal-helm.md), however their [abilities](ability-tokens.md) will still contribute to activating the passive.
 * After the Beesmas 2025 update, The summoned Jelly Bee NPC will appear extremely shaky when it idles. This is due to its model still using Roblox's old movement engine that broke with an update.
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -78,5 +78,5 @@ Jelly Ant Queen: "Sight set on {Field Name}!"
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <strong class="mw-selflink selflink">Jelly Beacon</strong> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <strong class="mw-selflink selflink">Jelly Beacon</strong> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

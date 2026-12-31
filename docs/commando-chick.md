@@ -173,21 +173,21 @@ The below table gives the number of kills required for a certain level, and the 
 
 ## Drops
 
-* [Honey From Tokens](system-page.md#Honey_From_Tokens) will increase the honey output of each capture.
+* [Honey From Tokens](system-page.md#honey-from-tokens) will increase the honey output of each capture.
 * [Loot Luck](loot-luck.md) doesn't affect Commando Chick's drops.
 * Many drops will always occur after a certain number of Commando Chick captures.
 * Commando Chick tokens will be automatically collected when they fade away.
 * Milestone rewards:
     * Drops [Taffy](taffy.md) upon the 5th capture.
-    * Drops [Gold Egg](egg.md#Gold_Egg) upon the 10th capture.
-    * Drops [Blessed Serum](royal-serum.md#Star_Jelly) upon the 15th capture.
+    * Drops [Gold Egg](egg.md#gold-egg) upon the 10th capture.
+    * Drops [Blessed Serum](royal-serum.md#blessed-serum) upon the 15th capture.
     * Drops 3 [Blue Jams](blue-jam.md) upon the 20th capture.
     * Drops 100 [Tickets](ticket.md) upon the 25th capture.
     * Drops 10 [Stingers](stinger.md) upon the 30th capture.
     * Drops 10 [Ant Passes](ant-pass.md) and 10 [Stingers](stinger.md) upon the 40th capture.
-    * Drops [Mythic Egg](egg.md#Mythic_Egg) upon the 50th capture.
+    * Drops [Mythic Egg](egg.md#mythic-egg) upon the 50th capture.
     * Drops [Blessing Sweet](blessing-sweet.md) upon the 100th capture.
-    * Drops [Marshal Bee Egg](egg.md#Commander_Bee_Egg) upon the 200th capture.
+    * Drops [Marshal Bee Egg](egg.md#marshal-bee-egg) upon the 200th capture.
 
 ### Captures 1-50
 
@@ -315,7 +315,7 @@ The below table gives the number of kills required for a certain level, and the 
 <li>Level 7</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a><br/>
+<p><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>4 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>4 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
@@ -377,7 +377,7 @@ The below table gives the number of kills required for a certain level, and the 
 <li>Level 8</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>6 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>6 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
@@ -806,7 +806,7 @@ The below table gives the number of kills required for a certain level, and the 
 <li>Level 13</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a><br/>
+<p><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a><br/>
 <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>11 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>11 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
@@ -2182,7 +2182,7 @@ This list is not complete yet.
 * Commando Chick is the only chick to have a green color egg.
 * Commando Chick can spawn many grenades by leaving and reentering Commando Chick's spawn area multiple times.
 * Commando Chick is the only chick with red eyes; all other chicks have black eyes.
-* Commando Chick is one of the two chicks to drop a [Mythic Egg](egg.md#Mythic_Egg), the other being the [Mondo Chick](mondo-chick.md).
+* Commando Chick is one of the two chicks to drop a [Mythic Egg](egg.md#mythic-egg), the other being the [Mondo Chick](mondo-chick.md).
 * Commando Chick is one of two [mobs](mobs.md) whose health is saved if the player leaves mid-session, the other being the [Mossback Turtle](mossback-turtle.md).
 * Other player's bees can attack your Commando Chick.
 * Only your Commando Chick can damage you by contact, but all grenades can damage all players.
@@ -2204,17 +2204,17 @@ This list is not complete yet.
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -2234,7 +2234,7 @@ This list is not complete yet.
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -2246,5 +2246,5 @@ This list is not complete yet.
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

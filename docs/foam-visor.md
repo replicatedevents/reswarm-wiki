@@ -43,14 +43,14 @@ The **Foam Visor** is a hat accessory that can be bought at the [Blue HQ](blue-h
 
 ## Stats
 
-* x1.5 [Blue Pollen](system-page.md#Blue_Pollen)
+* x1.5 [Blue Pollen](system-page.md#blue-pollen)
 * x1.5 [Capacity](capacity.md)
 * x1.25 [Blue Field Capacity](field-capacity.md)
-* x1.25 [Bubble Pollen](bubble.md#Bubble_Pollen)
-* +30% [Defense](system-page.md#Defense)
-* +15% [Bee Ability Rate](system-page.md#Bee_Ability_Rate)
-* [+Passive: Foam Burst](passive-abilities.md#Bubble_Bombs)
-  * Every 25th [bomb ability token](ability-tokens.md#Bomb) spawns 25 [Bubbles](bubble.md) that last for 8 seconds. If a player touches them, they pop, collecting 4R/6W/8B pollen, increased by 15% per [Blessed](blessed-bee.md) blue [Bee](bees.md) type in the player's [Hive](hive.md), from 29 nearby [Flowers](flowers.md) and causes them to grow. This passive has a 2-minute cooldown.
+* x1.25 [Bubble Pollen](bubble.md#bubble-pollen)
+* +30% [Defense](system-page.md#defense)
+* +15% [Bee Ability Rate](system-page.md#bee-ability-rate)
+* [+Passive: Foam Burst](passive-abilities.md#foam-burst)
+  * Every 25th [bomb ability token](ability-tokens.md#blast) spawns 25 [Bubbles](bubble.md) that last for 8 seconds. If a player touches them, they pop, collecting 4R/6W/8B pollen, increased by 15% per [Blessed](blessed-bee.md) blue [Bee](bees.md) type in the player's [Hive](hive.md), from 29 nearby [Flowers](flowers.md) and causes them to grow. This passive has a 2-minute cooldown.
 
 
 
@@ -59,13 +59,13 @@ The **Foam Visor** is a hat accessory that can be bought at the [Blue HQ](blue-h
 * This, the [Scorching Visor](scorching-visor.md), [Nectar Visor](nectar-visor.md), [Briar Pauldron](briar-pauldron.md) and [Bramble Guard](bramble-guard.md) all represent [epic bees](bees-epic.md).
 * The Foam Visor represents the [Suds Bee](suds-bee.md), having an ability similar to it.
 * Before the 2019-04-05 Update, the Foam Visor's stats were:
-  * +25% [Bee Gather Pollen](system-page.md#Bee_Gather_Pollen)
-  * +25% [Instant Conversion](system-page.md#Instant_Conversion)
+  * +25% [Bee Gather Pollen](system-page.md#bee-gather-pollen)
+  * +25% [Instant Conversion](system-page.md#instant-conversion)
   * +30% Damage Reduction
   * +11% Bee Ability Rate
-  * +115% Luck ([Loot Luck](system-page.md#Loot_Luck))
-  * +25% [Blue Blast Pollen](system-page.md#Blue_Bomb_Pollen)
-  * x1.15 [Blue Pollen](system-page.md#Blue_Pollen).
+  * +115% Luck ([Loot Luck](system-page.md#loot-luck))
+  * +25% [Blue Blast Pollen](system-page.md#blue-blast-pollen)
+  * x1.15 [Blue Pollen](system-page.md#blue-pollen).
 * Before the 2019-09-28 Update, the Foam Visor didn't have any [Passive Ability](passive-abilities.md). Other stats were also changed.
   * If the player owns the Foam Visor, its passive is inherited by the [Crystal Scuba Helm](crystal-scuba-helm.md).
 * If a player were to craft the ingredients to craft the item, it would take 100,000,000 [Honey](honey.md), 7,500 [Pineapples](pineapple.md), 8,625 [Blueberries](blueberry.md), 5,625 [Strawberries](strawberry.md), 1,250 [Sunflower Seeds](sunflower-seed.md), 15 [Wonder Beans](wonder-bean.md), and 1,125 [Royal Serums](royal-serum.md).
@@ -90,7 +90,7 @@ The **Foam Visor** is a hat accessory that can be bought at the [Blue HQ](blue-h
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -110,7 +110,7 @@ The **Foam Visor** is a hat accessory that can be bought at the [Blue HQ](blue-h
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

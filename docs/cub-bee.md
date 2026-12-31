@@ -32,7 +32,7 @@ tags: ["Bees", "Event", "Colorless"]
 
 *This article is about the bee called the "Cub Bee." For the Bear NPC of a similar name, see "[Santa Claws](santa-claws.md)."*
 
-**Cub Bee** is a Colorless [Event bee](bees-event.md). You can get this bee by redeeming a [Cub Bee Voucher](sticker.md#Sticker_Index), which can be obtained by purchasing in the [Robux Shop](robux-shop.md) for 800 Robux, from trading, as an incredibly rare drop from [Tunnel Bear](tunnel-bear.md).
+**Cub Bee** is a Colorless [Event bee](bees-event.md). You can get this bee by redeeming a [Cub Bee Voucher](sticker.md#sticker-index), which can be obtained by purchasing in the [Robux Shop](robux-shop.md) for 800 Robux, from trading, as an incredibly rare drop from [Tunnel Bear](tunnel-bear.md).
 
 Similar to all other Event bees, this bee does not have a favorite sweet, and can only become [blessed](blessed-bee.md) if the player bought it during its release, by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
 
@@ -42,12 +42,12 @@ Cub Bee likes the [Pumpkin Patch](pumpkin-patch.md) and the [Pine Tree Forest](p
 
 * Collects 15 [Pollen](pollen.md) in 2 seconds.
 * Makes 200 [Honey](honey.md) in 2 seconds.
-* +75% [Energy](energy.md), +50% gather and convert speed, +5 [Gather Amount](stats.md#Gather_Amount), +120 [Convert Amount](system-page.md#Convert_Amount), +4 [Attack](stats.md#Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +10% [Pollen](system-page.md#Pollen).
+* +75% [Energy](energy.md), +50% gather and convert speed, +5 [Gather Amount](stats.md#gather-amount), +120 [Convert Amount](system-page.md#convert-amount), +4 [Attack](stats.md#attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +10% [Pollen](system-page.md#pollen).
 
 ### Abilities
 
-* <img alt="Brown Bear Suit" src="img/Brown_Bear_Morph.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Bear Suit](ability-tokens.md#Bear_Morph)** Transforms you into a random bear! Grants ×2 Pollen and boosts [Speed](system-page.md#Movespeed) and [Jump Power](system-page.md#Jump_Power). If Blessed, has a 20% chance to transform the player into a rare bear that gives special boosts (either [Miss Buttercup](miss-buttercup.md), which gives x2.5 Pollen and an additional x1.5 [Pollen from Bee Gathering](system-page.md#Bee_Gather_Pollen) or [Professor Buck](professor-buck.md), which adds +1 Conversion Link).
+* <img alt="Brown Bear Suit" src="img/Brown_Bear_Morph.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Bear Suit](ability-tokens.md#bear-suit)** Transforms you into a random bear! Grants ×2 Pollen and boosts [Speed](system-page.md#movespeed) and [Jump Power](system-page.md#jump-power). If Blessed, has a 20% chance to transform the player into a rare bear that gives special boosts (either [Miss Buttercup](miss-buttercup.md), which gives x2.5 Pollen and an additional x1.5 [Pollen from Bee Gathering](system-page.md#bee-gather-pollen) or [Professor Buck](professor-buck.md), which adds +1 Conversion Link).
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -322,7 +322,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This bee, Jolly Bee, [Jelly Bee](jelly-bee.md), [Spiked Bee](spiked-bee.md), Gale Bee, and Cyber Bee are the only Event bees obtainable without spending tickets.
   * Jelly Bee was previously purchasable with tickets and the Jolly Bee is currently purchasable for 500 tickets.
 * This bee, Jelly Bee, [Calico Bee](calico-bee.md), Doggy Bee, Jolly Bee, Gale Bee, and Cyber Bee are the only bees that can be a First Edition Bee.
-* Before the 2018-11-25 update, Cub Bee's [Blessed Hive Bonus](blessed-bee.md#List_of_Hive_Bonuses) was +20% [White Pollen](system-page.md#White_Pollen). It was later changed to +40% White Pollen and then to +5% Pollen. The current [Blessed Hive Bonus](blessed-bee.md#List_of_Hive_Bonuses) is +10% Pollen.
+* Before the 2018-11-25 update, Cub Bee's [Blessed Hive Bonus](blessed-bee.md#list-of-hive-bonuses) was +20% [White Pollen](system-page.md#white-pollen). It was later changed to +40% White Pollen and then to +5% Pollen. The current [Blessed Hive Bonus](blessed-bee.md#list-of-hive-bonuses) is +10% Pollen.
 * This bee, Calico Bee, Doggy Bee, [Polliwog Bee](polliwog-bee.md), and [Lionel Bee](lionel-bee.md) are the only bees based on real life animals other than bees.
 * This bee, Jolly Bee, Jelly Bee, [Electron Bee](electron-bee.md), and Calico Bee are the only bees to have a blessed bonus that affects its signature ability.
   * This enhanced Bear Suit in the blessed hive bonus, adding Professor Buck and Miss Buttercup morphs, was added in the 2019-04-17 Update.

@@ -34,12 +34,12 @@ Each belt gives an amount of Loot Luck.
 
 ### Buffs
 
-* [Cuddle](ability-tokens.md#Baby_Love) gives +50% Loot Luck.
-* [Cool Breeze](ability-tokens.md#Snowglobe_Shake) gives from 1% Loot Luck up to 10% Loot Luck at 100% Cool Breeze.
+* [Cuddle](ability-tokens.md#cuddle) gives +50% Loot Luck.
+* [Cool Breeze](ability-tokens.md#snow-day) gives from 1% Loot Luck up to 10% Loot Luck at 100% Cool Breeze.
 
 ### [Badges](badges.md)
 
-* The [Clover Badge](badges.md#Clover_Badges) can give up to +50% Loot Luck depending on the badge rank.
+* The [Clover Badge](badges.md#clover-badges) can give up to +50% Loot Luck depending on the badge rank.
   * The Cadet Clover Badge gives +10% Loot Luck.
   * The Hotshot Clover Badge gives +20% Loot Luck.
   * The Ace Clover Badge gives +30% Loot Luck.
@@ -49,5 +49,5 @@ Each belt gives an amount of Loot Luck.
 ## Trivia
 
 * Before the 2019-04-05 update, Loot Luck was simply named Luck.
-* Loot Luck once affected [honey tokens](ability-tokens.md#Honey_Gift). However, this feature was removed due to there already being a [Honey From Tokens](system-page.md#Honey_From_Tokens) stat.
+* Loot Luck once affected [honey tokens](ability-tokens.md#honey-stash). However, this feature was removed due to there already being a [Honey From Tokens](system-page.md#honey-from-tokens) stat.
 * Before the 2019-09-28 update, the Clover Badge did not give any Loot Luck. This was a mistake, which was fixed after said update.

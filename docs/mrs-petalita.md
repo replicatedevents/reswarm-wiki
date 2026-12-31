@@ -79,7 +79,7 @@ tags: ["NPC", "Bears", "Quest Giver"]
 </tbody></table>
 </td></tr></tbody></table>
 
-**Mrs. Petalita** is a [quest giver](quest-givers.md) and is one of the eight permanent quest bears that can be accessed in the game, the others being [Honey Bear](honey-bear.md), [Ted](ted.md), [Miss Buttercup](miss-buttercup.md), [Bambo](bambo.md), [Professor Buck](professor-buck.md), [Madame Velvet](madame-velvet.md), and [Chef Penny](chef-penny.md). She holds a [Petal Parasol](petal-parasol.md) and wears a [Blossom Weaver's Sash](blossom-weaver-s-sash.md). The player must have 35 [bees](bees.md) or more to get access Mrs. Petalita. She is located between the [Coconut Field](coconut-field.md) and the [Pepper Patch](pepper-patch.md), and in front of the [Extreme Memory Match](memory-match.md#Extreme_Memory_Match). She has a total of 30 non-repeatable quests she can give to the player.
+**Mrs. Petalita** is a [quest giver](quest-givers.md) and is one of the eight permanent quest bears that can be accessed in the game, the others being [Honey Bear](honey-bear.md), [Ted](ted.md), [Miss Buttercup](miss-buttercup.md), [Bambo](bambo.md), [Professor Buck](professor-buck.md), [Madame Velvet](madame-velvet.md), and [Chef Penny](chef-penny.md). She holds a [Petal Parasol](petal-parasol.md) and wears a [Blossom Weaver's Sash](blossom-weaver-s-sash.md). The player must have 35 [bees](bees.md) or more to get access Mrs. Petalita. She is located between the [Coconut Field](coconut-field.md) and the [Pepper Patch](pepper-patch.md), and in front of the [Extreme Memory Match](memory-match.md#extreme-memory-match). She has a total of 30 non-repeatable quests she can give to the player.
 
 The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are granted every ten quests. In total, the player can obtain three, one to donate to the [Wind Shrine](wind-shrine.md) (to get the [Gale Bee](gale-bee.md) or a [Blessing Sweet](blessing-sweet.md) if the player already obtained a [Gale Bee](gale-bee.md) through buying it in an expired robux pack), another for the [Petal Parasol](petal-parasol.md), and another for the [Blossom Weaver's Sash](blossom-weaver-s-sash.md).
 
@@ -184,7 +184,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 <hr/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>50,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>1 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </p>
 </td></tr>
 <tr>
@@ -224,7 +224,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 <li>Collect 10 Royal Serum Tokens.</li>
 <li>Donate 300 Pineapples to the Wind Shrine.</li></ul>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Upon receiving quest)
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Upon receiving quest)
 <hr/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>70,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>1 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
@@ -393,7 +393,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 <li>Collect 25,000,000 Goo from Red Flowers.</li>
 <li>Collect 400 Blueberry Tokens.</li>
 <li>Use 3 Cloud Jars.</li>
-<li>Donate 1 <a href="egg.html#Gold_Egg">Gold Egg</a> to the Wind Shrine.</li></ul>
+<li>Donate 1 <a href="egg.html#gold-egg">Gold Egg</a> to the Wind Shrine.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>2 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
@@ -420,7 +420,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>150,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>2 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>2 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>2 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>5 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
 <img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>10 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a>
@@ -487,7 +487,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 <li>Use 5 Blue Jams.</li>
 <li>Use 10 Field Dice.</li>
 <li>Collect 600 Tokens from Sprouts.</li>
-<li>Donate 1 <a href="egg.html#Basic_Egg">Starter Egg</a> to the Wind Shrine.</li>
+<li>Donate 1 <a href="egg.html#starter-egg">Starter Egg</a> to the Wind Shrine.</li>
 <li>Donate 5,000 Sweets to the Wind Shrine.</li></ul>
 </td>
 <td><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>2 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Upon receiving quest)
@@ -560,7 +560,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>400,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>5 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
@@ -585,7 +585,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>500,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>15 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
@@ -608,7 +608,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>700,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>2 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>2 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>10 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
 <img alt="Cloud Jar" height="25" src="img/Cloud_Vial.png" width="25"/>10 <a href="cloud-jar.html"><span class="color-template color-template-cloud-vial color-template-background-clip">Cloud Jars</span></a><br/>
@@ -631,7 +631,7 @@ The main rewards from her quests are [Spirit Petals](spirit-petal.md), which are
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>250 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a><br/>
 <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/>
 <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>5 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
@@ -655,7 +655,7 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,500,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Cloud Jar" height="25" src="img/Cloud_Vial.png" width="25"/>5 <a href="cloud-jar.html"><span class="color-template color-template-cloud-vial color-template-background-clip">Cloud Jars</span></a><br/>
 <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>5 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
@@ -684,7 +684,7 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 <hr/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,500,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>250 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
 <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/>
@@ -711,7 +711,7 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>3,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>4 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>4 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>10 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>10 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a><br/>
 <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/>
@@ -735,12 +735,12 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 <li>Collect 500 Rally Tokens.</li>
 <li>Donate 1,500 Strawberries to the Wind Shrine.</li>
 <li>Donate 1 Starter Egg to the Wind Shrine.</li>
-<li>Donate 1 <a href="egg.html#Silver_Egg">Silver Egg</a> to the Wind Shrine.</li>
+<li>Donate 1 <a href="egg.html#silver-egg">Silver Egg</a> to the Wind Shrine.</li>
 <li>Donate 1 Gold Egg to the Wind Shrine.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>150 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a><br/>
 <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>15 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
 <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>
@@ -774,7 +774,7 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 <hr/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>7,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>50 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>250 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a><br/>
 <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>250 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
@@ -810,7 +810,7 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 <hr/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>7,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>50 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>250 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a><br/>
 <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>250 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
@@ -842,7 +842,7 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 <hr/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>10,000,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>5 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Spirit Petal" height="25" src="img/Spirit_Petal.png" width="25"/>1 <a href="spirit-petal.html"><span class="color-template color-template-spirit-petal color-template-background-clip">Spirit Petal</span></a>
 </p>
 </td></tr></tbody></table>
@@ -1233,7 +1233,7 @@ Note: You need to complete her first quest (Spirit's Starter) in order to claim 
 <li>Catch 440 Pink Bloom Petals.</li>
 <li>Collect 1,100 Tokens from <a href="wild-gale-bee.html">Wild Gale Bee</a>.</li>
 <li>Collect 12 Hours of Satisfying <a href="nectar.html">Nectar</a>.</li>
-<li>Collect 400 Tokens from <a href="ability-tokens.html#Festive_Gift">Festive Gifts</a>.</li>
+<li>Collect 400 Tokens from <a href="ability-tokens.html#jolly-gifts">Festive Gifts</a>.</li>
 <li>Share 400 <a href="candy-beans.html">Candy Bean</a> Tokens.</li>
 <li>Match 80 Pairs in <a href="memory-match.html">Memory Match Games</a>.</li>
 <li>Find 20 Hidden <a href="sticker.html">Stickers</a> on Surfaces around the map.</li>
@@ -1250,7 +1250,7 @@ Note: You need to complete her first quest (Spirit's Starter) in order to claim 
 <img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>10 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a><br/>
 <img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>100 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
 Summons a <a href="snow-storm.html">Snow Storm</a><br/>
-Access to the <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a><br/>
+Access to the <a href="memory-match.html#winter-memory-match">Winter Memory Match</a><br/>
 Turns <a href="wind-shrine.html">Wind Shrine</a> into Galentine Shrine
 </p>
 </td></tr></tbody></table>
@@ -1294,7 +1294,7 @@ Turns <a href="wind-shrine.html">Wind Shrine</a> into Galentine Shrine
 * It is possible to glitch into Mrs. Petalita and get a quest from her. The player has to jump on the [Gale Bee](gale-bee.md) statue on top of the [35 Bee Gate](gale-bee-gate.md) and glide or jump to her, or, if the player has enough ping, climb up the big rock left of the gate and nearest to the [Coconut Field](coconut-field.md) and talk to her.
 * She has the most words per quest in her dialogue, at around 2,000 per quest, even surpassing Professor Buck with the most words per quest dialogue.
   * She has around 21 thousand words in her whole dialogue.
-* Mrs. Petalita, [M0U23](m0u23.md), and [Madame Velvet](madame-velvet.md) are the only permanent quest bears to not have a [Bear Suit](ability-tokens.md#Bear_Morph).
+* Mrs. Petalita, [M0U23](m0u23.md), and [Madame Velvet](madame-velvet.md) are the only permanent quest bears to not have a [Bear Suit](ability-tokens.md#bear-suit).
 * All of Mrs. Petalita's quests require collecting an increasing amount of white pollen. (With the exception of her Beesmas quests.)
 * Mrs. Petalita is the second bear to require the completion of another bear's quest, the first being [Santa Claws](santa-claws.md) and [Leon](leon.md) being third.
 * Mrs. Petalita can summon a multitude of server-wide events.
@@ -1308,12 +1308,12 @@ Turns <a href="wind-shrine.html">Wind Shrine</a> into Galentine Shrine
 * She is the only permanent quest giver that requires the player to use the [Wealth Clock](wealth-clock.md) for her quests.
 * Mrs. Petalita refers to the Mossback Turtle as ''Ol' Stumpy''. This may be a reference to the youtuber [ThnxCya](https://www.youtube.com/user/ThnxCya) as he references it as ''Ol' Stumpy'' too.
 * Sources confirm that she's a 1983's Memory Match tournament champion, and that explains why she gives quests that require players to play [Memory Match](memory-match.md).
-* Some of her quests give items upon receiving the quest. These items include: [Candy Beans](candy-beans.md), [Blessed Serum](royal-serum.md#Star_Jelly), [Moon Dust](moon-dust.md), [Wonder Beans](wonder-bean.md), [Coconuts](coconut.md), [Pineapples](pineapple.md), [Sunflower Seeds](sunflower-seed.md) and [Fruit Drops](fruit-drops.md).
+* Some of her quests give items upon receiving the quest. These items include: [Candy Beans](candy-beans.md), [Blessed Serum](royal-serum.md#blessed-serum), [Moon Dust](moon-dust.md), [Wonder Beans](wonder-bean.md), [Coconuts](coconut.md), [Pineapples](pineapple.md), [Sunflower Seeds](sunflower-seed.md) and [Fruit Drops](fruit-drops.md).
 * Her favorite holiday is Galentine's Day.
 * Her sleep talking during the quest "Do You Bee-lieve In Magic?" is probably a reference to the image of [Starter Bee](starter-bee.md) winking that can be found at the end of the White Tunnel, hinting to the code "Wink".
 * In the 2021 Beesmas Quest, when she tells the player where to get [Satisfying Nectar](nectar.md), she mentions the wrong fields; The [Dandelion Field](dandelion-field.md), the [Bamboo Field](bamboo-field.md), and the [Pine Tree Forest](pine-tree-forest.md) is where the player can get [Comforting Nectar](nectar.md), not [Satisfying Nectar](nectar.md).
 * In her first quest, Mrs. Petalita reveals that she planted the Sunflowers in the [Sunflower Field](sunflower-field.md).
-  * The Sunflowers were requested by her sister, who loves to snack on [Sunflower Seeds](sweets.md#Sunflower_Seed).
+  * The Sunflowers were requested by her sister, who loves to snack on [Sunflower Seeds](sweets.md).
 * The dialogue of her quest "Witness Grandeur" reveals she has known [Ted](ted.md) since he was a cub.
 * In the quest “Beauty Duty“, she mentions that her fur was originally a shade of white, specifically one close to a cream color.
 * Mrs. Petalita mentions in her quest “The Ways Of The Winds / The Wind And Its Ways” that her mother was always in a state of stress, and that she would pull on her fur as a nervous tick.

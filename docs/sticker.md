@@ -4962,7 +4962,7 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <li>Inside <a href="commando-chick-s-hideout.html">Commando Chick's Hideout</a>.</li>
 <li>Inside <a href="barnaby-s-shop.html">Barnaby's Shop</a>, left, back and right walls.</li>
 <li>Inside <a href="blue-hq.html">Blue HQ</a>, roof wedge next to the <a href="blue-field-booster.html">Blue Field Booster</a>.</li>
-<li>In the <a href="obstacle-courses.html#Lava_Obby">Lava Obby</a>, on the path to <a href="shops.html">Barnaby's Shop</a>.</li>
+<li>In the <a href="obstacle-courses.html#lava-obby">Lava Obby</a>, on the path to <a href="shops.html">Barnaby's Shop</a>.</li>
 <li>On the wall below <a href="blue-teleporter.html">Blue Teleporter</a>.</li>
 <li>To the bottom right from <a href="starter-bee-gate.html">Starter Bee Gate</a>.</li>
 <li>The wall near the <a href="strawberry-dispenser.html">Strawberry Dispenser</a>.</li>
@@ -5001,7 +5001,7 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <li>Behind <a href="instant-converter.html">Instant Converter</a>.</li>
 <li>On top of <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>On the left wall inside of <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
-<li>Inside <a href="mazes.html#Pro_Shop_Maze">Pro Shop Maze</a>.</li>
+<li>Inside <a href="mazes.html#pro-shop-maze">Pro Shop Maze</a>.</li>
 <li>At the entrance of the <a href="white-tunnel.html">White Tunnel</a>.</li>
 <li>On the left wall to the entrance of <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>Undeneath the <a href="wonder-bean-shop.html">Wonder Bean Shop</a>, front and left walls.</li>

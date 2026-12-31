@@ -21,7 +21,7 @@ If the player attempts to use the Gingerbread House before it is completed, it w
 
 The Gingerbread House has fruit drops for decorations at the corners, a [Gingerbread Cub](gingerbread-cub.md) in the middle, and a candy cane acting as a possible chimney.
 
-Its only use is to produce a Gingerbread Cub every 2 **in-game** hours. If the player is offline, it does not generate any, unless they have redeemed an [Offline Voucher](sticker.md#Sticker_Index), in which it will stay active for up to 24 hours after they log out.
+Its only use is to produce a Gingerbread Cub every 2 **in-game** hours. If the player is offline, it does not generate any, unless they have redeemed an [Offline Voucher](sticker.md#sticker-index), in which it will stay active for up to 24 hours after they log out.
 
 Upon completing the quest, the Gingerbread House can be used immediately for one Gingerbread Cub.
 

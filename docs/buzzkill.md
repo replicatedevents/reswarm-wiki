@@ -23,7 +23,7 @@ A **Buzzkill** is one of the five [Mobs](mobs.md) that spawns during [M0U23's Ch
 
 This is the first M0U23 Challenge mob that the player will encounter, appearing as early as round one. Buzzkills often spawn a few seconds into the round.
 
-Mechquitos spawn far away from the player and will fly towards the players' vicinity. Mechquitos hover away from the player when they are near them when not in an attacking state. When starting to attack, they will become immobile and only aim at the player for a few seconds before shooting a small exploding projectile aimed at the player. The projectile explodes upon contact or after a short while. When in the vicinity of its explosion radius, the player will get damaged and receive [Buzzkill Toxin](buffs-debuffs.md#Debuffs), lowering the Pollen and Movespeed of the player and can stack up to 10 times. Note: The toxin projectile cannot damage and/or affect other players, only the player playing the challenge.
+Mechquitos spawn far away from the player and will fly towards the players' vicinity. Mechquitos hover away from the player when they are near them when not in an attacking state. When starting to attack, they will become immobile and only aim at the player for a few seconds before shooting a small exploding projectile aimed at the player. The projectile explodes upon contact or after a short while. When in the vicinity of its explosion radius, the player will get damaged and receive [Buzzkill Toxin](buffs-debuffs.md#debuffs), lowering the Pollen and Movespeed of the player and can stack up to 10 times. Note: The toxin projectile cannot damage and/or affect other players, only the player playing the challenge.
 
 A Buzzkill's level can increase depending on what round of M0U23's Challenge the player is on.
 
@@ -160,7 +160,7 @@ A Buzzkill's level can increase depending on what round of M0U23's Challenge the
 
 * Buzzkills aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Buzzkills missing their attack.
 * Stand near the Buzzkill, this will allow your bees to lock on to the Buzzkill and quickly deal damage.
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Buzzkills often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Buzzkills at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Buzzkills often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Buzzkills at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
 
 ## Trivia
 
@@ -182,17 +182,17 @@ A Buzzkill's level can increase depending on what round of M0U23's Challenge the
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -212,7 +212,7 @@ A Buzzkill's level can increase depending on what round of M0U23's Challenge the
 <td class="NavLinks NavLinksBasicEven"><b><strong class="mw-selflink selflink">Buzzkill</strong> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -224,5 +224,5 @@ A Buzzkill's level can increase depending on what round of M0U23's Challenge the
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

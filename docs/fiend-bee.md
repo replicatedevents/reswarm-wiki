@@ -40,14 +40,14 @@ Fiend Bee likes the [Mushroom Field](mushroom-field.md) and the [Spider Field](s
 
 * Collects 35 [Pollen](pollen.md) in 4 seconds.
 * Makes 60 [Honey](honey.md) in 4 seconds.
-* -25% [Movespeed](stats.md#Speed), +25 [Gather amount](stats.md#Gather_Amount), -20 convert amount, +10% [Instant Conversion](instant-conversion.md) (+20% if Blessed), +7 [Attack](stats.md#Attack).
-* 🌟[Blessed Hive Bonus](blessed-bee.md): +20% [Instant Blast Conversion](system-page.md#Instant_Bomb_Conversion).
+* -25% [Movespeed](stats.md#speed), +25 [Gather amount](stats.md#gather-amount), -20 convert amount, +10% [Instant Conversion](instant-conversion.md) (+20% if Blessed), +7 [Attack](stats.md#attack).
+* 🌟[Blessed Hive Bonus](blessed-bee.md): +20% [Instant Blast Conversion](system-page.md#instant-blast-conversion).
 
 ### Abilities
 
-* <img alt="Red Blast" src="img/Red_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast](ability-tokens.md#Bomb)** Collects 10 pollen from 13 surrounding red [flowers](flowers.md) (+10% pollen per lvl). Combo with other bombs to increase power.
+* <img alt="Red Blast" src="img/Red_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast](ability-tokens.md#blast)** Collects 10 pollen from 13 surrounding red [flowers](flowers.md) (+10% pollen per lvl). Combo with other bombs to increase power.
 * **[Red Blast+]** Collects 10 pollen from 29 surrounding red flowers (+10% pollen per lvl). Combo with other bombs to increase power.
-* **[[Passive:](passive-abilities.md#Gathering_Flames) [Ember Trail+]](flame.md#Gathering_Flames)** 55% chance (75% if Blessed) to spawn a [Flame](flame.md) when gathering. Flames last 4 seconds. Each second they deal 10 damage (+25% of the bee's [base attack](bee-attack.md)) to nearby enemies and collect [5 Red / 3 White / 2 Blue] pollen (+10% per bee level) from 9 flowers. Standing near a flame grants Flame Heat, which increases [Red Pollen](system-page.md#Red_Pollen) (between x1.2 and x2) and [Bee Attack](bee-attack.md) (between +5% to +25%).
+* **[[Passive:](passive-abilities.md#ember-trail) [Ember Trail+]](flame.md#ember-trail)** 55% chance (75% if Blessed) to spawn a [Flame](flame.md) when gathering. Flames last 4 seconds. Each second they deal 10 damage (+25% of the bee's [base attack](bee-attack.md)) to nearby enemies and collect [5 Red / 3 White / 2 Blue] pollen (+10% per bee level) from 9 flowers. Standing near a flame grants Flame Heat, which increases [Red Pollen](system-page.md#red-pollen) (between x1.2 and x2) and [Bee Attack](bee-attack.md) (between +5% to +25%).
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -377,23 +377,23 @@ Fiend Bee likes the [Mushroom Field](mushroom-field.md) and the [Spider Field](s
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>5%
 </td><td>0.625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -421,7 +421,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Fiend Bee is the only bee in the game to have 2 bomb abilities (Red Blast and Red Blast+).
 * Fiend Bee, [Crimson Captain Bee](crimson-captain-bee.md), and [Scamp Bee](scamp-bee.md) have the same skin colors.
 * Both Fiend Bee and [Ember Bee](ember-bee.md) have the same flame effect.
-* The [Battle Fiend Helm](battle-fiend-helm.md), which can be purchasable in the [Lava Obby](obstacle-courses.md#Lava_Obby), has a special design, name, and stats dedicated to Fiend Bee.
+* The [Battle Fiend Helm](battle-fiend-helm.md), which can be purchasable in the [Lava Obby](obstacle-courses.md#lava-obby), has a special design, name, and stats dedicated to Fiend Bee.
 * Onett has said on Discord that during early stages, it was supposed to summon Ember Bees. This role has now been taken over by [Inferno Bee](inferno-bee.md).
 * Before the 2020-04-06 Update, Fiend Bee had the highest base gather amount in the game with the exception of a [Calico Bee](calico-bee.md) with a 500+ stack of Calico Pride. Since then, [Fluffy Bee](fluffy-bee.md) has taken that position.
 * Fiend Bee is the red counterpart of [Crystal Bee](crystal-bee.md).

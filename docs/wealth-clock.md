@@ -9,7 +9,7 @@ tags: ["Locations", "Machines", "Starter Zone"]
 
 
 
-The **Wealth Clock** is a machine that boosts [Honey Per Pollen](system-page.md#Honey_Per_Pollen) and grants [tickets](ticket.md) to the player. The Wealth Clock is located next to [Ted](ted.md), the entrance to [Commando Chick's Hideout](commando-chick-s-hideout.md) and the [Honeystorm Summoner](honeystorm.md).
+The **Wealth Clock** is a machine that boosts [Honey Per Pollen](system-page.md#honey-per-pollen) and grants [tickets](ticket.md) to the player. The Wealth Clock is located next to [Ted](ted.md), the entrance to [Commando Chick's Hideout](commando-chick-s-hideout.md) and the [Honeystorm Summoner](honeystorm.md).
 
 To use the clock, the player will need to have discovered 5 types of [bees](bees.md). The clock can only be used every hour of playtime. Each use grants x1.01 Honey Per Pollen, which stacks up to 5 times, with a maximum of x1.05 Honey Per Pollen. The Wealth Clock is also able to award [Tickets](ticket.md), starting at 1 for the first use, increasing the amount of tickets awarded by 1 for every subsequent use until capping at 5 [Tickets](ticket.md), on which the Wealth Clock will only produce 5 [Tickets](ticket.md) per use. Every subsequent use will award the player 5 [Tickets](ticket.md). Every time it does, it will say the following:
 
@@ -50,8 +50,8 @@ To use the clock, the player will need to have discovered 5 types of [bees](bees
 * The Wealth Clock is located where the Honeystorm Summoner used to be.
 * As of the November 25, 2018 update, it increases the number of tickets it prints each interval. It will also start printing tickets the moment the player starts using it, but the player has to be in the server for 1 hour to use it instead of the previous 30 minute cooldown.
 * The amount of tickets granted by the Wealth Clock is based on the player's current stack of the Wealth Clock buff rather than how many times the player has used it (e.g. if the player has 1 stack of the Wealth Clock buff and then uses the Wealth Clock for the first time, it will grant 2 tickets instead of 1).
-* The [Playtime Badge](badges.md#Playtime_Badge) is represented by the Wealth Clock.
-* The Wealth Clock has a 1/250 (0.4%) chance to spawn an [Hourglass Sticker](sticker.md#Sticker_Index) in the [Clover Field](clover-field.md).
+* The [Playtime Badge](badges.md#playtime-badges) is represented by the Wealth Clock.
+* The Wealth Clock has a 1/250 (0.4%) chance to spawn an [Hourglass Sticker](sticker.md#sticker-index) in the [Clover Field](clover-field.md).
 * A mathematical formula can be used to represent the total number of tickets a player earns over x hours, expressed as the following function: \(f(x)={\begin{cases}0&{\text{if }}0\leq x<1\\1&{\text{if }}1\leq x<2\\3&{\text{if }}2\leq x<3\\6&{\text{if }}3\leq x<4\\10&{\text{if }}4\leq x<5\\5x-10&{\text{if }}x\geq 5\end{cases}}\)
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -96,5 +96,5 @@ To use the clock, the player will need to have discovered 5 types of [bees](bees
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

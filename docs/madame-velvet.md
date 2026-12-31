@@ -90,7 +90,7 @@ You need the following Accessories to enter Madame Velvet's shop, those being th
 
 ## Quests
 
-Madame Velvet currently has 16 Quests. His 16 main quests focus on collecting nectar, collecting tokens from planters, and popping [Puffshrooms](puffshroom.md); with the exception of the 16th quest (added after the 2026-01-19 Update) which focuses mainly on stickers instead of the aforementioned. The quest for obtaining the [Blue Chip](chips.md#Blue_Drive) in order to repair [M0U23](m0u23.md) does still focus on [Puffshrooms](puffshroom.md), planters, and nectar, however.
+Madame Velvet currently has 16 Quests. His 16 main quests focus on collecting nectar, collecting tokens from planters, and popping [Puffshrooms](puffshroom.md); with the exception of the 16th quest (added after the 2026-01-19 Update) which focuses mainly on stickers instead of the aforementioned. The quest for obtaining the [Blue Chip](chips.md#blue-chip) in order to repair [M0U23](m0u23.md) does still focus on [Puffshrooms](puffshroom.md), planters, and nectar, however.
 
 His 2nd, 4th, 6th, 8th, 10th, 12th, 14th and 16th Quest rewards an additional [Beequip Case](beequip.md) slot. If you received [Beequip Case](beequip.md) slots from Santa Claws previously, you will instead be rewarded one [Ticket Tumblers](ticket-tumbler.md) until you catch up to the amount of additional slots a new player would have.
 
@@ -197,7 +197,7 @@ If player already had the [Beequip Case](beequip.md) Slot that the quest was sup
 <img alt="Smooth Dice" height="25" src="img/Smooth_Dice.png" width="25"/>3 <a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a><br/>
 <img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>3 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloons</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </p>
 </td></tr>
 <tr>
@@ -256,8 +256,8 @@ If player already had the [Beequip Case](beequip.md) Slot that the quest was sup
 <li>Collect 70,000,000 <a href="pollen.html">Blue Pollen</a>.</li>
 <li>Collect 30 Tokens from <a href="planter.html">Planters</a> in the <a href="stump-field.html">Stump Field</a>.</li>
 <li>Collect 30 Tokens from <a href="planter.html">Planters</a> in the <a href="rose-field.html">Rose Field</a></li>
-<li>Collect 5,000 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
-<li>Collect 100 <a href="ability-tokens.html#Inspire">Rally Tokens</a>.</li>
+<li>Collect 5,000 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#rally">Rally Tokens</a>.</li>
 <li>Use <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>25 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a>.</li>
 <li>Collect <img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>20 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a>.</li>
 <li>Grant a Bee a <a href="mutation.html">Mutation</a> 2 times.</li>
@@ -320,11 +320,11 @@ If player already had the [Beequip Case](beequip.md) Slot that the quest was sup
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>1 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrup</span></a><br/>
 <img alt="Loaded Dice" height="25" src="img/Loaded_Dice.png" width="25"/>1 <a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a><br/>
 <img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </p>
 </td></tr>
 <tr>
@@ -456,7 +456,7 @@ If player already had the [Beequip Case](beequip.md) Slot that the quest was sup
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a><br/>
-<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </p>
 </td></tr>
 <tr>
@@ -471,7 +471,7 @@ If player already had the [Beequip Case](beequip.md) Slot that the quest was sup
 <li>Collect 3 Stickers from Planters.</li>
 <li>Collect 3 Stickers from Sprouts.</li>
 <li>Collect a Sticker from a Puffshroom.</li>
-<li>Obtain 3 <a href="sticker.html#Stickers">(randomized) Critter Stickers</a> to give to Madame Velvet.</li>
+<li>Obtain 3 <a href="sticker.html#stickers">(randomized) Critter Stickers</a> to give to Madame Velvet.</li>
 <li>Obtain to give to Madame Velvet one of the following:
 <ul><li>3 Small Blue Chick Stickers</li>
 <li>3 Left Facing Ant Stickers</li>
@@ -491,13 +491,13 @@ If player already had the [Beequip Case](beequip.md) Slot that the quest was sup
 <img alt="Syrup Shower" height="25" src="img/Nectar_Shower_Vial.png" width="25"/>1 <a href="syrup-shower.html"><span class="color-template color-template-nectar-shower-vial color-template-background-clip">Syrup Shower</span></a><br/>
 <img alt="Sticker Stash" height="25" src="img/Sticker_Planter.png" width="25"/>1 <a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stash</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>1 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shaker</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>2 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a>
 </p>
 </td></tr></tbody></table>
 
-### [Blue Chip](chips.md#Blue_Drive) Quest
+### [Blue Chip](chips.md#blue-chip) Quest
 
 <table class="mw-collapsible mw-collapsed article-table">
 <tbody><tr>
@@ -522,7 +522,7 @@ If player already had the [Beequip Case](beequip.md) Slot that the quest was sup
 <img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>1 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumbler</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a><br/>
 <img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>1 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrup</span></a><br/>
-<img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a>
+<img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="chips.html#blue-chip"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -750,7 +750,7 @@ Currently, Madame Velvet has 15 quests that were added in Beesmas 2022, and 1 mo
 <td>Somehow I knew you'd get something for me this year. We're on the same page. I've been thinking about you too. I'll go ahead and open my gift now. ...(krumple krumple)... Ah hah, a funky little Buzzy Bee pin for my lapel! I don't usually like accessories as gifts - I prefer to pick my own But this one hit's <i>[sic]</i> the right spot. Thank you! Now why don't you open mine? There's a few things in there: A [Ticket Tumbler], a vial of [Motivating Nectar]...And the [Potpourri Ornament]. It's filled with flowers and leaves I grew in my Planters. The fragrance is pretty strong... but hey, smells like Beesmas. With this on the tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Dandelion Field And +5% Nectar. Hope you like it. I know I'll be flaunting this pin around for weeks. Thanks again, and Happy Honeydays.
 </td></tr></tbody></table>
 
-### [Blue Chip](chips.md#Blue_Drive) Quest
+### [Blue Chip](chips.md#blue-chip) Quest
 
 <table class="mw-collapsible mw-collapsed article-table">
 <tbody><tr>
@@ -854,7 +854,7 @@ Completing the quest would grant the player access to Madame Velvet's [Samovar](
 
 ## Trivia
 
-* Madame Velvet is shorter than every other bear in the game. This is referenced in his dialogue and is a key detail in the [Toadstool Trunks](toadstool-trunk.md) chain that rewards the [Dapper From Above Sticker](sticker.md#Sticker_Index).
+* Madame Velvet is shorter than every other bear in the game. This is referenced in his dialogue and is a key detail in the [Toadstool Trunks](toadstool-trunk.md) chain that rewards the [Dapper From Above Sticker](sticker.md#sticker-index).
 * Madame Velvet, [Jelly Ant Queen](jelly-ant-queen.md), [Tunnel Bear](tunnel-bear.md), [Barnaby](barnaby.md), [Rusty](rusty.md), [Hazel](hazel.md), and [Shadow Bear](shadow-bear.md) are the only bears to reside indoors.
   * Madame Velvet and Jelly Ant Queen are the only quest bears to reside indoors.
     * Madame Velvet is the only permanent quest bear to reside indoors.

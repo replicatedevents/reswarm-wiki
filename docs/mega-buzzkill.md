@@ -23,7 +23,7 @@ A **Mega Buzzkill** is a mob that appears during [M0U23's Challenge](m0u23-chall
 
 This is the fourth and last unique mob type a player will encounter in M0U23's Challenge, first appearing at Round 15.
 
-Mega Buzzkills behave similarly to [Buzzkills](buzzkill.md). Flies away from the player when they are not attacking and staying in position while attacking the player from a distance. Unlike the Buzzkills, they try to get away from the player farther than Buzzkills and consecutively shoot at the player with 6 small exploding projectiles in a short amount of time, inflicting [Buzzkill Toxin](buffs-debuffs.md#Debuffs) debuff upon hitting the player.
+Mega Buzzkills behave similarly to [Buzzkills](buzzkill.md). Flies away from the player when they are not attacking and staying in position while attacking the player from a distance. Unlike the Buzzkills, they try to get away from the player farther than Buzzkills and consecutively shoot at the player with 6 small exploding projectiles in a short amount of time, inflicting [Buzzkill Toxin](buffs-debuffs.md#debuffs) debuff upon hitting the player.
 
 A Mega Buzzkill's level can range from 13 to 22 depending on what round of M0U23's Challenge the player is on.
 
@@ -97,7 +97,7 @@ In Round 15 of the M0U23 Challenge, the player has to defeat 10 Mega Buzzkills a
 
 * Mega Buzzkills aim for where the player is, not where the player will be. Because of this, moving around in circles will often result in Mega Buzzkills missing their attack.
 * Stand near the Mega Buzzkill, this will allow your bees to lock on to the Buzzkill and quickly deal damage.
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Mega Buzzkills often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Mega Buzzkills at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Mega Buzzkills often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Mega Buzzkills at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
 
 ## Trivia
 
@@ -117,17 +117,17 @@ In Round 15 of the M0U23 Challenge, the player has to defeat 10 Mega Buzzkills a
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -147,7 +147,7 @@ In Round 15 of the M0U23 Challenge, the player has to defeat 10 Mega Buzzkills a
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <strong class="mw-selflink selflink">Mega Buzzkill</strong> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -159,5 +159,5 @@ In Round 15 of the M0U23 Challenge, the player has to defeat 10 Mega Buzzkills a
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

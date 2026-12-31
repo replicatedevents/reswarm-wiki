@@ -17,19 +17,19 @@ COOLDOWN
 
 The **Mega Smoothie** is a craftable inventory item added in the 2020-06-06 update. When used, it grants the following buffs for 20 minutes:
 
-* x1.5 [Capacity](system-page.md#Capacity_Multiplier);
-* x1.6 [Red Pollen](system-page.md#Red_Pollen);
-* x1.6 [Blue Pollen](system-page.md#Blue_Pollen);
-* x1.6 [White Pollen](system-page.md#White_Pollen);
-* x1.4 [Bee Gather Pollen](system-page.md#Bee_Gather_Pollen);
-* x1.4 [Tool Pollen](system-page.md#Tool_Pollen);
-* x1.5 [Convert Rate](system-page.md#Convert_Rate);
-* x1.5 [Convert Rate At Hive](system-page.md#Hive_Convert_Rate);
-* +20% [Instant Conversion](system-page.md#Instant_Conversion);
-* +1% [Super-Crit Chance](system-page.md#Super-Crit_Chance);
-* +6% [Critical Chance](system-page.md#Critical_Chance);
-* x1.25 [Bee Movespeed](stats.md#Speed); and
-* x1.25 [Player Movespeed](system-page.md#Movespeed).
+* x1.5 [Capacity](system-page.md#capacity-multiplier);
+* x1.6 [Red Pollen](system-page.md#red-pollen);
+* x1.6 [Blue Pollen](system-page.md#blue-pollen);
+* x1.6 [White Pollen](system-page.md#white-pollen);
+* x1.4 [Bee Gather Pollen](system-page.md#bee-gather-pollen);
+* x1.4 [Tool Pollen](system-page.md#tool-pollen);
+* x1.5 [Convert Rate](system-page.md#convert-rate);
+* x1.5 [Convert Rate At Hive](system-page.md#convert-rate-at-hive);
+* +20% [Instant Conversion](system-page.md#instant-conversion);
+* +1% [Super-Crit Chance](system-page.md#super-crit-chance);
+* +6% [Critical Chance](system-page.md#critical-chance);
+* x1.25 [Bee Movespeed](stats.md#speed); and
+* x1.25 [Player Movespeed](system-page.md#movespeed).
 
 [Red Jams](red-jam.md), [Blue Jams](blue-jam.md), [Taffies](taffy.md), [Sunflower Oils](sunflower-oil.md), [Piña Coladas](pina-colada.md), [Purple Jams](purple-jam.md), and [Catalyst](catalyst.md) cannot be active simultaneously with a Mega Smoothie. If any of these buffs are active when a Mega Smoothie is used, they are removed and replaced by the Mega Smoothie buff. If the player attempts to use any of these buffs, they will be prevented from doing so.
 
@@ -37,7 +37,7 @@ The **Mega Smoothie** is a craftable inventory item added in the 2020-06-06 upda
 
 * Crafting via [Blender](blender.md) for:
   * 3 [Glowberries](glowberry.md)
-  * 3 [Blessed Serums](royal-serum.md#Star_Jelly)
+  * 3 [Blessed Serums](royal-serum.md#blessed-serum)
   * 3 [Purple Jams](purple-jam.md)
   * 6 [Piña Coladas](pina-colada.md)
 * As an extremely rare drop from defeating certain [mobs](mobs.md), such as the [Coconut Crab](coconut-crab.md) or [Tunnel Bear](tunnel-bear.md).
@@ -69,7 +69,7 @@ Total required for all single-purchase items: 275 **Mega Smoothies**
 <td><div style="text-align: center;">10
 </div></td>
 <td><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>10 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
-<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>100 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>100 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Honeysuckle" height="25" src="img/Honeysuckle.png" width="25"/>1,000 <a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a>
 </p>
 </td>
@@ -187,7 +187,7 @@ Total required for all single-purchase items: 275 **Mega Smoothies**
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -207,7 +207,7 @@ Total required for all single-purchase items: 275 **Mega Smoothies**
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials

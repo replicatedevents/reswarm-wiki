@@ -9,7 +9,7 @@ tags: ["Beesmas", "Locations", "Machines", "Summoner", "Beesmas Decorations"]
 
 The **Naughty List** is a recurring Beesmas machine that is unlocked after completing [Silly Bee](silly-bee.md)'s Beesmas quest.
 
-It is located on top of the [30 Bee Gate](bear-gate.md), between [Night Memory Match](memory-match.md) and Silly Bee. When used, a voiceline of presumably Silly Bee saying "*Naughty Naughty Naughty"* will play server wide, and a lump of coal will fall onto each player in the server, which deals lethal damage if the player does not move out of the way. The falling coal is similar to [Coconut Crab](coconut-crab.md)'s *Coconut Attack*. If a player is killed by the falling coal, the player receives a [Lump Of Coal](lump-of-coal.md) [Beequip](beequip.md) and the [Beesmas Repentance buff](buffs-debuffs.md#Buffs) for 2 hours. Players can use the Naughty List every 8 hours.
+It is located on top of the [30 Bee Gate](bear-gate.md), between [Night Memory Match](memory-match.md) and Silly Bee. When used, a voiceline of presumably Silly Bee saying "*Naughty Naughty Naughty"* will play server wide, and a lump of coal will fall onto each player in the server, which deals lethal damage if the player does not move out of the way. The falling coal is similar to [Coconut Crab](coconut-crab.md)'s *Coconut Attack*. If a player is killed by the falling coal, the player receives a [Lump Of Coal](lump-of-coal.md) [Beequip](beequip.md) and the [Beesmas Repentance buff](buffs-debuffs.md#buffs) for 2 hours. Players can use the Naughty List every 8 hours.
 
 If a player attempts to use it without completing Silly Bee's quest, the pop up will read: There aren't any names on the Naughty List. That can't be right...
 
