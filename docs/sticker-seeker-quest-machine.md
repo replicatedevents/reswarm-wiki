@@ -33,7 +33,7 @@ The only quest it can give is **🔎 Sticker-Seeker: Rank *X***, where *X* repre
 
 2 requirements will always show up in this quest, along with many other requirements:
 
-* finding a number of [Seeker Stickers](sticker.md#Seeker_Stickers) hidden around the map,
+* finding a number of [Seeker Stickers](sticker.md#seeker-stickers) hidden around the map,
 * and collecting pollen with the [Sticker-Seeker](sticker-seeker.md).
 
 ### Seeker Stickers requirement
@@ -379,7 +379,7 @@ The sticker reward is chosen based on the following process:
 * Every attainable sticker is added to a pool. Then, stickers are removed from the pool if:
   * the player has not satisfied the sticker's minimum quest rank requirement,
   * the sticker is guaranteed because the player has reached a milestone,
-  * or the sticker cannot be obtained because of [the player's spread ID](sticker.md#Player_Spread).
+  * or the sticker cannot be obtained because of [the player's spread ID](sticker.md#player-spread).
 * Every sticker remaining in the pool is given a range of weight values. The weight values are given below:
 
 *Note: If multiple stickers are listed, only 1 of them can be attained at a time based on the player's spread ID.*   
@@ -1299,22 +1299,22 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>25
 </td>
-<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
+<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
 </td></tr>
 <tr>
 <td>50
 </td>
-<td><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<td><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>75
 </td>
-<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>100
 </td>
-<td><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
+<td><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
 </td></tr>
 <tr>
 <td>110
@@ -1324,12 +1324,12 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>150
 </td>
-<td><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
+<td><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>200
 </td>
-<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
+<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>210
@@ -1339,7 +1339,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>300
 </td>
-<td><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td>310
@@ -1349,7 +1349,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>400
 </td>
-<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
+<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
 </td></tr>
 <tr>
 <td>410
@@ -1359,7 +1359,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>500
 </td>
-<td><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
+<td><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#blessed-mythic-egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
 </td></tr>
 <tr>
 <td>510
@@ -1369,7 +1369,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>600
 </td>
-<td><img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Eggs</span></a>
+<td><img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>3 <a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Eggs</span></a>
 </td></tr>
 <tr>
 <td>610
@@ -1379,22 +1379,22 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>700
 </td>
-<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Eggs</span></a>
+<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>3 <a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Eggs</span></a>
 </td></tr>
 <tr>
 <td>800
 </td>
-<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Eggs</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>3 <a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Eggs</span></a>
 </td></tr>
 <tr>
 <td>900
 </td>
-<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>3 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Eggs</span></a>
+<td><img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>3 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Eggs</span></a>
 </td></tr>
 <tr>
 <td>1000
 </td>
-<td><img alt="Blessed Mythic Egg" height="25" src="img/Gifted_Mythic_Egg.png" width="25"/>3 <a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Eggs</span></a>
+<td><img alt="Blessed Mythic Egg" height="25" src="img/Gifted_Mythic_Egg.png" width="25"/>3 <a href="egg.html#blessed-mythic-egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Eggs</span></a>
 </td></tr></tbody></table>
 
 ### Sticker Stash Milestones
@@ -1513,7 +1513,7 @@ All known quest milestones are shown in the tables below.
 
 ### Sticker Milestones
 
-*The game chooses which sticker to give the player based on their spread ID. For more information, visit the [linked section](sticker.md#Player_Spread).*
+*The game chooses which sticker to give the player based on their spread ID. For more information, visit the [linked section](sticker.md#player-spread).*
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -1524,7 +1524,7 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>20
 </td>
-<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-doodle-s-sticker color-template-background-clip">Doodle S Sticker</span></a> OR <img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-tough-potato-sticker color-template-background-clip">Tough Potato Sticker</span></a>
+<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-doodle-s-sticker color-template-background-clip">Doodle S Sticker</span></a> OR <img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-tough-potato-sticker color-template-background-clip">Tough Potato Sticker</span></a>
 </td></tr>
 <tr>
 <td>40
@@ -1564,17 +1564,17 @@ All known quest milestones are shown in the tables below.
 <tr>
 <td>250
 </td>
-<td><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a>
+<td><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a>
 </td></tr>
 <tr>
 <td>350
 </td>
-<td><img alt="Basic Green Hive Skin" height="35" src="img/Basic_Green_Hive_Skin.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-green-hive-skin color-template-background-clip">Basic Green Hive Skin</span></a> OR <img alt="Basic Pink Hive Skin" height="35" src="img/Basic_Pink_Hive_Skin.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-pink-hive-skin color-template-background-clip">Basic Pink Hive Skin</span></a>
+<td><img alt="Basic Green Hive Skin" height="35" src="img/Basic_Green_Hive_Skin.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-basic-green-hive-skin color-template-background-clip">Basic Green Hive Skin</span></a> OR <img alt="Basic Pink Hive Skin" height="35" src="img/Basic_Pink_Hive_Skin.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-basic-pink-hive-skin color-template-background-clip">Basic Pink Hive Skin</span></a>
 </td></tr>
 <tr>
 <td>450
 </td>
-<td><img alt="Basic White Hive Skin" height="35" src="img/Basic_White_Hive_Skin.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-white-hive-skin color-template-background-clip">Basic White Hive Skin</span></a> OR <img alt="Basic Black Hive Skin" height="35" src="img/Basic_Black_Hive_Skin.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-black-hive-skin color-template-background-clip">Basic Black Hive Skin</span></a>
+<td><img alt="Basic White Hive Skin" height="35" src="img/Basic_White_Hive_Skin.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-basic-white-hive-skin color-template-background-clip">Basic White Hive Skin</span></a> OR <img alt="Basic Black Hive Skin" height="35" src="img/Basic_Black_Hive_Skin.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-basic-black-hive-skin color-template-background-clip">Basic Black Hive Skin</span></a>
 </td></tr></tbody></table>
 
 ## Trivia
@@ -1633,5 +1633,5 @@ Your Sticker-Seeker quest is in progress… (if you have not yet completed the q
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

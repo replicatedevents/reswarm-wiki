@@ -40,13 +40,13 @@ Jolted Bee likes the [Spider Field](spider-field.md) and the [Pineapple Patch](p
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 80 [Honey](honey.md) in 2 seconds.
-* +40% [Movespeed](stats.md#Speed), +50% [Convert Speed](system-page.md#Convert_Rate), +1 [Attack](stats.md#Attack), -50% [Sleep Time](stats.md#Energy).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.1 [White Pollen](system-page.md#White_Pollen).
+* +40% [Movespeed](stats.md#speed), +50% [Convert Speed](system-page.md#convert-rate), +1 [Attack](stats.md#attack), -50% [Sleep Time](stats.md#energy).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.1 [White Pollen](system-page.md#white-pollen).
 
 ### Abilities
 
-* <img alt="Swiftness" src="img/Haste.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Swiftness](ability-tokens.md#Haste)** Grants +10% [Player Movespeed](system-page.md#Movespeed) for 20 seconds. Stacks up to 10 times.
-* <img alt="Token Magnet" src="img/Token_Link.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Token Magnet](ability-tokens.md#Token_Link)** Collects all other [Ability Tokens](ability-tokens.md), granting 25 [Honey](honey.md) (+10 per lvl) per token collected.
+* <img alt="Swiftness" src="img/Haste.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Swiftness](ability-tokens.md#swiftness)** Grants +10% [Player Movespeed](system-page.md#movespeed) for 20 seconds. Stacks up to 10 times.
+* <img alt="Token Magnet" src="img/Token_Link.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Token Magnet](ability-tokens.md#token-magnet)** Collects all other [Ability Tokens](ability-tokens.md), granting 25 [Honey](honey.md) (+10 per lvl) per token collected.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -308,23 +308,23 @@ Jolted Bee likes the [Spider Field](spider-field.md) and the [Pineapple Patch](p
 </td><td>Base Probability
 </td><td>Probability of getting a particular epic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>2.5%
 </td><td>0.22727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>30%
 </td><td>2.72727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>79%
 </td><td>7.18182%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -353,7 +353,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Jolted Bee requires less sleep than other bees, the only bee to have this trait.
 * Jolted Bee and [Melody Bee](melody-bee.md) have the same skin pattern.
 * Jolted Bee is the fastest bee to wake up from sleeping.
-* Jolted Bee used to have the [Pollen Blast ability](ability-tokens.md#Bomb), but it was replaced by Token Magnet.
+* Jolted Bee used to have the [Pollen Blast ability](ability-tokens.md#blast), but it was replaced by Token Magnet.
 * This is the only blessed bee to not have tinted wings.
 
 <table class="mw-collapsible mw-collapsed NavTable">

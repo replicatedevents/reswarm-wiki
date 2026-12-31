@@ -35,12 +35,12 @@ The interior contains the Fastest Crab Slayers Leaderboard, the [Coconut Dispens
 <td>Kick around Coconuts with this pair of clunky kicks for a surge of speed.
 <ul><li>+15% Pollen</li>
 <li>x1.15 <a href="coconut-field.html">Coconut Field</a> Pollen</li>
-<li>+25% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
+<li>+25% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
 <li>+2 <a href="bee-attack.html">Bee Attack</a></li>
-<li>+7 <a href="system-page.html#Movespeed">Movespeed</a></li>
-<li>+22 <a href="system-page.html#Jump_Power">Jump Power</a></li>
+<li>+7 <a href="system-page.html#movespeed">Movespeed</a></li>
+<li>+22 <a href="system-page.html#jump-power">Jump Power</a></li>
 <li>+14 <a href="movement-collection.html">Movement Collection</a></li>
-<li><a href="passive-abilities.html#Coconut_Haste">+Passive: Coconut Rush</a></li></ul>
+<li><a href="passive-abilities.html#coconut-rush">+Passive: Coconut Rush</a></li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Coconut Delight Canister" data-image-key="Coconut_Canister.png" data-image-name="Coconut Canister.png" data-relevant="1" height="80" src="img/Coconut_Canister.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="coconut-delight-canister.html">Coconut Delight Canister</a></div>
@@ -56,13 +56,13 @@ The interior contains the Fastest Crab Slayers Leaderboard, the [Coconut Dispens
 <td>A back-mounted coconut that protects you during emergencies.
 <ul><li>+10,000,000 Capacity</li>
 <li>x1.25 <a href="capacity.html">Capacity</a></li>
-<li>+400% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<li>+400% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>x1.5 Conversion Rate At Hive</li>
-<li>+10% <a href="system-page.html#Instant_Conversion">Instant Conversion</a></li>
-<li>+10% <a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a></li>
-<li>+100% <a href="system-page.html#White_Pollen">White Pollen</a></li>
-<li><a href="passive-abilities.html#Emergency_Coconut_Shield">+Passive: Coconut Guard</a></li>
-<li><a href="passive-abilities.html#Inspire_Coconuts">+Passive: Rally Coconuts</a></li></ul>
+<li>+10% <a href="system-page.html#instant-conversion">Instant Conversion</a></li>
+<li>+10% <a href="system-page.html#instant-white-conversion">Instant White Conversion</a></li>
+<li>+100% <a href="system-page.html#white-pollen">White Pollen</a></li>
+<li><a href="passive-abilities.html#coconut-guard">+Passive: Coconut Guard</a></li>
+<li><a href="passive-abilities.html#rally-coconuts">+Passive: Rally Coconuts</a></li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Tropic Husk Girdle" data-image-key="Coconut_Belt.png" data-image-name="Coconut Belt.png" data-relevant="1" height="80" src="img/Coconut_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="tropic-husk-girdle.html">Tropic Husk Girdle</a></div>
@@ -79,14 +79,14 @@ The interior contains the Fastest Crab Slayers Leaderboard, the [Coconut Dispens
 <td>This cumberbund creates Kickup Coconuts that can be juggled for massive boosts!
 <ul><li>+350,000 Capacity</li>
 <li>+75% Capacity</li>
-<li>+120 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
-<li>+102% <a href="system-page.html#Loot_Luck">Loot Luck</a></li>
+<li>+120 <a href="system-page.html#convert-amount">Convert Amount</a></li>
+<li>+102% <a href="system-page.html#loot-luck">Loot Luck</a></li>
 <li>+100% Honey From Tokens</li>
 <li>x1.1 <a href="coconut-field.html">Coconut Field</a> Pollen</li>
 <li>+10% Blessed Bee Pollen</li>
-<li>+1 <a href="system-page.html#Bee_Attack">Bee Attack</a></li>
-<li><a href="passive-abilities.html#Petal_Storm">+Passive: Petal Barrage (Needs Blossom Weaver's Sash)</a></li>
-<li><a href="passive-abilities.html#Combo_Coconuts">+Passive: Kickup Coconuts</a></li></ul>
+<li>+1 <a href="system-page.html#bee-attack">Bee Attack</a></li>
+<li><a href="passive-abilities.html#petal-barrage">+Passive: Petal Barrage (Needs Blossom Weaver's Sash)</a></li>
+<li><a href="passive-abilities.html#kickup-coconuts">+Passive: Kickup Coconuts</a></li></ul>
 </td></tr></tbody></table>
 
 ## Trivia
@@ -94,7 +94,7 @@ The interior contains the Fastest Crab Slayers Leaderboard, the [Coconut Dispens
 * If the player is in the Coconut Cave when the Coconut Crab respawns, they will be teleported the same way if they tried to bypass a gate without meeting the requirements. The teleport area also encompasses the roof of the cave. This can be avoided by going into the hole above the Coconut Dispenser.
 * There is a hole above the Coconut Dispenser that leads to a tunnel containing 4 tokens: one [enzyme](catalyst.md), 5 [tickets](ticket.md), 5 [candy beans](candy-beans.md), and a [Robo Pass](robo-pass.md).
 * This is the only shop that is guarded by a mob.
-* This shop, [M0U23’s Shop](m0u23-s-shop.md), [Ticket Tent](ticket-tent.md), and Madame Velvet’s Shop are the only shops that do not play the [vendor](music.md#Vendor) soundtrack.
+* This shop, [M0U23’s Shop](m0u23-s-shop.md), [Ticket Tent](ticket-tent.md), and Madame Velvet’s Shop are the only shops that do not play the [vendor](music.md) soundtrack.
 * If the player looks through the cave with the [Grandmaster's Dipper](grandmaster-s-dipper.md) or through the [Mother-O-Pearl](mother-o-pearl.md), they can see the interior of the cave without having to go in.
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -139,5 +139,5 @@ The interior contains the Fastest Crab Slayers Leaderboard, the [Coconut Dispens
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

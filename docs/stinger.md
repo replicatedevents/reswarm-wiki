@@ -20,7 +20,7 @@ None
 ## Ways to Obtain
 
 * Defeating [Rogue Spiked Bee](rogue-spiked-bee.md) always grants stingers. The number of stingers dropped depends on the Rogue Spiked Bee's level, and whether it is blessed or not.
-* A rare drop from a [Fury Aphid](aphid.md#Rage_Aphid), [Armored Aphid](aphid.md#Armored_Aphid), [scorpion](scorpion.md), or [spider](spider.md).
+* A rare drop from a [Fury Aphid](aphid.md#fury-aphid), [Armored Aphid](aphid.md#armored-aphid), [scorpion](scorpion.md), or [spider](spider.md).
 * As a Stack Reward for adding certain [Stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):
   * Flying Valor Bee rewards 3 **Stingers**.
   * Walking Stick Nymph rewards 3 **Stingers**.
@@ -38,7 +38,7 @@ None
 * A rare drop from [leaves](leaves.md) in the [Cactus Field](cactus-field.md).
 * Shivering certain [badges](badges.md) in the [Wind Shrine](wind-shrine.md) by donating certain items (Battle, Clover, Spider, Cactus, and Rose badge rewards Stinger + other stuff).
 * Completing certain [quests](quests.md) ([Honey Bear](honey-bear.md), [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), and [Mrs. Petalita](mrs-petalita.md)).
-* Winning it from the [Mega](memory-match.md#Mega_Memory_Match), [Night](memory-match.md#Night_Memory_Match) or [Extreme](memory-match.md#Extreme_Memory_Match) [Memory Matches](memory-match.md).
+* Winning it from the [Mega](memory-match.md#mega-memory-match), [Night](memory-match.md#night-memory-match) or [Extreme](memory-match.md#extreme-memory-match) [Memory Matches](memory-match.md).
 * Very rarely, as a [Cub Buddy](cub-buddy.md) gift.
 * As a drop from [planters](planter.md) harvested in the [Cactus Field](cactus-field.md) or [Rose Field](rose-field.md).
 * Fully growing a [Crimson Crackpot](crimson-crackpot.md) in the [Clover Field](clover-field.md), [Spider Field](spider-field.md) and [Cactus Field](cactus-field.md) consecutively rewards 10 **Stingers** (2 weeks cooldown).
@@ -267,7 +267,7 @@ Total required for all single-purchase items: 1,297 **Stingers**
 ## Trivia
 
 * The old hotkey for stingers, 'U', was removed a few days after the 2018-09-10 update because people were repeatedly unintentionally using them.
-* 3 stingers are used to activate the [Supreme Star Amulet](star-amulet.md) passive, "[Star Blade](passive-abilities.md#Star_Saw)". The passive also refunds 1 stinger.
+* 3 stingers are used to activate the [Supreme Star Amulet](star-amulet.md) passive, "[Star Blade](passive-abilities.md#star-blade)". The passive also refunds 1 stinger.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>
@@ -288,7 +288,7 @@ Total required for all single-purchase items: 1,297 **Stingers**
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <strong class="mw-selflink selflink">Stinger</strong> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <strong class="mw-selflink selflink">Stinger</strong> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -308,7 +308,7 @@ Total required for all single-purchase items: 1,297 **Stingers**
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -335,7 +335,7 @@ Total required for all single-purchase items: 1,297 **Stingers**
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

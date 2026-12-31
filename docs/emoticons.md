@@ -7,7 +7,7 @@ tags: ["Mechanics"]
 
 ![Emoticon](img/Emoticon_Happy.png){ align=right width=120 }
 
-**Emoticons** are a mechanic for showing a bee's mood. The mood can affect how much [bond](bond.md) a [bee](bees.md) gets when it collects [pollen](pollen.md)[1], bee movespeed[1], and can even enable some bees to find certain [stickers](sticker.md) when collecting. It does not affect other [stats](stats.md), such as [pollen collection rate](stats.md#Gather_Amount) or [honey conversion speed](stats.md#Production_Amount).
+**Emoticons** are a mechanic for showing a bee's mood. The mood can affect how much [bond](bond.md) a [bee](bees.md) gets when it collects [pollen](pollen.md)[1], bee movespeed[1], and can even enable some bees to find certain [stickers](sticker.md) when collecting. It does not affect other [stats](stats.md), such as [pollen collection rate](stats.md#gather-amount) or [honey conversion speed](stats.md#production-amount).
 
 ## Bee Moods
 

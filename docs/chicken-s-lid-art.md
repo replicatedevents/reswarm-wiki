@@ -17,7 +17,7 @@ Datamined information: The probability of getting every item and bee. — Decemb
 
 **Chicken's Lid Art**, or **Yard Art** is a Beesmas decoration which is unlocked after completing [Chicken's](chicken.md) Yard Art [quest](quests.md).
 
-The art is located past the [Bear Gate](bear-gate.md) next to Chicken. Its cooldown is 8 hours. When activated, the player receives 3 [temporary bees](bees.md#Summoned_Bees), an assortment of items, and a Wander Star is activated.
+The art is located past the [Bear Gate](bear-gate.md) next to Chicken. Its cooldown is 8 hours. When activated, the player receives 3 [temporary bees](bees.md#summoned-bees), an assortment of items, and a Wander Star is activated.
 
 If a player attempts to use the Lid Art before completing Chicken's quest, it displays the message: This art is missing something... It's not very impactful.
 
@@ -56,7 +56,7 @@ After completing Chicken's Yard Art quest, [Newborn Bee](newborn-bee.md), wearin
 <li><img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>10 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> (~29.63%)</li>
 <li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>1 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (~9.88%)</li>
 <li><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a> (~9.88%)</li>
-<li><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (~0.99%)</li>
+<li><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (~0.99%)</li>
 <li><img alt="Toy Horn" height="25" src="img/Toy_Horn.png" width="25"/>1 <a href="toy-horn.html"><span class="color-template color-template-toy-horn color-template-background-clip">Toy Horn</span></a> (~0.1%)</li>
 <li><img alt="Paper Angel" height="25" src="img/Paper_Angel.png" width="25"/>1 <a href="paper-angel.html"><span class="color-template color-template-paper-angel color-template-background-clip">Paper Angel</span></a> (~0.1%)</li>
 <li><img alt="Box-O-Frogs" height="25" src="img/Box-O-Frogs.png" width="25"/>1 <a href="box-o-frogs.html"><span class="color-template color-template-box-o-frogs color-template-background-clip">Box-O-Frogs</span></a> (~0.04%)</li>
@@ -89,7 +89,7 @@ After completing Chicken's Yard Art quest, [Newborn Bee](newborn-bee.md), wearin
 
 ### Wander Star
 
-* A [Wander Star](passive-abilities.md#Guiding_Star) is summoned on 1 of the 5 fields the player has collected the least pollen from.
+* A [Wander Star](passive-abilities.md#wander-star) is summoned on 1 of the 5 fields the player has collected the least pollen from.
 
 ## Trivia
 
@@ -102,4 +102,4 @@ After completing Chicken's Yard Art quest, [Newborn Bee](newborn-bee.md), wearin
 * Having a Azure Bee from the Lid Art with Scarlet Bee in your hive also activates both a red and blue chain.
 * [Bees](bees.md) summoned by Chicken's Lid Art are able to attack the mobs the player's actual bees are attacking. However, they cannot convert at the [hive](hive.md).
 * Bees summoned by the Lid Art in 2020 may also have been blessed. It is unknown whether they granted a hive bonus or not.
-* This is the only way to summon a Wander Star without a [Supreme](star-amulet.md#Supreme_Star_Amulet) or [Diamond](star-amulet.md#Diamond_Star_Amulet) Star Amulet with the respective passive.
+* This is the only way to summon a Wander Star without a [Supreme](star-amulet.md) or [Diamond](star-amulet.md) Star Amulet with the respective passive.

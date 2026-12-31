@@ -7,7 +7,7 @@ tags: ["Amulet", "Stick Bug Challenge", "Accessories"]
 
 The **Stick Bug Amulet** is an [amulet](amulet.md) that can be obtained from the [Stick Bug Challenge](stick-bug-challenge.md). In order to obtain these amulets, the player will need to get [Stick Bug](stick-bug.md) to a certain level as well as reach a certain score during the Stick Bug Challenge.
 
-The amulets grant buffs to the owner and always increase [capacity](capacity.md), [convert rate](system-page.md#Convert_Rate) and [Tool Pollen](system-page.md#Tool_Pollen) as they go up a tier. Higher tier amulets grant more and better buffs.
+The amulets grant buffs to the owner and always increase [capacity](capacity.md), [convert rate](system-page.md#convert-rate) and [Tool Pollen](system-page.md#tool-pollen) as they go up a tier. Higher tier amulets grant more and better buffs.
 
 The amulet's quality is worked out per tier. It rises linearly from that tier's minimum score to the next tier's score, so it starts again from 0 at each tier. The "next" scores are 8M for Bronze, 20M for Silver, 50M for Gold, 150M for Diamond and 3B for Supreme. For example, a Silver amulet at 14M score has quality (14M − 8M) / (20M − 8M) = 0.5.
 
@@ -49,7 +49,7 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 
 ## Possible Buffs
 
-*For more information on how amulets generate, see [Amulet#Generation](amulet.md#Generation).*
+*For more information on how amulets generate, see [Amulet#Generation](amulet.md#generation).*
 
 *Stats in a "Select N" group are drawn evenly without repeats, so each one has an N in M chance. "Separate chance roll" means the stat only appears if an extra chance roll succeeds. "Low values more likely" means high values of that stat are rarer.*
 
@@ -73,7 +73,7 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+25,000 - +100,000<br/>Intervals of 25,000
 </td>
@@ -82,7 +82,7 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.05 - x1.1<br/>Intervals of 0.01
 </td>
@@ -91,7 +91,7 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+1% - +4%<br/>Intervals of 1%
 </td>
@@ -100,14 +100,14 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 <tr>
 <td rowspan="2">Select at most 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>1% (50% pick, then 2% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1
 </td>
@@ -116,28 +116,28 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+1% - +3%<br/>Intervals of 1%
 </td>
@@ -146,49 +146,49 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 <tr>
 <td rowspan="6">Select 1
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+20% - +40%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+3% - +5%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+5% - +8%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr></tbody></table>
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md#Bronze_Stick_Bug_Amulet).
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md).
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -2060,7 +2060,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+100,000 - +150,000<br/>Intervals of 25,000
 </td>
@@ -2069,7 +2069,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.1 - x1.15<br/>Intervals of 0.01
 </td>
@@ -2078,7 +2078,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+5% - +10%<br/>Intervals of 1%
 </td>
@@ -2094,7 +2094,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>16.6667% (50% pick, then 33.3% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+2% - +3%<br/>Intervals of 1%
 </td>
@@ -2103,14 +2103,14 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="2">Select at most 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>5% (50% pick, then 10% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1
 </td>
@@ -2119,28 +2119,28 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+3% - +5%<br/>Intervals of 1%
 </td>
@@ -2149,49 +2149,49 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="6">Select 1
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+41% - +60%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+5% - +7%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+8% - +12%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr></tbody></table>
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md#Silver_Stick_Bug_Amulet).
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md).
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -4106,7 +4106,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+150,000 - +200,000<br/>Intervals of 25,000
 </td>
@@ -4115,7 +4115,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.15 - x1.2<br/>Intervals of 0.01
 </td>
@@ -4124,7 +4124,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
@@ -4140,14 +4140,14 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+4% - +6%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td><a href="system-page.html#bee-attack">Bee Attack</a>
 </td>
 <td>+1
 </td>
@@ -4156,28 +4156,28 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="4">Select at most 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>8.3333% (25% pick, then 33.3% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>8.3333% (25% pick, then 33.3% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1 - +2<br/>Intervals of 1
 </td>
 <td>2.5% (25% pick, then 10% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1 - +2<br/>Intervals of 1
 </td>
@@ -4186,28 +4186,28 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+5% - +8%<br/>Intervals of 1%
 </td>
@@ -4216,49 +4216,49 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="6">Select 1
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+61% - +80%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+7% - +9%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+12% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr></tbody></table>
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md#Gold_Stick_Bug_Amulet).
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md).
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -7295,7 +7295,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+200,000 - +300,000<br/>Intervals of 25,000<br/>Low values more likely (bias 3:1)
 </td>
@@ -7304,7 +7304,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.2 - x1.25<br/>Intervals of 0.01
 </td>
@@ -7313,7 +7313,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
@@ -7329,14 +7329,14 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+8% - +15%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td><a href="system-page.html#bee-attack">Bee Attack</a>
 </td>
 <td>+1
 </td>
@@ -7345,28 +7345,28 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+2
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+2
 </td>
@@ -7375,28 +7375,28 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+8% - +10%<br/>Intervals of 1%
 </td>
@@ -7405,49 +7405,49 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="6">Select 1
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+81% - +100%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+9% - +10%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+15%
 </td>
 <td>16.6667%
 </td></tr></tbody></table>
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md#Diamond_Stick_Bug_Amulet).
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md).
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -10306,7 +10306,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+500,000 - +750,000<br/>Intervals of 25,000<br/>Low values more likely (bias 3:1)
 </td>
@@ -10315,7 +10315,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.35 - x1.5<br/>Intervals of 0.01
 </td>
@@ -10324,7 +10324,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+30% - +40%<br/>Intervals of 1%
 </td>
@@ -10340,14 +10340,14 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+25% - +40%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td><a href="system-page.html#bee-attack">Bee Attack</a>
 </td>
 <td>+2 - +3<br/>Intervals of 1
 </td>
@@ -10356,14 +10356,14 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="2">Select 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+3 - +4<br/>Intervals of 1
 </td>
 <td>50%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+3 - +4<br/>Intervals of 1
 </td>
@@ -10372,28 +10372,28 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+18% - +25%<br/>Intervals of 1%
 </td>
@@ -10402,42 +10402,42 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <td rowspan="6">Select 2
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+150% - +200%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+18% - +25%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+30% - +40%<br/>Intervals of 1%
 </td>
@@ -10473,7 +10473,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -10493,7 +10493,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -10520,7 +10520,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

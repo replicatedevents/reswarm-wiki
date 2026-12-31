@@ -40,12 +40,12 @@ Observant Bee likes the [Clover Field](clover-field.md) and the [Mountain Top Fi
 
 * Collects 13 [pollen](pollen.md) in 4 seconds.
 * Makes 160 [honey](honey.md) in 4 seconds.
-* +80 [convert amount](system-page.md#Convert_Amount), +3 [gather amount](stats.md#Gather_Amount), +5% [Critical Chance](critical-hits.md).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +25% [Critical Power](system-page.md#Critical_Power).
+* +80 [convert amount](system-page.md#convert-amount), +3 [gather amount](stats.md#gather-amount), +5% [Critical Chance](critical-hits.md).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +25% [Critical Power](system-page.md#critical-power).
 
 ### Abilities
 
-* <img alt="Keen Eye" src="img/Focus.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Keen Eye](ability-tokens.md#Focus)** Grants +3% [Critical Chance](system-page.md#Critical_Chance) for 20 seconds. Stacks up to 10 times. [Critical Hits](critical-hits.md) increase pollen and damage by 100%.
+* <img alt="Keen Eye" src="img/Focus.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Keen Eye](ability-tokens.md#keen-eye)** Grants +3% [Critical Chance](system-page.md#critical-chance) for 20 seconds. Stacks up to 10 times. [Critical Hits](critical-hits.md) increase pollen and damage by 100%.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -307,23 +307,23 @@ Observant Bee likes the [Clover Field](clover-field.md) and the [Mountain Top Fi
 </td><td>Base Probability
 </td><td>Probability of getting a particular rare bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>10%
 </td><td>1.11111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>64.9%
 </td><td>7.21111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -348,7 +348,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 ## Trivia
 
 * Observant Bee was the "oldest designed character",[1] not necessarily in the form of a bee. It had the signature eyes, was green, and had two little legs.[2]
-* Observant Bee was the first [bee](bees.md) to have a [royal serum](royal-serum.md#Royal_Jelly_Variant) only turning a bee into it. The jelly was obtainable by using the [code](codes.md), 'ThoseEyes' (expired).
+* Observant Bee was the first [bee](bees.md) to have a [royal serum](royal-serum.md#specific-bee-serum-variants) only turning a bee into it. The jelly was obtainable by using the [code](codes.md), 'ThoseEyes' (expired).
 * The [Observant Pauldron](observant-pauldron.md), which can be bought in the [Pro Shop](pro-shop.md), has a special design, name, and stats dedicated to Observant Bee.
 * Observant Bee used to have the same blessed hive bonus as [Calico Bee](calico-bee.md) before the nerf on 2021-12-26 update
 * Observant Bee was one of the first bees that were added to the game in an update, along with [Marshal Bee](marshal-bee.md), [Melody Bee](melody-bee.md), and [Electron Bee](electron-bee.md).

@@ -35,10 +35,10 @@ The **Grandmaster's Backpack** is a [bag](bags.md) that can be purchased in the 
 ## Stats
 
 * +6,000,000 Capacity.
-* +250% [Convert Rate](system-page.md#Convert_Rate).
+* +250% [Convert Rate](system-page.md#convert-rate).
 * x1.25 Convert Rate at Hive.
 * +10% [Instant Conversion](instant-conversion.md).
-* +50% [White Pollen](system-page.md#White_Pollen).
+* +50% [White Pollen](system-page.md#white-pollen).
 
 ## Trivia
 

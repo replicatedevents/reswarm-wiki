@@ -17,7 +17,7 @@ Datamined information: The probabilty of getting a certain mutation, and the pro
 
 **Mutations** are a [mechanic](mechanics.md) that buffs the [stats](stats.md) of certain [bees](bees.md) in the player's [hive](hive.md). Mutated bees have a different colored [level](bond.md) number in their [hive slot](hive-slot.md) and on their wings than the standard white, respective to what stat it's mutated with. A mutated bee can become temporarily [radioactive](radiation.md), and the radiation can spread to neighboring bees in the hive.
 
-Every time the player feeds a bee a [sourberry](sourberry.md), it has a 0.1% chance to get a random mutation. [Royal Serums](royal-serum.md) and [Blessed Serums](royal-serum.md#Star_Jelly) has a 0.02% chance of turning a bee into a mutated bee. [Atomic sweets](mutation-sweet.md) guarantee a mutation when fed to a bee, regardless of whether it is radioactive or not.
+Every time the player feeds a bee a [sourberry](sourberry.md), it has a 0.1% chance to get a random mutation. [Royal Serums](royal-serum.md) and [Blessed Serums](royal-serum.md#blessed-serum) has a 0.02% chance of turning a bee into a mutated bee. [Atomic sweets](mutation-sweet.md) guarantee a mutation when fed to a bee, regardless of whether it is radioactive or not.
 
 If the bee is radioactive:
 
@@ -48,7 +48,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <th>Color
 </th></tr>
 <tr>
-<td>%<a href="system-page.html#Convert_Amount"><span class="color-template color-template-convert-amount">Convert Amount</span></a>
+<td>%<a href="system-page.html#convert-amount"><span class="color-template color-template-convert-amount">Convert Amount</span></a>
 </td>
 <td>17.2414%
 </td>
@@ -59,7 +59,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#feca41">#feca41</span><br/>Orange
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Convert_Amount"><span class="color-template color-template-convert-amount">Convert Amount</span></a>
+<td>+<a href="system-page.html#convert-amount"><span class="color-template color-template-convert-amount">Convert Amount</span></a>
 </td>
 <td>8.6207%
 </td>
@@ -70,7 +70,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#feca41">#feca41</span><br/>Orange
 </td></tr>
 <tr>
-<td>%<a href="system-page.html#Bee_Attack"><span class="color-template color-template-bee-attack">Attack</span></a>
+<td>%<a href="system-page.html#bee-attack"><span class="color-template color-template-bee-attack">Attack</span></a>
 </td>
 <td>17.2414%
 </td>
@@ -81,7 +81,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#e83a36">#e83a36</span><br/>Red
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Bee_Attack"><span class="color-template color-template-bee-attack">Attack</span></a>
+<td>+<a href="system-page.html#bee-attack"><span class="color-template color-template-bee-attack">Attack</span></a>
 </td>
 <td>4.3103%
 </td>
@@ -92,7 +92,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#e83a36">#e83a36</span><br/>Red
 </td></tr>
 <tr>
-<td>%<a href="system-page.html#Gather_Total"><span class="color-template color-template-gather-amount">Gather Amount</span></a>
+<td>%<a href="system-page.html#gather-total"><span class="color-template color-template-gather-amount">Gather Amount</span></a>
 </td>
 <td>17.2414%
 </td>
@@ -103,7 +103,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#ceff80">#ceff80</span><br/>Light Green
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Gather_Total"><span class="color-template color-template-gather-amount">Gather Amount</span></a>
+<td>+<a href="system-page.html#gather-total"><span class="color-template color-template-gather-amount">Gather Amount</span></a>
 </td>
 <td>8.6207%
 </td>
@@ -125,7 +125,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#ac8c58">#ac8c58</span><br/>Brown
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Instant_Conversion"><span class="color-template color-template-instant-conversion">Instant Conversion</span></a>
+<td>+<a href="system-page.html#instant-conversion"><span class="color-template color-template-instant-conversion">Instant Conversion</span></a>
 </td>
 <td>4.3103%
 </td>
@@ -136,7 +136,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#f3fe1e">#f3fe1e</span><br/>Yellow
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Movespeed"><span class="color-template color-template-movespeed">Movespeed</span></a>
+<td>+<a href="system-page.html#movespeed"><span class="color-template color-template-movespeed">Movespeed</span></a>
 </td>
 <td>1.7241%
 </td>
@@ -147,7 +147,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#4fb8f0">#4fb8f0</span><br/>Dark Cyan
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Critical_Chance"><span class="color-template color-template-critical-chance">Critical Chance</span></a>
+<td>+<a href="system-page.html#critical-chance"><span class="color-template color-template-critical-chance">Critical Chance</span></a>
 </td>
 <td>1.7241%
 </td>
@@ -158,7 +158,7 @@ Mutations are separate from every other modifiers in the game, meaning that:
 <td><span style="color:#47cf72">#47cf72</span><br/>Green
 </td></tr>
 <tr>
-<td>%<a href="system-page.html#Bee_Ability_Rate"><span class="color-template color-template-bee-ability-rate">Ability Rate</span></a>
+<td>%<a href="system-page.html#bee-ability-rate"><span class="color-template color-template-bee-ability-rate">Ability Rate</span></a>
 </td>
 <td>1.7241%
 </td>
@@ -203,7 +203,7 @@ Show/hide table
 <th>Interval
 </th></tr>
 <tr>
-<td>%<a href="system-page.html#Convert_Amount"><span class="color-template color-template-convert-amount">Convert Amount</span></a>
+<td>%<a href="system-page.html#convert-amount"><span class="color-template color-template-convert-amount">Convert Amount</span></a>
 </td>
 <td>10%
 </td>
@@ -214,7 +214,7 @@ Show/hide table
 <td>1%
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Convert_Amount"><span class="color-template color-template-convert-amount">Convert Amount</span></a>
+<td>+<a href="system-page.html#convert-amount"><span class="color-template color-template-convert-amount">Convert Amount</span></a>
 </td>
 <td>20
 </td>
@@ -225,7 +225,7 @@ Show/hide table
 <td>1
 </td></tr>
 <tr>
-<td>%<a href="system-page.html#Bee_Attack"><span class="color-template color-template-bee-attack">Attack</span></a>
+<td>%<a href="system-page.html#bee-attack"><span class="color-template color-template-bee-attack">Attack</span></a>
 </td>
 <td>5%
 </td>
@@ -236,7 +236,7 @@ Show/hide table
 <td>1%
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Bee_Attack"><span class="color-template color-template-bee-attack">Attack</span></a>
+<td>+<a href="system-page.html#bee-attack"><span class="color-template color-template-bee-attack">Attack</span></a>
 </td>
 <td>1
 </td>
@@ -247,7 +247,7 @@ Show/hide table
 <td>1
 </td></tr>
 <tr>
-<td>%<a href="system-page.html#Gather_Total"><span class="color-template color-template-gather-amount">Gather Amount</span></a>
+<td>%<a href="system-page.html#gather-total"><span class="color-template color-template-gather-amount">Gather Amount</span></a>
 </td>
 <td>10%
 </td>
@@ -258,7 +258,7 @@ Show/hide table
 <td>1%
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Gather_Total"><span class="color-template color-template-gather-amount">Gather Amount</span></a>
+<td>+<a href="system-page.html#gather-total"><span class="color-template color-template-gather-amount">Gather Amount</span></a>
 </td>
 <td>2
 </td>
@@ -280,7 +280,7 @@ Show/hide table
 <td>1%
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Instant_Conversion"><span class="color-template color-template-instant-conversion">Instant Conversion</span></a>
+<td>+<a href="system-page.html#instant-conversion"><span class="color-template color-template-instant-conversion">Instant Conversion</span></a>
 </td>
 <td>8%
 </td>
@@ -291,7 +291,7 @@ Show/hide table
 <td>1%
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Movespeed"><span class="color-template color-template-movespeed">Movespeed</span></a>
+<td>+<a href="system-page.html#movespeed"><span class="color-template color-template-movespeed">Movespeed</span></a>
 </td>
 <td>2
 </td>
@@ -302,7 +302,7 @@ Show/hide table
 <td>1
 </td></tr>
 <tr>
-<td>+<a href="system-page.html#Critical_Chance"><span class="color-template color-template-critical-chance">Critical Chance</span></a>
+<td>+<a href="system-page.html#critical-chance"><span class="color-template color-template-critical-chance">Critical Chance</span></a>
 </td>
 <td>1%
 </td>
@@ -313,7 +313,7 @@ Show/hide table
 <td>1%
 </td></tr>
 <tr>
-<td>%<a href="system-page.html#Bee_Ability_Rate"><span class="color-template color-template-bee-ability-rate">Ability Rate</span></a>
+<td>%<a href="system-page.html#bee-ability-rate"><span class="color-template color-template-bee-ability-rate">Ability Rate</span></a>
 </td>
 <td>1%
 </td>
@@ -4700,7 +4700,7 @@ Show/hide tables
 
 * It is possible to obtain mutations that are almost entirely useless to certain bees. These include:
   * An Attack Mutation on [Newborn Bee](newborn-bee.md), since it is unable to attack.
-    * While Attack mutations do not allow Newborn Bee to attack, it will still add to the player's total attack, which can buff [Star Blade](passive-abilities.md#Star_Saw).
+    * While Attack mutations do not allow Newborn Bee to attack, it will still add to the player's total attack, which can buff [Star Blade](passive-abilities.md#star-blade).
   * A Bee Ability Rate mutation on an ungifted [Starter Bee](starter-bee.md) or [Valor Bee](valor-bee.md) without a [Beequip](beequip.md) adding an ability, both of which lack abilities.
   * An Energy mutation on a [Electron Bee](electron-bee.md) or [Drowsy Bee](drowsy-bee.md), as both bees have infinite energy.
     * However, this still increases the amount of nectar the two bees can sip from a Planter.

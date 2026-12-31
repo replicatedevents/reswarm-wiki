@@ -80,8 +80,8 @@ Each gift box unlocks once you have helped enough characters decorate, counted f
 <td>6
 </td>
 <td>
-<p><img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>2 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<p><img alt="Blessed Silver Egg" height="25" src="img/Gifted_Silver_Egg.png" width="25"/>1 <a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>2 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a><br/>
 <img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>50 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a>
 </p>
@@ -121,10 +121,10 @@ One from the following pool:
 <li><img alt="Bubble Light" height="25" src="img/Bubble_Light.png" width="25"/>1 <a href="bubble-light.html"><span class="color-template color-template-bubble-light color-template-background-clip">Bubble Light</span></a></li></ul>
 <p>One from the following pool:
 </p>
-<ul><li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-green-beesmas-light-sticker color-template-background-clip">Green Beesmas Light Sticker</span></a></li>
-<li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-blue-beesmas-light-sticker color-template-background-clip">Blue Beesmas Light Sticker</span></a></li>
-<li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-red-beesmas-light-sticker color-template-background-clip">Red Beesmas Light Sticker</span></a></li>
-<li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-yellow-beesmas-light-sticker color-template-background-clip">Yellow Beesmas Light Sticker</span></a></li></ul>
+<ul><li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-green-beesmas-light-sticker color-template-background-clip">Green Beesmas Light Sticker</span></a></li>
+<li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-blue-beesmas-light-sticker color-template-background-clip">Blue Beesmas Light Sticker</span></a></li>
+<li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-red-beesmas-light-sticker color-template-background-clip">Red Beesmas Light Sticker</span></a></li>
+<li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-yellow-beesmas-light-sticker color-template-background-clip">Yellow Beesmas Light Sticker</span></a></li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure>
@@ -155,7 +155,7 @@ One from the following pool:
 <td>10
 </td>
 <td>
-<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>4 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumblers</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>50 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Snowflake" height="25" src="img/Snowflake.png" width="25"/>50 <a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a>
@@ -191,7 +191,7 @@ One from the following pool:
 <td><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>6 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
 <p><img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>250 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a><br/>
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>10 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a><br/>
-<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a><br/>
+<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a><br/>
 <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>250 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a>
 </p>
 </td></tr>
@@ -223,7 +223,7 @@ One from the following pool:
 <td>14
 </td>
 <td>
-<p><img alt="Offline Voucher" height="25" src="img/Offline_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-offline-voucher color-template-background-clip">Offline Voucher</span></a><br/>
+<p><img alt="Offline Voucher" height="25" src="img/Offline_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-offline-voucher color-template-background-clip">Offline Voucher</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>3 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
 <img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>6 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
 <img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a><br/>

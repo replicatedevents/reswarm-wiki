@@ -20,7 +20,7 @@ tags: ["Mobs", "Bosses"]
 </div>
 </aside>
 
-The **King Beetle** is a level 7 boss mob that resides in his [lair](king-beetle-s-lair.md). The entrance to his lair is on the wall between the [Blue Flower Field](blue-flower-field.md) and the [Clover Field](clover-field.md), above the blue flower closest to the [Blue HQ](blue-hq.md) via a transparent wall. He has 2,500 health and deals 40 damage to the player per hit if the player has no [Defense](system-page.md#Defense).
+The **King Beetle** is a level 7 boss mob that resides in his [lair](king-beetle-s-lair.md). The entrance to his lair is on the wall between the [Blue Flower Field](blue-flower-field.md) and the [Clover Field](clover-field.md), above the blue flower closest to the [Blue HQ](blue-hq.md) via a transparent wall. He has 2,500 health and deals 40 damage to the player per hit if the player has no [Defense](system-page.md#defense).
 
 He takes 1 day (24 hours) to respawn after being defeated (20 hours and 24 minutes with a [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)). The rewards for defeating him vary, but always include 150 [Battle Points](battle-points.md), as well as [Honey](honey.md), [Royal Serums](royal-serum.md), [Tickets](ticket.md) and [Bond](bond.md).
 
@@ -34,7 +34,7 @@ He always drops a [King Beetle Amulet](king-beetle-amulet.md) at max quality whe
 <tbody><tr>
 <td>150 <a href="battle-points.html">Battle Points</a><br/>
 <p>500 <a href="bond.html">Bond</a><br/>
-<img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> (multiplied by <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a> if no <a href="amulet.html">Amulet</a> is rewarded)<br/>
+<img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> (multiplied by <a href="system-page.html#honey-from-tokens">Honey From Tokens</a> if no <a href="amulet.html">Amulet</a> is rewarded)<br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <span typeof="mw:Error mw:File"></span>1-5 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a>
@@ -79,15 +79,15 @@ He always drops a [King Beetle Amulet](king-beetle-amulet.md) at max quality whe
 <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Common)<br/>
 <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a> (Common, increments of 1 or 5)<br/>
 <img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Rare)<br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Rare)<br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a> (Rare)<br/>
 <img alt="Purple Jam" height="35" src="img/Purple_Potion.png" width="35"/><a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a> (Rare, Increments of 1 or 3)<br/>
 <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/><a href="dusk-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a> (Extremely Rare)<br/>
-<img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a> (Rare)<br/>
-<img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> (Very Rare)<br/>
-<img alt="Basic Blue Hive Skin" height="35" src="img/Basic_Blue_Hive_Skin.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-blue-hive-skin color-template-background-clip">Basic Blue Hive Skin</span></a> (Very Rare)<br/>
-<img alt="Basic Red Hive Skin" height="35" src="img/Basic_Red_Hive_Skin.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-red-hive-skin color-template-background-clip">Basic Red Hive Skin</span></a> (Very Rare)<br/>
-<img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (Extremely Rare)<br/>
-<img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a> (Unfathomably Rare)<br/>
+<img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a> (Rare)<br/>
+<img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> (Very Rare)<br/>
+<img alt="Basic Blue Hive Skin" height="35" src="img/Basic_Blue_Hive_Skin.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-basic-blue-hive-skin color-template-background-clip">Basic Blue Hive Skin</span></a> (Very Rare)<br/>
+<img alt="Basic Red Hive Skin" height="35" src="img/Basic_Red_Hive_Skin.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-basic-red-hive-skin color-template-background-clip">Basic Red Hive Skin</span></a> (Very Rare)<br/>
+<img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (Extremely Rare)<br/>
+<img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a> (Unfathomably Rare)<br/>
 <img alt="Peppermint Antennas" height="35" src="img/Peppermint_Antennas.png" width="35"/><a href="peppermint-antennas.html"><span class="color-template color-template-peppermint-antennas color-template-background-clip">Peppermint Antennas</span></a> (Beesmas only)<br/>
 <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/><a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cub</span></a> (Beesmas only)
 </p>
@@ -99,7 +99,7 @@ Defeating a King Beetle is challenging and he might kill players several times b
 
 * Use King Beetle's predictable pattern of behavior to stop and run. He moves toward the player, stops to "aim," and then lunges. If the player stays still long enough for him to aim (about 3 seconds), but then quickly moves away, King Beetle will lunge at where the player used to be, not where the player has moved to. Thus, this method entails running along the edge of the lair, stopping, looking at King Beetle and waiting for him to lock onto the player, and then quickly jumping and running to a different point along the edge of the lair. Rinse and repeat until he is defeated.
 * Circling King Beetle allows the player to defeat King Beetle faster. If the player keeps circling around their King Beetle while keeping a good distance from him, their bees can get very close to King Beetle. Though the player might get hit the first few times, the beetle will most likely be defeated.
-* Run around the lair and occasionally look at his health. It's very helpful if players have Fury Bees, so they can run around and grab the tokens. However, if the player is too far away from him, their bees will come back to them rather than attacking the beetle. Building up maximum [Swiftness](ability-tokens.md#Haste) can help, although it may run out before King Beetle gets defeated. Using the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) can also help since gliding through the air can be faster than running.
+* Run around the lair and occasionally look at his health. It's very helpful if players have Fury Bees, so they can run around and grab the tokens. However, if the player is too far away from him, their bees will come back to them rather than attacking the beetle. Building up maximum [Swiftness](ability-tokens.md#swiftness) can help, although it may run out before King Beetle gets defeated. Using the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) can also help since gliding through the air can be faster than running.
 * If the player is certain that their bees will kill him before they die, they can just wait for their bees to defeat him while the player stands in front of King Beetle, doing nothing during the process.
 * If a Rogue Spiked Bee is active in the Clover Field, players can trick it into damaging King Beetle.
 * Due to a bug, if the player gets the King Beetle stuck on the clue 'Song Name' by standing in the top right corner, King Beetle cannot attack them. This may take several attempts to work.
@@ -115,8 +115,8 @@ Some things can help the player defeat King Beetle, regardless of which strategy
 
 * Having more bees and having bees with high attack power such as [Lionel Bee](lionel-bee.md), [Spiked Bee](spiked-bee.md), [Scarlet Bee](scarlet-bee.md), [Azure Bee](azure-bee.md), [Crimson Captain Bee](crimson-captain-bee.md), [Cobalt Captain Bee](cobalt-captain-bee.md), [Fury Bee](fury-bee.md), [Valor Bee](valor-bee.md), and [Sniper Bee](sniper-bee.md).
 * Having high-level bees so attacks don't miss (Recommended level 5–7 with at least one Fury Bee and 20 [bees](bees.md)).
-* Wearing an Accessory that can boost [Bee Attack](system-page.md#Bee_Attack), [Move speed](system-page.md#Movespeed), [Jump Power](system-page.md#Jump_Power), or Defense, such as guards.
-* Collecting [Fury](ability-tokens.md#Rage), [Keen Eye](ability-tokens.md#Focus) and [Crescendo](ability-tokens.md#Melody) tokens can be helpful, especially if the player has fewer bees. Collecting [haste](ability-tokens.md#Haste) and [bear suit](ability-tokens.md#Bear_Morph) tokens can also help dodge King Beetle's attack.
+* Wearing an Accessory that can boost [Bee Attack](system-page.md#bee-attack), [Move speed](system-page.md#movespeed), [Jump Power](system-page.md#jump-power), or Defense, such as guards.
+* Collecting [Fury](ability-tokens.md#fury), [Keen Eye](ability-tokens.md#keen-eye) and [Crescendo](ability-tokens.md#crescendo) tokens can be helpful, especially if the player has fewer bees. Collecting [haste](ability-tokens.md#swiftness) and [bear suit](ability-tokens.md#bear-suit) tokens can also help dodge King Beetle's attack.
 * While it is possible to defeat King Beetle using the arrow keys to move, WASD is the suggested method, because it allows the player to keep looking at King Beetle while they are moving.
 * The Leaf Parachute or Hang Glider can be used to quickly get out of King Beetle's attack path.
 * Having at least 20-25 bees with all of them at least level 7 is usually enough to defeat King Beetle using the above strategies.
@@ -128,7 +128,7 @@ Some things can help the player defeat King Beetle, regardless of which strategy
 * In the back right corner of the lair, there is something written on the floor. This is a hint for a [code](codes.md).
   * The clue is "Song Name", which refers to the music that plays in the lair. If the player checks [Chicken's inventory](https://www.roblox.com/library/1598349092/crawlers), the user will see that it's called Crawlers.
 * King Beetle was the first boss to be added to the game.
-* King Beetle has the fifth-largest amount of health in the game for any mob, with [Tunnel Bear](tunnel-bear.md) being the fourth, [Coconut Crab](coconut-crab.md) the third, [Mondo Chick](chicks.md#Mondo_Chick) the second, and [Mossback Turtle](mossback-turtle.md) the first. On certain occasions, Rogue Spiked Bee, [Wild Gale Bee](wild-gale-bee.md), [Aphids](aphid.md), and [Stick Bug](stick-bug.md) will have more health depending on their level. In this case, King Beetle can be considered the weakest boss in terms of health.
+* King Beetle has the fifth-largest amount of health in the game for any mob, with [Tunnel Bear](tunnel-bear.md) being the fourth, [Coconut Crab](coconut-crab.md) the third, [Mondo Chick](chicks.md#mondo-chick) the second, and [Mossback Turtle](mossback-turtle.md) the first. On certain occasions, Rogue Spiked Bee, [Wild Gale Bee](wild-gale-bee.md), [Aphids](aphid.md), and [Stick Bug](stick-bug.md) will have more health depending on their level. In this case, King Beetle can be considered the weakest boss in terms of health.
 * King Beetle and Mossback Turtle are the only mobs that can drop an amulet, the [King Beetle Amulet](king-beetle-amulet.md) and the [Shell Amulet](shell-amulet.md) respectively.
 * There was a myth that clicking on King Beetle has an effect. However, this was disproven as Onett has confirmed that King Beetle does not even have a [click detector](http://robloxdev.com/api-reference/class/ClickDetector).
 * Before the 2018-07-11 Update, King Beetle took two days to respawn after being defeated, granted more battle points and despawned after about 5 minutes.
@@ -155,17 +155,17 @@ Some things can help the player defeat King Beetle, regardless of which strategy
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><strong class="mw-selflink selflink">King Beetle</strong> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><strong class="mw-selflink selflink">King Beetle</strong> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -185,7 +185,7 @@ Some things can help the player defeat King Beetle, regardless of which strategy
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -197,5 +197,5 @@ Some things can help the player defeat King Beetle, regardless of which strategy
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

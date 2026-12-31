@@ -42,13 +42,13 @@ Nectar Bee likes the [Mountain Top Field](mountain-top-field.md) and the [Pumpki
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 360 [Honey](honey.md) in 2 seconds.
-* +280 [Convert Amount](system-page.md#Convert_Amount), +50% convert speed, +1 [Attack](stats.md#Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.5 [Honey From Tokens](system-page.md#Honey_From_Tokens).
+* +280 [Convert Amount](system-page.md#convert-amount), +50% convert speed, +1 [Attack](stats.md#attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.5 [Honey From Tokens](system-page.md#honey-from-tokens).
 
 ### Abilities
 
-* <img alt="Honey Stash" src="img/Honey_Gift.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Stash](ability-tokens.md#Honey_Gift)** Sometimes spawns a honey token. The amount of honey is equal to 100x (x being the bee's level).
-* <img alt="Honey Zone" src="img/Honey_Mark.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Zone](ability-tokens.md#Mark)** Zones a random area on the [Field](fields.md) for 7 seconds (+0.2s per Level) that grants 2 Conversion Links and x1.25 [Convert Rate](system-page.md#Convert_Rate) when you stand in it. Stacks up to 3 times.
+* <img alt="Honey Stash" src="img/Honey_Gift.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Stash](ability-tokens.md#honey-stash)** Sometimes spawns a honey token. The amount of honey is equal to 100x (x being the bee's level).
+* <img alt="Honey Zone" src="img/Honey_Mark.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Zone](ability-tokens.md#mark)** Zones a random area on the [Field](fields.md) for 7 seconds (+0.2s per Level) that grants 2 Conversion Links and x1.25 [Convert Rate](system-page.md#convert-rate) when you stand in it. Stacks up to 3 times.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -310,23 +310,23 @@ Nectar Bee likes the [Mountain Top Field](mountain-top-field.md) and the [Pumpki
 </td><td>Base Probability
 </td><td>Probability of getting a particular epic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>2.5%
 </td><td>0.22727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>30%
 </td><td>2.72727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>79%
 </td><td>7.18182%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -342,7 +342,7 @@ These are the stickers Nectar Bee can find for you. Odds are from the game's cod
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Honey Bee Bear](img/Honey_Bee_Bear.png){ width=40 } | [Honey Bee Bear](sticker.md) | Gathering in the [Mountain Top Field](mountain-top-field.md) | 1 in 100,000 per flower gathered |
+| ![Nectar Bee Bear](img/Honey_Bee_Bear.png){ width=40 } | [Nectar Bee Bear](sticker.md) | Gathering in the [Mountain Top Field](mountain-top-field.md) | 1 in 100,000 per flower gathered |
 | ![Saturn](img/Saturn.png){ width=40 } | [Saturn](sticker.md) | Having 10 Zones active at once (its Zones count toward this) | Guaranteed, once |
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).
@@ -350,16 +350,16 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 ## Trivia
 
 * There is a gate dedicated to the bee, the [Nectar Bee Gate](nectar-bee-gate.md) (or the 15 Bee Zone).
-* The only way to obtain a [Nectar Bee Egg](egg.md#Honey_Bee_Egg) is to defeat [cave monsters](cave-monster.md).
+* The only way to obtain a [Nectar Bee Egg](egg.md#nectar-bee-egg) is to defeat [cave monsters](cave-monster.md).
   * This may be the reason why Nectar Bee dislikes the [Spider Field](spider-field.md), due to the similarities between [spiders](spider.md) and cave monsters.
 * The [Nectar Visor](nectar-visor.md), which can be purchased in the [Ace Badge](badges.md) area of the [Badge Bearer's Guild](badge-bearer-s-guild.md), resembles Nectar Bee's face decal and color scheme.
-* Before the 2018-11-25 Update, the [Blessed](blessed-bee.md) Hive Bonus of Nectar Bee was +250% [Conversion Rate](system-page.md#Convert_Rate). This was later updated to x1.5 Honey From Tokens.
+* Before the 2018-11-25 Update, the [Blessed](blessed-bee.md) Hive Bonus of Nectar Bee was +250% [Conversion Rate](system-page.md#convert-rate). This was later updated to x1.5 Honey From Tokens.
 * Nectar Bee is one of the two bees that generate honey stashs, the other being [Crystal Bee](crystal-bee.md).
 * Nectar Bee was given the honey zone ability after the 2019-04-05 update.
 * Both Nectar Bee and [Suds Bee](suds-bee.md) emit the same bubble effect, although the colors of these 2 bees are different.
 * Along with [Buzzy Bee](buzzy-bee.md) and [Timber Bee](timber-bee.md), Nectar Bee are based on bees found in real life, though they don't show resemblance to the actual bee.
 * During Beesmas 2020 and 2021, players were able to receive a Nectar Bee Serum if they gave a present to [Nectar Bee (NPC)](nectar-bee-npc.md).
-  * During Beesmas 2021, [Nectar Bee Serum](royal-serum.md#Specific_Bee_Jelly) was also available by purchasing the Honeysuckle Bundle from Santa Claws's Catalog.
+  * During Beesmas 2021, [Nectar Bee Serum](royal-serum.md#specific-bee-serum-variants) was also available by purchasing the Honeysuckle Bundle from Santa Claws's Catalog.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

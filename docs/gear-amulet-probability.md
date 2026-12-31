@@ -24,7 +24,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+22,500 - +27,500<br/>Intervals of 500
 </td>
@@ -33,7 +33,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="1">Select 1
 </td>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+3% - +6%<br/>Intervals of 1%<br/>Low values more likely (bias 3:1)
 </td>
@@ -42,21 +42,21 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="3">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+5% - +10%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+5% - +10%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+5% - +10%<br/>Intervals of 1%
 </td>
@@ -65,28 +65,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#Bubble_Pollen">Bubble Pollen</a>
+<td><a href="system-page.html#bubble-pollen">Bubble Pollen</a>
 </td>
 <td>+4% - +8%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Flame_Pollen">Flame Pollen</a>
+<td><a href="system-page.html#flame-pollen">Flame Pollen</a>
 </td>
 <td>+4% - +8%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>
+<td><a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>
 </td>
 <td>+4% - +8%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Event_Bee_Pollen">Event Bee Pollen</a>
+<td><a href="system-page.html">Event Bee Pollen</a>
 </td>
 <td>+3% - +5%<br/>Intervals of 1%
 </td>
@@ -95,21 +95,21 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="3">Select 1
 </td>
-<td><a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a>
+<td><a href="system-page.html#instant-white-conversion">Instant White Conversion</a>
 </td>
 <td>+1% - +2%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a>
+<td><a href="system-page.html#instant-red-conversion">Instant Red Conversion</a>
 </td>
 <td>+1% - +2%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a>
+<td><a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a>
 </td>
 <td>+1% - +2%<br/>Intervals of 1%
 </td>
@@ -35372,7 +35372,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+45,000 - +55,000<br/>Intervals of 500
 </td>
@@ -35381,7 +35381,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="1">Select 1
 </td>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+5% - +8%<br/>Intervals of 1%<br/>Low values more likely (bias 3:1)
 </td>
@@ -35390,28 +35390,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+1% - +2%<br/>Intervals of 1%
 </td>
@@ -35420,28 +35420,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#Bubble_Pollen">Bubble Pollen</a>
+<td><a href="system-page.html#bubble-pollen">Bubble Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Flame_Pollen">Flame Pollen</a>
+<td><a href="system-page.html#flame-pollen">Flame Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>
+<td><a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Event_Bee_Ability_Pollen">Event Bee Ability Pollen</a>
+<td><a href="system-page.html">Event Bee Ability Pollen</a>
 </td>
 <td>+6% - +10%<br/>Intervals of 1%
 </td>
@@ -35450,21 +35450,21 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="3">Select 1
 </td>
-<td><a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a>
+<td><a href="system-page.html#instant-white-conversion">Instant White Conversion</a>
 </td>
 <td>+2% - +3%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a>
+<td><a href="system-page.html#instant-red-conversion">Instant Red Conversion</a>
 </td>
 <td>+2% - +3%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a>
+<td><a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a>
 </td>
 <td>+2% - +3%<br/>Intervals of 1%
 </td>
@@ -78612,7 +78612,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+90,000 - +110,000<br/>Intervals of 1,000
 </td>
@@ -78621,14 +78621,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="2">Select 1
 </td>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+8% - +10%<br/>Intervals of 1%<br/>Low values more likely (bias 3:1)
 </td>
 <td>50%
 </td></tr>
 <tr>
-<td>Red/Colorless/Blue <a href="system-page.html#Bee_Attack"> Bee Attack</a>
+<td>Red/Colorless/Blue <a href="system-page.html#bee-attack"> Bee Attack</a>
 </td>
 <td>+1 (one random colour)
 </td>
@@ -78637,28 +78637,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+2% - +3%<br/>Intervals of 1%
 </td>
@@ -78667,35 +78667,35 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="5">Select 1
 </td>
-<td><a href="system-page.html#Bubble_Pollen">Bubble Pollen</a>
+<td><a href="system-page.html#bubble-pollen">Bubble Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Flame_Pollen">Flame Pollen</a>
+<td><a href="system-page.html#flame-pollen">Flame Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>
+<td><a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Mark_Ability_Pollen">Mark Ability Pollen</a>
+<td><a href="system-page.html">Mark Ability Pollen</a>
 </td>
 <td>+8% - +10%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Event_Bee_Ability_Pollen">Event Bee Ability Pollen</a>
+<td><a href="system-page.html">Event Bee Ability Pollen</a>
 </td>
 <td>+8% - +10%<br/>Intervals of 1%
 </td>
@@ -78704,21 +78704,21 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="3">Select 1
 </td>
-<td><a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a>
+<td><a href="system-page.html#instant-white-conversion">Instant White Conversion</a>
 </td>
 <td>+3% - +4%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a>
+<td><a href="system-page.html#instant-red-conversion">Instant Red Conversion</a>
 </td>
 <td>+3% - +4%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a>
+<td><a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a>
 </td>
 <td>+3% - +4%<br/>Intervals of 1%
 </td>
@@ -122883,7 +122883,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+125,000 - +175,000<br/>Intervals of 2,500
 </td>
@@ -122892,14 +122892,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="2">Select 1
 </td>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+9% - +12%<br/>Intervals of 1%<br/>Low values more likely (bias 3:1)
 </td>
 <td>50%
 </td></tr>
 <tr>
-<td>Red/Colorless/Blue <a href="system-page.html#Bee_Attack"> Bee Attack</a>
+<td>Red/Colorless/Blue <a href="system-page.html#bee-attack"> Bee Attack</a>
 </td>
 <td>+1 (one random colour)
 </td>
@@ -122908,28 +122908,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+3% - +5%<br/>Intervals of 1%
 </td>
@@ -122938,35 +122938,35 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="5">Select 1
 </td>
-<td><a href="system-page.html#Bubble_Pollen">Bubble Pollen</a>
+<td><a href="system-page.html#bubble-pollen">Bubble Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Flame_Pollen">Flame Pollen</a>
+<td><a href="system-page.html#flame-pollen">Flame Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>
+<td><a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Mark_Ability_Pollen">Mark Ability Pollen</a>
+<td><a href="system-page.html">Mark Ability Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Event_Bee_Ability_Pollen">Event Bee Ability Pollen</a>
+<td><a href="system-page.html">Event Bee Ability Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
@@ -122975,14 +122975,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#Super-Crit_Power">Super-Crit Power</a>
+<td><a href="system-page.html#super-crit-power">Super-Crit Power</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+25% - +50%<br/>Intervals of 1%
 </td>
@@ -122996,7 +122996,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>25%
 </td></tr>
 <tr>
-<td><a href="ability-tokens.html#Ability_Token_Lifespan">Ability Token Lifespan</a>
+<td><a href="ability-tokens.html#ability-token-lifespan">Ability Token Lifespan</a>
 </td>
 <td>+5%
 </td>
@@ -123005,21 +123005,21 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="3">Select 1
 </td>
-<td><a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a>
+<td><a href="system-page.html#instant-white-conversion">Instant White Conversion</a>
 </td>
 <td>+4% - +5%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a>
+<td><a href="system-page.html#instant-red-conversion">Instant Red Conversion</a>
 </td>
 <td>+4% - +5%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a>
+<td><a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a>
 </td>
 <td>+4% - +5%<br/>Intervals of 1%
 </td>
@@ -123049,7 +123049,7 @@ The chance breakdown for this tier is not available yet. The table above shows w
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+200,000 - +250,000<br/>Intervals of 5,000
 </td>
@@ -123058,14 +123058,14 @@ The chance breakdown for this tier is not available yet. The table above shows w
 <tr>
 <td rowspan="2">Select 1
 </td>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%<br/>Low values more likely (bias 3:1)
 </td>
 <td>50%
 </td></tr>
 <tr>
-<td>Red/Colorless/Blue <a href="system-page.html#Bee_Attack"> Bee Attack</a>
+<td>Red/Colorless/Blue <a href="system-page.html#bee-attack"> Bee Attack</a>
 </td>
 <td>+1 - +2 (one random colour)<br/>Intervals of 1
 </td>
@@ -123074,28 +123074,28 @@ The chance breakdown for this tier is not available yet. The table above shows w
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+6% - +10%<br/>Intervals of 1%
 </td>
@@ -123104,35 +123104,35 @@ The chance breakdown for this tier is not available yet. The table above shows w
 <tr>
 <td rowspan="5">Select 1
 </td>
-<td><a href="system-page.html#Bubble_Pollen">Bubble Pollen</a>
+<td><a href="system-page.html#bubble-pollen">Bubble Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Flame_Pollen">Flame Pollen</a>
+<td><a href="system-page.html#flame-pollen">Flame Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>
+<td><a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Mark_Ability_Pollen">Mark Ability Pollen</a>
+<td><a href="system-page.html">Mark Ability Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>20%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Event_Bee_Ability_Pollen">Event Bee Ability Pollen</a>
+<td><a href="system-page.html">Event Bee Ability Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
@@ -123141,14 +123141,14 @@ The chance breakdown for this tier is not available yet. The table above shows w
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#Super-Crit_Power">Super-Crit Power</a>
+<td><a href="system-page.html#super-crit-power">Super-Crit Power</a>
 </td>
 <td>+15% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+50% - +75%<br/>Intervals of 1%
 </td>
@@ -123162,7 +123162,7 @@ The chance breakdown for this tier is not available yet. The table above shows w
 <td>25%
 </td></tr>
 <tr>
-<td><a href="ability-tokens.html#Ability_Token_Lifespan">Ability Token Lifespan</a>
+<td><a href="ability-tokens.html#ability-token-lifespan">Ability Token Lifespan</a>
 </td>
 <td>+5% - +10%<br/>Intervals of 1%
 </td>
@@ -123171,21 +123171,21 @@ The chance breakdown for this tier is not available yet. The table above shows w
 <tr>
 <td rowspan="3">Select 1
 </td>
-<td><a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a>
+<td><a href="system-page.html#instant-white-conversion">Instant White Conversion</a>
 </td>
 <td>+4% - +5%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a>
+<td><a href="system-page.html#instant-red-conversion">Instant Red Conversion</a>
 </td>
 <td>+4% - +5%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a>
+<td><a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a>
 </td>
 <td>+4% - +5%<br/>Intervals of 1%
 </td>

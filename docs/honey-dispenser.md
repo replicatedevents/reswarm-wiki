@@ -35,11 +35,11 @@ Datamined information: The formula for the amount of Honey received based on the
 </section>
 </aside>
 
-The **Honey Dispenser** is a dispenser that grants [Honey](honey.md) and x5 [haste](ability-tokens.md#Haste) every time it's used. It has a 1-hour cooldown and has no requirements. It initially gave 5x haste and 500 [Honey](honey.md), but after the 2018-04-27 update, the amount was changed to 100 [Honey](honey.md) per bee in the player's [hive](hive.md) and x5 haste. Since then, the amount of [Honey](honey.md) was changed again.
+The **Honey Dispenser** is a dispenser that grants [Honey](honey.md) and x5 [haste](ability-tokens.md#swiftness) every time it's used. It has a 1-hour cooldown and has no requirements. It initially gave 5x haste and 500 [Honey](honey.md), but after the 2018-04-27 update, the amount was changed to 100 [Honey](honey.md) per bee in the player's [hive](hive.md) and x5 haste. Since then, the amount of [Honey](honey.md) was changed again.
 
 It is usually the first dispenser a new player uses.
 
-The [Lava Obby](obstacle-courses.md#Lava_Obby) can be found behind it and leads to a [Royal Serum](royal-serum.md) token at the back of the [Barnaby's Shop](barnaby-s-shop.md) and also to the [Battle Fiend Helm](battle-fiend-helm.md) shop.
+The [Lava Obby](obstacle-courses.md#lava-obby) can be found behind it and leads to a [Royal Serum](royal-serum.md) token at the back of the [Barnaby's Shop](barnaby-s-shop.md) and also to the [Battle Fiend Helm](battle-fiend-helm.md) shop.
 
 
 ## Honey reward amount
@@ -335,6 +335,6 @@ Below is a table of the amount of honey and sweets a player receives, given the 
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

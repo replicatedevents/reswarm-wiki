@@ -23,6 +23,7 @@ plugins:
   - tags
   - redirects:
       redirect_maps:
+        aged-gingerbread-bear.md: aged-gingerbread-cub.md
         noob-shop.md: barnaby-s-shop.md
         ability-atomic-treat.md: ability-mutation-sweet.md
         all-time-top-brown-bear-helpers.md: all-time-top-ted-helpers.md
@@ -494,7 +495,7 @@ nav:
       - "Moon Cake": moon-cake.md
       - "Glowberry": glowberry.md
       - "Gingerbread Cub": gingerbread-cub.md
-      - "Aged Gingerbread Bear": aged-gingerbread-bear.md
+      - "Aged Gingerbread Cub": aged-gingerbread-cub.md
       - "Mutation Sweet": mutation-sweet.md
       - "Gathering Mutation Sweet": gathering-mutation-sweet.md
       - "Energy Mutation Sweet": energy-mutation-sweet.md

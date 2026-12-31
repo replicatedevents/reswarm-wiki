@@ -33,7 +33,7 @@ DISLIKE
 
 The **Stump Field** is a field that was added in the 2018-11-25 update and is located past the [Valor Bee Gate](valor-bee-gate.md) next to the [Pineapple Patch](pineapple-patch.md).
 
-This field can spawn [honey](honey.md), red [boost](ability-tokens.md#Boost), blue bloom, [sweet](sweet.md#Treat), [gumdrop](fruit-drops.md), [glue](taffy.md), [wonder bean](wonder-bean.md), [ticket](ticket.md) and [blue jam](blue-jam.md) tokens when collecting [pollen](pollen.md).
+This field can spawn [honey](honey.md), red [boost](ability-tokens.md#boost), blue bloom, [sweet](sweet.md#sweet), [gumdrop](fruit-drops.md), [glue](taffy.md), [wonder bean](wonder-bean.md), [ticket](ticket.md) and [blue jam](blue-jam.md) tokens when collecting [pollen](pollen.md).
 
 [Bees](bees.md) that like the Stump Field are [Buzzy Bee](buzzy-bee.md), [Drowsy Bee](drowsy-bee.md), [Polliwog Bee](polliwog-bee.md), and [Jelly Bee](jelly-bee.md). Bees that dislike the Stump Field are [Swift Bee](swift-bee.md), [Newborn Bee](newborn-bee.md), and [Inferno Bee](inferno-bee.md).
 
@@ -146,13 +146,13 @@ This field contains 563 [flowers](flowers.md). The flowers are white, red, and b
 * Using [field dice](field-dice.md), [smooth dice](smooth-dice.md), or [loaded dice](loaded-dice.md) may add +100% - +300% Stump Field pollen for 15 minutes if the current boost isn't already maxed out and is based on the type of dice used.
 * Stump [Field Winds](field-wind.md) can be obtained through the [Wind Shrine](wind-shrine.md) or [codes](codes.md). They have a base of +20% instant Stump Field conversion and give +5% instant Stump Field conversion and +10% Stump Field pollen for each stack for 30 minutes. Stump Field Winds can stack up to a total of 15 times.
 * It can be boosted by the [Shell Amulet](shell-amulet.md), which boosts the field by +10% to +65% depending on the amulet's rarity. All Shell Amulets are guaranteed to give this buff.
-* Activating the [Wander Star](passive-abilities.md#Guiding_Star) passive can summon a wander star to this field if it is one of the player's five least collected fields.
+* Activating the [Wander Star](passive-abilities.md#wander-star) passive can summon a wander star to this field if it is one of the player's five least collected fields.
 * Using [Chicken's Lid Art](chicken-s-lid-art.md) could summon a wander star to this field.
 
 ### The methods below are no longer possible.
 
 * Giving a [present](gift-box.md) to [Chicken](chicken.md) gave Stump Field Boost x1 and other boosts and [items](items.md).
-* Purchasing a Stump Field [Market Boost](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md) will give x1.5 Stump [Field Capacity](field-capacity.md), x1.25 Stump Field Pollen, x1.1 [Goo](system-page.md#Goo), and x1.25 [Convert Rate At Hive](system-page.md#Hive_Convert_Rate) for 30 minutes.
+* Purchasing a Stump Field [Market Boost](buffs-debuffs.md#from-areas) from the [Boost Market](boost-market.md) will give x1.5 Stump [Field Capacity](field-capacity.md), x1.25 Stump Field Pollen, x1.1 [Goo](system-page.md#goo), and x1.25 [Convert Rate At Hive](system-page.md#convert-rate-at-hive) for 30 minutes.
 * Redeeming certain expired codes:
   * MoreTime (Gave Stump Field Boost x1 + other stuff).
   * 2MFavorites (Gave Stump Field Boost x2 + other stuff).
@@ -181,7 +181,7 @@ This field contains 563 [flowers](flowers.md). The flowers are white, red, and b
   * [Mrs. Petalita](mrs-petalita.md) also climbed the tree before it was cut down and met [Gale Bee](gale-bee.md). This is said when getting the quest, "The Sky Over The Stump".
 * This field is one of three fields with no decorations in it, indicating what field it is. The other two fields to do this are the Ant Field, the [Mountain Top Field](mountain-top-field.md) and the Hub Field.
   * This field gets its name from the stump it sits on top of instead.
-* During Beesmas 2019 and 2020, there was an [obby](obstacle-courses.md#Mythic_Present_Obby) in a hole to the left of the Stump Field. Completing the obby would lead to the [Purple Gift Box](gift-boxes.md).
+* During Beesmas 2019 and 2020, there was an [obby](obstacle-courses.md#mythic-gift-box-obby) in a hole to the left of the Stump Field. Completing the obby would lead to the [Purple Gift Box](gift-boxes.md).
   * This has been replaced by [Madame Velvet's Shop](madame-velvet-s-shop.md).
 * This is the only field that can be completely covered by a sprinkler, that being [The Supreme Saturator](the-supreme-saturator.md).
 * This Field is currently the third smallest field in the game, only being behind the [Pumpkin Patch](pumpkin-patch.md) and the Ant Field.
@@ -231,5 +231,5 @@ This field contains 563 [flowers](flowers.md). The flowers are white, red, and b
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

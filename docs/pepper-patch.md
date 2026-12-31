@@ -35,7 +35,7 @@ LIKE
 
 DISLIKE
 
-The **Pepper Patch** is a field that was added in the September 28, 2019 update, located past the [Gale Bee Gate](gale-bee-gate.md), to the right of the [Extreme Memory Match](memory-match.md#Extreme_Memory_Match) and to the left of the [Wind Shrine](wind-shrine.md). There are no [mobs](mobs.md) that protect this field.
+The **Pepper Patch** is a field that was added in the September 28, 2019 update, located past the [Gale Bee Gate](gale-bee-gate.md), to the right of the [Extreme Memory Match](memory-match.md#extreme-memory-match) and to the left of the [Wind Shrine](wind-shrine.md). There are no [mobs](mobs.md) that protect this field.
 
 This is a 21x27 field, containing 567 [flowers](flowers.md). The flowers are red and white, and the only natural size is triple.
 
@@ -155,7 +155,7 @@ A level 9-12 [Rogue Spiked Bee](rogue-spiked-bee.md) has a chance to spawn here.
   * Gumaden10T (Gave Pepper Patch Boost x1 and Pepper Patch Winds x3 + other stuff).
   * RedMarket (Gave Pepper Patch Boost x1, Pepper Patch Market Boost, and Pepper Patch Capacity x1).
   * FrozenBugReboot (Gave Pepper Patch Boost x4 and Pepper Patch Code Buff + other stuff).
-* Purchasing a Pepper Patch Market Boost from the [Boost Market](boost-market.md) or certain codes gave x1.25 Pepper Patch Pollen along with 1.5x [Pepper Patch Capacity](field-capacity.md), x1.25 [Flame Pollen](system-page.md#Pollen_From_Flames), and x1.25 [Convert Rate At Hive](system-page.md#Hive_Convert_Rate).
+* Purchasing a Pepper Patch Market Boost from the [Boost Market](boost-market.md) or certain codes gave x1.25 Pepper Patch Pollen along with 1.5x [Pepper Patch Capacity](field-capacity.md), x1.25 [Flame Pollen](system-page.md), and x1.25 [Convert Rate At Hive](system-page.md#convert-rate-at-hive).
 
 ## Trivia
 
@@ -163,7 +163,7 @@ A level 9-12 [Rogue Spiked Bee](rogue-spiked-bee.md) has a chance to spawn here.
 * This, the [Mountain Top Field](mountain-top-field.md), Stump Field, and Coconut Field are the only fields to solely have natural triple flowers.
 * The Pepper Patch is the only field past a bee gate with nothing guarding it.
 * This and the Coconut Field are the only fields where [sprouts](sprout.md) cannot appear naturally or be planted with the [Special Sprout Summoner](special-sprout-summoner.md).
-* The [Pepper Badge](badges.md#Pepper_Badge), [Coconut Badge](badges.md#Coconut_Badge), [Mountain Top Badge](badges.md#Mountain_Top_Badges) and the [Hive Hub Badge](badges.md#Hive_Hub_Badges) require more pollen collected than the other field badges.
+* The [Pepper Badge](badges.md#pepper-badges), [Coconut Badge](badges.md#coconut-badges), [Mountain Top Badge](badges.md#mountain-top-badges) and the [Hive Hub Badge](badges.md#hive-hub-badges) require more pollen collected than the other field badges.
 * The Pepper Patch used to cover the entire platform it is placed on. Now, the field has shrunk a little and the area was amplified. As a result, it does not cover the edges of the platform anymore.
   * The peppers used as decoration were also reorganized.
 * This is the only red field that gives [Invigorating Nectar](nectar.md).
@@ -211,5 +211,5 @@ A level 9-12 [Rogue Spiked Bee](rogue-spiked-bee.md) has a chance to spawn here.
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

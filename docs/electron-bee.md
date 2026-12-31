@@ -30,9 +30,9 @@ tags: ["Bees", "Colorless", "Event"]
 </div>
 </div>
 
-**Electron Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Electron Bee Egg](egg.md#Photon_Bee_Egg), which is available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
+**Electron Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Electron Bee Egg](egg.md#electron-bee-egg), which is available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, the only way to make Electron Bee blessed is either with a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, the only way to make Electron Bee blessed is either with a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Electron Bee likes the [Pineapple Patch](pineapple-patch.md) and the [Pumpkin Patch](pumpkin-patch.md). It dislikes the [Clover Field](clover-field.md).
 
@@ -40,13 +40,13 @@ Electron Bee likes the [Pineapple Patch](pineapple-patch.md) and the [Pumpkin Pa
 
 * Collects 20 [Pollen](pollen.md) in 2 seconds.
 * Makes 240 [Honey](honey.md) in 2 seconds.
-* +50% [Movespeed](stats.md#Speed), +50% gather and convert speed, +10 [Gather Amount](stats.md#Gather_Amount), +160 [Convert Amount](system-page.md#Convert_Amount), +20% [Instant Conversion](instant-conversion.md), +3 [Attack](stats.md#Attack). Doesn't require [Sleep](energy.md).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +5% [Instant Conversion](system-page.md#Instant_Conversion).
+* +50% [Movespeed](stats.md#speed), +50% gather and convert speed, +10 [Gather Amount](stats.md#gather-amount), +160 [Convert Amount](system-page.md#convert-amount), +20% [Instant Conversion](instant-conversion.md), +3 [Attack](stats.md#attack). Doesn't require [Sleep](energy.md).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +5% [Instant Conversion](system-page.md#instant-conversion).
 
 ## Abilities
 
-* **[Ion Storm](ability-tokens.md#Beamstorm)** Fires 25 (+2 per lvl) yellow (white if blessed) beams from the sky which collect and double ALL pollen from [Flowers](flowers.md) they hit. If Blessed, Ion Storm collects x1.5 more white pollen for a total of x3 white pollen and ALL pollen is instantly converted.
-* **[Swiftness](ability-tokens.md#Haste)** Grants +10% [Player Movespeed](system-page.md#Movespeed) for 20 seconds. Stacks up to 10 times.
+* **[Ion Storm](ability-tokens.md#ion-storm)** Fires 25 (+2 per lvl) yellow (white if blessed) beams from the sky which collect and double ALL pollen from [Flowers](flowers.md) they hit. If Blessed, Ion Storm collects x1.5 more white pollen for a total of x3 white pollen and ALL pollen is instantly converted.
+* **[Swiftness](ability-tokens.md#swiftness)** Grants +10% [Player Movespeed](system-page.md#movespeed) for 20 seconds. Stacks up to 10 times.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -321,7 +321,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This bee, Shinobi Bee, [Azure Bee](azure-bee.md), [Polliwog Bee](polliwog-bee.md), [Gale Bee](gale-bee.md), [Scarlet Bee](scarlet-bee.md), and [Sniper Bee](sniper-bee.md) are the only bees that create a trail behind them (not counting particle trails).
 * This is the first event bee with a trail.
   * [Jelly Bee](jelly-bee.md) also creates a trail, but it can only be seen while the [Jelly Royal Helm](jelly-royal-helm.md) ability is active.
-* This bee, Cub Bee, Jolly Bee, Jelly Bee, [Polliwog Bee](polliwog-bee.md) and [Calico Bee](calico-bee.md) are the only bees to have a [Blessed Bonus](blessed-bee.md#List_of_Hive_Bonuses) that affects their signature ability.
+* This bee, Cub Bee, Jolly Bee, Jelly Bee, [Polliwog Bee](polliwog-bee.md) and [Calico Bee](calico-bee.md) are the only bees to have a [Blessed Bonus](blessed-bee.md#list-of-hive-bonuses) that affects their signature ability.
   * If Electron Bee is blessed, its Ion Storm is white instead of yellow and instantly converts its collected pollen.
 * The sun model on Electron Bee's rear has 20 spikes.
 * Because Electron Bee has infinite energy, there is a glitch if a [Royal jelly](royal-serum.md) is used on a Electron Bee, the transformed bee will have a ridiculous amount of energy.

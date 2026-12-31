@@ -24,13 +24,13 @@ tags: ["Mobs"]
 
 The **Cave Monster** is a level 11 [mob](mobs.md) that spawns inside the [Werewolf's Cave](werewolf-s-cave.md). They look identical to a [spider](spider.md), except that they lack eyes. Cave Monsters make eerie whispering noises when the player gets close to them. A [Honeystorm](honeystorm.md) and a [Mythic Meteor Shower](mythic-meteor-shower.md) (and during the Beesmas events, a [Snow Storm](snow-storm.md)) can make it bright enough to see their bodies.
 
-Their primary purpose is to guard a [Gold Egg](egg.md#Gold_Egg) located at the end of the cave. The best way to reach it is to have [Swiftness+](ability-tokens.md#Haste), Swiftness x5 or higher, or by using the [glider](hang-glider.md). Be aware that the roof of the cave is not very high, so it is easy to hit your head and slow you down.
+Their primary purpose is to guard a [Gold Egg](egg.md#gold-egg) located at the end of the cave. The best way to reach it is to have [Swiftness+](ability-tokens.md#swiftness), Swiftness x5 or higher, or by using the [glider](hang-glider.md). Be aware that the roof of the cave is not very high, so it is easy to hit your head and slow you down.
 
-It is possible to defeat the cave monster. However, they move very fast, so some slower [bees](bees.md) will be unable to reach them. The best way to defeat them is by activating the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield) and running quickly toward the gold egg token. Cave Monsters are the only mobs to (albeit rarely) drop a [Nectar Bee Egg](egg.md#Specific_Bee_Eggs). If the player does not have the [Coconut Delight Canister](coconut-delight-canister.md), another method is to quickly move into and then out of their spawning zone. You can also use the [Star Blade](passive-abilities.md#Star_Saw) passive ability from the [Supreme Star Amulet](star-amulet.md) or Jolly Bee's Beesmas Cheer ability. It takes 30 minutes for one to respawn and they don't count as spiders towards [quests](quests.md) from bears.
+It is possible to defeat the cave monster. However, they move very fast, so some slower [bees](bees.md) will be unable to reach them. The best way to defeat them is by activating the [Coconut Guard](passive-abilities.md#coconut-guard) and running quickly toward the gold egg token. Cave Monsters are the only mobs to (albeit rarely) drop a [Nectar Bee Egg](egg.md#specific-non-event-bee-eggs). If the player does not have the [Coconut Delight Canister](coconut-delight-canister.md), another method is to quickly move into and then out of their spawning zone. You can also use the [Star Blade](passive-abilities.md#star-blade) passive ability from the [Supreme Star Amulet](star-amulet.md) or Jolly Bee's Beesmas Cheer ability. It takes 30 minutes for one to respawn and they don't count as spiders towards [quests](quests.md) from bears.
 
 ## Drops
 
-* [Nectar Bee Egg](egg.md#Honey_Bee_Egg) (somewhat rare)
+* [Nectar Bee Egg](egg.md#nectar-bee-egg) (somewhat rare)
 
 ## Trivia
 
@@ -64,17 +64,17 @@ It is possible to defeat the cave monster. However, they move very fast, so some
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -94,7 +94,7 @@ It is possible to defeat the cave monster. However, they move very fast, so some
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -106,5 +106,5 @@ It is possible to defeat the cave monster. However, they move very fast, so some
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

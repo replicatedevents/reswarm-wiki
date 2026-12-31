@@ -80,7 +80,7 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
 * Completing [Ted's](ted.md) quests rewards one or more Royal Serum and other items. Other quest givers give Royal Serum less frequently.
 * Completing [Honey Bear](honey-bear.md)'s Crystal Egg, Blessed Serum, and Mythic Egg quests rewards one or more royal serums.
 * Completing [Mrs. Petalita](mrs-petalita.md)'s quests often rewards multiple Royal Serums. The amount generally increases with each further quest taken.
-* The [Royal Serum Dispenser](royal-serum-dispenser.md) near the [Slingshot](slingshot.md), [Clover Field](clover-field.md), and [Dandelion Field](dandelion-field.md) dispenses them for 6 [tickets](ticket.md) each while also giving 10x [Swiftness](ability-tokens.md#Haste).
+* The [Royal Serum Dispenser](royal-serum-dispenser.md) near the [Slingshot](slingshot.md), [Clover Field](clover-field.md), and [Dandelion Field](dandelion-field.md) dispenses them for 6 [tickets](ticket.md) each while also giving 10x [Swiftness](ability-tokens.md#swiftness).
 * Royal Serum can be purchased individually or in packs of 10 from the [Robux Shop](robux-shop.md). It costs 45R$ for one Royal Serum, and 300R$ for 10 royal serums.
 * Royal Serum can be found in different hidden and hard-to-reach locations. These jellies can be obtained only once for every player (In other words, they don't respawn).
 * Royal Serum can be claimed using the dispenser in the [Star Hall](star-hall.md) every 22 hours. The number of Royal Serum the player obtain depends on the number of [Blessed bees](blessed-bee.md) in their [hive](hive.md).
@@ -95,8 +95,8 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
 * As a reward from placing certain [Stickers](sticker.md) on the [Sticker Stack](sticker-stack.md).
 * Defeating [mobs](mobs.md) may drop Royal Serum.
 * As a reward from the [Memory Match](memory-match.md).
-* As a drop from [Festive Gifts](ability-tokens.md#Festive_Gift).
-* As a drop from [Jolly Zone](ability-tokens.md#Festive_Mark).
+* As a drop from [Festive Gifts](ability-tokens.md#jolly-gifts).
+* As a drop from [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a reward from the [Wind Shrine](wind-shrine.md).
 * As a gift from a [Cub Buddy](cub-buddy.md).
 
@@ -118,7 +118,7 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
 * 4 blue bee types discovered are required:
   1. The second floor of the [Blue HQ](blue-hq.md).
 * 10 bees are required:
-  1. In a [maze](mazes.md#Pro_Shop_Maze) behind [Rusty](rusty.md) in the [Pro Shop](pro-shop.md).
+  1. In a [maze](mazes.md#pro-shop-maze) behind [Rusty](rusty.md) in the [Pro Shop](pro-shop.md).
 * Leaf Parachute/Glider plus 12 bee types and 10 bees are required:
   1. On the tallest dandelion in the [Dandelion Field](dandelion-field.md) (Use the Yellow Cannon and then the parachute/glide. *Alternatively*, if the player has 15 bees but not 12 types, parachuting from the front of the [Lionel Bee Gate](lionel-bee-gate.md) can also work).
   2. On top of the Barnaby's Shop, near the wall next to the [Clover Field](clover-field.md) (Yellow cannon and parachute/glider).
@@ -142,8 +142,8 @@ Blessed Serum turns a bee into a random blessed bee, with the same rarity chance
 
 * Certain quests are guaranteed to give Blessed Serums, while others are randomized.
   * There is a chance to get a Blessed Serum for doing [Honey Bear](honey-bear.md)'s repeatable quests.
-  * Obtained by finishing all of the quests in [Honey Bear](honey-bear.md)'s Blessed Serum questline, by completing Bubble Trouble and Pollen Fetcher 6 on the [Mythic Egg](egg.md#Mythic_Egg) questline.
-  * Obtained by finishing [Professor Buck](professor-buck.md)'s Beesperanto and Epistemological Endeavor quests in the [Translator](translator.md) questline and Corrupting The [Glitched Chip](chips.md#Glitched_Drive) in the Chips questline.
+  * Obtained by finishing all of the quests in [Honey Bear](honey-bear.md)'s Blessed Serum questline, by completing Bubble Trouble and Pollen Fetcher 6 on the [Mythic Egg](egg.md#mythic-egg) questline.
+  * Obtained by finishing [Professor Buck](professor-buck.md)'s Beesperanto and Epistemological Endeavor quests in the [Translator](translator.md) questline and Corrupting The [Glitched Chip](chips.md#glitched-chip) in the Chips questline.
   * Obtained by finishing the 90th and 195th quest from [Ted](ted.md).
   * Obtained by finishing the 5th, 15th, and 21st - 30th quests from [Mrs. Petalita](mrs-petalita.md).
   * Obtained by starting the 7th [Mrs. Petalita](mrs-petalita.md) quest.
@@ -162,7 +162,7 @@ Blessed Serum turns a bee into a random blessed bee, with the same rarity chance
 * A chance of being a drop from a [Spider](spider.md), [Werewolf](werewolf.md), [Mondo Chick](mondo-chick.md), [Tunnel Bear](tunnel-bear.md), [Stick Bug](stick-bug.md), [Wild Gale Bee](wild-gale-bee.md) and [King Beetle](king-beetle.md).
 * If a player's score is 10M+ in the [Stick Bug Challenge](stick-bug-challenge.md), they are guaranteed at least 1 Blessed Serum. The higher their score, the more Blessed Serum they can get, and also Blessed Serum drops from stick bug when he is defeated.
 * There is an exceptionally rare chance to get a Blessed Serum from the [Clover Field](clover-field.md) or from [leaves](leaves.md) in the Clover Field.
-* There is a chance to get a Blessed Serum from a [Jolly Gifts](ability-tokens.md#Festive_Gift) (only if the [Jolly Bee](jolly-bee.md) is blessed).
+* There is a chance to get a Blessed Serum from a [Jolly Gifts](ability-tokens.md#jolly-gifts) (only if the [Jolly Bee](jolly-bee.md) is blessed).
 * There is a chance to get a Blessed Serum from nudging [fireflies](fireflies.md).
 * Obtained from Rare, Epic, Legendary, Supreme, and Moon [Sprouts](sprout.md).
 * A reward from Mega, Night, and Extreme [Memory Matches](memory-match.md).
@@ -179,14 +179,14 @@ Blessed Serum turns a bee into a random blessed bee, with the same rarity chance
 * Near [Jelly Ant Queen](jelly-ant-queen.md) inside the [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md).
 * On top of the blender at [Badge Bearer's Guild](badge-bearer-s-guild.md).
 * In front of the big hive at the [Badge Bearer's Guild](badge-bearer-s-guild.md) Ace Shop.
-* Behind the glass wall in the [Blue Maze](mazes.md#Blue_Maze) that can be accessed by going through the wall behind the [Petal Shop](petal-shop.md).
+* Behind the glass wall in the [Blue Maze](mazes.md#blue-maze) that can be accessed by going through the wall behind the [Petal Shop](petal-shop.md).
 
 ## Specific Bee Serum Variants
 
 Instead of transforming into a random bee of a particular rarity, **specific bee jellies** will always hatch into the jellies respective bee. All of these jellies share the same appearance of a royal serum. These are primarily obtained from limited-time codes, Santa Claws's Catalog during Beesmas, and Silly Bee.
 
 * [Starter Bee](starter-bee.md) Jelly was obtained from the code *DontUseThisJelly* [Expired]; it turns any bee into a Starter Bee.
-* [Buzzy Bee](buzzy-bee.md) Jelly is obtained from completing [B.B.M Mission](silly-bee.md#Quest_.28Inside_30_Bee_Gate.29) quest from Silly Bee in the [30 Bee Area](bear-gate.md#Inside_The_30_Bee_Area) and from the codes "BeeDay2019" [Expired] and "Cubly" [Expired]; it turns any bee into a Buzzy Bee.
+* [Buzzy Bee](buzzy-bee.md) Jelly is obtained from completing [B.B.M Mission](silly-bee.md) quest from Silly Bee in the [30 Bee Area](bear-gate.md) and from the codes "BeeDay2019" [Expired] and "Cubly" [Expired]; it turns any bee into a Buzzy Bee.
 * [Swift Bee](swift-bee.md) Jelly is obtained from receiving Santa Claws's Beesmas Blitz quest and from the code *HasteHelper* [Expired]; it turns any bee into a Swift Bee.
 * [Observant Bee](observant-bee.md) Jelly was obtained from the code *ThoseEyes* [Expired]; it turns any bee into a Observant Bee.
 * [Groovy Bee](groovy-bee.md) Jelly was obtained from the code *Nonchalant* and *Strawbeary* [Both expired]; it turns any bee into a Groovy Bee.
@@ -199,7 +199,7 @@ Instead of transforming into a random bee of a particular rarity, **specific bee
 * [Ember Bee](ember-bee.md) Jelly was obtained from purchasing Cozy Bundle from Santa Claws's Catalog; it turns any bee into a Ember Bee.
 * [Glacier Bee](glacier-bee.md) Jelly was obtained from purchasing Snowglobe Bundle from Santa Claws's Catalog; it turns any bee into a Glacier Bee.
 * [Nectar Bee](nectar-bee.md) Jelly was obtained from buying the Honeysuckle Bundle in Santa Claws’s Catalog 2021 or by giving a present to Nectar Bee during Beesmas 2020 and 2021; turns any bee into a Nectar Bee.
-* [Fury Bee](fury-bee.md) Jelly was obtained from giving a [present](gift-box.md) to [Bambo](bambo.md), by receiving [Ted's Egg Hunt 2020 quest](ted.md#Egg_Hunt_2020_Quest), "Commando Chick's Hideout", or from purchasing the Anti-Ant Bundle from Santa Claws's Catalog; it turns any bee into a Fury Bee.
+* [Fury Bee](fury-bee.md) Jelly was obtained from giving a [present](gift-box.md) to [Bambo](bambo.md), by receiving [Ted's Egg Hunt 2020 quest](ted.md), "Commando Chick's Hideout", or from purchasing the Anti-Ant Bundle from Santa Claws's Catalog; it turns any bee into a Fury Bee.
 * [Jolted Bee](jolted-bee.md) Jelly is obtained from the expired code *SecretProfileCode*, or from purchasing the Whirling bundle; it turns any bee into a Jolted Bee.
 * [Timber Bee](timber-bee.md) Jelly was obtained from purchasing the Pinecone Bundle from Santa Claws's Catalog; it turns any bee into a Timber Bee.
 * [Crystal Bee](crystal-bee.md) Jelly was obtainable from the Royal Winter Bundle, and was also obtained from purchasing Snow Queen Bundle from Santa Claws's Catalog; it turns any bee into a Crystal Bee.
@@ -214,7 +214,7 @@ Attempting to use a specific bee serum on a bee that is already the one that's g
 
 ### Event Bee Serum
 
-Royal Serum specific to a single [Event Bee](bees-event.md) that is kept permanently. These are obtained after hatching the [Event bee egg](egg.md#Event_Bee_Eggs) of their type and **can be used only when the specific bee is not in the hive**
+Royal Serum specific to a single [Event Bee](bees-event.md) that is kept permanently. These are obtained after hatching the [Event bee egg](egg.md#specific-event-bee-eggs) of their type and **can be used only when the specific bee is not in the hive**
 
 <figure class="mw-default-size mw-halign-right" typeof="mw:Error mw:File/Frameless"><figcaption>Five Event Bee jellies.</figcaption></figure>
 
@@ -576,7 +576,7 @@ Total required for all single-purchase items: 35 Blessed Serums
 * If you attempt to use a royal serum on a bee in between [M0U23 Challenge](m0u23-challenge.md) rounds, it will prompt you with the message: "⚠ Hatching or transforming a bee will end your M0U23 Challenge. Continue?⚠". Choosing "Yes" will end your M0U23 Challenge, and "No" will cancel it.
 * The rarest possible bee obtained from Royal Serum is a specific mythic bee that is blessed and has the mutation bee ability rate with a chance of 1/104T.
 * The description of Royal Serum does not actually say that you can get a Mythic bee.
-* Blessed Serum token behind [Blue Maze](mazes.md#Blue_Maze) used to give 3 Blessed Serums, instead of 1.
+* Blessed Serum token behind [Blue Maze](mazes.md#blue-maze) used to give 3 Blessed Serums, instead of 1.
 * An effective method of obtaining large amounts of Blessed Serum is fighting [Stick Bug](stick-bug.md) with its Beesmas quests completed, as the player can obtain a few blessed serums when the challenge ends and some from Festive Nymphs or [Stick Bug](stick-bug.md) himself.
 
 * Blessed Serum’s raw ingredients cost:
@@ -625,7 +625,7 @@ Total required for all single-purchase items: 35 Blessed Serums
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -652,7 +652,7 @@ Total required for all single-purchase items: 35 Blessed Serums
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

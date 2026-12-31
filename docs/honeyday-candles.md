@@ -17,7 +17,7 @@ Datamined information: The probability of getting every item and bee. — Decemb
 
 The **Honeyday Candles** are a Beesmas-exclusive machine which is unlocked after completing [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md)'s Honeyday Candles [quest](quests.md). They have a cooldown of 10 minutes, and are located next to the [Red HQ](red-hq.md)'s interior ladder.
 
-When activated, 3 random level 10 red [bees](bees.md) are [summoned](bees.md#Summoned_Bees) for 30 minutes, and 3 [waxes](resins.md) of a random type are spawned.
+When activated, 3 random level 10 red [bees](bees.md) are [summoned](bees.md#summoned-bees) for 30 minutes, and 3 [waxes](resins.md) of a random type are spawned.
 
 The chances for each wax type are as follows:
 
@@ -83,7 +83,7 @@ When a player stands on top of the pad before completing the quest, a red text b
 * They were introduced in the Beesmas 2020 event and returned in all Beesmas updates since.
 * During Beesmas 2020, using these candles were one of the two only ways of getting [Marbled Resins](marbled-resin.md), the other way is by giving Blessed Crimson Captain Bee a [Gift Box](gift-box.md) during that same event.
   * For every Beesmas event succeeding Beesmas 2020, the Honeyday Candles would no longer guarantee a Marbled Resin.
-* This is the only machine that can summon bees who produce [flames](passive-abilities.md#Gathering_Flames).
+* This is the only machine that can summon bees who produce [flames](passive-abilities.md#ember-trail).
 * Loot Luck does not affect Honeyday Candles drops.
 * Summoned bees don't have to rest, even if you die.
 
@@ -129,5 +129,5 @@ When a player stands on top of the pad before completing the quest, a red text b
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <strong class="mw-selflink selflink">Honeyday Candles</strong> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <strong class="mw-selflink selflink">Honeyday Candles</strong> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

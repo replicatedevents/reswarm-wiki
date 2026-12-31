@@ -9,9 +9,9 @@ tags: ["Mechanics"]
 
 
 
-**Bee Attack** is a [mechanic](mechanics.md) that causes [bees](bees.md) to attack [mobs](mobs.md) in a radius. When attacking, bees will deploy a small red laser (presumably a stinger) to deal damage based on the amount of [bee attack power](system-page.md#Bee_Attack) they possess. Bee attack boosts are split into five categories, regular bee attack, colorless bee attack, red bee attack, blue bee attack, and bee attack multiplier.
+**Bee Attack** is a [mechanic](mechanics.md) that causes [bees](bees.md) to attack [mobs](mobs.md) in a radius. When attacking, bees will deploy a small red laser (presumably a stinger) to deal damage based on the amount of [bee attack power](system-page.md#bee-attack) they possess. Bee attack boosts are split into five categories, regular bee attack, colorless bee attack, red bee attack, blue bee attack, and bee attack multiplier.
 
-Regular bee attack, or known as just 'bee attack,' improves bee attack to all bees. [Colorless](system-page.md#Colorless_Attack), [red](system-page.md#Red_Attack), and [blue](system-page.md#Blue_Attack) bee attack improves bee attack to matching bees. [Bee attack multiplier](system-page.md#Attack_Multiplier) improves bee attack to all bees by multiplication after the sum-up of other bee attack statistics. Base bee attack refers to the total attack of one bee before any multipliers but after add additive bonuses. For example, a [Lionel Bee](lionel-bee.md) with 10 bee attack with items that give +3 bee attack and +1 colorless bee attack has a base bee attack of 14.
+Regular bee attack, or known as just 'bee attack,' improves bee attack to all bees. [Colorless](system-page.md#colorless-attack), [red](system-page.md#red-attack), and [blue](system-page.md#blue-attack) bee attack improves bee attack to matching bees. [Bee attack multiplier](system-page.md#attack-multiplier) improves bee attack to all bees by multiplication after the sum-up of other bee attack statistics. Base bee attack refers to the total attack of one bee before any multipliers but after add additive bonuses. For example, a [Lionel Bee](lionel-bee.md) with 10 bee attack with items that give +3 bee attack and +1 colorless bee attack has a base bee attack of 14.
 
 The starting bee attack of all bees ranges from 0 to 10, although attack can be increased beyond that. The bee with the highest starting bee attack is Lionel Bee with 10 attack, and the bee with the lowest starting bee attack is [Newborn Bee](newborn-bee.md) with 0 attack, however even if Newborn Bee's attack is raised, it will still be unable to attack mobs.
 
@@ -23,7 +23,7 @@ Bee attack can be improved in many ways, every type of bee attack can be improve
 
 ### Regular Bee Attack
 
-* Collecting a [rage](ability-tokens.md#Rage) ability token grants a bonus +1 bee attack, stacking up to 4 times, for a maximum of +4 bee attack.
+* Collecting a [rage](ability-tokens.md#fury) ability token grants a bonus +1 bee attack, stacking up to 4 times, for a maximum of +4 bee attack.
 * [Blessed Valor Bee](valor-bee.md) grants a bonus +1 bee attack.
 * [King Beetle Amulet](king-beetle-amulet.md), [Ant Amulet](ant-amulet.md), and [Stick Bug Amulets](stick-bug-amulet.md) have a chance to grant +1 bee attack.
 * The [Trailblazer Striders](trailblazer-striders.md) and [Grand Explorer's Striders](grand-explorer-s-striders.md) both grant a bonus +1 bee attack.
@@ -55,12 +55,12 @@ Bee attack can be improved in many ways, every type of bee attack can be improve
 
 * [Blessed Fury Bee](fury-bee.md) grants +10% bee attack multiplier.
 * Using a [stinger](stinger.md) grants x1.5 bee attack multiplier for 30 seconds.
-* [Flame heat](buffs-debuffs.md#From_Passives) grants a bonus +5-25% bee attack multiplier depending on how high the stack is.
+* [Flame heat](buffs-debuffs.md#from-passives) grants a bonus +5-25% bee attack multiplier depending on how high the stack is.
 * The [Scorching Visor](scorching-visor.md) grants a bonus +15% bee attack multiplier.
 * The [Battle Fiend Helm](battle-fiend-helm.md) grants a bonus +25% bee attack multiplier.
 * The Stick Bug Amulet has a chance to grant +1-10% bee attack depending on the tier of the amulet.
 * The Gear Amulet has a chance to grant +3-15% bee attack depending on the tier of the amulet.
-* Activating the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield) grants x1.25 bee attack multiplier for 10 seconds.
+* Activating the [Coconut Guard](passive-abilities.md#coconut-guard) grants x1.25 bee attack multiplier for 10 seconds.
 * The Kickup Streak buff gives up to +50% bee attack at 100 stacks.
 * The [Rose Field Market Boost](boost-market.md) grants +10% bee attack multiplier along with other buffs for 30 minutes. (unobtainable)
 * Invigorating Nectar grants a bonus of +1% to +10% bee attack multiplier.
@@ -72,7 +72,7 @@ Bee attack can be improved in many ways, every type of bee attack can be improve
 * Adding the Festive Pea to the Sticker Stack grants +1% Blessed Bee Attack.
 * Adding the Cyan Hilted Sword to the Sticker Stack grants +2% Bee Attack.
 * Adding the Stick Cub Skin to the Sticker Stack grants +1% Bee Attack.
-* [Festive Nymph Blessing](buffs-debuffs.md#From_Other) gives % bee attack, up to +5%.
+* [Festive Nymph Blessing](buffs-debuffs.md#from-other) gives % bee attack, up to +5%.
 
 ### M0U23 Challenge Upgrades
 
@@ -100,11 +100,11 @@ The [M0U23 Challenge](m0u23-challenge.md) provides increases or decreases Bee At
 
 These ways are to improve certain bees' attacks which don't count up to regular bee attack, colorless bee attack, red bee attack, blue bee attack, nor bee attack multiplier.
 
-* [Critical hits](critical-hits.md) increase the damage outcome of bees by the amount of [Critical Power](system-page.md#Critical_Power). (minimum of 100% more damage)
+* [Critical hits](critical-hits.md) increase the damage outcome of bees by the amount of [Critical Power](system-page.md#critical-power). (minimum of 100% more damage)
   * Super-crits increase the damage outcome of critical hits by the amount of Super-Crit Power, but it is only 33% as powerful as a pollen super-crit.
 * Every blessed bee gains x1.5 bee attack for themselves.
 * Certain [mutations](mutation.md) increase the individual bee's attack by 1 or a multiplier (%).
-* Activating [Jelly Bear Form](passive-abilities.md#Gummy_Morph) grants +300 bonus bee attack only to [Jelly Bee](jelly-bee.md), along with other buffs.
+* Activating [Jelly Bear Form](passive-abilities.md#jelly-bear-form) grants +300 bonus bee attack only to [Jelly Bee](jelly-bee.md), along with other buffs.
 * Adding the Flying Valor Bee to the Sticker Stack grants +2 Rare Bee Attack.
 * Adding the Coiled Snake to the Sticker Stack grants +1 Epic Bee Attack.
 * Adding the Evil Pig to the Sticker Stack grants +1 Epic Bee Attack.

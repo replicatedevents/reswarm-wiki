@@ -254,52 +254,52 @@ You can help Re://:Swarm Wiki by [updating](wind-shrine.md) or improving existin
 <td>&lt;50,000
 </td></tr>
 <tr>
-<td><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a>
+<td><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a>
 </td>
 <td>1
 </td></tr>
 <tr>
-<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
+<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
 </td>
 <td>5,000
 </td></tr>
 <tr>
-<td><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<td><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </td>
 <td>10,000
 </td></tr>
 <tr>
-<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </td>
 <td>20,000
 </td></tr>
 <tr>
-<td><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </td>
 <td>50,000
 </td></tr>
 <tr>
-<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
+<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
 </td>
 <td>250,000
 </td></tr>
 <tr>
-<td><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
+<td><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
 </td>
 <td>50,000
 </td></tr>
 <tr>
-<td><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
+<td><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
 </td>
 <td>100,000
 </td></tr>
 <tr>
-<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
+<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </td>
 <td>100,000
 </td></tr>
 <tr>
-<td><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
+<td><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#blessed-mythic-egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
 </td>
 <td>250,000
 </td></tr>
@@ -309,12 +309,12 @@ You can help Re://:Swarm Wiki by [updating](wind-shrine.md) or improving existin
 <td>0
 </td></tr>
 <tr>
-<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
+<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </td>
 <td>2,500
 </td></tr>
 <tr>
-<td><a href="egg.html#Specific_Bee_Eggs">Specific Bee Eggs</a>
+<td><a href="egg.html#specific-non-event-bee-eggs">Specific Bee Eggs</a>
 </td>
 <td>250
 </td></tr></tbody></table>
@@ -537,52 +537,52 @@ Each donation grants [honey](honey.md) depending on the type and amount of the i
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>36,600,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a>
+<td><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>10,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Eggs</span></a>
+<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
+<td><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a>
+<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Eggs</span></a>
+<td><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Eggs</span></a>
+<td><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Eggs</span></a>
+<td><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>15,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Eggs</span></a>
+<td><img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>20,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Eggs</span></a>
+<td><img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Eggs</span></a>
+<td><img alt="Blessed Mythic Egg" height="35" src="img/Gifted_Mythic_Egg.png" width="35"/><a href="egg.html#blessed-mythic-egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Eggs</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>50,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
@@ -592,7 +592,7 @@ Each donation grants [honey](honey.md) depending on the type and amount of the i
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
 <tr>
-<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
+<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr>
@@ -610,7 +610,7 @@ If the player receives a Gale Bee Egg, the Wind Shrine will display the followin
 
 
 
-If the player had purchased a Gale Bee Egg from the [Robux Shop](robux-shop.md), they would get a [star sweet](blessing-sweet.md) in place of a [Gale Bee Egg](egg.md#Specific_Bee_Eggs).
+If the player had purchased a Gale Bee Egg from the [Robux Shop](robux-shop.md), they would get a [star sweet](blessing-sweet.md) in place of a [Gale Bee Egg](egg.md#specific-non-event-bee-eggs).
 
 ### Badge Shivers
 
@@ -872,7 +872,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -886,7 +886,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a>
 </td>
-<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>, <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>15 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
+<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>1 <a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>, <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>15 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -900,7 +900,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a>
 </td>
-<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>, <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>25 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>, <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>25 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -914,7 +914,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -928,7 +928,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -942,7 +942,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/><a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>6 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>, <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>6 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>, <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -956,7 +956,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Sunflower Seed" height="35" src="img/Sunflower_Seed.png" width="35"/><a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>, <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>, <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -970,7 +970,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Blueberry" height="35" src="img/Blueberry.png" width="35"/><a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>5 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -984,7 +984,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Blue Jam" height="35" src="img/Blue_Extract.png" width="35"/><a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>6 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>, <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>6 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>, <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -998,7 +998,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Piña Colada" height="35" src="img/Tropical_Drink.png" width="35"/><a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>, <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>, <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1012,7 +1012,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>, <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a>, <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1026,7 +1026,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>6 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a>, <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>6 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a>, <img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1040,7 +1040,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>10 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>10 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1054,7 +1054,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>6 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>, <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>6 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>, <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1068,7 +1068,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/><a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a>, <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1082,7 +1082,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>, <img alt="Dusk Bell" height="25" src="img/Night_Bell.png" width="25"/>1 <a href="dusk-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>, <img alt="Dusk Bell" height="25" src="img/Night_Bell.png" width="25"/>1 <a href="dusk-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1096,7 +1096,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Red Jam" height="35" src="img/Red_Extract.png" width="35"/><a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>6 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a>, <img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>15 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>6 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a>, <img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>15 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1138,7 +1138,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Red Jam" height="35" src="img/Red_Extract.png" width="35"/><a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>6 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a>, <img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>15 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>6 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a>, <img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>15 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a>
 </td></tr>
 <tr>
 <td class="table-progress-checkbox-cell" data-sort-value="0">
@@ -1152,7 +1152,7 @@ Badge shivers are rewards that are linked to the player's [Badges](badges.md). T
 </td>
 <td><img alt="Blue Jam" height="35" src="img/Blue_Extract.png" width="35"/><a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a>
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>, <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>6 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>, <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a>, <img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>6 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </td></tr></tbody></table>
 
 ## Field Winds
@@ -1180,7 +1180,7 @@ The shrine will grant different rewards depending on the item donated. All donat
   * This refers to when you donate the [Spirit Petal](spirit-petal.md), which can only be done once, which grants 500 [Sweets](sweet.md), 1 Blessed Serum, 5 [Catalyst](catalyst.md), 5 [Sunflower Oils](sunflower-oil.md), 5 [Red Jams](red-jam.md), 5 [Blue Jams](blue-jam.md), 5 [Piña Coladas](pina-colada.md) and 5 [Wonder Beans](wonder-bean.md).
 * Failing to obtain a [Gale Bee](gale-bee.md) and granting [Sweets](sweet.md).
 * Succeeding to obtain a [Gale Bee](gale-bee.md).
-* Granting [Galentine's Blessing](buffs-debuffs.md#From_Areas), and other rewards during Beesmas.
+* Granting [Galentine's Blessing](buffs-debuffs.md#from-areas), and other rewards during Beesmas.
 * Granting 7 Candy Beans (Ready Player Two Event, although still possible as of 2025-11-28).
 
 Certain items are more likely to have certain effects. For example, donating eggs other than Starter Eggs and Nectar Bee Eggs will always grant field winds and donating Blessed Serums, Wonder Beans or Field Dice is likely to summon a Wild Gale Bee. Some items also have biases when granting field winds, such as [Purple Jams](purple-jam.md) being more likely to grant field winds for colored fields. Donating a crystal egg (or blue jams) has a higher chance of granting winds for blue fields.
@@ -1444,7 +1444,7 @@ The player's total favor can also be estimated from the third message the shrine
 
 The Galentine Shrine can be obtained after the player completes [Mrs. Petalita](mrs-petalita.md)'s Beesmas 2020, 2021, 2022, 2024 and 2025 quests. It is the Wind Shrine decorated specifically for Galentine’s Day. There are five hearts, a large red bow on the top, and a smaller white bow between two hearts. The Wind Shrine's two 'pillars' are also coated in pink paint.
 
-If the player donates [Strawberries](strawberry.md), there is a chance for the player to receive several rewards and the [Galentine's Blessing buff](buffs-debuffs.md#From_Areas) which lasts for 2 days. The odds for a successful donation starts at 1% at 1 [Strawberry](strawberry.md), and scales linearly with the number of [Strawberries](strawberry.md) donated in that single donation, up to 50,000 where it is guaranteed.[1] The player can only receive the rewards once.
+If the player donates [Strawberries](strawberry.md), there is a chance for the player to receive several rewards and the [Galentine's Blessing buff](buffs-debuffs.md#from-areas) which lasts for 2 days. The odds for a successful donation starts at 1% at 1 [Strawberry](strawberry.md), and scales linearly with the number of [Strawberries](strawberry.md) donated in that single donation, up to 50,000 where it is guaranteed.[1] The player can only receive the rewards once.
 
 The following equation determines the probability of receiving the Galentine's Blessing, where x is the number of [Strawberries](strawberry.md) donated and P(x) is the probability: \(P(x)=({\frac {0.99}{49999}}(x-1)+0.01)\bullet 100\%\)
 
@@ -1452,7 +1452,7 @@ The following equation determines the probability of receiving the Galentine's B
 
 <table class="article-table">
 <tbody><tr>
-<th>Buffs (<a href="buffs-debuffs.html#From_Areas">Galentine's Blessing</a>)
+<th>Buffs (<a href="buffs-debuffs.html#from-areas">Galentine's Blessing</a>)
 </th>
 <th>Rewards
 </th></tr>
@@ -1492,7 +1492,7 @@ The following equation determines the probability of receiving the Galentine's B
 
 
 * If a player happens to reach the Wind Shrine without having 35 [bees](bees.md) and tries to donate an item, a message will come up saying "Error: Player does not have 35 bees. Please show Chicken. (Version {Server version})".
-* [Mega Smoothies](mega-smoothie.md), [Translators](translator.md), [Sprinkler Builders](sprinklers.md), certain [Specific Bee Eggs](egg.md#Specific_Bee_Egg) (all except for [Nectar Bee Egg](egg.md)), [Specific Bee Serums](royal-serum.md#Specific_Bee_Jelly_Variants), [Spirit Petals](spirit-petal.md) (if the player has already donated one), [Gingerbread Cubs](gingerbread-cub.md), [Snowflakes](snowflake.md), [Balloons](balloon.md), [Planters](planter.md), [Robo Passes](robo-pass.md), the [Beequip Case](beequip.md) and 7-Pronged Gears are items in the player's inventory that cannot be donated.
+* [Mega Smoothies](mega-smoothie.md), [Translators](translator.md), [Sprinkler Builders](sprinklers.md), certain [Specific Bee Eggs](egg.md#specific-non-event-bee-eggs) (all except for [Nectar Bee Egg](egg.md)), [Specific Bee Serums](royal-serum.md#specific-bee-serum-variants), [Spirit Petals](spirit-petal.md) (if the player has already donated one), [Gingerbread Cubs](gingerbread-cub.md), [Snowflakes](snowflake.md), [Balloons](balloon.md), [Planters](planter.md), [Robo Passes](robo-pass.md), the [Beequip Case](beequip.md) and 7-Pronged Gears are items in the player's inventory that cannot be donated.
 * 
 
 
@@ -1556,5 +1556,5 @@ The following equation determines the probability of receiving the Galentine's B
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • Galentine Shrine • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • Galentine Shrine • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

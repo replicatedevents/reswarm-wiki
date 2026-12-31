@@ -13,7 +13,7 @@ tags: ["Mobs", "Ant Challenge"]
 
 ## Types
 
-There are 5 types of ants. Giant Ants, Army Ants, and Flying Ants are the only types that give [bond](bond.md) upon defeat. Giant Ants give 3 bond each, while army ants and flying ants give 1 bond to each of the player's bees (not accounting for [Bond From Battle](system-page.md#Bond_From_Battle), though it is usually too small of a boost to change the amount). The bond from ants don't appear as a notification.
+There are 5 types of ants. Giant Ants, Army Ants, and Flying Ants are the only types that give [bond](bond.md) upon defeat. Giant Ants give 3 bond each, while army ants and flying ants give 1 bond to each of the player's bees (not accounting for [Bond From Battle](system-page.md#bond-from-battle), though it is usually too small of a boost to change the amount). The bond from ants don't appear as a notification.
 
 All ants deal 40 damage on contact except the giant ant, which deals 60 damage.
 
@@ -55,11 +55,11 @@ Main article: [Fire Ant](fire-ant.md)
 
 
 
-**Fire Ants** are colored red and act the same as regular ants, but they leave a damaging fire trail behind them as they move. Their flames deal 30 damage if touched. The flames will linger even after the Fire Ant that left it is defeated. The fire disappears after a short amount of time. Fire Ants typically spawn in the later waves, such as after the first Giant Ant. Noted by [Bambo](bambo.md), the fire from a Fire Ant is not affected by [Defense](system-page.md#Defense), but this seems to be untrue. However, having 100% defense (though [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield)) will nullify the damage.
+**Fire Ants** are colored red and act the same as regular ants, but they leave a damaging fire trail behind them as they move. Their flames deal 30 damage if touched. The flames will linger even after the Fire Ant that left it is defeated. The fire disappears after a short amount of time. Fire Ants typically spawn in the later waves, such as after the first Giant Ant. Noted by [Bambo](bambo.md), the fire from a Fire Ant is not affected by [Defense](system-page.md#defense), but this seems to be untrue. However, having 100% defense (though [Coconut Guard](passive-abilities.md#coconut-guard)) will nullify the damage.
 
 ## Use in Quests
 
-* After completing [Bambo's Gold Egg questline](bambo.md#Gold_Egg_Quests), Bambo has 15 [Ant Quests](bambo.md#Star_Treat_Quests/Ant_Quests). Each of these quests requires the player to defeat several ants, with an occasional other requirement added in. Each ant quest grants at least one [ticket](ticket.md) and one Ant Pass. Most of the quests also grant [royal serums](royal-serum.md). The main prizes from the questline are a [Crystal Egg](egg.md#Diamond_Egg) (after five ant quests), [Blessed Egg](egg.md#Star_Egg) (after ten), and [Blessing Sweet](blessing-sweet.md) (after all 15).
+* After completing [Bambo's Gold Egg questline](bambo.md#gold-egg-quests-4), Bambo has 15 [Ant Quests](bambo.md). Each of these quests requires the player to defeat several ants, with an occasional other requirement added in. Each ant quest grants at least one [ticket](ticket.md) and one Ant Pass. Most of the quests also grant [royal serums](royal-serum.md). The main prizes from the questline are a [Crystal Egg](egg.md#crystal-egg) (after five ant quests), [Blessed Egg](egg.md#blessed-egg) (after ten), and [Blessing Sweet](blessing-sweet.md) (after all 15).
 * Each of [Chicken's](chicken.md) five Star Journey quests requires the player to defeat ants along with several other requirements.
 * In [Leon's](leon.md) second visit, he has some quests that require the player to defeat normal Ants and Giant Ants.
 * [Professor Buck's](professor-buck.md) "Limits of Language" quest requires defeating ants along with several other requirements.
@@ -74,8 +74,8 @@ Main article: [Fire Ant](fire-ant.md)
   * In this regard, prioritizing defeating Fire Ants is a good choice, since their flames can easily become extremely disruptive.
 * Getting higher level bees will make sure that the bees will land their hits.
 * Bees with high attack like [Lionel Bee](lionel-bee.md), [Azure Bee](azure-bee.md), [Scarlet Bee](scarlet-bee.md), [Valor Bee](valor-bee.md), etc., are very helpful in dealing good damage.
-* [Blessed Bees](blessed-bee.md) do extra damage and can provide bonuses (e.g., Valor Bee give +1 [Attack](bee-attack.md), [Observant Bee](observant-bee.md) gives +25% [Critical Power](system-page.md#Critical_Power), and [Marshal Bee](marshal-bee.md) give +25% [Critical Chance](system-page.md#Critical_Chance)).
-* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since ants often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many ants at once, and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* [Blessed Bees](blessed-bee.md) do extra damage and can provide bonuses (e.g., Valor Bee give +1 [Attack](bee-attack.md), [Observant Bee](observant-bee.md) gives +25% [Critical Power](system-page.md#critical-power), and [Marshal Bee](marshal-bee.md) give +25% [Critical Chance](system-page.md#critical-chance)).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since ants often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many ants at once, and allow them to take extra damage via [Overload](ability-tokens.md#overload).
 * When a wave starts, the player should stay by the glass wall opposite the anthill to avoid ants pouncing/landing on them when they spawn.
 
 ## Trivia
@@ -100,17 +100,17 @@ Main article: [Fire Ant](fire-ant.md)
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -130,7 +130,7 @@ Main article: [Fire Ant](fire-ant.md)
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -142,5 +142,5 @@ Main article: [Fire Ant](fire-ant.md)
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

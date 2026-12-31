@@ -9,7 +9,7 @@ tags: ["Mechanics"]
 
 
 
-**Battle Points** are points used for Global Top Battlers Leaderboard rankings and the [Battle Badge](badges.md#Battle_Badge). They are obtained by defeating certain [mobs](mobs.md).
+**Battle Points** are points used for Global Top Battlers Leaderboard rankings and the [Battle Badge](badges.md#battle-badges). They are obtained by defeating certain [mobs](mobs.md).
 
 The player can see how many battle points they have by stepping on the pad in front of the Global Top Battlers Leaderboard or by looking in your [badges](badges.md) and scrolling down to the Battle Badge.
 

@@ -38,7 +38,7 @@ During Beesmas, the audio "Drone" plays during daytime instead.
 
 * This gate and the [Bear Gate](bear-gate.md) are the only gates that don't have a bee to represent them.
 * This gate and the [Gale Bee Gate](gale-bee-gate.md) are the only gates in the game that don't have a [Royal Serum](royal-serum.md) token in the area behind it.
-  * However, the Gale Bee Gate has a [Blessed Serum](royal-serum.md#Star_Jelly) token, making this the only gate without any royal serum tokens at all.
+  * However, the Gale Bee Gate has a [Blessed Serum](royal-serum.md#blessed-serum) token, making this the only gate without any royal serum tokens at all.
 * This gate and the Gale Bee Gate are also the only gates that is designed based on a component of the zone (e. g. The Ant Gate has the [Ant Challenge](ant-challenge.md) in it).
 * The [Jelly Bee Claimer](jelly-bee-claimer.md) is near this gate, to the side of the Ant Gate closest to the [hives](hive.md).
 * There is a [Ticket](ticket.md) token on top of the gate.
@@ -91,5 +91,5 @@ During Beesmas, the audio "Drone" plays during daytime instead.
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

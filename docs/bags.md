@@ -6,7 +6,7 @@ tags: ["Bags", "Items", "Accessories"]
 # Bags
 
 **Bags** are accessories that can be bought in the various [shops](shops.md) around the map. The main purpose of bags is to store [pollen](pollen.md) gathered by the player until it is full, to which the player will need to go to their [hive](hive.md) and convert it into [honey](honey.md), use a Coconut, use an [Instant Converter](instant-converter.md), use a [Pocket Converter](pocket-converter.md), use a [Honeysuckle](honeysuckle.md) (only converts some) or admire [Honey Bear's](honey-bear.md) [Honey Wreath](honey-wreath.md) (only during Beesmas). When the player's bag is full, the following message is displayed:
-Pollen container full. Go to your hive to make honey. They may use an [Instant Converter](instant-converter.md) to instantly get all their honey (costs 1 ticket) or use a pocket converter. Certain bags are intended to give the player additional boosts other than capacity, such as [Instant Conversion](system-page.md#Instant_Conversion), [Convert Rate](system-page.md#Convert_Rate), [Bee Attack](bee-attack.md) and even [Passives](passive-abilities.md) (currently only from the [Coconut Delight Canister](coconut-delight-canister.md)). There are other accessories (such as satchels) that increase capacity. The Pouch bag is given automatically to new players. There are currently 12 bags in the game.
+Pollen container full. Go to your hive to make honey. They may use an [Instant Converter](instant-converter.md) to instantly get all their honey (costs 1 ticket) or use a pocket converter. Certain bags are intended to give the player additional boosts other than capacity, such as [Instant Conversion](system-page.md#instant-conversion), [Convert Rate](system-page.md#convert-rate), [Bee Attack](bee-attack.md) and even [Passives](passive-abilities.md) (currently only from the [Coconut Delight Canister](coconut-delight-canister.md)). There are other accessories (such as satchels) that increase capacity. The Pouch bag is given automatically to new players. There are currently 12 bags in the game.
 
 A bar on the bag shows how full it is. It is slanted like the bars in the game's menus, uses the colors of the bag and fills with gold. Bags on show in shops have no bar.
 
@@ -64,7 +64,7 @@ This is a list of all 12 bags currently in the game:
 </td>
 <td><a href="gas-can.html">Gas Can</a>
 </td>
-<td>Holds 100,000 pollen, +30% <a href="system-page.html#Convert_Rate">Convert Rate</a>.
+<td>Holds 100,000 pollen, +30% <a href="system-page.html#convert-rate">Convert Rate</a>.
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>22,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
@@ -119,7 +119,7 @@ This is a list of all 12 bags currently in the game:
 </td>
 <td><a href="foamy-backpack.html">Foamy Backpack</a>
 </td>
-<td>Holds 4,000,000 pollen, +150% <a href="system-page.html#Convert_Rate">Convert Rate</a>, +10% Blue Bee Convert Rate, +10% <a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a>, +10% <a href="system-page.html#Blue_Pollen">Blue Pollen</a>.
+<td>Holds 4,000,000 pollen, +150% <a href="system-page.html#convert-rate">Convert Rate</a>, +10% Blue Bee Convert Rate, +10% <a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a>, +10% <a href="system-page.html#blue-pollen">Blue Pollen</a>.
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>12,500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>2 <a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>2 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a>
 </td>
@@ -130,7 +130,7 @@ This is a list of all 12 bags currently in the game:
 </td>
 <td><a href="flaming-backpack.html">Flaming Backpack</a>
 </td>
-<td>Holds 4,000,000 pollen, +150% Convert Rate, +10% Red Bee Convert Rate, +10% <a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a>, +10% <a href="system-page.html#Red_Pollen">Red Pollen</a>.
+<td>Holds 4,000,000 pollen, +150% Convert Rate, +10% Red Bee Convert Rate, +10% <a href="system-page.html#instant-red-conversion">Instant Red Conversion</a>, +10% <a href="system-page.html#red-pollen">Red Pollen</a>.
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>12,500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>2 <a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>2 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a>
 </td>
@@ -156,7 +156,7 @@ This is a list of all 12 bags currently in the game:
 </td>
 <td><a href="coconut-delight-canister.html">Coconut Delight Canister</a>
 </td>
-<td>Holds 10,000,000 pollen, x1.25 Capacity, +400% Convert Rate, x1.5 Convert Rate at Hive +10% Instant Conversion, +10% <a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a>, +100% White Pollen, <a href="passive-abilities.html#Emergency_Coconut_Shield">+Passive: Coconut Guard</a>, <a href="passive-abilities.html#Inspire_Coconuts">+Passive: Rally Coconuts</a>.
+<td>Holds 10,000,000 pollen, x1.25 Capacity, +400% Convert Rate, x1.5 Convert Rate at Hive +10% Instant Conversion, +10% <a href="system-page.html#instant-white-conversion">Instant White Conversion</a>, +100% White Pollen, <a href="passive-abilities.html#coconut-guard">+Passive: Coconut Guard</a>, <a href="passive-abilities.html#rally-coconuts">+Passive: Rally Coconuts</a>.
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="25,000,000,000">25B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>250 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a><br/>

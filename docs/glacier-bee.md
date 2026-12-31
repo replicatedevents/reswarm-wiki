@@ -40,13 +40,13 @@ Glacier Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Mountai
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 80 [Honey](honey.md) in 4 seconds.
-* +25% [Energy](energy.md), -20% [Movespeed](stats.md#Speed), +1 [Attack](stats.md#Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Blue Blast Pollen](system-page.md#Blue_Bomb_Pollen).
+* +25% [Energy](energy.md), -20% [Movespeed](stats.md#speed), +1 [Attack](stats.md#attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Blue Blast Pollen](system-page.md#blue-blast-pollen).
 
 ### Abilities
 
-* <img alt="Blue Bloom" src="img/Blue_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Bloom](ability-tokens.md#Boost)** Grants x1.2 pollen from blue [Flowers](flowers.md) for 15s. Stacks up to 10 times.
-* <img alt="Blue Blast+" src="img/Blue_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast+](ability-tokens.md#Bomb)** Collects 10 pollen from 29 surrounding blue flowers (+10% pollen per Level). Combo with other bombs to increase power.
+* <img alt="Blue Bloom" src="img/Blue_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Bloom](ability-tokens.md#boost)** Grants x1.2 pollen from blue [Flowers](flowers.md) for 15s. Stacks up to 10 times.
+* <img alt="Blue Blast+" src="img/Blue_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast+](ability-tokens.md#blast)** Collects 10 pollen from 29 surrounding blue flowers (+10% pollen per Level). Combo with other bombs to increase power.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
@@ -376,23 +376,23 @@ Glacier Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Mountai
 </td><td>Base Probability
 </td><td>Probability of getting a particular epic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>2.5%
 </td><td>0.22727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>30%
 </td><td>2.72727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>79%
 </td><td>7.18182%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>

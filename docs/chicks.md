@@ -29,7 +29,7 @@ This was removed from the game.
 </div>
 </aside>
 
-Normal **Chicks** were passive mobs that could have appeared in the [Sunflower Field](sunflower-field.md) and would spawn randomly when players were collecting [pollen](pollen.md). The chicks could've spawned with a level range of 1–15. They could only spawn if the player had [Honey Bear's Sunflower Corral Quest](honey-bear.md#Egg_Hunt_Quest_2020) active.
+Normal **Chicks** were passive mobs that could have appeared in the [Sunflower Field](sunflower-field.md) and would spawn randomly when players were collecting [pollen](pollen.md). The chicks could've spawned with a level range of 1–15. They could only spawn if the player had [Honey Bear's Sunflower Corral Quest](honey-bear.md) active.
 
 ### Drops
 
@@ -136,7 +136,7 @@ This was removed from the game.
 </div>
 </aside>
 
-The **Spotted Chicks** were passive mobs that could appear inside of the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Ticket Tent](ticket-tent.md), and the [Blue Maze](mazes.md#Blue_Maze). Spotted chicks could spawn with a level range of 3–9.
+The **Spotted Chicks** were passive mobs that could appear inside of the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Ticket Tent](ticket-tent.md), and the [Blue Maze](mazes.md#blue-maze). Spotted chicks could spawn with a level range of 3–9.
 
 Capturing a spotted chick would cause another spotted chick to spawn in a different location. If a spotted chick was captured in the Barnaby's Shop, another spotted chick would spawn in the Ticket Tent, and vice versa. Similarly, if a spotted chick was captured in the Pro Shop, another spotted chick will spawn in the Blue Maze, and vice versa.
 
@@ -172,12 +172,12 @@ The Commando Chick deals 20 damage when colliding with the player and 50 damage 
 
 Main article: [Commando Chick drops](commando-chick.md#drops)
 
-* [Honey From Tokens](system-page.md#Honey_From_Tokens) will increase the honey output of each capture.
+* [Honey From Tokens](system-page.md#honey-from-tokens) will increase the honey output of each capture.
 * Loot Luck will *not* impact any drops from Commando Chick.
 * Many drops will always occur after a certain number of Commando Chick captures.
-* Drops [Mythic Egg](egg.md#Mythic_Egg) upon the 50th capture.
+* Drops [Mythic Egg](egg.md#mythic-egg) upon the 50th capture.
 * Drops [Blessing Sweet](blessing-sweet.md) upon the 100th capture.
-* After 200 captures, Commando Chick drops a [Marshal Bee Egg](egg.md#Commander_Bee_Egg).
+* After 200 captures, Commando Chick drops a [Marshal Bee Egg](egg.md#marshal-bee-egg).
 * For a full list of known drops, see [Commando Chick drops](commando-chick.md#drops).
 
 ## Mondo Chick
@@ -270,13 +270,13 @@ When it runs out of time, it will jump out of the field towards the [Lionel Bee 
 * [Field Dice](field-dice.md) (Common)
 * [Pocket Converters](pocket-converter.md) (Common)
 * [Wonder Bean](wonder-bean.md) (Common)
-* [Blessed Serum](royal-serum.md#Star_Jelly) (Rare)
-* [Mythic Egg](egg.md#Mythic_Egg) (Extremely rare)
+* [Blessed Serum](royal-serum.md#blessed-serum) (Rare)
+* [Mythic Egg](egg.md#mythic-egg) (Extremely rare)
 * [Blessing Sweet](blessing-sweet.md) (Unfathomably rare)
 * [Snowflakes](snowflake.md) (Amount increases the faster it is captured, Beesmas only)
 * [Snowglobe](snowglobe.md) (Rare, Beesmas only)
-* [Small Blue Chick Sticker](sticker.md#Sticker_Index) (Very Rare)
-* [Basic Pink Hive Skin](sticker.md#Sticker_Index) (Extremely rare)
+* [Small Blue Chick Sticker](sticker.md#sticker-index) (Very Rare)
+* [Basic Pink Hive Skin](sticker.md#sticker-index) (Extremely rare)
 
 
 ## Trivia
@@ -315,7 +315,7 @@ When it runs out of time, it will jump out of the field towards the [Lionel Bee 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
@@ -345,7 +345,7 @@ When it runs out of time, it will jump out of the field towards the [Lionel Bee 
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>

@@ -220,7 +220,7 @@ Traveling NPCs are NPCs who have made appearances as quest givers in certain upd
 </td>
 <td>
 <p>First encounter: Near the Global Top Battlers Leaderboard, <a href="bamboo-field.html">Bamboo Field</a>, and <a href="bambo.html">Bambo</a>.
-</p><p>Second encounter: Past the <a href="bear-gate.html">Bear Gate</a> and the <a href="obstacle-courses.html#30_Bee_Zone_Obby">Moon Obby</a>.
+</p><p>Second encounter: Past the <a href="bear-gate.html">Bear Gate</a> and the <a href="obstacle-courses.html#30-bee-zone-obby">Moon Obby</a>.
 </p>
 </td>
 <td>

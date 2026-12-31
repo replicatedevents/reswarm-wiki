@@ -85,7 +85,7 @@ tags: ["NPC", "Bears", "Quest Giver"]
 
 He is the fourth quest bear that the player can reach. His [quests](quests.md) focus on defeating [mobs](mobs.md). He is located on a small hill between the [Blue Flower Field](blue-flower-field.md) and the [Bamboo Field](bamboo-field.md), right next to the [Fruit Drop Shop](fruit-drop-shop.md). The Global Top Battlers Leaderboard is also next to him. Bambo was a quest giver for Egg Hunt 2019 and gave the [Boxing Glove ornament](ornaments.md) during Beesmas (2019 and beyond).
 
-Bambo can be reached through many methods. One option is to climb the ladder on the side of the platform, closest to the [Blue HQ](blue-hq.md). If the player has enough [Jump Power](system-page.md#Jump_Power), they can jump onto the platform without climbing the ladder. Another method is to jump on the Fruit Drop Shop and then up to Bambo.
+Bambo can be reached through many methods. One option is to climb the ladder on the side of the platform, closest to the [Blue HQ](blue-hq.md). If the player has enough [Jump Power](system-page.md#jump-power), they can jump onto the platform without climbing the ladder. Another method is to jump on the Fruit Drop Shop and then up to Bambo.
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/Panda_Bear_by_the_Bamboo_Field.png" width="480"/><figcaption>Bambo near the Bamboo Field.</figcaption></figure>
 
@@ -169,7 +169,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 <li>Defeat 10 Spiders.</li></ul>
 </td>
 <td>15,000 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
+<p><img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -225,7 +225,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 <li>Defeat 5 Werewolves.</li></ul>
 </td>
 <td>100,000 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<p><img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -298,7 +298,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 <td>400,000 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 1x <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/><a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Passes</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </p>
 </td></tr>
 <tr>
@@ -374,7 +374,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 <p>3x <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/>
 10x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 1x <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/><a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Passes</span></a><br/>
-<img alt="Blessed Egg" height="25" src="img/Star_Egg.png" width="25"/>1 <a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
+<img alt="Blessed Egg" height="25" src="img/Star_Egg.png" width="25"/>1 <a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
 </p>
 </td></tr>
 <tr>
@@ -454,7 +454,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 </p>
 </td></tr></tbody></table>
 
-### [Red Chip](chips.md#Red_Drive) Quest
+### [Red Chip](chips.md#red-chip) Quest
 
 You need to complete [Professor Buck](professor-buck.md)'s "Repairing The White Chip" first in order to receive this.
 
@@ -479,7 +479,7 @@ You need to complete [Professor Buck](professor-buck.md)'s "Repairing The White 
 <td>50,000,000 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>25x <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/><a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
 3x <img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a><br/>
-1x <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/><a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a>
+1x <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/><a href="chips.html#red-chip"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -782,7 +782,7 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 <td>Hmm... <b>You are given a choice to give a present to Bambo or continue talking like normal. You choose to give him a present. </b>A gift? Oh, that's kind of you. I'll open it now. ...(krumple krumple)... WHOA! A bamboo pull-up bar! They'll help me work on my back muscles. Well, I can't take something without giving you something too. I've got a few gifts, including the [Boxing Glove Ornament]. With that on the tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Bamboo Field And +5% Bee Attack Power! Stay safe out there, and Merry Beesmas.
 </td></tr></tbody></table>
 
-### [Red Chip](chips.md#Red_Drive) Quest
+### [Red Chip](chips.md#red-chip) Quest
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -859,21 +859,21 @@ Access to summoning <a href="snowbear.html">Snowbear</a>
 
 ## Trivia
 
-* The [Battle Badge](badges.md#Battle_Badge) set is represented by Bambo.
+* The [Battle Badge](badges.md#battle-badges) set is represented by Bambo.
 * Bambo is the only bear whose quests consist solely of defeating mobs. This may be a reference to the Kung Fu Panda. However, his 2019, 2020 and 2021 Beesmas quest does include the collection of [pollen](pollen.md).
 * Bambo is the second quest giver that requires the player to defeat [Tunnel Bear](tunnel-bear.md) in his quests; the first one being [Chicken](chicken.md), the third one being Professor Buck, and the fourth being [Silly Bee](silly-bee.md).
 * Excluding limited-time quests, he and [Miss Buttercup](miss-buttercup.md) are the only bears who don't require collecting pollen from [fields](fields.md) for their quests.
 * Like many of the other quest bears, Bambo is aware he is in a Roblox game because, in the conclusion, he says "maybe after the next update..."
 * Bambo gives a total of 120 [tickets](ticket.md) when completing all of his quests.
 * In the quest “Spider Slayer 2”, he says the player needs to defeat 10 [spiders](spider.md), but the quest only requires 5 to complete it.
-* If the player gave a [Gift Box](gift-box.md) to Bambo during Beesmas 2018, he gave 5,000 [honey](honey.md), 1 [Fury Bee jelly](royal-serum.md#Specific_Bee_Jelly), 15 [stingers](stinger.md), 10 tickets, and a x4 Bamboo [Field Boost](field-boost.md).
+* If the player gave a [Gift Box](gift-box.md) to Bambo during Beesmas 2018, he gave 5,000 [honey](honey.md), 1 [Fury Bee jelly](royal-serum.md#specific-bee-serum-variants), 15 [stingers](stinger.md), 10 tickets, and a x4 Bamboo [Field Boost](field-boost.md).
 * The quest “The REAL Final Showdown” used to require 10 werewolves defeated, but this was nerfed.
 * During his conclusion dialogue, he says the word "BOPMASTER", which is the name of a [code](codes.md) of the same name (valid). He also had a code named after him called "PandaPower" (expired).
 * In his Egg Hunt quest conclusion dialogue, Bambo says, "Here's a [marshmallow bee](pudding-bee.md)", indicating he was only giving one. Instead, he rewarded two.
 * Bambo uses the [Ninja Animation Package](https://www.roblox.com/bundles/75/Ninja-Animation-Package).
 * Bambo can use the Roblox animation /e point.
-* Bambo says that [Crystal Eggs](egg.md#Diamond_Egg) always hatch into [Legendary bees](bees-legendary.md). This is because, before the 2019-12-23 update, [Crystal Eggs](egg.md#Diamond_Egg) could not hatch into [Mythic bees](bees-mythic.md).
-* In the quest 'Outrageous Onslaught', Bambo once said that [Fury](ability-tokens.md#Rage) could stack up to 5 times, which was inaccurate since the latter can only stack up to 3 times since an update lowered the cap.
+* Bambo says that [Crystal Eggs](egg.md#crystal-egg) always hatch into [Legendary bees](bees-legendary.md). This is because, before the 2019-12-23 update, [Crystal Eggs](egg.md#crystal-egg) could not hatch into [Mythic bees](bees-mythic.md).
+* In the quest 'Outrageous Onslaught', Bambo once said that [Fury](ability-tokens.md#fury) could stack up to 5 times, which was inaccurate since the latter can only stack up to 3 times since an update lowered the cap.
   * His dialogue later got updated and he now says that it can stack up to 3 times.
   * Which is also inaccurate as an update raised the cap to 4.
 * He says that the Diamond Ant Amulet is the best Ant Amulet in the quest 'Winged Wack Attack'. However, the current highest Ant Amulet tier is the Supreme Ant Amulet.

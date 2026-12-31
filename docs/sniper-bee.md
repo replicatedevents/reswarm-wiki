@@ -42,18 +42,18 @@ Sniper Bee likes the [Rose Field](rose-field.md) and the [Mountain Top Field](mo
 
 * Collects 20 [Pollen](pollen.md) in 4 seconds.
 * Makes 80 [Honey](honey.md) in 4 seconds.
-* +7 [Attack](stats.md#Attack), -20% Movespeed, +10 [Gather Amount](stats.md#Gather_Amount), +100% [Energy](energy.md), +5% [Critical Chance](critical-hits.md), +3% Super-Crit Chance.
+* +7 [Attack](stats.md#attack), -20% Movespeed, +10 [Gather Amount](stats.md#gather-amount), +100% [Energy](energy.md), +5% [Critical Chance](critical-hits.md), +3% Super-Crit Chance.
 * 🌟[Blessed Hive Bonus](blessed-bee.md): +3% Super-Crit Chance.
 
 ### Abilities
 
-* <img alt="Shooting Range" src="img/Target_Practice.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Shooting Range](ability-tokens.md#Target_Practice)** Causes the bee to fly into the air and project 3 targets on the field for a few seconds. Running on a target activates it.
-  * When all 3 targets are activated, this collects all ability tokens and grants a stack of [Steady Aim](buffs-debuffs.md#From_Ability_Tokens), which grants +2% Super-Crit Chance for 60s and stacks up to 10 times. Super-Crits can only occur for Critical hits and gain x2 power and 100% [Instant Conversion](instant-conversion.md).
-  * After a few seconds, any target activated will generate a [Keen Eye](ability-tokens.md#Focus) token and be shot, collecting pollen equal to double this bee's attack (+10% per [Level](bond.md)) from 29 [Flowers](flowers.md). With Flame Heat, the shots gain up to x4 Pollen and up to 50% instant conversion. Any unactivated target spawns a [Red Bloom](ability-tokens.md#Boost) token instead.
-  * If the player is shot while standing on a target, this collects all ability tokens and consumes your [Flame Heat](flame.md#Flame_Heat) to instantly convert Pollen in your bag, with half turning into Honey Tokens. The amount converted is equal to 50% of your Convert Total + 10x this bee's convert amount and scales up to x10 with the Flame Heat consumed and up to x3 with your current field's boost stacks.
-  * If Blessed: When only the farthest target is activated, it will summon a Sniper Zone which grants +7% [Critical Chance](system-page.md#Critical_Chance) and Super-Crit Chance and stacks up to 3 times.
+* <img alt="Shooting Range" src="img/Target_Practice.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Shooting Range](ability-tokens.md#shooting-range)** Causes the bee to fly into the air and project 3 targets on the field for a few seconds. Running on a target activates it.
+  * When all 3 targets are activated, this collects all ability tokens and grants a stack of [Steady Aim](buffs-debuffs.md#from-ability-tokens), which grants +2% Super-Crit Chance for 60s and stacks up to 10 times. Super-Crits can only occur for Critical hits and gain x2 power and 100% [Instant Conversion](instant-conversion.md).
+  * After a few seconds, any target activated will generate a [Keen Eye](ability-tokens.md#keen-eye) token and be shot, collecting pollen equal to double this bee's attack (+10% per [Level](bond.md)) from 29 [Flowers](flowers.md). With Flame Heat, the shots gain up to x4 Pollen and up to 50% instant conversion. Any unactivated target spawns a [Red Bloom](ability-tokens.md#boost) token instead.
+  * If the player is shot while standing on a target, this collects all ability tokens and consumes your [Flame Heat](flame.md#flame-heat) to instantly convert Pollen in your bag, with half turning into Honey Tokens. The amount converted is equal to 50% of your Convert Total + 10x this bee's convert amount and scales up to x10 with the Flame Heat consumed and up to x3 with your current field's boost stacks.
+  * If Blessed: When only the farthest target is activated, it will summon a Sniper Zone which grants +7% [Critical Chance](system-page.md#critical-chance) and Super-Crit Chance and stacks up to 3 times.
   * If the player collects a Shooting Range token that is outside the field, they will immediately be granted either the Steady Aim or the Keen Eye buff. The chances of getting Steady Aim buff are 20%, and 80% for Keen Eye buff.
-* **[Passive: Long Shot](passive-abilities.md#Sniper)** When fighting mobs, this bee uses slow, long ranged shots that are more accurate and deal x2 damage. The accuracy is calculated as if the bee was 1 level higher (2 if blessed), and it can never be below 5%. If the shot is a [Critical Hit](critical-hits.md), the reload time after shots is reduced by 50%. If it's a Super-Crit, it's reduced by 75%.
+* **[Passive: Long Shot](passive-abilities.md#sniper)** When fighting mobs, this bee uses slow, long ranged shots that are more accurate and deal x2 damage. The accuracy is calculated as if the bee was 1 level higher (2 if blessed), and it can never be below 5%. If the shot is a [Critical Hit](critical-hits.md), the reload time after shots is reduced by 50%. If it's a Super-Crit, it's reduced by 75%.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -383,23 +383,23 @@ Sniper Bee likes the [Rose Field](rose-field.md) and the [Mountain Top Field](mo
 </td><td>Base Probability
 </td><td>Probability of getting a particular mythic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>0.1%
 </td><td>0.01667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>1%
 </td><td>0.16667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>5%
 </td><td>0.83333%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>100%
 </td><td>16.66667%
 </td></tr><tr>

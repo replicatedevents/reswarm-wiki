@@ -32,7 +32,7 @@ tags: ["Bees", "Event", "Colorless", "Jelly Invasion", "Goo"]
 
 **Jelly Bee** is a Colorless [Event bee](bees-event.md). It can be purchased for 2,500 [Fruit Drops](fruit-drops.md) from the [Jelly Bee Claimer](jelly-bee-claimer.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Jelly Bee likes the [Mountain Top Field](mountain-top-field.md), the [Pineapple Patch](pineapple-patch.md), and the [Stump Field](stump-field.md). It dislikes the [Pumpkin Patch](pumpkin-patch.md).
 
@@ -40,13 +40,13 @@ Jelly Bee likes the [Mountain Top Field](mountain-top-field.md), the [Pineapple 
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 700 [Honey](honey.md) in 4 seconds.
-* +150% [Energy](energy.md), +620 [Convert Amount](system-page.md#Convert_Amount), +3 [Attack](stats.md#Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +5% [Honey Per Pollen](system-page.md#Honey_Per_Pollen).
+* +150% [Energy](energy.md), +620 [Convert Amount](system-page.md#convert-amount), +3 [Attack](stats.md#attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +5% [Honey Per Pollen](system-page.md#honey-per-pollen).
 
 ### Abilities
 
-* <img alt="Fruit Drop Barrage" src="img/Gumdrop_Barrage.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fruit Drop Barrage](ability-tokens.md#Gumdrop_Barrage)** Launches Fruit Drops in a large area, covering the field in goo. [Flowers](flowers.md) covered in goo grant bonus Honey that increases with the size of the Goo puddle.
-* <img alt="Jelly Splat" src="img/Glob.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Jelly Splat](ability-tokens.md#Glob)** Covers 49 surrounding flowers in goo. If blessed, covers 81 Flowers instead.
+* <img alt="Fruit Drop Barrage" src="img/Gumdrop_Barrage.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fruit Drop Barrage](ability-tokens.md#fruit-drop-barrage)** Launches Fruit Drops in a large area, covering the field in goo. [Flowers](flowers.md) covered in goo grant bonus Honey that increases with the size of the Goo puddle.
+* <img alt="Jelly Splat" src="img/Glob.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Jelly Splat](ability-tokens.md#jelly-splat)** Covers 49 surrounding flowers in goo. If blessed, covers 81 Flowers instead.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -313,7 +313,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 ## Trivia
 
-* There is a model of the Jelly Bee on the [Jelly Bee Claimer](jelly-bee-claimer.md). Using [fruit drops](fruit-drops.md) right after touching it and receiving the message; "The Jelly Bee wants fruit drops" will teleport the player to [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md). The player must have the [Goo Hotshot Badge](badges.md#Goo_Badge) to enter the lair, or else there is a message that says "Only Goo Hotshots can hear Jelly Bee...".
+* There is a model of the Jelly Bee on the [Jelly Bee Claimer](jelly-bee-claimer.md). Using [fruit drops](fruit-drops.md) right after touching it and receiving the message; "The Jelly Bee wants fruit drops" will teleport the player to [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md). The player must have the [Goo Hotshot Badge](badges.md#goo-badges) to enter the lair, or else there is a message that says "Only Goo Hotshots can hear Jelly Bee...".
 * Jelly Bee is the only [Event bee](bees-event.md) that doesn't have extra body parts.
 * Jelly Bee and [Fireflies](fireflies.md) share the same face, which resembles [Starter Bee's](starter-bee.md) face.
 * The Jelly Bee is the fourth [Event bee](bees-event.md) to be released in an Update.
@@ -331,7 +331,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Jelly Bee is the third bee in the game to at some point cost a currency besides tickets, the first being Cub Bee (Robux), the second being [Spiked Bee](spiked-bee.md) ([Stingers](stinger.md)), and the fourth being [Gale Bee](gale-bee.md) ([Cloud Jars](cloud-jar.md)).
 * This bee, [Cub Bee](cub-bee.md), [Jolly Bee](jolly-bee.md), [Electron Bee](electron-bee.md), and [Calico Bee](calico-bee.md) are the only bees whose signature abilities are directly buffed by being blessed.
 * If it were to be bought by buying fruit drops from the [Fruit Drop Shop](fruit-drop-shop.md), it would cost 834 [Tickets](ticket.md), with 2 [fruit drops](fruit-drops.md) left over.
-* When [Jelly Bear Form](passive-abilities.md#Gummy_Morph) is active, this bee has the highest base attack, an attack of 303 being about 30 times the base attack of [Lionel Bee](lionel-bee.md).
+* When [Jelly Bear Form](passive-abilities.md#jelly-bear-form) is active, this bee has the highest base attack, an attack of 303 being about 30 times the base attack of [Lionel Bee](lionel-bee.md).
 * Jelly Bee can find two stickers when in a specific field:
   * Jelly Bee has a chance to find a Launching Rocket [Sticker](sticker.md) in the [Clover Field](clover-field.md).
   * Jelly Bee has a very rare chance to find a Yellow Sticky Hand [Sticker](sticker.md) in the [Sunflower Field](sunflower-field.md).

@@ -18,9 +18,9 @@ Trading can be done an unlimited number of times to an unlimited number of playe
 A player can be ineligible to receive trade requests for either not having unlocked trading yet or having their trade requests disabled. The requirements for unlocking trading are:
 
 * 20 [Bees](bees.md)
-* [Playtime Cadet Badge](badges.md#Playtime_Badges) (8 hours of playtime)
-* [Ability Cadet Badge](badges.md#Ability_Badges) (2500 [Ability Tokens](ability-tokens.md))
-* [Battle Hotshot Badge](badges.md#Battle_Badges) (1000 [Battle Points](battle-points.md))
+* [Playtime Cadet Badge](badges.md#playtime-badges) (8 hours of playtime)
+* [Ability Cadet Badge](badges.md#ability-badges) (2500 [Ability Tokens](ability-tokens.md))
+* [Battle Hotshot Badge](badges.md#battle-badges) (1000 [Battle Points](battle-points.md))
 
 If a player is unable to receive trading requests, the requester will receive one of two messages depending on which reason it is:
 

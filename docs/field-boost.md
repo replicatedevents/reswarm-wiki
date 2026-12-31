@@ -32,5 +32,5 @@ A field that has been boosted by a field booster or field dice gives off white s
   * Based on an unused icon representing this field, it's likely that the plan was for it to be possible to boost at an unknown update before the idea was scrapped.
 * Field buffs from codes grant the player field boosts along with increased [field capacity](field-capacity.md).
 * The field boost icon of the Hub Field is the only icon out of any field boost icon to not be outlined in gray.
-  * The field boost icon for the Hub Field is also the same image as the [Hub Field Stamp Sticker](sticker.md#Sticker_Index).
+  * The field boost icon for the Hub Field is also the same image as the [Hub Field Stamp Sticker](sticker.md#sticker-index).
 * [Smooth Dice](smooth-dice.md) and [Loaded Dice](loaded-dice.md) can produce more than 1 field boost at a time, being the only [items](items.md) which can do so.

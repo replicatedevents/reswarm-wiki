@@ -45,7 +45,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Make <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000,000">1 Million</span> <a href="honey.html">Honey</a>.
 </td>
 <td>
-<ul><li>x1.3 <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>x1.3 <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -54,7 +54,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Make <span style="border-bottom:1px dotted gray;cursor:help;" title="10,000,000">10 Million</span> <a href="honey.html">Honey</a>.
 </td>
 <td>
-<ul><li>x1.6 <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>x1.6 <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -63,7 +63,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Make <span style="border-bottom:1px dotted gray;cursor:help;" title="100,000,000">100 Million</span> <a href="honey.html">Honey</a>.
 </td>
 <td>
-<ul><li>x1.9 <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>x1.9 <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -72,7 +72,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Make <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000,000,000">1 Billion</span> <a href="honey.html">Honey</a>.
 </td>
 <td>
-<ul><li>x2.2 <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>x2.2 <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -81,7 +81,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Make <span style="border-bottom:1px dotted gray;cursor:help;" title="20,000,000,000">20 Billion</span> <a href="honey.html">Honey</a>.
 </td>
 <td>
-<ul><li>x2.5 <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>x2.5 <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -101,7 +101,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Complete 10 <a href="quests.html">Quests</a>.
 </td>
 <td>
-<ul><li>x1.25 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>x1.25 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -110,7 +110,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Complete 50 <a href="quests.html">Quests</a>.
 </td>
 <td>
-<ul><li>x1.5 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>x1.5 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -119,7 +119,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Complete 250 <a href="quests.html">Quests</a>.
 </td>
 <td>
-<ul><li>x1.75 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>x1.75 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -128,7 +128,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Complete <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000">1 Thousand</span> <a href="quests.html">Quests</a>.
 </td>
 <td>
-<ul><li>x2 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>x2 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -137,7 +137,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Complete <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000">5 Thousand</span> <a href="quests.html">Quests</a>.
 </td>
 <td>
-<ul><li>x2.25 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>x2.25 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -157,7 +157,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Obtain 100 <a href="battle-points.html">Battle Points</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Critical_Power">Critical Power</a></li>
+<ul><li>+10% <a href="system-page.html#critical-power">Critical Power</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -166,7 +166,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Obtain <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000">1 Thousand</span> <a href="battle-points.html">Battle Points</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#Critical_Power">Critical Power</a></li>
+<ul><li>+20% <a href="system-page.html#critical-power">Critical Power</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -175,7 +175,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Obtain <span style="border-bottom:1px dotted gray;cursor:help;" title="10,000">10 Thousand</span> <a href="battle-points.html">Battle Points</a>.
 </td>
 <td>
-<ul><li>+40% <a href="system-page.html#Critical_Power">Critical Power</a></li>
+<ul><li>+40% <a href="system-page.html#critical-power">Critical Power</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -184,7 +184,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Obtain <span style="border-bottom:1px dotted gray;cursor:help;" title="50,000">50 Thousand</span> <a href="battle-points.html">Battle Points</a>.
 </td>
 <td>
-<ul><li>+70% <a href="system-page.html#Critical_Power">Critical Power</a></li>
+<ul><li>+70% <a href="system-page.html#critical-power">Critical Power</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -193,7 +193,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Obtain <span style="border-bottom:1px dotted gray;cursor:help;" title="500,000">500 Thousand</span> <a href="battle-points.html">Battle Points</a>.
 </td>
 <td>
-<ul><li>+100% <a href="system-page.html#Critical_Power">Critical Power</a></li>
+<ul><li>+100% <a href="system-page.html#critical-power">Critical Power</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -213,7 +213,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect 2500 <a href="ability-tokens.html">Ability Tokens</a>.
 </td>
 <td>
-<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="25,000">+25k</span> <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="25,000">+25k</span> <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -222,7 +222,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000">25 Thousand</span> <a href="ability-tokens.html">Ability Tokens</a>.
 </td>
 <td>
-<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="50,000">+50k</span> <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="50,000">+50k</span> <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -231,7 +231,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="100,000">100 Thousand</span> <a href="ability-tokens.html">Ability Tokens</a>.
 </td>
 <td>
-<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="100,000">+100k</span> <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="100,000">+100k</span> <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -240,7 +240,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000,000">1 Million</span> <a href="ability-tokens.html">Ability Tokens</a>.
 </td>
 <td>
-<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="150,000">+150k</span> <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="150,000">+150k</span> <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -249,7 +249,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000">5 Million</span> <a href="ability-tokens.html">Ability Tokens</a>.
 </td>
 <td>
-<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">+250k</span> <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li><span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">+250k</span> <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -269,7 +269,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="500,000">500 Thousand</span> <a href="goo.html">Goo</a>.
 </td>
 <td>
-<ul><li>+2% <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a></li>
+<ul><li>+2% <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -278,7 +278,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000">5 Million</span> <a href="goo.html">Goo</a>.
 </td>
 <td>
-<ul><li>+4% <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a></li>
+<ul><li>+4% <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li>Access to <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a></li></ul>
 </td></tr>
@@ -288,7 +288,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="50,000,000">50 Million</span> <a href="goo.html">Goo</a>.
 </td>
 <td>
-<ul><li>+6% <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a></li>
+<ul><li>+6% <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -297,7 +297,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="500,000,000">500 Million</span> <a href="goo.html">Goo</a>.
 </td>
 <td>
-<ul><li>+8% <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a></li>
+<ul><li>+8% <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -306,7 +306,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="10,000,000,000">10 Billion</span> <a href="goo.html">Goo</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a></li>
+<ul><li>+10% <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -438,7 +438,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>+10% <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -447,7 +447,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>+20% <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -456,7 +456,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+30% <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>+30% <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -465,7 +465,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+40% <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>+40% <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -474,7 +474,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+50% <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>+50% <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -550,7 +550,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+3% <a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a></li>
+<ul><li>+3% <a href="system-page.html#instant-red-conversion">Instant Red Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -559,7 +559,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+6% Instant <a href="system-page.html#Instant_Red_Conversion">Red Conversion</a></li>
+<ul><li>+6% Instant <a href="system-page.html#instant-red-conversion">Red Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -568,7 +568,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+9% Instant <a href="system-page.html#Instant_Red_Conversion">Red Conversion</a></li>
+<ul><li>+9% Instant <a href="system-page.html#instant-red-conversion">Red Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -577,7 +577,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+12% Instant <a href="system-page.html#Instant_Red_Conversion">Red Conversion</a></li>
+<ul><li>+12% Instant <a href="system-page.html#instant-red-conversion">Red Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -586,7 +586,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% Instant <a href="system-page.html#Instant_Red_Conversion">Red Conversion</a></li>
+<ul><li>+15% Instant <a href="system-page.html#instant-red-conversion">Red Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -606,7 +606,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+3% Instant <a href="system-page.html#Instant_Blue_Conversion">Blue Conversion</a></li>
+<ul><li>+3% Instant <a href="system-page.html#instant-blue-conversion">Blue Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -615,7 +615,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+6% Instant <a href="system-page.html#Instant_Blue_Conversion">Blue Conversion</a></li>
+<ul><li>+6% Instant <a href="system-page.html#instant-blue-conversion">Blue Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -624,7 +624,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+9% Instant <a href="system-page.html#Instant_Blue_Conversion">Blue Conversion</a></li>
+<ul><li>+9% Instant <a href="system-page.html#instant-blue-conversion">Blue Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -633,7 +633,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+12% Instant <a href="system-page.html#Instant_Blue_Conversion">Blue Conversion</a></li>
+<ul><li>+12% Instant <a href="system-page.html#instant-blue-conversion">Blue Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -642,7 +642,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% Instant <a href="system-page.html#Instant_Blue_Conversion">Blue Conversion</a></li>
+<ul><li>+15% Instant <a href="system-page.html#instant-blue-conversion">Blue Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -718,7 +718,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>+10% <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -727,7 +727,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>+15% <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -736,7 +736,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>+20% <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -745,7 +745,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>+25% <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -754,7 +754,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+30% <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>+30% <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -774,7 +774,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+5% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
+<ul><li>+5% <a href="system-page.html#red-pollen">Red Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -783,7 +783,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
+<ul><li>+10% <a href="system-page.html#red-pollen">Red Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -792,7 +792,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
+<ul><li>+15% <a href="system-page.html#red-pollen">Red Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -801,7 +801,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
+<ul><li>+20% <a href="system-page.html#red-pollen">Red Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -810,7 +810,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
+<ul><li>+25% <a href="system-page.html#red-pollen">Red Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -830,7 +830,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+5% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
+<ul><li>+5% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -839,7 +839,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
+<ul><li>+10% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -848,7 +848,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
+<ul><li>+15% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -857,7 +857,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
+<ul><li>+20% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -866,7 +866,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
+<ul><li>+25% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -886,7 +886,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+3% <a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a></li>
+<ul><li>+3% <a href="system-page.html#instant-white-conversion">Instant White Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -895,7 +895,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+6% Instant <a href="system-page.html#Instant_White_Conversion">White Conversion</a></li>
+<ul><li>+6% Instant <a href="system-page.html#instant-white-conversion">White Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -904,7 +904,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+9% <a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a></li>
+<ul><li>+9% <a href="system-page.html#instant-white-conversion">Instant White Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -913,7 +913,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+12% <a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a></li>
+<ul><li>+12% <a href="system-page.html#instant-white-conversion">Instant White Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -922,7 +922,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% <a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a></li>
+<ul><li>+15% <a href="system-page.html#instant-white-conversion">Instant White Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -942,7 +942,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.2 <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate at Hive</a></li>
+<ul><li>x1.2 <a href="system-page.html#convert-rate-at-hive">Convert Rate at Hive</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -951,7 +951,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.4 <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate at Hive</a></li>
+<ul><li>x1.4 <a href="system-page.html#convert-rate-at-hive">Convert Rate at Hive</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -960,7 +960,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.6 <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate at Hive</a></li>
+<ul><li>x1.6 <a href="system-page.html#convert-rate-at-hive">Convert Rate at Hive</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -969,7 +969,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.8 <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate at Hive</a></li>
+<ul><li>x1.8 <a href="system-page.html#convert-rate-at-hive">Convert Rate at Hive</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -978,7 +978,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x2.0 <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate at Hive</a></li>
+<ul><li>x2.0 <a href="system-page.html#convert-rate-at-hive">Convert Rate at Hive</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -998,7 +998,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+1% <a href="system-page.html#Instant_Conversion">Instant Conversion</a></li>
+<ul><li>+1% <a href="system-page.html#instant-conversion">Instant Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1007,7 +1007,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+2% Instant <a href="system-page.html#Instant_Conversion">Conversion</a></li>
+<ul><li>+2% Instant <a href="system-page.html#instant-conversion">Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1016,7 +1016,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+3% <a href="system-page.html#Instant_Conversion">Instant Conversion</a></li>
+<ul><li>+3% <a href="system-page.html#instant-conversion">Instant Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1025,7 +1025,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+4% Instant <a href="system-page.html#Instant_Conversion">Conversion</a></li>
+<ul><li>+4% Instant <a href="system-page.html#instant-conversion">Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1034,7 +1034,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+5% <a href="system-page.html#Instant_Conversion">Instant Conversion</a></li>
+<ul><li>+5% <a href="system-page.html#instant-conversion">Instant Conversion</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -1054,7 +1054,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+5% <a href="system-page.html#Red_Field_Capacity">Red Field Capacity</a></li>
+<ul><li>+5% <a href="system-page.html#red-field-capacity">Red Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1063,7 +1063,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Red_Field_Capacity">Red Field Capacity</a></li>
+<ul><li>+10% <a href="system-page.html#red-field-capacity">Red Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1072,7 +1072,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% <a href="system-page.html#Red_Field_Capacity">Red Field Capacity</a></li>
+<ul><li>+15% <a href="system-page.html#red-field-capacity">Red Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1081,7 +1081,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#Red_Field_Capacity">Red Field Capacity</a></li>
+<ul><li>+20% <a href="system-page.html#red-field-capacity">Red Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1090,7 +1090,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Red_Field_Capacity">Red Field Capacity</a></li>
+<ul><li>+25% <a href="system-page.html#red-field-capacity">Red Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -1110,7 +1110,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+5% <a href="system-page.html#Blue_Field_Capacity">Blue Field Capacity</a></li>
+<ul><li>+5% <a href="system-page.html#blue-field-capacity">Blue Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1119,7 +1119,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Blue_Field_Capacity">Blue Field Capacity</a></li>
+<ul><li>+10% <a href="system-page.html#blue-field-capacity">Blue Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1128,7 +1128,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% <a href="system-page.html#Blue_Field_Capacity">Blue Field Capacity</a></li>
+<ul><li>+15% <a href="system-page.html#blue-field-capacity">Blue Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1137,7 +1137,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#Blue_Field_Capacity">Blue Field Capacity</a></li>
+<ul><li>+20% <a href="system-page.html#blue-field-capacity">Blue Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1146,7 +1146,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Blue_Field_Capacity">Blue Field Capacity</a></li>
+<ul><li>+25% <a href="system-page.html#blue-field-capacity">Blue Field Capacity</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -1166,7 +1166,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000">250 Thousand</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+5% <a href="system-page.html#Tool_Pollen">Tool Pollen</a></li>
+<ul><li>+5% <a href="system-page.html#tool-pollen">Tool Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1175,7 +1175,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="2,500,000">2.5 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Tool_Pollen">Tool Pollen</a></li>
+<ul><li>+10% <a href="system-page.html#tool-pollen">Tool Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1184,7 +1184,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="25,000,000">25 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% <a href="system-page.html#Tool_Pollen">Tool Pollen</a></li>
+<ul><li>+15% <a href="system-page.html#tool-pollen">Tool Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1193,7 +1193,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="250,000,000">250 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#Tool_Pollen">Tool Pollen</a></li>
+<ul><li>+20% <a href="system-page.html#tool-pollen">Tool Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1202,7 +1202,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Tool_Pollen">Tool Pollen</a></li>
+<ul><li>+25% <a href="system-page.html#tool-pollen">Tool Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -1222,7 +1222,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="50,000,000">50 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.04 <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>x1.04 <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1231,7 +1231,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="500,000,000">500 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.08 <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>x1.08 <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1240,7 +1240,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.12 <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>x1.12 <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1249,7 +1249,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="50,000,000,000">50 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.16 <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>x1.16 <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1258,7 +1258,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000,000,000,000">1 Trillion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>x1.20 <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>x1.20 <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -1278,7 +1278,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="50,000,000">50 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+5% <a href="system-page.html#Flame_Pollen">Flame Pollen</a></li>
+<ul><li>+5% <a href="system-page.html#flame-pollen">Flame Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1287,7 +1287,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="500,000,000">500 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Flame_Pollen">Flame Pollen</a></li>
+<ul><li>+10% <a href="system-page.html#flame-pollen">Flame Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1296,7 +1296,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="5,000,000,000">5 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+15% <a href="system-page.html#Flame_Pollen">Flame Pollen</a></li>
+<ul><li>+15% <a href="system-page.html#flame-pollen">Flame Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1305,7 +1305,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="50,000,000,000">50 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+20% <a href="system-page.html#Flame_Pollen">Flame Pollen</a></li>
+<ul><li>+20% <a href="system-page.html#flame-pollen">Flame Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1314,7 +1314,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000,000,000,000">1 Trillion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Flame_Pollen">Flame Pollen</a></li>
+<ul><li>+25% <a href="system-page.html#flame-pollen">Flame Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -1390,7 +1390,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="100,000,000">100 Million</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+1% <a href="system-page.html#Bee_Gather_Pollen">Blessed Bee Pollen</a></li>
+<ul><li>+1% <a href="system-page.html#bee-gather-pollen">Blessed Bee Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1399,7 +1399,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="10,000,000,000">10 Billion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+2% <a href="system-page.html#Bee_Gather_Pollen">Blessed Bee Pollen</a></li>
+<ul><li>+2% <a href="system-page.html#bee-gather-pollen">Blessed Bee Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1408,7 +1408,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000,000,000,000">1 Trillion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+3% <a href="system-page.html#Bee_Gather_Pollen">Blessed Bee Pollen</a></li>
+<ul><li>+3% <a href="system-page.html#bee-gather-pollen">Blessed Bee Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>15 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1417,7 +1417,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="100,000,000,000,000">100 Trillion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+4% <a href="system-page.html#Bee_Gather_Pollen">Blessed Bee Pollen</a></li>
+<ul><li>+4% <a href="system-page.html#bee-gather-pollen">Blessed Bee Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr>
 <tr>
@@ -1426,7 +1426,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>Collect <span style="border-bottom:1px dotted gray;cursor:help;" title="1,000,000,000,000,000">1 Quadrillion</span> <a href="pollen.html">Pollen</a>.
 </td>
 <td>
-<ul><li>+5% <a href="system-page.html#Bee_Gather_Pollen">Blessed Bee Pollen</a></li>
+<ul><li>+5% <a href="system-page.html#bee-gather-pollen">Blessed Bee Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -1452,7 +1452,7 @@ There are currently no obtainable event badges.
 <td>Complete the 3rd <a href="santa-claws.html">Santa Claws</a> 2018 quest.
 </td>
 <td>
-<ul><li>Unlocks the <a href="silly-bee.html#Quest_.28Near_Panda_Bear.29">"Helping B.B.M." Quest</a></li></ul>
+<ul><li>Unlocks the <a href="silly-bee.html">"Helping B.B.M." Quest</a></li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> Beesmas Overachiever
@@ -1520,7 +1520,7 @@ There are currently no obtainable event badges.
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> Winter Spotlight: Elite Token
 </td>
-<td>Help 3 NPCs around the map and open the <a href="gift-boxes.html#2024_(Winter)">Elite Gift Box</a>.
+<td>Help 3 NPCs around the map and open the <a href="gift-boxes.html">Elite Gift Box</a>.
 </td>
 <td>
 <ul><li>+1 Elite Token currency to spend in the <a href="https://www.roblox.com/games/102348430542932/Winter-Spotlight">Winter Spotlight</a> hub.</li></ul>

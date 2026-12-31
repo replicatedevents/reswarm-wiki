@@ -43,7 +43,7 @@ Ticket
 * Clicking on any Hidden [Sticker](sticker.md) grants 1 **Ticket** each (excluding seeker-stickers).
 * Adding certain [Stickers](sticker.md) to the [Sticker Stack](sticker-stack.md) grants **Tickets**.
 * As a Reward for being in the top 100 of any daily leaderboard, ranging from 25, 50 to 100 **Tickets** depending on the leaderboard.
-* Redeeming a [Ticket Voucher](sticker.md#Sticker_Index) grants 100 **Tickets**.
+* Redeeming a [Ticket Voucher](sticker.md#sticker-index) grants 100 **Tickets**.
 * 1,000 **Tickets** will be given if you already have a [Cyber Bee](cyber-bee.md) after purchasing the [M0U23's Shop's](m0u23-s-shop.md) [Cyber Bee](cyber-bee.md) deal.
 
 ### Drops
@@ -60,29 +60,29 @@ Ticket
   * Capturing it for the 25th time rewards 100 **Tickets**.
 
 * Defeating [Snowbear](snowbear.md) will drop an amount of **Tickets** equal its level upon defeat.
-* Completing a [Robo Party](robo-party-cake.md#Robo_Party) will reward an amount of **Tickets** equal to the party's rank.
-* Through a [Cub Buddy](cub-buddy.md#Skins) gift.
+* Completing a [Robo Party](robo-party-cake.md#robo-party) will reward an amount of **Tickets** equal to the party's rank.
+* Through a [Cub Buddy](cub-buddy.md#skins) gift.
 * [Puffshrooms](puffshroom.md) drop **Tickets** (the rarer the Puffshroom, the more it gives).
 * [Honeystorms](honeystorm.md) are guaranteed to spawn **Ticket** tokens.
-* As a rare drop from [Festive Gifts](ability-tokens.md#Festive_Gift).
+* As a rare drop from [Festive Gifts](ability-tokens.md#jolly-gifts).
 * As a [Sprout](sprout.md) reward, besides Moon and Debug variants (the rarer the sprout, the more **Tickets** it will yield; rare sprouts and above guarantee **Tickets**).
 * [Sparkles](sparkles.md) may yield **Tickets**.
-* Very rarely, [flowers](flowers.md) may generate a **Ticket** token. The base probability is around 1/1000 (0.1%), however it does increase with [Loot Luck](loot-luck.md) and [Ticket Chance](system-page.md#Ticket_Chance).
+* Very rarely, [flowers](flowers.md) may generate a **Ticket** token. The base probability is around 1/1000 (0.1%), however it does increase with [Loot Luck](loot-luck.md) and [Ticket Chance](system-page.md#ticket-chance).
 
 ### Token Locations
 
 * On top of the biggest pineapple in the [Pineapple Patch](pineapple-patch.md). Grants 3 **Tickets**.
 * At the back of the cave that the spider comes from. Grants 1 **Ticket**.
-* In the back of [Red HQ](red-hq.md), near the ceiling (the best way to get it seems to be to get x5 [Swiftness](ability-tokens.md#Haste), climb on top of the [teleporter](red-teleporter.md), jump up and walk on the edge of the leaderboard, and then glide to the **Ticket**. The enhanced jump ability granted by certain hats, boots, and/or the [bear suit](ability-tokens.md#Bear_Morph) will also help).
+* In the back of [Red HQ](red-hq.md), near the ceiling (the best way to get it seems to be to get x5 [Swiftness](ability-tokens.md#swiftness), climb on top of the [teleporter](red-teleporter.md), jump up and walk on the edge of the leaderboard, and then glide to the **Ticket**. The enhanced jump ability granted by certain hats, boots, and/or the [bear suit](ability-tokens.md#bear-suit) will also help).
 * Next to the Hang Glider inside the [Mountain Top Shop](mountain-top-shop.md).
-* On a platform in the [Cloud Obby](obstacle-courses.md#Cloud_Obby), fairly high above the [Pine Tree Forest](pine-tree-forest.md) and [Pumpkin Patch](pumpkin-patch.md). Grants 5 **Tickets**. (Jump off the tip of the red shoulder guard of the 30 Bee Gate, then glide or parachute down to it).
+* On a platform in the [Cloud Obby](obstacle-courses.md#cloud-obby), fairly high above the [Pine Tree Forest](pine-tree-forest.md) and [Pumpkin Patch](pumpkin-patch.md). Grants 5 **Tickets**. (Jump off the tip of the red shoulder guard of the 30 Bee Gate, then glide or parachute down to it).
 * On a small ledge between the [Lionel Bee Gate](lionel-bee-gate.md) and the [Valor Bee Gate](valor-bee-gate.md). Grants 5 **Tickets**. The player must use the slingshot and move to the left. Leaf Parachute at the right moment to land on the rock. Alternative: Jump down from in front of the Lionel Bee Gate. A Leaf Parachute/Glider can be helpful, but not absolutely necessary.
 * Behind the red shoulder guard of the [Bear Gate](bear-gate.md) (i.e. inside the 30 Bee Area). Grants 10 **Tickets**.
 * On the awning over [Miss Buttercup's](miss-buttercup.md) area. (Easily reached from the ramp that leads to the [Nectar Bee Gate](nectar-bee-gate.md)). Grants 1 **Ticket**.
 * On top of the [Ant Gate](ant-gate.md). Grants 5 **Tickets**. (Reachable by jumping on top of the [Stinger Shop](stinger-shop.md), then crossing to the ledge.
 * Behind the [Honey Dispenser](honey-dispenser.md) in the [Lava Obby](obstacle-courses.md). Upon entering, immediately turn right, and jump up onto the ledge. Grants 3 **Tickets**. This replaced one of the Plastic Egg locations.
 * Underneath the [Starter Bee Gate](starter-bee-gate.md) ramp, where [Nectar Bee](nectar-bee-npc.md) used to be. Grants 3 **Tickets**. This replaced one of the Plastic Egg locations, when they were removed.
-* In the [Blue Maze](mazes.md#Blue_Maze), turn left and then take the first right. Grants 5 **Tickets**. This replaced one of the Plastic Egg locations.
+* In the [Blue Maze](mazes.md#blue-maze), turn left and then take the first right. Grants 5 **Tickets**. This replaced one of the Plastic Egg locations.
 * Inside the tunnel behind the [Coconut Dispenser](coconut-dispenser.md) in the [Coconut Cave](coconut-cave.md). Grants 5 **Tickets**.
 
 ## Uses
@@ -96,11 +96,11 @@ Ticket
 * 1 **Ticket** is required to use an [Instant Converter](instant-converter.md).
 * 10 **Tickets** are required to use the [Ant Pass Dispenser](ant-pass-dispenser.md).
 * The [Ticket Tent](ticket-tent.md) has the following items available:
-  * [Silver Egg](egg.md#Silver_Egg) (50 **Tickets**).
-  * [Gold Egg](egg.md#Gold_Egg) (100 **Tickets**).
-  * [Crystal Egg](egg.md#Diamond_Egg) (400 **Tickets**).
-  * [Mythic Egg](egg.md#Mythic_Egg) (2,500 **Tickets**).
-  * [Azure Bee Egg](egg.md#Cobalt_Bee_Egg) and [Scarlet Bee Egg](egg.md#Crimson_Bee_Egg) (250 **Tickets** each, one time purchase).
+  * [Silver Egg](egg.md#silver-egg) (50 **Tickets**).
+  * [Gold Egg](egg.md#gold-egg) (100 **Tickets**).
+  * [Crystal Egg](egg.md#crystal-egg) (400 **Tickets**).
+  * [Mythic Egg](egg.md#mythic-egg) (2,500 **Tickets**).
+  * [Azure Bee Egg](egg.md#azure-bee-egg) and [Scarlet Bee Egg](egg.md#scarlet-bee-egg) (250 **Tickets** each, one time purchase).
   * Miscellaneous [Event Bees](bees-event.md) (500 **Tickets** each, one time purchase).
   * [Blessing Sweet](blessing-sweet.md) (1,000 **Tickets**).
 * 50 **Tickets** are required to start another [Stick Bug Challenge](stick-bug-challenge.md) when the player's free challenge is already used.
@@ -145,7 +145,7 @@ Ticket
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -165,7 +165,7 @@ Ticket
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -192,7 +192,7 @@ Ticket
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

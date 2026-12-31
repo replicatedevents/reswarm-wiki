@@ -11,7 +11,7 @@ tags: ["Shops", "Locations"]
 
 The **Badge Bearer's Guild** is a [shop](shops.md) located near the [Pine Tree Forest](pine-tree-forest.md). The player will need at least 15 [badges](badges.md) of any rank past Junior to be permitted to enter the shop.
 
-The shop sells a set of tools called [sprinklers](sprinklers.md). There are currently 5 sprinklers that can be bought in the shop. The player can also find the [Blender](blender.md) here, where they can craft certain [items](items.md) from other materials. There is a [Blessed Serum](royal-serum.md#Star_Jelly) token on top of the Blender that requires an accessory that boosts [Jump Boost](system-page.md#Jump_Boost) or [Bear morph](ability-tokens.md#Bear_Morph) activated to reach it. The [Mega Memory Match](memory-match.md#Mega_Memory_Match) can also be found inside of this building.
+The shop sells a set of tools called [sprinklers](sprinklers.md). There are currently 5 sprinklers that can be bought in the shop. The player can also find the [Blender](blender.md) here, where they can craft certain [items](items.md) from other materials. There is a [Blessed Serum](royal-serum.md#blessed-serum) token on top of the Blender that requires an accessory that boosts [Jump Boost](system-page.md) or [Bear morph](ability-tokens.md#bear-suit) activated to reach it. The [Mega Memory Match](memory-match.md#mega-memory-match) can also be found inside of this building.
 
 On the opposite side of where the sprinklers are is a gate that requires 1 Ace Badge to pass through. Behind it, the player will discover another shop. This shop sells the [HexCell Bandolier](hexcell-bandolier.md), [Supreme Scarlet Pauldron](supreme-scarlet-pauldron.md), [Supreme Azure Pauldron](supreme-azure-pauldron.md), and [Nectar Visor](nectar-visor.md), which appear to be hanging inside of a large honeycomb. In front of the honeycomb, there is another Blessed Serum token. Behind the honeycomb, there is a secret glass-like passage that cannot be entered. It leads to a void-like area below the map.
 
@@ -119,18 +119,18 @@ Outside, it is decorated with the Badge icon in the menu on top of the entrance,
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>9,999 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>50 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>25 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
-<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
+<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
 </p>
 </td>
 <td>"This handsome mask is guaranteed to bring satisfaction into your life."
-<ul><li>+25% <a href="system-page.html#Pollen">Pollen</a>.</li>
-<li>+25% <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>.</li>
+<ul><li>+25% <a href="system-page.html#pollen">Pollen</a>.</li>
+<li>+25% <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>.</li>
 <li>x1.25 Capacity.</li>
 <li>+50% Honey From Tokens.</li>
 <li>+80 Convert Amount.</li>
 <li>+30% Defense.</li>
-<li>+15% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>.</li>
-<li><a href="passive-abilities.html#Coin_Scatter">+Passive: Honey Spill</a>.</li></ul>
+<li>+15% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a>.</li>
+<li><a href="passive-abilities.html#honey-spill">+Passive: Honey Spill</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Supreme Azure Pauldron" data-image-key="Cobalt_Guard.png" data-image-name="Cobalt Guard.png" data-relevant="1" height="80" src="img/Cobalt_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="supreme-azure-pauldron.html">Supreme Azure Pauldron</a></div>
@@ -144,12 +144,12 @@ Outside, it is decorated with the Badge icon in the menu on top of the entrance,
 </td>
 <td>A guard bestowed with the heroic power of Azure Bee - Defender of the Blue Bees.
 <ul><li>+250,000 Capacity.</li>
-<li>+50% <a href="system-page.html#Blue_Pollen">Blue Pollen</a>.</li>
-<li>+20% <a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>.</li>
-<li>+3 <a href="system-page.html#Blue_Attack">Blue Bee Attack</a>.</li>
-<li>+10% <a href="system-page.html#Defense">Defense</a>.</li>
-<li>+100% <a href="system-page.html#Critical_Power">Critical Power</a>.</li>
-<li><a href="passive-abilities.html#Haste_Pulser">+Passive Ability: Swift Chain</a>.</li></ul>
+<li>+50% <a href="system-page.html#blue-pollen">Blue Pollen</a>.</li>
+<li>+20% <a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>.</li>
+<li>+3 <a href="system-page.html#blue-attack">Blue Bee Attack</a>.</li>
+<li>+10% <a href="system-page.html#defense">Defense</a>.</li>
+<li>+100% <a href="system-page.html#critical-power">Critical Power</a>.</li>
+<li><a href="passive-abilities.html#swift-chain">+Passive Ability: Swift Chain</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Supreme Scarlet Pauldron" data-image-key="Crimson_Guard.png" data-image-name="Crimson Guard.png" data-relevant="1" height="80" src="img/Crimson_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="supreme-scarlet-pauldron.html">Supreme Scarlet Pauldron</a></div>
@@ -163,12 +163,12 @@ Outside, it is decorated with the Badge icon in the menu on top of the entrance,
 </td>
 <td>A guard bestowed with the heroic power of Scarlet Bee - Defender of the Red Bees.
 <ul><li>+250,000 Capacity.</li>
-<li>+50% <a href="system-page.html#Red_Pollen">Red Pollen</a>.</li>
-<li>+20% <a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>.</li>
-<li>+3 <a href="system-page.html#Red_Attack">Red Bee Attack</a>.</li>
+<li>+50% <a href="system-page.html#red-pollen">Red Pollen</a>.</li>
+<li>+20% <a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>.</li>
+<li>+3 <a href="system-page.html#red-attack">Red Bee Attack</a>.</li>
 <li>+10% Defense.</li>
-<li>+10% <a href="system-page.html#Critical_Chance">Critical Chance</a>.</li>
-<li><a href="passive-abilities.html#Focus_Pulser">+Passive Ability: Keen Chain</a>.</li></ul>
+<li>+10% <a href="system-page.html#critical-chance">Critical Chance</a>.</li>
+<li><a href="passive-abilities.html#keen-chain">+Passive Ability: Keen Chain</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="HexCell Bandolier" data-image-key="Honeycomb_Belt.png" data-image-name="Honeycomb Belt.png" data-relevant="1" height="80" src="img/Honeycomb_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="hexcell-bandolier.html">HexCell Bandolier</a></div>
@@ -182,17 +182,17 @@ Outside, it is decorated with the Badge icon in the menu on top of the entrance,
 <td>A luxurious faux honeycomb you can wear as a belt to greatly enhance your pollen capacity.
 <ul><li>+150,000 Capacity.</li>
 <li>+25% Capacity.</li>
-<li>+75 <a href="system-page.html#Convert_Amount">Convert Amount</a>.</li>
-<li>+100% <a href="system-page.html#Loot_Luck">Loot Luck</a>.</li>
-<li>+20% <a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>.</li>
-<li>+50% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>.</li>
-<li>+1 <a href="system-page.html#Colorless_Attack">Colorless Bee Attack</a>.</li></ul>
+<li>+75 <a href="system-page.html#convert-amount">Convert Amount</a>.</li>
+<li>+100% <a href="system-page.html#loot-luck">Loot Luck</a>.</li>
+<li>+20% <a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>.</li>
+<li>+50% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a>.</li>
+<li>+1 <a href="system-page.html#colorless-attack">Colorless Bee Attack</a>.</li></ul>
 </td></tr></tbody></table>
 
 ## Music
 
 
-The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Mountain Top Shop](mountain-top-shop.md), [Blue HQ](blue-hq.md), [Red HQ](red-hq.md), [Petal Shop](petal-shop.md), [Hive Hub](hive-hub.md), and in the [Blue Maze](mazes.md#Blue_Maze).
+The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Mountain Top Shop](mountain-top-shop.md), [Blue HQ](blue-hq.md), [Red HQ](red-hq.md), [Petal Shop](petal-shop.md), [Hive Hub](hive-hub.md), and in the [Blue Maze](mazes.md#blue-maze).
 
 ## Trivia
 
@@ -245,6 +245,6 @@ The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's S
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

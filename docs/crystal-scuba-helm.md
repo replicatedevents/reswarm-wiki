@@ -18,7 +18,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Blue"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>
-<div class="pi-data-value pi-font">5,000,000,000 <a href="honey.html">Honey</a>, 250 <a href="blue-jam.html">Blue Jams</a>, 150 <a href="sunflower-oil.html">Sunflower Oil</a>, 100 <a href="moon-dust.html">Moon Dust</a>, 5 <a href="egg.html#Diamond_Egg">Crystal Eggs</a>, 1 <a href="soothing-syrup.html">Soothing Syrup</a>.</div>
+<div class="pi-data-value pi-font">5,000,000,000 <a href="honey.html">Honey</a>, 250 <a href="blue-jam.html">Blue Jams</a>, 150 <a href="sunflower-oil.html">Sunflower Oil</a>, 100 <a href="moon-dust.html">Moon Dust</a>, 5 <a href="egg.html#crystal-egg">Crystal Eggs</a>, 1 <a href="soothing-syrup.html">Soothing Syrup</a>.</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>
@@ -26,7 +26,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Blue"]
 </div>
 </aside>
 
-The **Crystal Scuba Helm** is a mask and the blue counterpart of the [Battle Fiend Helm](battle-fiend-helm.md). It can be reached by finding the doorway near the end of the [Cloud Obby](obstacle-courses.md#Cloud_Obby), then completing an additional obstacle course made up of moon platforms. The player is able to skip the Cloud Obby by using a [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) with enough height to steer themselves to the entrance to the [Diamond Room](obstacle-courses.md#Diamond_Room). If the player owns the Crystal Scuba Helm, the moon platforms in the Diamond Room are permanently solid and are shaded a deep blue.
+The **Crystal Scuba Helm** is a mask and the blue counterpart of the [Battle Fiend Helm](battle-fiend-helm.md). It can be reached by finding the doorway near the end of the [Cloud Obby](obstacle-courses.md#cloud-obby), then completing an additional obstacle course made up of moon platforms. The player is able to skip the Cloud Obby by using a [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) with enough height to steer themselves to the entrance to the [Diamond Room](obstacle-courses.md#diamond-room). If the player owns the Crystal Scuba Helm, the moon platforms in the Diamond Room are permanently solid and are shaded a deep blue.
 
 <table class="article-table">
 <tbody><tr>
@@ -37,7 +37,7 @@ The **Crystal Scuba Helm** is a mask and the blue counterpart of the [Battle Fie
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>250 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>150 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>100 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a><br/>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a><br/>
 <img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>1 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrup</span></a>
 </p>
 </td></tr></tbody></table>
@@ -46,17 +46,17 @@ Once the 30th blue ability token is collected, the Crystal Scuba Helm's passive 
 
 ## Stats
 
-* x1.5 [Blue Pollen](system-page.md#Blue_Pollen)
-* +15% [Instant Blue Conversion](system-page.md#Instant_Blue_Conversion)
+* x1.5 [Blue Pollen](system-page.md#blue-pollen)
+* +15% [Instant Blue Conversion](system-page.md#instant-blue-conversion)
 * +25% [Pollen](pollen.md)
 * x3 [Capacity](capacity.md)
-* x1.5 [Bubble Pollen](bubble.md#Bubble_Pollen)
-* +35% [Defense](system-page.md#Defense)
-* +20% [Bee Ability Rate](system-page.md#Bee_Ability_Rate)
-* [+Passive: Foam Burst](passive-abilities.md#Bubble_Bombs) (Requires [Foam Visor](foam-visor.md) in order to use):
-  * Every 25th [Blast Ability Token](ability-tokens.md#Bomb) spawns 25 [Bubbles](bubble.md) that last for 8 seconds. if a player touches them, they pop, collecting 4R/6W/8B pollen, increased by 15% per [Blessed](blessed-bee.md) blue [Bee](bees.md) type, from 29 nearby [Flowers](flowers.md) and causes them to grow. (Cooldown: 2 minutes)
-* [+Passive: Crystal Siphon](passive-abilities.md#Diamond_Drain):
-  * Every 30th blue [Ability Token](ability-tokens.md) converts 5 million Pollen plus a percentage of the [Convert Amount](system-page.md#Convert_Total) of all of your bees combined, increased by 10% per blue bee and +50% per blessed blue bee type in your [Hive](hive.md). It also [Pollinates](pollination.md) 10 (+3 per blue bee) blue flowers within the field. (Cooldown: 45 seconds)
+* x1.5 [Bubble Pollen](bubble.md#bubble-pollen)
+* +35% [Defense](system-page.md#defense)
+* +20% [Bee Ability Rate](system-page.md#bee-ability-rate)
+* [+Passive: Foam Burst](passive-abilities.md#foam-burst) (Requires [Foam Visor](foam-visor.md) in order to use):
+  * Every 25th [Blast Ability Token](ability-tokens.md#blast) spawns 25 [Bubbles](bubble.md) that last for 8 seconds. if a player touches them, they pop, collecting 4R/6W/8B pollen, increased by 15% per [Blessed](blessed-bee.md) blue [Bee](bees.md) type, from 29 nearby [Flowers](flowers.md) and causes them to grow. (Cooldown: 2 minutes)
+* [+Passive: Crystal Siphon](passive-abilities.md#crystal-siphon):
+  * Every 30th blue [Ability Token](ability-tokens.md) converts 5 million Pollen plus a percentage of the [Convert Amount](system-page.md#convert-total) of all of your bees combined, increased by 10% per blue bee and +50% per blessed blue bee type in your [Hive](hive.md). It also [Pollinates](pollination.md) 10 (+3 per blue bee) blue flowers within the field. (Cooldown: 45 seconds)
 
 ## Gallery
 
@@ -65,7 +65,7 @@ Once the 30th blue ability token is collected, the Crystal Scuba Helm's passive 
 ## Trivia
 
 * Prior to the 2019-09-28 Update, the player was unable to jump on the moon platforms during the day, similar to the moon platforms in the [Bear Gate](bear-gate.md) and behind [Madame Velvet's Shop](madame-velvet-s-shop.md), even if they already own the Crystal Scuba Helm.
-* If the ingredients to craft this item were to be crafted, a total of 5,000,000,000 honey, 4,000 [Royal Serums](royal-serum.md), 12,500 [Blueberries](blueberry.md), 7,500 [Sunflower Seeds](sunflower-seed.md), 100 [Wonder Beans](wonder-bean.md), 2,500 Moon Cakes, and 5 [Crystal Eggs](egg.md#Diamond_Egg) are needed, or 2000 [tickets](ticket.md) if one decides to purchase all the crystal eggs from the [ticket tent](ticket-tent.md).
+* If the ingredients to craft this item were to be crafted, a total of 5,000,000,000 honey, 4,000 [Royal Serums](royal-serum.md), 12,500 [Blueberries](blueberry.md), 7,500 [Sunflower Seeds](sunflower-seed.md), 100 [Wonder Beans](wonder-bean.md), 2,500 Moon Cakes, and 5 [Crystal Eggs](egg.md#crystal-egg) are needed, or 2000 [tickets](ticket.md) if one decides to purchase all the crystal eggs from the [ticket tent](ticket-tent.md).
 * This and the [Nectar Visor](nectar-visor.md) are the only [items](items.md) that require [eggs](egg.md) to craft.
 * This mask and the [Battle Fiend Helm](battle-fiend-helm.md) are the only masks in the game that resemble [Legendary bees](bees-legendary.md).
   * The Crystal Scuba Helm is based on [Crystal Bee](crystal-bee.md) and uses the same face decal as it.
@@ -95,7 +95,7 @@ Once the 30th blue ability token is collected, the Crystal Scuba Helm's passive 
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -115,7 +115,7 @@ Once the 30th blue ability token is collected, the Crystal Scuba Helm's passive 
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -142,7 +142,7 @@ Once the 30th blue ability token is collected, the Crystal Scuba Helm's passive 
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

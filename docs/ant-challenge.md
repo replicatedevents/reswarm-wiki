@@ -31,7 +31,7 @@ Upon reaching wave 8, the white doors on the sides will start flashing red. This
 
 Lawnmowers will move faster and appear more frequently as the challenge progresses, with multiple lawnmowers running simultaneously possible near the end of the challenge.
 
-The challenge ends upon the player's death, leaving the challenge, or when the 5 minutes are up, whichever happens first. While having the [Swiftness+](buffs-debuffs.md#From_Areas) buff, if the player walks up the ant hill, the player may leave the challenge. This is a common glitch.
+The challenge ends upon the player's death, leaving the challenge, or when the 5 minutes are up, whichever happens first. While having the [Swiftness+](buffs-debuffs.md#from-areas) buff, if the player walks up the ant hill, the player may leave the challenge. This is a common glitch.
 
 ## Rewards
 
@@ -68,9 +68,9 @@ After the challenge ends, a message box pops out on the player's screen presenti
 <img alt="Candy Ring" height="35" src="img/Candy_Ring.png" width="35"/><a href="candy-ring.html"><span class="color-template color-template-candy-ring color-template-background-clip">Candy Ring</span></a><br/>
 <img alt="Camphor Lip Balm" height="35" src="img/Camphor_Lip_Balm.png" width="35"/><a href="camphor-lip-balm.html"><span class="color-template color-template-camphor-lip-balm color-template-background-clip">Camphor Lip Balm</span></a><br/>
 <img alt="Poinsettia" height="35" src="img/Poinsettia.png" width="35"/><a href="poinsettia.html"><span class="color-template color-template-poinsettia color-template-background-clip">Poinsettia</span></a>(Only During Beesmas)<br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-left-facing-ant-sticker color-template-background-clip">Left Facing Ant Sticker</span></a>(Very Rare) <br/>
-<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-ant-field-stamp-sticker color-template-background-clip">Ant Field Stamp Sticker</span></a>(Unfathomably Rare)<br/>
-<img alt="x2 Convert Speed Voucher" height="35" src="img/x2_Convert_Speed_Voucher.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-x2-convert-speed-voucher color-template-background-clip">x2 Convert Speed Voucher</span></a>(Nearly Impossible)
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-left-facing-ant-sticker color-template-background-clip">Left Facing Ant Sticker</span></a>(Very Rare) <br/>
+<img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-ant-field-stamp-sticker color-template-background-clip">Ant Field Stamp Sticker</span></a>(Unfathomably Rare)<br/>
+<img alt="x2 Convert Speed Voucher" height="35" src="img/x2_Convert_Speed_Voucher.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-x2-convert-speed-voucher color-template-background-clip">x2 Convert Speed Voucher</span></a>(Nearly Impossible)
 </p>
 </td></tr></tbody></table>
 
@@ -112,34 +112,34 @@ If the player already has an existing Ant Amulet, they may choose to keep their 
 
 ## Tips
 
-* Try to collect as many tokens ([Swiftness](ability-tokens.md#Haste), [Cuddle](ability-tokens.md#Baby_Love), [Bear Suit](ability-tokens.md#Bear_Morph), etc.) as possible before participating in the challenge.
-* Fury tokens can be used to take out ants faster, as they increase [Bee Attack](system-page.md#Bee_Attack).
+* Try to collect as many tokens ([Swiftness](ability-tokens.md#swiftness), [Cuddle](ability-tokens.md#cuddle), [Bear Suit](ability-tokens.md#bear-suit), etc.) as possible before participating in the challenge.
+* Fury tokens can be used to take out ants faster, as they increase [Bee Attack](system-page.md#bee-attack).
   * Certain [mutations](mutation.md) on [bees](bees.md) that increase attack will also help in defeating ants faster.
 * Higher [level](bond.md) bees will be able to make the later waves easier to get through. Bees with higher attack and/or speed will also prove to be more effective than those with lower attack and/or speed.
-* A high-level [Spiked Bee](spiked-bee.md) is vital, as the spikes from its ability, [Spike Trap](ability-tokens.md#Impale), can deal significant damage to multiple ants. In addition, wait to activate the ability when many ants are in the arena to maximize it effectively.
+* A high-level [Spiked Bee](spiked-bee.md) is vital, as the spikes from its ability, [Spike Trap](ability-tokens.md#spike-trap), can deal significant damage to multiple ants. In addition, wait to activate the ability when many ants are in the arena to maximize it effectively.
 * A [Blessed](blessed-bee.md) [Grumpy Bee](grumpy-bee.md) can help in this case as it increases the lifespan of ability tokens, giving the player more time to spawn ants before activating abilities.
-* [Gale Bee's](gale-bee.md) [Whirlwind](ability-tokens.md#Tornado) can be even more effective than Spike Trap in the Ant Challenge. Not only does it collect pollen, but it also deals massive area damage (which cannot miss) and collects tokens. However, haste stacks and powerful [sprinklers](sprinklers.md) are required to maximize their potential.
-* [Honey](honey.md) tokens can be used to fill the progress meter on the anthill, so the player may consider using [Nectar Bees](nectar-bee.md) or [Crystal Bees](crystal-bee.md) to spawn [Honey Stash](ability-tokens.md#Honey_Gift) tokens, or using a [Jolly Bee](jolly-bee.md) to collect honey tokens from [Festive Gifts](ability-tokens.md#Festive_Gift).
+* [Gale Bee's](gale-bee.md) [Whirlwind](ability-tokens.md#whirlwind) can be even more effective than Spike Trap in the Ant Challenge. Not only does it collect pollen, but it also deals massive area damage (which cannot miss) and collects tokens. However, haste stacks and powerful [sprinklers](sprinklers.md) are required to maximize their potential.
+* [Honey](honey.md) tokens can be used to fill the progress meter on the anthill, so the player may consider using [Nectar Bees](nectar-bee.md) or [Crystal Bees](crystal-bee.md) to spawn [Honey Stash](ability-tokens.md#honey-stash) tokens, or using a [Jolly Bee](jolly-bee.md) to collect honey tokens from [Festive Gifts](ability-tokens.md#jolly-gifts).
 * Having [amulets](amulet.md) that boost bee attack damage, a [Blessed](blessed-bee.md) [Valor Bee](valor-bee.md), and a Blessed [Fury Bee](fury-bee.md) makes it easier to defeat ants.
-* The [Scorching Visor](scorching-visor.md) and [Battle Fiend Helm](battle-fiend-helm.md) will boost attack and add [Flame-generating passives](passive-abilities.md#Gathering_Flames). Well placed Flames will grant Flame Heat, collect pollen, and do damage to nearby ants.
+* The [Scorching Visor](scorching-visor.md) and [Battle Fiend Helm](battle-fiend-helm.md) will boost attack and add [Flame-generating passives](passive-abilities.md#ember-trail). Well placed Flames will grant Flame Heat, collect pollen, and do damage to nearby ants.
 * Using [Stingers](stinger.md) will boost attack for a short time, which helps clear ants faster and deal with higher-level ants. The player can also use [Red Jams](red-jam.md)Red and [Blue Jams](blue-jam.md), [Sunflower Oils](sunflower-oil.md), [Taffies](taffy.md), [Piña Coladas](pina-colada.md), and [Fruit Drops](fruit-drops.md). This will help with honey production and boost bee capabilities but isn't necessary to get a good score.
 * [Coconuts](coconut.md) can prove to be an unpredictable but powerful tool to take out clusters of ants. [Coconuts](coconut.md) can deal incredible amounts of damage, are capable of damaging high-level ants, and collect decent amounts of pollen.
-  * If the player has [Tropical Sneakers](tropical-sneakers.md), catching coconuts will also grant [Coconut Rush](passive-abilities.md#Coconut_Haste), which temporarily makes the player and their bees faster. This can be useful to escape dangerous areas.
+  * If the player has [Tropical Sneakers](tropical-sneakers.md), catching coconuts will also grant [Coconut Rush](passive-abilities.md#coconut-rush), which temporarily makes the player and their bees faster. This can be useful to escape dangerous areas.
 * To maximize the score, defeat as many ants as possible in the first three minutes, as later waves get more difficult and the lawnmowers appear more frequently and move faster.
 * Tools are the best way to fill up the honey meter, this because your bees will be attacking and won't be able to collect pollen.
 * If there is too many ants and the bees can't deal with them, the player shouldn't use their Tool because it will fill up the honey meter (if in the field) and summon more ants.
-* Since the player has 100% [Instant Conversion](instant-conversion.md) in the Ant Challenge, don't try to go after tokens from [Honey Spill](passive-abilities.md#Coin_Scatter) or coconuts, since they won't have much value, as they have nothing to convert from, making them virtually useless.
+* Since the player has 100% [Instant Conversion](instant-conversion.md) in the Ant Challenge, don't try to go after tokens from [Honey Spill](passive-abilities.md#honey-spill) or coconuts, since they won't have much value, as they have nothing to convert from, making them virtually useless.
 * Sprinklers can be useful for regenerating flowers and making pollen collection easier, especially when ants and lawnmowers cut the player off from certain areas of the field.
 * During any beesmas, try to play the ant challenge with the Honeyday Buff, this will increase how fast the meter fills
 * Using the [Hang Glider](hang-glider.md) can help as the player can glide over ants and fire trails, escaping from certain situations.
 * Zoom out all the way to see where all the ants are and where lawnmowers may be coming from.
 * When new ants spawn, it is a good idea to go as far away from the ant hill as possible, to avoid being hit by an incoming ant.
-* [Star Blade](passive-abilities.md#Star_Saw), a [Supreme Star Amulet](star-amulet.md) passive, is very effective at defeating ants and collecting pollen.
+* [Star Blade](passive-abilities.md#star-blade), a [Supreme Star Amulet](star-amulet.md) passive, is very effective at defeating ants and collecting pollen.
 * Standing near the side of the field where the lawnmowers come out can make the lawnmowers easier to avoid.
 * The player use the small gap between the field and the wall to avoid running over fire trails, though lawnmowers and ants can still damage the player.
 * If a [Honeystorm](honeystorm.md) is summoned during the challenge, it is a good idea to go after the honey tokens in earlier waves or when there aren't too many ants since the honey tokens collected can contribute significantly to the honey meter when a large number of tokens are collected.
 * While the [Coconut Delight Canister](coconut-delight-canister.md)’s ability, Coconut Guard, is active, getting hit by the lawnmowers will heal the player instead of damaging them.
-* Wear the Jelly Royal Helm and intentionally activate [Jelly Bear Form](passive-abilities.md#Gummy_Morph) during harder stages of the challenge, as this grants +300 attack to Jelly Bee.
+* Wear the Jelly Royal Helm and intentionally activate [Jelly Bear Form](passive-abilities.md#jelly-bear-form) during harder stages of the challenge, as this grants +300 attack to Jelly Bee.
 * Intentionally activate the Coconut Guard 2–4 minutes before starting the challenge to avoid wasting it in early levels.
 * Though the ants spawned during the challenge are random, it is possible to predict what ants might spawn. During the first 15 rounds, flying ants are generally more common than army ants. After 15 rounds, army ants become much more common. Giants ants spawn every 5 waves, and always come with either fire ants or regular ants. This information can be helpful when dealing with quests that require defeating specific types of ants.
 * Having <img alt="Invigorating Nectar" height="25" src="img/Invigorating_Nectar_Icon.png" width="25"/> [Invigorating Nectar](nectar.md) can help buff bee attack.
@@ -164,7 +164,7 @@ If the player already has an existing Ant Amulet, they may choose to keep their 
 * There is an ant pass token hidden behind the Ant Challenge area. To get it, go behind the [leaderboard](all-time-top-ant-exterminators.md) and follow the hallway around the corner. This also leads to the [Jelly Bee Claimer](jelly-bee-claimer.md).
 * If the player has equipped their tool and dies right when the Ant Challenge is about to end, they will respawn without their pollen collector equipped. However, the character's arm will be positioned to look like it's actually holding it.
 * There used to be a bug where the pollen meter displayed the cumulative total instead of the total required to reach the next wave. This was fixed in the 2018-09-10 update.
-* Players are able to glitch into the [Ant Field](ant-field.md) without triggering the actual challenge. This can only be achieved by having a slow internet connection or [bear suit](ability-tokens.md#Bear_Morph) and/or [Swiftness+](buffs-debuffs.md#From_Areas).
+* Players are able to glitch into the [Ant Field](ant-field.md) without triggering the actual challenge. This can only be achieved by having a slow internet connection or [bear suit](ability-tokens.md#bear-suit) and/or [Swiftness+](buffs-debuffs.md#from-areas).
 * If the player leaves their sprinkler(s) in the field and the challenge ends without the player dying, the sprinklers remain in the field.
 * If a player glitches inside and then someone starts it, then the player who glitched in will be kicked out.
 * There is a rare glitch where an Ant or a Fire Ant can get stuck on the wall where the lawnmowers come from.
@@ -219,5 +219,5 @@ If the player already has an existing Ant Amulet, they may choose to keep their 
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

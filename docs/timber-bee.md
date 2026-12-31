@@ -40,13 +40,13 @@ Timber Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Bamboo Fie
 
 * Collects 10 [Pollen](pollen.md) in 3 seconds.
 * Makes 120 [honey](honey.md) in 4 seconds.
-* -20% [Movespeed](stats.md#Speed), +25% [Energy](energy.md), +25% gather speed, +40 [Convert Amount](system-page.md#Convert_Amount), +4 [Attack](stats.md#Attack).
-* 🌟[Blessed Hive Bonus](blessed-bee.md): +25% [Tool Pollen](system-page.md#Tool_Pollen).
+* -20% [Movespeed](stats.md#speed), +25% [Energy](energy.md), +25% gather speed, +40 [Convert Amount](system-page.md#convert-amount), +4 [Attack](stats.md#attack).
+* 🌟[Blessed Hive Bonus](blessed-bee.md): +25% [Tool Pollen](system-page.md#tool-pollen).
 
 ## Abilities
 
-* [**[Honey Zone+]**](ability-tokens.md#Mark) Zones a large random area on the [Field](fields.md) for 8 seconds (+0.25s per level) that grants 2 Conversion Links and x1.25 [Convert Rate](system-page.md#Convert_Rate) while you stand on it. Stacks up to 3 times.
-* **[Pollen Zone](ability-tokens.md#Mark)** Zones a random area on the field for 7 seconds (+0.2s per level) that increases all pollen up to 50% while you stand in it. Stacks up to 3 times.
+* [**[Honey Zone+]**](ability-tokens.md#mark) Zones a large random area on the [Field](fields.md) for 8 seconds (+0.25s per level) that grants 2 Conversion Links and x1.25 [Convert Rate](system-page.md#convert-rate) while you stand on it. Stacks up to 3 times.
+* **[Pollen Zone](ability-tokens.md#mark)** Zones a random area on the field for 7 seconds (+0.2s per level) that increases all pollen up to 50% while you stand in it. Stacks up to 3 times.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -308,23 +308,23 @@ Timber Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Bamboo Fie
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>5%
 </td><td>0.625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>

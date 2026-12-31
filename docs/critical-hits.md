@@ -12,7 +12,7 @@ This piece of content recently got an update.
 We are in the process of catching up to the game. Please feel free to help us by updating the following information:  
 The #Trivia stats need updating.
 
-**Critical Hits** are moments of increased [pollen](pollen.md) collection and attack damage, doubled at its base power. Their frequency is increased with higher [Critical Chance](system-page.md#Critical_Chance), and their strength is increased by greater [Critical Power](system-page.md#Critical_Power). A critical hit's pollen or damage number shows 1.25 times larger, similar to the animation below. Some critical hits become even stronger [Super-Crits](#super-crit).
+**Critical Hits** are moments of increased [pollen](pollen.md) collection and attack damage, doubled at its base power. Their frequency is increased with higher [Critical Chance](system-page.md#critical-chance), and their strength is increased by greater [Critical Power](system-page.md#critical-power). A critical hit's pollen or damage number shows 1.25 times larger, similar to the animation below. Some critical hits become even stronger [Super-Crits](#super-crit).
 
 <div class="crit-demo" markdown>
 <span class="crit-num crit-pollen">+5,627!</span>
@@ -54,11 +54,11 @@ You can see the stats for all critical hit statistics in the [System Page](syste
 
 #### Tokens
 
-* [Keen Eye](ability-tokens.md#Focus) gives +3% Critical Chance per token and caps at +30% Critical Chance from 10 tokens.
-* [Sniper Zone](ability-tokens.md#Target_Practice) from the [Shooting Range](ability-tokens.md#Target_Practice) ability gives +7% Critical Chance per token and caps at +21% Critical Chance from three Zones.
-* The [Calico Pride Bonus](buffs-debuffs.md#From_Ability_Tokens) buff, granted from collecting [Calico Pride](ability-tokens.md#Tabby_Love) while having maximum Calico Pride stacks, grants +1% Critical Chance.
+* [Keen Eye](ability-tokens.md#keen-eye) gives +3% Critical Chance per token and caps at +30% Critical Chance from 10 tokens.
+* [Sniper Zone](ability-tokens.md#shooting-range) from the [Shooting Range](ability-tokens.md#shooting-range) ability gives +7% Critical Chance per token and caps at +21% Critical Chance from three Zones.
+* The [Calico Pride Bonus](buffs-debuffs.md#from-ability-tokens) buff, granted from collecting [Calico Pride](ability-tokens.md#calico-pride) while having maximum Calico Pride stacks, grants +1% Critical Chance.
 
-#### [Blessed Hive Bonuses](blessed-bee.md#List_of_Hive_Bonuses)
+#### [Blessed Hive Bonuses](blessed-bee.md#list-of-hive-bonuses)
 
 * Blessed [Marshal Bee](marshal-bee.md) gives +3% Critical Chance.
 
@@ -126,8 +126,8 @@ There are certain upgrades that can be bought with gears during the M0U23 Challe
 
 #### Tokens
 
-* [Crescendo](ability-tokens.md#Melody) gives +100% Critical Power.
-* The [Calico Pride Bonus](buffs-debuffs.md#From_Ability_Tokens) buff, granted from collecting [Calico Pride](ability-tokens.md#Tabby_Love) while having maximum Calico Pride stacks, grants +25% Critical Power.
+* [Crescendo](ability-tokens.md#crescendo) gives +100% Critical Power.
+* The [Calico Pride Bonus](buffs-debuffs.md#from-ability-tokens) buff, granted from collecting [Calico Pride](ability-tokens.md#calico-pride) while having maximum Calico Pride stacks, grants +25% Critical Power.
 
 #### Blessed Hive Bonuses
 
@@ -162,7 +162,7 @@ There are certain upgrades that can be bought with gears during the M0U23 Challe
 
 ### Badges
 
-* The [Battle Badge](badges.md#Battle_Badge) can give up to +100% Critical Power depending on the badge rank.
+* The [Battle Badge](badges.md#battle-badges) can give up to +100% Critical Power depending on the badge rank.
   * The Cadet Battle Badge gives +10% Critical Power.
   * The Hotshot Battle Badge gives +20% Critical Power.
   * The Ace Battle Badge gives +40% Critical Power.

@@ -40,13 +40,13 @@ Ember Bee likes the [Mushroom Field](mushroom-field.md) and the [Strawberry Fiel
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 80 [Honey](honey.md) in 4 seconds.
-* -20% [Movespeed](stats.md#Speed), +25% [Energy](energy.md), +3 [Attack](stats.md#Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Flame Pollen](flame.md#Flame_Pollen).
+* -20% [Movespeed](stats.md#speed), +25% [Energy](energy.md), +3 [Attack](stats.md#attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Flame Pollen](flame.md#flame-pollen).
 
 ### Abilities
 
-* <img alt="Red Blast+" src="img/Red_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast+](ability-tokens.md#Bomb)** Collects 10 pollen from 29 surrounding red [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
-* **[[Passive:](passive-abilities.md#Gathering_Flames) [Ember Trail]](flame.md#Gathering_Flames)** 35% chance (50% if Blessed) to spawn a [Flame](flame.md) when gathering. Flames last 4 seconds. Each second they deal 10 damage (+25% of the bee's [base attack](bee-attack.md)) to nearby enemies and collect [5 Red / 3 White / 2 Blue] pollen (+10% per bee level) from 9 flowers. Standing near a flame grants Flame Heat, which increases [Red Pollen](system-page.md#Red_Pollen) (between x1.2 and x2) and [Bee Attack](bee-attack.md) (between +5% to +25%).
+* <img alt="Red Blast+" src="img/Red_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast+](ability-tokens.md#blast)** Collects 10 pollen from 29 surrounding red [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
+* **[[Passive:](passive-abilities.md#ember-trail) [Ember Trail]](flame.md#ember-trail)** 35% chance (50% if Blessed) to spawn a [Flame](flame.md) when gathering. Flames last 4 seconds. Each second they deal 10 damage (+25% of the bee's [base attack](bee-attack.md)) to nearby enemies and collect [5 Red / 3 White / 2 Blue] pollen (+10% per bee level) from 9 flowers. Standing near a flame grants Flame Heat, which increases [Red Pollen](system-page.md#red-pollen) (between x1.2 and x2) and [Bee Attack](bee-attack.md) (between +5% to +25%).
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -376,23 +376,23 @@ Ember Bee likes the [Mushroom Field](mushroom-field.md) and the [Strawberry Fiel
 </td><td>Base Probability
 </td><td>Probability of getting a particular epic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>2.5%
 </td><td>0.22727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>30%
 </td><td>2.72727%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>79%
 </td><td>7.18182%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -416,7 +416,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 ## Trivia
 
 * The [Scorching Visor](scorching-visor.md), which can be purchased in the [Red HQ](red-hq.md), has a special design, name, and stats dedicated to Ember Bee.
-* Ember Bee can be summoned by [Inferno Bee](inferno-bee.md) with its [Blaze Ring](ability-tokens.md#Inferno) ability, making it the only bee summonable by [ability tokens](ability-tokens.md).
+* Ember Bee can be summoned by [Inferno Bee](inferno-bee.md) with its [Blaze Ring](ability-tokens.md#blaze-ring) ability, making it the only bee summonable by [ability tokens](ability-tokens.md).
   * This bee can also be summoned by using the [Honeyday Candles](honeyday-candles.md).
 * Ember Bee is the red counterpart of [Suds Bee](suds-bee.md).
 * This bee was one of the bees to have a specific jelly in the [Santa Claws's Catalog](santa-claws-s-catalog.md). The jelly was given as part of the Cozy Bundle.

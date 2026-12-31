@@ -87,4 +87,4 @@ tags: ["NPC", "Bears"]
   * This glitch has been mostly patched, so it occurs very rarely as of now.
 * This bear, [Rusty](rusty.md), [Hazel](hazel.md), and [Shadow Bear](shadow-bear.md) are the only bears without any significant purpose.
 * Barnaby uses the [Cartoony Animation Package](https://www.roblox.com/bundles/56/Cartoony-Animation-Package).
-* Barnaby is represented by one of the twelve [Cub Buddy](cub-buddy.md) skins, specifically the [Noob Cub](cub-buddy.md#Skins). This skin was obtainable by buying the [Cub Buddy Launch Pack](robux-shop.md).
+* Barnaby is represented by one of the twelve [Cub Buddy](cub-buddy.md) skins, specifically the [Noob Cub](cub-buddy.md#skins). This skin was obtainable by buying the [Cub Buddy Launch Pack](robux-shop.md).

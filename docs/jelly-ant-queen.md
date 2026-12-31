@@ -30,7 +30,7 @@ tags: ["NPC", "Bears", "Traveling Bears", "Jelly Invasion", "Goo", "Quest Giver"
 <tr>
 <td style="padding-left:5px;">Bee Prerequisites
 </td>
-<td><a href="badges.html#Goo_Badge">Goo Hotshot Badge</a> and 20 bees
+<td><a href="badges.html#goo-badges">Goo Hotshot Badge</a> and 20 bees
 </td></tr>
 <tr>
 <td colspan="2" style="background-color:#684a12; text-align:center">Color Scheme
@@ -80,11 +80,11 @@ tags: ["NPC", "Bears", "Traveling Bears", "Jelly Invasion", "Goo", "Quest Giver"
 </tbody></table>
 </td></tr></tbody></table>
 
-**Jelly Ant Queen** is an NPC that resides in [his lair](jelly-ant-queen-s-lair.md), killing players who go near him without any gear sold in the shop. Either the [Jelly Royal Helm](jelly-royal-helm.md), [Jelly Sneakers](jelly-sneakers.md), or [Jelly Impactor](jelly-impactor.md) needs to have been purchased to talk to him, though they aren't required to be worn. The player must have the [Goo Hotshot Badge](badges.md#Goo_Badge) or above to enter [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md), and have 20 [bees](bees.md) to access the [20 Bee Zone](ant-gate.md) as the [Jelly Bee Claimer](jelly-bee-claimer.md) is at the entrance of it.
+**Jelly Ant Queen** is an NPC that resides in [his lair](jelly-ant-queen-s-lair.md), killing players who go near him without any gear sold in the shop. Either the [Jelly Royal Helm](jelly-royal-helm.md), [Jelly Sneakers](jelly-sneakers.md), or [Jelly Impactor](jelly-impactor.md) needs to have been purchased to talk to him, though they aren't required to be worn. The player must have the [Goo Hotshot Badge](badges.md#goo-badges) or above to enter [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md), and have 20 [bees](bees.md) to access the [20 Bee Zone](ant-gate.md) as the [Jelly Bee Claimer](jelly-bee-claimer.md) is at the entrance of it.
 
 The player can either talk to him, which gives a short paragraph of dialogue about the Jelly Army, claim his Beesmas quest or give him a present (during Beesmas), or teleport the player back to their [Hive](hive.md). If a player who does not have any of the Jelly gear would like to see Jelly Ant Queen without losing their pollen, they should empty out their bag before going into the lair. If the player is already inside the lair, the player can use a [Pocket Converter](pocket-converter.md) to empty their bag, or a [Pinwheel](pinwheel.md) to teleport them back to their hive. The pinwheel **must** be used **before** the dialogue begins, otherwise the player will still die as it ends, regardless of the fact they are no longer in the lair.
 
-His first appearance on the mountain was during the Jelly Invasion on May 26, 2018. He gave 15 [quests](quests.md) that rewarded the player a [Jelly Bee Egg](egg.md#Gummy_Bee_Egg) at the end of the questline. During this event, he used the Jelly Cannon to shoot [Fruit Drops](fruit-drops.md) at [fields](fields.md) and cover flowers with [goo](goo.md). He targeted every field except the [Mountain Top Field](mountain-top-field.md) (and the [Stump Field](stump-field.md), [Coconut Field](coconut-field.md), and [Pepper Patch](pepper-patch.md), as they weren't in the game at that time). Jelly Ant Queen left on June 24, 2018, and returned as an NPC in the Nov. 25, 2018 update in his current location, accessible through the Jelly Bee model that used to be on the [Ticket Tent](ticket-tent.md).
+His first appearance on the mountain was during the Jelly Invasion on May 26, 2018. He gave 15 [quests](quests.md) that rewarded the player a [Jelly Bee Egg](egg.md#jelly-bee-egg) at the end of the questline. During this event, he used the Jelly Cannon to shoot [Fruit Drops](fruit-drops.md) at [fields](fields.md) and cover flowers with [goo](goo.md). He targeted every field except the [Mountain Top Field](mountain-top-field.md) (and the [Stump Field](stump-field.md), [Coconut Field](coconut-field.md), and [Pepper Patch](pepper-patch.md), as they weren't in the game at that time). Jelly Ant Queen left on June 24, 2018, and returned as an NPC in the Nov. 25, 2018 update in his current location, accessible through the Jelly Bee model that used to be on the [Ticket Tent](ticket-tent.md).
 
 Starting from Beesmas 2020 and continuing throughout the following Beesmas events, he gave out a Beesmas quest called "Jelly Ant Queen's Goo Years Beacon".
 
@@ -347,7 +347,7 @@ This was removed from the game.
 <li>Use the <a href="yellow-cannon.html">Yellow Cannon</a> 30 Times.</li>
 <li>Use the <a href="blue-cannon.html">Blue Cannon</a> 30 Times.</li></ul>
 </td>
-<td><a href="egg.html#Gummy_Bee_Egg">Jelly Bee Egg</a>
+<td><a href="egg.html#jelly-bee-egg">Jelly Bee Egg</a>
 </td></tr></tbody></table>
 
 ## Dialogue
@@ -616,7 +616,7 @@ Note: Player must own any item from the [Jelly Ant Queen's Lair](jelly-ant-queen
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>100 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
 <img alt="Candy Ring" height="25" src="img/Candy_Ring.png" width="25"/>1 <a href="candy-ring.html"><span class="color-template color-template-candy-ring color-template-background-clip">Candy Ring</span></a><br/>
 <img alt="Bang Snap" height="25" src="img/Bang_Snap.png" width="25"/>1 <a href="bang-snap.html"><span class="color-template color-template-bang-snap color-template-background-clip">Bang Snap</span></a><br/>
-<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a><br/>
+<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a><br/>
 <img alt="Jolly Bean" height="25" src="img/Festive_Bean.png" width="25"/>1 <a href="jolly-bean.html"><span class="color-template color-template-festive-bean color-template-background-clip">Jolly Bean</span></a><br/>
 <img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>5 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
 <img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>10 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
@@ -642,11 +642,11 @@ Access to the <a href="jelly-beacon.html">Jelly Beacon</a>
 
 ## Trivia
 
-* Jelly Ant Queen was originally the traveling bear for the Jelly Invasion event, spanning from May 26 to June 24, 2018 (30 days, or 4 weeks and 2 days). He gave 15 [quests](quests.md) with a final reward of a [Jelly Bee Egg](egg.md#Gummy_Bee_Egg). He came back in the 2018-11-25 Update.
+* Jelly Ant Queen was originally the traveling bear for the Jelly Invasion event, spanning from May 26 to June 24, 2018 (30 days, or 4 weeks and 2 days). He gave 15 [quests](quests.md) with a final reward of a [Jelly Bee Egg](egg.md#jelly-bee-egg). He came back in the 2018-11-25 Update.
   * Onett added 1 more week to the Jelly Ant Queen's timer when he first arrived because many players requested an extension.
 * Jelly Ant Queen uses the [Levitation Animation Pack](https://www.roblox.com/catalog/619547874/Levitation-Animation-Pack).
   * Jelly Ant Queen is one of two bears (the other being [Shadow Bear](shadow-bear.md)) to float, rather than stand on the ground.
-* Like all of the permanent bears (except [Mrs. Petalita](mrs-petalita.md) and [Madame Velvet](madame-velvet.md)), he also has his own Bear Suit. Unlike them, the player doesn't need a [Cub Bee](cub-bee.md) to get it, but rather it can be activated by Jelly Royal Helm's [Jelly Bear Form Passive Ability](passive-abilities.md#Gummy_Morph).
+* Like all of the permanent bears (except [Mrs. Petalita](mrs-petalita.md) and [Madame Velvet](madame-velvet.md)), he also has his own Bear Suit. Unlike them, the player doesn't need a [Cub Bee](cub-bee.md) to get it, but rather it can be activated by Jelly Royal Helm's [Jelly Bear Form Passive Ability](passive-abilities.md#jelly-bear-form).
   * Jelly Ant Queen is the only traveling bear to have a morph of his own.
 * Jelly Ant Queen brought the following during his visit to the mountain:
   * A [Jelly Bee](jelly-bee.md), which could have been seen flying around him.
@@ -660,7 +660,7 @@ Access to the <a href="jelly-beacon.html">Jelly Beacon</a>
 * Mrs. Petalita has stated that Jelly Ant Queen was made out of fruit drops. In addition, according to his dialogue, he and his Jelly Bee are made of the same [goo](goo.md).
 * Jelly Ant Queen, [Tunnel Bear](tunnel-bear.md) and [Chicken](chicken.md) were "Naughty" during the Beesmas Event, as stated by Santa Claws.
 * Jelly Ant Queen was featured in the "Dance Party" advert.
-* Jelly Ant Queen appears in the [Goo Badge](badges.md#Goo_Badge) for its icon.
+* Jelly Ant Queen appears in the [Goo Badge](badges.md#goo-badges) for its icon.
 * He was voted as the strongest bear in Onett’s StrawPoll voting.[1]
 * He is also the first and only quest-giver that can kill the player.
   * He is the second bear out of three bears that can kill the player, the first being [Tunnel Bear](tunnel-bear.md) and the third being [Snowbear](snowbear.md).

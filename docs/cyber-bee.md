@@ -32,9 +32,9 @@ tags: ["Bees", "Event", "Colorless"]
 
 *Not to be confused with Cyber Bee's NPC counterpart from the Ready Player Two event.*
 
-**Cyber Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Cyber Bee egg](egg.md#Event_Bee_Eggs), which is available in the [M0U23's Shop](m0u23-s-shop.md) for 7,777,777 [Honey](honey.md), 5 [Red Chips](chips.md#Red_Drive), 5 [Blue Chips](chips.md#Blue_Drive), 5 [White Chips](chips.md#White_Drive), and 5 [Glitched Chips](chips.md#Glitched_Drive). It also requires the player to unlock (not equip) the [Diamond Gear Amulet](gear-amulet.md) to unlock crafting it. If Cyber Bee is already owned, 1,000 [Tickets](ticket.md) will be granted instead.
+**Cyber Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Cyber Bee egg](egg.md#specific-event-bee-eggs), which is available in the [M0U23's Shop](m0u23-s-shop.md) for 7,777,777 [Honey](honey.md), 5 [Red Chips](chips.md#red-chip), 5 [Blue Chips](chips.md#blue-chip), 5 [White Chips](chips.md#white-chip), and 5 [Glitched Chips](chips.md#glitched-chip). It also requires the player to unlock (not equip) the [Diamond Gear Amulet](gear-amulet.md) to unlock crafting it. If Cyber Bee is already owned, 1,000 [Tickets](ticket.md) will be granted instead.
 
-Unlike most other Event bees, Cyber Bee has favorite sweets: [Corrosive Resin](corrosive-resin.md), [Sunflower Seeds](sunflower-seed.md), [Pineapples](pineapple.md) and [Moon Cakes](moon-cake.md). It can also be made blessed by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Unlike most other Event bees, Cyber Bee has favorite sweets: [Corrosive Resin](corrosive-resin.md), [Sunflower Seeds](sunflower-seed.md), [Pineapples](pineapple.md) and [Moon Cakes](moon-cake.md). It can also be made blessed by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Cyber Bee's favorite sweets are [Corrosive Resin](corrosive-resin.md), [Sunflower Seeds](sunflower-seed.md), [Pineapples](pineapple.md) and [Moon Cakes](moon-cake.md).
 
@@ -44,29 +44,29 @@ Cyber Bee likes the [Coconut Field](coconut-field.md), the [Mountain Top Field](
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 80 [Honey](honey.md) in 4 seconds.
-* -15% [Movespeed](stats.md#Speed), +10% [Critical Chance](critical-hits.md), up to +1000 Convert Amount, up to +125 Gather Amount, up to +15 Attack, up to +25% Ability Rate
+* -15% [Movespeed](stats.md#speed), +10% [Critical Chance](critical-hits.md), up to +1000 Convert Amount, up to +125 Gather Amount, up to +15 Attack, up to +25% Ability Rate
 * 🌟 [Blessed Hive Bonus](blessed-bee.md): +1% Ability Duplication Chance
 
 ### Abilities
 
-* <img alt="Copy Paste" src="img/Glitch.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Copy Paste](ability-tokens.md#Glitch)** Corrupts the Field you're in for 20s (+1s per Level), granting collected [Ability Tokens](ability-tokens.md) a chance to be duplicated (or "Duped").
+* <img alt="Copy Paste" src="img/Glitch.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Copy Paste](ability-tokens.md#copy-paste)** Corrupts the Field you're in for 20s (+1s per Level), granting collected [Ability Tokens](ability-tokens.md) a chance to be duplicated (or "Duped").
   * Duped Tokens hover over the field for a duration equal to the lifespan of the original Ability Token x2 (+5% per Cyber Bee Level). Standing beneath a Duped Token for 1s causes it to activate.
-  * Increasing a field's Corruption increases the chance for abilities to be duplicated (8%-20%) and boosts the pollen collection and Instant Conversion of Duped Abilities (x1.1 - x3 Pollen from Duped Abilities, 20%-90% IC from Duped Abilities). Enhancing Cyber Bee with Chips causes this ability to grant more Corruption: Colored Chips increase the Corruption of fields with matching flowers while [Glitched Chips](chips.md#Glitched_Drive) increase the Corruption of all fields.
-  * While this is active, Cyber Bee will occasionally spawn [☺︎ Tokens](ability-tokens.md). Activating a ☺︎ token temporarily increases the field's Corruption, causes all Duped Tokens to be activated, and collects pollen equal to +50% of Cyber Bee's gather amount from a random arrangement of flowers, then multiplies the Pollen collected by +50% per Duped Token collected with 50% being instantly converted. The flowers are stamped for 10s, granting them a x2 pollen multiplier. The stamped flowers also come in a "☺", "&", "?", "\*", or "~" shape. The frequency of ☺︎ tokens increases with the number of [Glitched Chips](chips.md#Glitched_Drive) Cyber Bee has been enhanced with.
-* <img alt="Overload" src="img/Mind_Hack.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Overload](ability-tokens.md#Mind_Hack)** Hacks the minds of up to 3 nearby enemies (+1 per every 3 lvls), stunning them for 3s (+0.1s per lvl). While hacked, the enemies take 25% more damage (+0.1% per [Glitched Chip](chips.md#Glitched_Drive) Cyber Bee has been enhanced with). Hacking is only half as effective against bosses.
-  * If in a field, this also spawns a [☺︎ token](ability-tokens.md#☺).
-* <img alt="Field Virus" src="img/Map_Corruption.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Field Virus](ability-tokens.md#Map_Corruption)** Cyber Bee corrupts a random field by a small amount for all players for 3 minutes (+15s per lvl). The amount of Corruption is increased by the number of Chips Cyber Bee has been enhanced with up to 300 corruption (other players receive 1/3 of the corruption).
+  * Increasing a field's Corruption increases the chance for abilities to be duplicated (8%-20%) and boosts the pollen collection and Instant Conversion of Duped Abilities (x1.1 - x3 Pollen from Duped Abilities, 20%-90% IC from Duped Abilities). Enhancing Cyber Bee with Chips causes this ability to grant more Corruption: Colored Chips increase the Corruption of fields with matching flowers while [Glitched Chips](chips.md#glitched-chip) increase the Corruption of all fields.
+  * While this is active, Cyber Bee will occasionally spawn [☺︎ Tokens](ability-tokens.md). Activating a ☺︎ token temporarily increases the field's Corruption, causes all Duped Tokens to be activated, and collects pollen equal to +50% of Cyber Bee's gather amount from a random arrangement of flowers, then multiplies the Pollen collected by +50% per Duped Token collected with 50% being instantly converted. The flowers are stamped for 10s, granting them a x2 pollen multiplier. The stamped flowers also come in a "☺", "&", "?", "\*", or "~" shape. The frequency of ☺︎ tokens increases with the number of [Glitched Chips](chips.md#glitched-chip) Cyber Bee has been enhanced with.
+* <img alt="Overload" src="img/Mind_Hack.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Overload](ability-tokens.md#overload)** Hacks the minds of up to 3 nearby enemies (+1 per every 3 lvls), stunning them for 3s (+0.1s per lvl). While hacked, the enemies take 25% more damage (+0.1% per [Glitched Chip](chips.md#glitched-chip) Cyber Bee has been enhanced with). Hacking is only half as effective against bosses.
+  * If in a field, this also spawns a [☺︎ token](ability-tokens.md).
+* <img alt="Field Virus" src="img/Map_Corruption.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Field Virus](ability-tokens.md#field-virus)** Cyber Bee corrupts a random field by a small amount for all players for 3 minutes (+15s per lvl). The amount of Corruption is increased by the number of Chips Cyber Bee has been enhanced with up to 300 corruption (other players receive 1/3 of the corruption).
   * Fields with more flowers matching the color of the most recent colored Chip you've used are more likely to be selected. If your most recent Chip is a Glitched Chip, the field is completely random but gains 25% more Corruption.
-* **[Passive: Chip Upgrade](passive-abilities.md#Drive_Expansion)** Using a Chip while this bee is active in [M0U23's Challenge](m0u23-challenge.md) corrupts the field you're standing in by an amount proportional to the number of flowers that match the Chip's color (Glitched Chips corrupt all fields equally). Additionally, it permanently enhances this bee, increasing the Corruption of its abilities and granting it the following stats:
+* **[Passive: Chip Upgrade](passive-abilities.md#chip-upgrade)** Using a Chip while this bee is active in [M0U23's Challenge](m0u23-challenge.md) corrupts the field you're standing in by an amount proportional to the number of flowers that match the Chip's color (Glitched Chips corrupt all fields equally). Additionally, it permanently enhances this bee, increasing the Corruption of its abilities and granting it the following stats:
 
-:   - Red Chip: +0.03 [Attack](stats.md#Attack)
-:   - Blue Chip: +2 [Convert Amount](stats.md#Production_Amount)
-:   - White Chip: +0.25 [Gather Amount](stats.md#Gather_Amount)
-:   - Glitched Chip: +0.05% [Ability Rate](system-page.md#Bee_Ability_Rate)
+:   - Red Chip: +0.03 [Attack](stats.md#attack)
+:   - Blue Chip: +2 [Convert Amount](stats.md#production-amount)
+:   - White Chip: +0.25 [Gather Amount](stats.md#gather-amount)
+:   - Glitched Chip: +0.05% [Ability Rate](system-page.md#bee-ability-rate)
 
-* Every 10 [Glitched Chips](chips.md#Glitched_Drive) Enhancements also grants a Hive Bonus of +0.03% Ability Duplication Chance.
+* Every 10 [Glitched Chips](chips.md#glitched-chip) Enhancements also grants a Hive Bonus of +0.03% Ability Duplication Chance.
 * Cyber Bee can be enhanced with up to 500 of each type of Chip. You can view the number of enhancements by clicking on Cyber Bee's [hive slot](hive-slot.md).
-* Upon maxing out with all 2000 Chips, Cyber Bee gains +10 [Movespeed](stats.md#Speed) and grants a Hive Bonus of +0.5% Ability Duplication Chance.
+* Upon maxing out with all 2000 Chips, Cyber Bee gains +10 [Movespeed](stats.md#speed) and grants a Hive Bonus of +0.5% Ability Duplication Chance.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>

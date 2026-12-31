@@ -34,7 +34,7 @@ tags: ["Bees", "Event", "Blue"]
 
 **Spiked Bee** is a Blue [Event bee](bees-event.md). It can be claimed for 250 [Stingers](stinger.md) at the [Spiked Bee Claimer](spiked-bee-claimer.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Spiked Bee likes the [Cactus Field](cactus-field.md) and the [Rose Field](rose-field.md). It dislikes the [Dandelion Field](dandelion-field.md).
 
@@ -42,13 +42,13 @@ Spiked Bee likes the [Cactus Field](cactus-field.md) and the [Rose Field](rose-f
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 80 [Honey](honey.md) in 4 seconds.
-* +150% [Energy](energy.md), +25% [Movespeed](stats.md#Speed), +8 [Attack](stats.md#Attack).
+* +150% [Energy](energy.md), +25% [Movespeed](stats.md#speed), +8 [Attack](stats.md#attack).
 * 🌟 [Blessed Hive Bonus](blessed-bee.md): -15% Mob Respawn Time.
 
 ### Abilities
 
-* <img alt="Spike Trap" src="img/Impale.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Spike Trap](ability-tokens.md#Impale)** Summons spikes (1 per level) to damage enemies equal to 5% of their current health (Increased by Spiked Bee's attack. [Reduced damage if larger than 1000]). Creates a honey token per enemy hit (worth 50 honey plus 50 per bee level). Multiple spikes on the same target deal less damage. Spike Trap can damage [mobs](mobs.md) that target other players but will not target other players' [Tunnel Bear](tunnel-bear.md), [King Beetle](king-beetle.md), [Mossback Turtle](mossback-turtle.md), or [Coconut Crab](coconut-crab.md). If blessed, Spike Trap has +1 level of accuracy.
-* <img alt="Blue Blast+" src="img/Blue_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast+](ability-tokens.md#Bomb)** Collects 10 pollen from 29 surrounding blue [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
+* <img alt="Spike Trap" src="img/Impale.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Spike Trap](ability-tokens.md#spike-trap)** Summons spikes (1 per level) to damage enemies equal to 5% of their current health (Increased by Spiked Bee's attack. [Reduced damage if larger than 1000]). Creates a honey token per enemy hit (worth 50 honey plus 50 per bee level). Multiple spikes on the same target deal less damage. Spike Trap can damage [mobs](mobs.md) that target other players but will not target other players' [Tunnel Bear](tunnel-bear.md), [King Beetle](king-beetle.md), [Mossback Turtle](mossback-turtle.md), or [Coconut Crab](coconut-crab.md). If blessed, Spike Trap has +1 level of accuracy.
+* <img alt="Blue Blast+" src="img/Blue_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast+](ability-tokens.md#blast)** Collects 10 pollen from 29 surrounding blue [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
 
 <table class="article-table">
 <tbody><tr>
@@ -468,7 +468,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Spiked Bee's base attack was previously 7 before it was increased to 8 in the 2021-12-26 update.
 * Blessed Spiked Bee's impale ability gets golden-colored spikes, instead of the normal colored (gray) ones. The Spike Trap ability does more base damage when blessed due to the +50% blessed attack bonus. The attack bonus is applied to the bee itself, but it indirectly increases the amount of damage Spike Trap does—though this is not a significant buff due to the majority of Spike Trap's attack scaling off of mob health.
 * Spiked Bee is the only [Bee](bees.md) who can summon an [Ability Token](ability-tokens.md) that directly attacks enemies.
-  * This bee and [Sniper Bee](sniper-bee.md) are the only bees who have abilities that directly attack the enemies, namely Spike Trap and [Sniper](passive-abilities.md#Sniper) respectively. ([Cyber Bee](cyber-bee.md)'s Overload ability doesn't count since it doesn't directly attack enemies).
+  * This bee and [Sniper Bee](sniper-bee.md) are the only bees who have abilities that directly attack the enemies, namely Spike Trap and [Sniper](passive-abilities.md#sniper) respectively. ([Cyber Bee](cyber-bee.md)'s Overload ability doesn't count since it doesn't directly attack enemies).
 * Spiked Bee is one of three bees to have an official plushie on the [Official Bee Swarm Simulator Website](https://shop.beeswarm.com/), the others being Starter Bee and [Calico Bee](calico-bee.md).
 * Spiked Bee is the only blue bee that likes the Rose Field. It may like the Rose Field along with the Cactus Field due to the fact that roses and cacti have thorns on them. The [Rogue Version](rogue-spiked-bee.md) can also spawn in both of these fields.
 * Spiked Bee and [Gale Bee](gale-bee.md) are the only bees with a hostile variant.

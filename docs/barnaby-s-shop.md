@@ -21,9 +21,9 @@ Chicken has not yet revealed the official name of this shop; it has been named "
 
 Outside of the shop, there is a [Honey Dispenser](honey-dispenser.md), which can only be used by members of the [Bee Swarm Simulator Club](https://www.roblox.com/groups/3982592/Bee-Swarm-Simulator-Club#!/about).
 
-Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#Lava_Obby). There is a [Royal Serum](royal-serum.md) token at the end of it, located inside the Barnaby's Shop. This obstacle course also has the [Battle Fiend Helm](battle-fiend-helm.md) shop. During the Egg Hunt 2019 event, a Plastic Egg token was added to this course as a part of [Ted's Egg Hunt 2019 Quest](ted.md#Egg_Hunt_Quest_2019); but this token was removed after the event and replaced with a token that gives 3 [Tickets](ticket.md).
+Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#lava-obby). There is a [Royal Serum](royal-serum.md) token at the end of it, located inside the Barnaby's Shop. This obstacle course also has the [Battle Fiend Helm](battle-fiend-helm.md) shop. During the Egg Hunt 2019 event, a Plastic Egg token was added to this course as a part of [Ted's Egg Hunt 2019 Quest](ted.md); but this token was removed after the event and replaced with a token that gives 3 [Tickets](ticket.md).
 
-[Spotted Chicks](chicks.md#Spotted_Chick) could have spawned here during the 2020 Egg Hunt Event, however this was removed.
+[Spotted Chicks](chicks.md#spotted-chick) could have spawned here during the 2020 Egg Hunt Event, however this was removed.
 
 ## Shop Items
 
@@ -118,7 +118,7 @@ Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#Lav
 </td>
 <td>A high-tech container that improves conversion speed.
 <ul><li>+100,000 Capacity.</li>
-<li>+30% <a href="system-page.html#Convert_Rate">Convert Rate</a>.</li></ul>
+<li>+30% <a href="system-page.html#convert-rate">Convert Rate</a>.</li></ul>
 </td></tr></tbody></table>
 
 ### Accessories
@@ -141,8 +141,8 @@ Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#Lav
 </td>
 <td>A hard hat that grants bonus pollen and helps prevent head injuries.
 <ul><li>[Hat]</li>
-<li>+10% <a href="system-page.html#Pollen">Pollen</a>.</li>
-<li>+25% <a href="system-page.html#Defense">Defense</a>.</li></ul>
+<li>+10% <a href="system-page.html#pollen">Pollen</a>.</li>
+<li>+25% <a href="system-page.html#defense">Defense</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Waistpouch" data-image-key="Belt_Pocket.png" data-image-name="Belt Pocket.png" data-relevant="1" height="80" src="img/Belt_Pocket.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="waistpouch.html">Waistpouch</a></div>
@@ -153,9 +153,9 @@ Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#Lav
 </td>
 <td>Attaches to your waist to expand the size of your container.
 <ul><li>[Belt]</li>
-<li>+5,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a>.</li>
-<li>+10 <a href="system-page.html#Convert_Amount">Convert Amount</a>.</li>
-<li>+25% <a href="system-page.html#Loot_Luck">Loot Luck</a>.</li></ul>
+<li>+5,000 <a href="system-page.html#capacity-multiplier">Capacity</a>.</li>
+<li>+10 <a href="system-page.html#convert-amount">Convert Amount</a>.</li>
+<li>+25% <a href="system-page.html#loot-luck">Loot Luck</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Novice Field Treads" data-image-key="Basic_Boots.png" data-image-name="Basic Boots.png" data-relevant="1" height="80" src="img/Basic_Boots.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="novice-field-treads.html">Novice Field Treads</a></div>
@@ -167,7 +167,7 @@ Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#Lav
 </td>
 <td>Collect pollen as you walk through <a href="flowers.html">flowers</a>!
 <ul><li>[Boots]</li>
-<li>+4 <a href="system-page.html#Movespeed">Player Movespeed</a>.</li>
+<li>+4 <a href="system-page.html#movespeed">Player Movespeed</a>.</li>
 <li>+2 <a href="movement-collection.html">Movement Collection</a>.</li></ul>
 </td></tr>
 <tr>
@@ -187,7 +187,7 @@ Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#Lav
 ## Music
 
 
-The [music](music.md) here is "Vendor", which also plays inside the [Pro Shop](pro-shop.md), [Mountain Top Shop](mountain-top-shop.md), [Badge Bearer's Guild](badge-bearer-s-guild.md), [Blue HQ](blue-hq.md), [Red HQ](red-hq.md), [Petal Shop](petal-shop.md), [Hive Hub](hive-hub.md), and in the [Blue Maze](mazes.md#Blue_Maze).
+The [music](music.md) here is "Vendor", which also plays inside the [Pro Shop](pro-shop.md), [Mountain Top Shop](mountain-top-shop.md), [Badge Bearer's Guild](badge-bearer-s-guild.md), [Blue HQ](blue-hq.md), [Red HQ](red-hq.md), [Petal Shop](petal-shop.md), [Hive Hub](hive-hub.md), and in the [Blue Maze](mazes.md#blue-maze).
 
 ## Trivia
 
@@ -239,5 +239,5 @@ The [music](music.md) here is "Vendor", which also plays inside the [Pro Shop](p
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

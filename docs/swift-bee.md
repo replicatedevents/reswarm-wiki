@@ -40,12 +40,12 @@ Swift Bee likes the [Sunflower Field](sunflower-field.md) and the [Cactus Field]
 
 * Collects 10 [pollen](pollen.md) in 3 seconds.
 * Makes 80 [honey](honey.md) in 3 seconds.
-* +40% [movespeed](stats.md#Speed), +25% gather and convert speed.
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +15% [Player Movespeed](system-page.md#Movespeed).
+* +40% [movespeed](stats.md#speed), +25% gather and convert speed.
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +15% [Player Movespeed](system-page.md#movespeed).
 
 ### Abilities
 
-* <img alt="Swiftness" src="img/Haste.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Swiftness](ability-tokens.md#Haste)** Grants +10% Player Movespeed for 20 seconds. Stacks up to 10 times (i.e. x5 haste means +50% Movespeed).
+* <img alt="Swiftness" src="img/Haste.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Swiftness](ability-tokens.md#swiftness)** Grants +10% Player Movespeed for 20 seconds. Stacks up to 10 times (i.e. x5 haste means +50% Movespeed).
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -307,23 +307,23 @@ Swift Bee likes the [Sunflower Field](sunflower-field.md) and the [Cactus Field]
 </td><td>Base Probability
 </td><td>Probability of getting a particular rare bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>10%
 </td><td>1.11111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>64.9%
 </td><td>7.21111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -347,10 +347,10 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 ## Trivia
 
 * The [Swifty Pauldron](swifty-pauldron.md), which can be bought in the [Pro Shop](pro-shop.md), has a special design, name, and stats dedicated to Swift Bee.
-* This is the only [bee](bees.md) to have a [blessed bonus](blessed-bee.md#List_of_Hive_Bonuses) that affects Player Movespeed.
+* This is the only [bee](bees.md) to have a [blessed bonus](blessed-bee.md#list-of-hive-bonuses) that affects Player Movespeed.
   * However, [Shinobi Bee](shinobi-bee.md) also originally gave the same blessed bonus before it was changed to +5% Bee Movespeed in the 2018-11-25 update.
 * This bee, [Jolted Bee](jolted-bee.md), [Timid Bee](timid-bee.md), and [Scamp Bee](scamp-bee.md) are the only bees that have either a spelling or grammar mistake in their description.
-* A [special jelly](royal-serum.md#Specific_Bee_Jelly) that changes a bee into a Swift Bee can be obtained by using the [code](codes.md), 'HasteHelper' (expired).
+* A [special jelly](royal-serum.md#specific-bee-serum-variants) that changes a bee into a Swift Bee can be obtained by using the [code](codes.md), 'HasteHelper' (expired).
 * This bee, Jolted Bee, Shinobi Bee, and [Electron Bee](electron-bee.md), are the only bees that grant the Swiftness token without any certain [Beequips](beequip.md).
 * Swift Bee most likely dislikes the [Stump Field](stump-field.md) because it is home to the [Mossback Turtle](mossback-turtle.md), who moves very slowly.
 * Swift Bee is the fastest Rare bee.

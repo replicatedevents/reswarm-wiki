@@ -11,14 +11,14 @@ tags: ["Mechanics"]
 
 **Bond** is a [mechanic](mechanics.md) that is equivalent to the leveling system found in many other games. When [bees](bees.md) have a high enough bond with the player, they will level up, gaining the following boosts per level above 1:
 
-* +5% [gather amount](stats.md#Gather_Amount).
-* +10% [conversion amount](stats.md#Production_Amount).
+* +5% [gather amount](stats.md#gather-amount).
+* +10% [conversion amount](stats.md#production-amount).
 * +5% [energy](energy.md).
-* +3% [movespeed](stats.md#Speed).
+* +3% [movespeed](stats.md#speed).
 
 Bond can be checked at any time by clicking on the bee's [hive slot](hive-slot.md) and it will show the bee's bond and [stats](stats.md).
 
-A bee will automatically gain bond when collecting [pollen](pollen.md) in a [field](fields.md). When collecting pollen, each bee type has different opinions of each field and either likes, is neutral toward, or dislikes any given field. If a bee has a sad [emoticon](emoticons.md) over its head, it means that the bee does not like that field and will gain only minimal bond from collecting pollen in that field. If it has a happy emoticon instead, it likes the field and will gain extra bond. If it doesn't have an emoticon at all, it's neutral towards that field and will gain the usual amount of bond. Bees can be fed [sweets](sweets.md) to increase the bee's bond by 10, 25, 50, 100, 250, 500, or 1000 depending on the type of sweet the bee is fed. If the player feeds a bee its favorite sweet, it will gain double the amount of bond it would otherwise get, as well as having a very low chance to become [blessed](blessed-bee.md) or [mutated](mutation.md). Bond is also rewarded from defeating [mobs](mobs.md) and collecting a [Belly Rub](ability-tokens.md#Puppy_Love) token from [Doggy Bee](doggy-bee.md).
+A bee will automatically gain bond when collecting [pollen](pollen.md) in a [field](fields.md). When collecting pollen, each bee type has different opinions of each field and either likes, is neutral toward, or dislikes any given field. If a bee has a sad [emoticon](emoticons.md) over its head, it means that the bee does not like that field and will gain only minimal bond from collecting pollen in that field. If it has a happy emoticon instead, it likes the field and will gain extra bond. If it doesn't have an emoticon at all, it's neutral towards that field and will gain the usual amount of bond. Bees can be fed [sweets](sweets.md) to increase the bee's bond by 10, 25, 50, 100, 250, 500, or 1000 depending on the type of sweet the bee is fed. If the player feeds a bee its favorite sweet, it will gain double the amount of bond it would otherwise get, as well as having a very low chance to become [blessed](blessed-bee.md) or [mutated](mutation.md). Bond is also rewarded from defeating [mobs](mobs.md) and collecting a [Belly Rub](ability-tokens.md#belly-rub) token from [Doggy Bee](doggy-bee.md).
 
 The amount of bond a bee can get from [sweets](sweets.md) can also be increased via the blessed [Doggy Bee's](doggy-bee.md) ability, giving a 20% boost to all bond, and one of the [Moon Amulet's](moon-amulet.md) abilities to increase bond by 10% from sweets. The [Reindeer antler beequip](reindeer-antlers.md) also gives a 3% boost to all bond when equipped on the Doggy Bee. Having these buffs combined will give the player a total of a 33% boost to all bond for their bees, the max the player can achieve within the game.
 
@@ -547,7 +547,7 @@ Note that the sound is slightly faster in-game.
 ## Trivia
 
 * The maximum Bond from Sweets currently possible is 133%: 100% as a base, 20% from Blessed [Doggy Bee's](doggy-bee.md) Hive Bonus, 10% from Moon Amulet and 3% from the [Reindeer Antlers](reindeer-antlers.md) Beequip.
-* [Temporary bees](bees.md#Summoned_Bees) can still be leveled up.
+* [Temporary bees](bees.md#summoned-bees) can still be leveled up.
 * Prior to the 2018-11-25 update, the bee information page always showed the bee's total bond, not the current bond-to-next-level.
 * Leveling a full hive of 50 bees from level 0 to level 25 would cost 500Qn [Honey](honey.md) (500 quintillion) honey in sweets.
   * With the maximum Bond from Sweets currently possible (133%), this cost could be reduced to about 376Qn [Honey](honey.md) (376 quintillion) honey in sweets.

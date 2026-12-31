@@ -30,11 +30,11 @@ tags: ["Bees", "Red", "Event"]
 </div>
 </div>
 
-**Scarlet Bee** is a Red [Event Bee](bees-event.md). It can be obtained by purchasing a [Scarlet Bee Egg](egg.md#Event_Bee_Eggs) in the [Ticket Tent](ticket-tent.md) for 250 [Tickets](ticket.md).
+**Scarlet Bee** is a Red [Event Bee](bees-event.md). It can be obtained by purchasing a [Scarlet Bee Egg](egg.md#specific-event-bee-eggs) in the [Ticket Tent](ticket-tent.md) for 250 [Tickets](ticket.md).
 
 Its abilities are enhanced when [Azure Bee](azure-bee.md) is also in the hive.
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only ways to make it blessed are by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only ways to make it blessed are by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Scarlet Bee likes the [Rose Field](rose-field.md) and the [Clover Field](clover-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
 
@@ -42,14 +42,14 @@ Scarlet Bee likes the [Rose Field](rose-field.md) and the [Clover Field](clover-
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 140 [Honey](honey.md) in 3 seconds.
-* +75% [Energy](energy.md), +30% [Movespeed](stats.md#Speed), +25% Convert Speed, +60 [Convert Amount](system-page.md#Convert_Amount), 10% [Instant Conversion](instant-conversion.md), +6 [Attack](stats.md#Attack), 5% [Critical Chance](critical-hits.md).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Red Pollen](system-page.md#Red_Pollen).
+* +75% [Energy](energy.md), +30% [Movespeed](stats.md#speed), +25% Convert Speed, +60 [Convert Amount](system-page.md#convert-amount), 10% [Instant Conversion](instant-conversion.md), +6 [Attack](stats.md#attack), 5% [Critical Chance](critical-hits.md).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Red Pollen](system-page.md#red-pollen).
 
 ### Abilities
 
-* <img alt="Red Chain" src="img/Red_Pulse.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Chain](ability-tokens.md#Pulse)** Fires a pulse that hops between your red bees, collecting pollen around them (+10% per level). Power increases with each hop. If you own Azure Bee, fires a [Blue Chain](ability-tokens.md#Pulse) as well.
+* <img alt="Red Chain" src="img/Red_Pulse.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Chain](ability-tokens.md#pulse)** Fires a pulse that hops between your red bees, collecting pollen around them (+10% per level). Power increases with each hop. If you own Azure Bee, fires a [Blue Chain](ability-tokens.md#pulse) as well.
   * If Blessed, the pulse also causes bees to instantly convert pollen equal to 25% of the bee's Convert Amount (+25% per Field Boost stack).
-* <img alt="Red Blast Sync" src="img/Red_Bomb_Sync.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast Sync](ability-tokens.md#Bomb_Sync)** Grants 10% Red Pollen and Instant Red Conversion and allows [Red Blasts](ability-tokens.md#Bomb) to collect from white [Flowers](flowers.md) for 30 sec. If [Blue Blast Sync](ability-tokens.md#Bomb_Sync) is active, applies to blue flowers as well.
+* <img alt="Red Blast Sync" src="img/Red_Bomb_Sync.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast Sync](ability-tokens.md#blast-sync)** Grants 10% Red Pollen and Instant Red Conversion and allows [Red Blasts](ability-tokens.md#blast) to collect from white [Flowers](flowers.md) for 30 sec. If [Blue Blast Sync](ability-tokens.md#blast-sync) is active, applies to blue flowers as well.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>

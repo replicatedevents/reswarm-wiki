@@ -40,13 +40,13 @@ Shinobi Bee likes the [Bamboo Field](bamboo-field.md) and the [Blue Flower Field
 
 * Collects 10 [Pollen](pollen.md) in 2 seconds.
 * Makes 80 [Honey](honey.md) in 2 seconds.
-* +50% [Movespeed](stats.md#Speed), Gather Speed, and Convert Speed, +3 [Attack](stats.md#Attack), +10% [Critical Chance](critical-hits.md)
-* 🌟[Blessed Hive Bonus](blessed-bee.md): +5% [Bee Movespeed](stats.md#Speed).
+* +50% [Movespeed](stats.md#speed), Gather Speed, and Convert Speed, +3 [Attack](stats.md#attack), +10% [Critical Chance](critical-hits.md)
+* 🌟[Blessed Hive Bonus](blessed-bee.md): +5% [Bee Movespeed](stats.md#speed).
 
 ### Abilities
 
-* <img alt="Swiftness" src="img/Haste.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Swiftness](ability-tokens.md#Haste)** Grants +10% [Player Movespeed](system-page.md#Movespeed) for 20 seconds. Stacks up to 10 times.
-* <img alt="Blue Blast+" src="img/Blue_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast+](ability-tokens.md#Bomb)** Collects 10 pollen from 29 surrounding Blue [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
+* <img alt="Swiftness" src="img/Haste.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Swiftness](ability-tokens.md#swiftness)** Grants +10% [Player Movespeed](system-page.md#movespeed) for 20 seconds. Stacks up to 10 times.
+* <img alt="Blue Blast+" src="img/Blue_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast+](ability-tokens.md#blast)** Collects 10 pollen from 29 surrounding Blue [Flowers](flowers.md) (+10% pollen per Level). Combo with other bombs to increase power.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
@@ -376,23 +376,23 @@ Shinobi Bee likes the [Bamboo Field](bamboo-field.md) and the [Blue Flower Field
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>5%
 </td><td>0.625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -415,7 +415,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 ## Trivia
 
-* In the early versions of the game, Shinobi Bee had an ability called "[Swiftness+](buffs-debuffs.md#From_Areas)," which doubled the player's Movespeed for 20 seconds. This ability has now been stripped from the bee and is currently only obtainable through the [Star Hall's](star-hall.md) [Royal Serum Dispenser](royal-serum-dispenser.md) and [codes](codes.md).
+* In the early versions of the game, Shinobi Bee had an ability called "[Swiftness+](buffs-debuffs.md#from-areas)," which doubled the player's Movespeed for 20 seconds. This ability has now been stripped from the bee and is currently only obtainable through the [Star Hall's](star-hall.md) [Royal Serum Dispenser](royal-serum-dispenser.md) and [codes](codes.md).
   * Shinobi Bee, [Swift Bee](swift-bee.md), [Jolted Bee](jolted-bee.md), and [Electron Bee](electron-bee.md) are the only bees that grant haste without any certain [Beequips](beequip.md).
 * Shinobi Bee is the only colored bee to grant haste, with the exception of those with the [Toy Drum](toy-drum.md) Beequip.
 * This bee, [Timid Bee](timid-bee.md), [Fluffy Bee](fluffy-bee.md), and [Gale Bee](gale-bee.md) are currently the only bees that have a solitary colored skin.

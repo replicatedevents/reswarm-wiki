@@ -44,7 +44,7 @@ Unlike the Chicken NPC found in the [Bear Gate](bear-gate.md), he cannot be inte
 
 Main article: [Shadow Bear](shadow-bear.md)
 
-[Shadow Bear](shadow-bear.md) can be found under the platform [Chicken](chicken.md) (NPC) is located on. He looks the same as [Tunnel Bear](tunnel-bear.md), but he will not kill upon contact and is much bigger. In front of him is a [Crystal Egg](egg.md#Diamond_Egg) token you can collect, however, if the player touches the ground for long enough, the player will die. If you have enough speed, you can run across the floor without dying. This makes getting the Crystal Egg a challenge.
+[Shadow Bear](shadow-bear.md) can be found under the platform [Chicken](chicken.md) (NPC) is located on. He looks the same as [Tunnel Bear](tunnel-bear.md), but he will not kill upon contact and is much bigger. In front of him is a [Crystal Egg](egg.md#crystal-egg) token you can collect, however, if the player touches the ground for long enough, the player will die. If you have enough speed, you can run across the floor without dying. This makes getting the Crystal Egg a challenge.
 
 If you have enough ping, you can hold jump as the floor only kills you after a set amount of time, which is increased by ping.
 
@@ -54,7 +54,7 @@ If you have enough ping, you can hold jump as the floor only kills you after a s
 
 
 
-There is a hallway behind the [Ace Shop](badge-bearer-s-guild.md#Ace_Shop) that is inaccessible without glitching/cheating, but can be seen inside using ROBLOX's Shift Lock feature. It leads to an entrance to the area (see Honey Void) under the game. It can also be seen by looking at the ceiling of the area. In the test realm, this path was open. This area was blocked off by a transparent wall in the main game, but the hole can still be seen using shift lock.
+There is a hallway behind the [Ace Shop](badge-bearer-s-guild.md#ace-shop) that is inaccessible without glitching/cheating, but can be seen inside using ROBLOX's Shift Lock feature. It leads to an entrance to the area (see Honey Void) under the game. It can also be seen by looking at the ceiling of the area. In the test realm, this path was open. This area was blocked off by a transparent wall in the main game, but the hole can still be seen using shift lock.
 
 ## Honey Void
 

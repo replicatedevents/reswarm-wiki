@@ -9,7 +9,7 @@ tags: ["Locations", "Starter Zone"]
 
 **King Beetle's Lair** is the location where [King Beetle](king-beetle.md) spawns. It can be accessed from the light green door between [Blue HQ](blue-hq.md) and under the [Clover Field](clover-field.md) and next to the far end of the [Blue Flower Field](blue-flower-field.md). Inside the lair, the exit can be accessed by climbing a ladder leaning adjacent to the entrance. The interior of the lair is completely empty, except for the ladder for leaving. Both doors are one-way. The player will be pushed through either door if they stand too close, even if they aren't moving. The entrance to the lair cycles in color, so it stands out from the rest of the environment.
 
-The King Beetle spawns on the back wall adjacent to the Barnaby's Shop and [Lava Obby](obstacle-courses.md#Lava_Obby).
+The King Beetle spawns on the back wall adjacent to the Barnaby's Shop and [Lava Obby](obstacle-courses.md#lava-obby).
 
 Near the back right corner of the lair, there is some text on the floor, "Song Name". It refers to the song that plays inside the lair and is a hint to the [code](codes.md), "Crawlers".
 
@@ -27,7 +27,7 @@ The [music](music.md) here is "Crawlers", which also plays inside the [Commando 
 * There is a glitch where the King Beetle can fail to lunge and get stuck when in the 'Song Name' corner.
 * During the Beesmas 2018 Event, the red roof of the lair could be seen on the sides of the flower blocks in the Clover Field.
   * However, the red roof's glow near the Barnaby's Shop wall is still visible even when it was not snowy.
-* Any [tool](tools.md) can collect [pollen](pollen.md) from the Clover Field inside the lair if the player continuously jumps and has enough [Jump Power](system-page.md#Jump_Power). However, the [Zip-Zap Staff](zip-zap-staff.md) doesn't require too much Jump Power.
+* Any [tool](tools.md) can collect [pollen](pollen.md) from the Clover Field inside the lair if the player continuously jumps and has enough [Jump Power](system-page.md#jump-power). However, the [Zip-Zap Staff](zip-zap-staff.md) doesn't require too much Jump Power.
 * If the player has enough Jump Power and jumps high enough, the [rhino beetle](rhino-beetle.md) and [ladybug](ladybug.md) in the Clover Field can be triggered. The player's bees may also think that they are in the Clover Field and start collecting pollen.
 * The entrance to the lair is lighter than the color of the surrounding ground and slightly changes in. During Beesmas, it is much more noticeable as the walls surrounding the entrance are white.
 * The cycling colors of the entrance matches the cycling colors and pattern of any supreme-tier amulet.
@@ -74,5 +74,5 @@ The [music](music.md) here is "Crawlers", which also plays inside the [Commando 
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

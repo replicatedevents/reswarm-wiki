@@ -12,7 +12,7 @@ tags: ["Machines", "Locations", "Dispenser", "Blue"]
 <h2 class="pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background">Information</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="usage">
 <h3 class="pi-data-label pi-secondary-font">Usage</h3>
-<div class="pi-data-value pi-font">Grants:<p><img alt="Blue Jam" height="35" src="img/Blue_Extract.png" width="35"/><a href="blue-jam.html">Blue Jams</a> <br/><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> <br/>x10 <a href="ability-tokens.html#Boost"><span class="color-template color-template-blue-boost-token color-template-background-clip">Blue Bloom Tokens</span></a> <br/><img alt="Swiftness" height="25" src="img/Haste.png" width="25"/>x5 <a href="ability-tokens.html#Haste"><span class="color-template color-template-haste color-template-background-clip">Swiftness</span></a> <br/></p></div>
+<div class="pi-data-value pi-font">Grants:<p><img alt="Blue Jam" height="35" src="img/Blue_Extract.png" width="35"/><a href="blue-jam.html">Blue Jams</a> <br/><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> <br/>x10 <a href="ability-tokens.html#boost"><span class="color-template color-template-blue-boost-token color-template-background-clip">Blue Bloom Tokens</span></a> <br/><img alt="Swiftness" height="25" src="img/Haste.png" width="25"/>x5 <a href="ability-tokens.html#swiftness"><span class="color-template color-template-haste color-template-background-clip">Swiftness</span></a> <br/></p></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="requirement">
 <h3 class="pi-data-label pi-secondary-font">Requirement(s)</h3>
@@ -29,7 +29,7 @@ tags: ["Machines", "Locations", "Dispenser", "Blue"]
 </section>
 </aside>
 
-The **Blue Jam Dispenser** is a dispenser added in Re://:Swarm. It is located in the [Blue HQ](blue-hq.md) near [Cobalt Captain Bee](cobalt-captain-bee.md), right next to the [Blueberry Dispenser](blueberry-dispenser.md). When used, it grants the player [Blue Jams](blue-jam.md), [honey](honey.md), [blue bloom](ability-tokens.md#Boost) x10 and [haste](ability-tokens.md#Haste) x5.
+The **Blue Jam Dispenser** is a dispenser added in Re://:Swarm. It is located in the [Blue HQ](blue-hq.md) near [Cobalt Captain Bee](cobalt-captain-bee.md), right next to the [Blueberry Dispenser](blueberry-dispenser.md). When used, it grants the player [Blue Jams](blue-jam.md), [honey](honey.md), [blue bloom](ability-tokens.md#boost) x10 and [haste](ability-tokens.md#swiftness) x5.
 
 It has a cooldown of 8 hours and has no requirements, so any player can use it.
 
@@ -103,5 +103,5 @@ The amount of honey and Blue Jams given is based on the number of Blue bees the 
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

@@ -19,20 +19,20 @@ Daytime previously lasted from around 10 to 30 minutes (for an average of 20 min
 
 
 
-When the day ends, the sun goes down quickly, and the sky shifts to black, indicating that it is nighttime. During this cycle, all outdoor music is replaced by [mountaincall](music.md#mountaincall). Entering any area that plays the [vendor](music.md#vendor), [crawlers](music.md#crawlers), [gbtune1](music.md#gbtune1), [hibernation1](music.md#hibernation1), [starhall](music.md#starhall) music or music playing during an [Ant](ant-challenge.md), [Robo](m0u23-challenge.md) or [Stick Bug Challenge](stick-bug-challenge.md) will override the night music. [Fireflies](fireflies.md) will also appear, stopping in different [fields](fields.md). The background of the server and walls will turn pitch black. A [Rogue Spiked Bee](rogue-spiked-bee.md) has a higher chance of spawning every night. A moon sprout also has a 60% chance of spawning every night.
+When the day ends, the sun goes down quickly, and the sky shifts to black, indicating that it is nighttime. During this cycle, all outdoor music is replaced by [mountaincall](music.md). Entering any area that plays the [vendor](music.md), [crawlers](music.md), [gbtune1](music.md), [hibernation1](music.md), [starhall](music.md) music or music playing during an [Ant](ant-challenge.md), [Robo](m0u23-challenge.md) or [Stick Bug Challenge](stick-bug-challenge.md) will override the night music. [Fireflies](fireflies.md) will also appear, stopping in different [fields](fields.md). The background of the server and walls will turn pitch black. A [Rogue Spiked Bee](rogue-spiked-bee.md) has a higher chance of spawning every night. A moon sprout also has a 60% chance of spawning every night.
 
 Walking near a firefly will make it fly into the air and leave a 1x1 patch of [sparkles](sparkles.md). Once a player has removed all the fireflies, one of the tokens below will appear in the middle of their formation:
 
 * [Moon Cakes](moon-cake.md) (increments of 1, 5, or 10).
 * [Moon Dust](moon-dust.md) (Very rare).
-* [Blessed Serum](royal-serum.md#Star_Jelly) (Extremely rare).
+* [Blessed Serum](royal-serum.md#blessed-serum) (Extremely rare).
 * [Dusk Bell](dusk-bell.md) (Extremely rare).
 * [Blessing Sweet](blessing-sweet.md) (Exceptionally rare).
-* [Waxing Crescent Moon Sticker](sticker.md#Sticker_Index) (Rare)
-* [Glowing Smile Sticker](sticker.md#Sticker_Index) (Extremely Rare)
-* <img alt="Aries Star Sign" height="25" src="img/Aries_Star_Sign.png" width="25"/> [Star Signs](sticker.md#Sticker_Index) (Extremely Rare)
-* [Cyan Star Sticker](sticker.md#Sticker_Index) (Exceptionally Rare)
-* [Shining Star Sticker](sticker.md#Sticker_Index) (Exceptionally Rare)
+* [Waxing Crescent Moon Sticker](sticker.md#sticker-index) (Rare)
+* [Glowing Smile Sticker](sticker.md#sticker-index) (Extremely Rare)
+* <img alt="Aries Star Sign" height="25" src="img/Aries_Star_Sign.png" width="25"/> [Star Signs](sticker.md#sticker-index) (Extremely Rare)
+* [Cyan Star Sticker](sticker.md#sticker-index) (Exceptionally Rare)
+* [Shining Star Sticker](sticker.md#sticker-index) (Exceptionally Rare)
 
 Fireflies can only stop in the same field three times. After removing all the fireflies in a field three times, they will fly to a different field. Fireflies will only stop in the [Rose Field](rose-field.md), [Cactus Field](cactus-field.md), [Pineapple Patch](pineapple-patch.md), [Spider Field](spider-field.md), [Strawberry Field](strawberry-field.md) and [Bamboo Field](bamboo-field.md).
 

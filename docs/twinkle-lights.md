@@ -11,7 +11,7 @@ tags: ["Beesmas", "Locations", "Beesmas Decorations"]
 
 **Twinkle Lights** would appear in fields as the player collects pollen after completing [Professor Buck's](professor-buck.md) Twinkle Lights [quest](quests.md).
 
-They fall from the sky in a similar way to the [Meteor Shower passive](passive-abilities.md#Star_Shower), taking 2 seconds to fall. Whenever a Beesmas Light is caught, it grants the [Rally](ability-tokens.md#Inspire) buff and converts based on the player's [convert total](system-page.md#Convert_Total). If the player doesn't catch it, the light collects pollen instead. Twinkle Lights spawn after collecting 25 Ability Tokens (with a 30 second cooldown), dropping 5 lights into the field. Twinkle Lights spawn in any field, including the [Ant Field](ant-field.md).
+They fall from the sky in a similar way to the [Meteor Shower passive](passive-abilities.md#meteor-shower), taking 2 seconds to fall. Whenever a Beesmas Light is caught, it grants the [Rally](ability-tokens.md#rally) buff and converts based on the player's [convert total](system-page.md#convert-total). If the player doesn't catch it, the light collects pollen instead. Twinkle Lights spawn after collecting 25 Ability Tokens (with a 30 second cooldown), dropping 5 lights into the field. Twinkle Lights spawn in any field, including the [Ant Field](ant-field.md).
 
 If the player approaches the switch for the Twinkle Lights, located beside [Professor Buck](professor-buck.md) and has not yet completed his quest, a text box will display reading the following text: "This [*sic*] Twinkle Lights aren't powering on..."
 
@@ -19,7 +19,7 @@ If the player approaches the switch for the Twinkle Lights, located beside [Prof
 
 ## Trivia
 
-* The Twinkle Lights has the same function as the [Meteor Shower passive](passive-abilities.md#Star_Shower) with the difference of the fact that the meteor shower is more focused in a small area than Twinkle Lights.
+* The Twinkle Lights has the same function as the [Meteor Shower passive](passive-abilities.md#meteor-shower) with the difference of the fact that the meteor shower is more focused in a small area than Twinkle Lights.
   * This means that if the passive is disregarded, the Twinkle Lights are the only way to get the inspire buff without [blessed bees](blessed-bee.md) or redeeming certain [codes](codes.md).
 * Catching a falling Beesmas Light has a 1 in 10,000 chance to reward a Red/Blue/Green/Yellow Falling Beesmas Light [sticker](sticker.md) (depending on the color of the light).
 * Even though falling Twinkle Lights were introduced during the Beesmas 2020 event, the Beesmas Light decorations along the mountain were present during prior Beesmas events.

@@ -40,15 +40,15 @@ Fluffy Bee likes the [Dandelion Field](dandelion-field.md) and the [Pine Tree Fo
 
 * Collects 100 [Pollen](pollen.md) in 6 seconds.
 * Makes 40 [Honey](honey.md) in 6 seconds.
-* +150% [Energy](energy.md), -15% [Movespeed](stats.md#Speed), -50% gather and convert speed, -40 [Convert Amount](system-page.md#Convert_Amount), +90 [Gather Amount](stats.md#Gather_Amount), +2 [Attack](stats.md#Attack).
-* 🌟[Blessed Hive Bonus](blessed-bee.md): x1.1 [Blast Power](system-page.md#Bomb_Pollen).
+* +150% [Energy](energy.md), -15% [Movespeed](stats.md#speed), -50% gather and convert speed, -40 [Convert Amount](system-page.md#convert-amount), +90 [Gather Amount](stats.md#gather-amount), +2 [Attack](stats.md#attack).
+* 🌟[Blessed Hive Bonus](blessed-bee.md): x1.1 [Blast Power](system-page.md#blast-pollen).
 
 ### Abilities
 
-* <img alt="Fluff Balls" src="img/Fuzz_Bombs.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fluff Balls](ability-tokens.md#Fuzz_Bombs)** Spawns 2 (+1 every 5 bee lvls) fluff balls that wander the [Field](fields.md) for 8 seconds. Catching them collects pollen and [Pollinates](pollination.md) nearby [Flowers](flowers.md). The amount of pollen collected scales with pollen blast multipliers and bee Level.
-* <img alt="Pollen Blast+" src="img/Buzz_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast+](ability-tokens.md#Bomb)** Collects 7 pollen from 29 surrounding flowers (+10% pollen per Level). This combined with other bombs will increase power.
-* <img alt="Pollen Mist" src="img/Pollen_Haze.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Pollen Mist](ability-tokens.md#Pollen_Haze)** Summons a yellow haze over the field for 30s that pollinates up to 30 random flowers every second and improves flower growth rate. Blast Tokens within the haze are automatically collected and pollinate flowers. If there has been a Pollen Mist over the field within the last 3 minutes, this summons fluff balls instead.
-* **[Passive: Fluffy Coat](passive-abilities.md#Fuzzy_Coat)** This bee may pollinate up to 5 nearby flowers (9 if blessed) every time it gathers. Pollinated flowers are temporarily upgraded to grant and store more pollen and grow faster. Lower tier flowers have a higher chance of being pollinated.
+* <img alt="Fluff Balls" src="img/Fuzz_Bombs.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fluff Balls](ability-tokens.md#fluff-balls)** Spawns 2 (+1 every 5 bee lvls) fluff balls that wander the [Field](fields.md) for 8 seconds. Catching them collects pollen and [Pollinates](pollination.md) nearby [Flowers](flowers.md). The amount of pollen collected scales with pollen blast multipliers and bee Level.
+* <img alt="Pollen Blast+" src="img/Buzz_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast+](ability-tokens.md#blast)** Collects 7 pollen from 29 surrounding flowers (+10% pollen per Level). This combined with other bombs will increase power.
+* <img alt="Pollen Mist" src="img/Pollen_Haze.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[🌟Blessed Ability: Pollen Mist](ability-tokens.md#pollen-mist)** Summons a yellow haze over the field for 30s that pollinates up to 30 random flowers every second and improves flower growth rate. Blast Tokens within the haze are automatically collected and pollinate flowers. If there has been a Pollen Mist over the field within the last 3 minutes, this summons fluff balls instead.
+* **[Passive: Fluffy Coat](passive-abilities.md#fluffy-coat)** This bee may pollinate up to 5 nearby flowers (9 if blessed) every time it gathers. Pollinated flowers are temporarily upgraded to grant and store more pollen and grow faster. Lower tier flowers have a higher chance of being pollinated.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -310,23 +310,23 @@ Fluffy Bee likes the [Dandelion Field](dandelion-field.md) and the [Pine Tree Fo
 </td><td>Base Probability
 </td><td>Probability of getting a particular mythic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>0.1%
 </td><td>0.01667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>1%
 </td><td>0.16667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>5%
 </td><td>0.83333%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>100%
 </td><td>16.66667%
 </td></tr><tr>
@@ -357,9 +357,9 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This bee may like the Dandelion Field because [dandelions](https://en.wikipedia.org/wiki/Taraxacum) in real life are also soft and fuzzy.
 * This bee, [Timid Bee](timid-bee.md), [Shinobi Bee](shinobi-bee.md), and [Gale Bee](gale-bee.md) are the only bees with one skin color.
 * This bee, [Inferno Bee](inferno-bee.md), [Polliwog Bee](polliwog-bee.md), [Jester Bee](jester-bee.md) and [Cyber Bee](cyber-bee.md) all have four different [abilities](ability-tokens.md), the most for any [bee](bees.md) in the game.
-* The [Fluffy Bee Egg](egg.md#Specific_Bee_Eggs) was the fifth specific bee egg that could have been bought for [Robux](robux-shop.md), after [Cub Bee](cub-bee.md), [Jolly Bee](jolly-bee.md), Gale Bee, and [Doggy Bee](doggy-bee.md) and before Sniper Bee and Jester Bee.
+* The [Fluffy Bee Egg](egg.md#specific-non-event-bee-eggs) was the fifth specific bee egg that could have been bought for [Robux](robux-shop.md), after [Cub Bee](cub-bee.md), [Jolly Bee](jolly-bee.md), Gale Bee, and [Doggy Bee](doggy-bee.md) and before Sniper Bee and Jester Bee.
   * Fluffy Bee was the first non-Event bee that could have been purchased with Robux.
-* Fuzz bombs can be popped by using petal Shurikens from the [Petal Parasol](petal-parasol.md) and [Petal Barrage](passive-abilities.md#Petal_Storm), Gale Bee's [tornado](ability-tokens.md#Tornado), and Doggy Bee's [fetch ball](ability-tokens.md#Fetch).
+* Fuzz bombs can be popped by using petal Shurikens from the [Petal Parasol](petal-parasol.md) and [Petal Barrage](passive-abilities.md#petal-barrage), Gale Bee's [tornado](ability-tokens.md#whirlwind), and Doggy Bee's [fetch ball](ability-tokens.md#kickball).
   * Any player can pop fluff balls, even if they were summoned by another player's Fluffy Bee.
 * Fluffy Bee is the only [hive](hive.md) bee that was introduced in 2020 (not counting [Cyber Bee](cyber-bee.md), as it wasn't usable until 2022).
 * Fluffy Bee's Fluff Balls can pop bubbles when the fluff balls touch them.
