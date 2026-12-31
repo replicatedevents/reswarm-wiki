@@ -37,8 +37,7 @@
     Crimson: "Scarlet", Puppy: "Doggy", Vicious: "Spiked", Festive: "Jolly", Windy: "Gale", Tadpole: "Polliwog",
     Vector: "Prism", Spicy: "Inferno", Fuzzy: "Fluffy", Buoyant: "Jester", Precise: "Sniper", Digital: "Cyber",
   };
-  // Hive slot faces, tinted like the game. Only Painter has a different gifted face.
-  const GIFTED_FACE = new Set(["pa"]);
+  // Hive slot faces from the game (2026-12-31 art). Every bee has its own Blessed face.
   const BEES = [], BY_CODE = {};
   for (const [rarity, color, list] of RARITIES) {
     const group = [];
@@ -50,7 +49,7 @@
         code, short, label, rarity, color, name: label + " Bee",
         search: (label + " " + short).toLowerCase(),
         img: "img/hive-builder/" + file + ".webp",
-        giftedImg: "img/hive-builder/" + (GIFTED_FACE.has(code) ? "Gifted_" : "") + file + ".webp",
+        giftedImg: "img/hive-builder/Gifted_" + file + ".webp",
       });
     }
     group.sort((a, b) => a.label.localeCompare(b.label));
