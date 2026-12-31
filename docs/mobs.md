@@ -498,6 +498,28 @@ Has a stronger blessed version.
 </p>
 </td></tr>
 <tr>
+<td><a href="big-headed-ant.html">Big Headed Ant</a>
+</td>
+<td>TBD
+</td>
+<td>TBD
+</td>
+<td>TBD
+</td>
+<td>TBD
+</td></tr>
+<tr>
+<td><a href="electric-ant.html">Electric Ant</a>
+</td>
+<td>TBD
+</td>
+<td>TBD
+</td>
+<td>TBD
+</td>
+<td>TBD
+</td></tr>
+<tr>
 <td><a href="golden-cogbeetle.html">Golden Cogbeetle</a>
 </td>
 <td><a href="clover-field.html">Clover Field</a>, <a href="pineapple-patch.html">Pineapple Patch</a>, <a href="pumpkin-patch.html">Pumpkin Patch</a> or <a href="mountain-top-field.html">Mountain Top Field</a> while the <a href="m0u23-challenge.html">M0U23 Challenge</a> is active. (Has a chance to spawn on Rounds, once on 3, 4, 6; another on 12, 13, 14, 16; and lastly one on 21, 22, 23 or 24)
