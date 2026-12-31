@@ -4679,7 +4679,7 @@ Below is a list of all possible requirements:
 <tr>
 <td>Nectar Bee's Honey Hunt
 </td>
-<td>Collect 500<i>n</i> Honey Tokens [where <i>n</i> is the quest number]
+<td>Collect <span class="arithmatex">\(500n\)</span> Honey Tokens, where <i>n</i> is the quest number
 </td>
 <td>×2 Conversion rate for 30 minutes.
 <p>Every 10th quest completed rewards a Blessed Serum.

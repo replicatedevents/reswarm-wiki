@@ -45,7 +45,7 @@ Main article: [Energy](energy.md)
 * Resetting yourself will cause bees to go back to the hive, but they will not recharge their energy
 * An *energy reset* can be achieved by reseting again when bees are inside of the hive after a prior reset
 
-The formula for energy is: *Base Energy \* (1 + .05 \* (Level - 1)) \* Polar Power + Energy Mutation*
+The formula for energy is: \(energy=baseEnergy\times (1+0.05\times (level-1))\times polarPower+energyMutation\), where *baseEnergy* is the bee's base energy, *level* is its level, *polarPower* is the player's Polar Power multiplier and *energyMutation* is the energy from the bee's mutation.
 
 ## Speed
 
@@ -58,25 +58,25 @@ The formula for energy is: *Base Energy \* (1 + .05 \* (Level - 1)) \* Polar Pow
 
 Bees move at approximately 1.5 times their move speed when not close to their owner and 0.5 of their move speed when returning to the hive to rest. The speed of all bees in a swarm can be increased by [Blessed](blessed-bee.md) [Shinobi Bee's](shinobi-bee.md) hive bonus, [Beesmas Cheer](ability-tokens.md#beesmas-cheer), [Playtime Badge](badges.md#playtime-badges), [oil](sunflower-oil.md), [mega smoothies](mega-smoothie.md), and activating [Coconut Rush](passive-abilities.md#coconut-rush).
 
-The formula for Bee Movespeed is: *Base Bee Movespeed \* (1 + .03 \* (Level - 1)) \* (1 + Shinobi Bee Hive Bonus + Playtime Badge Bonus)*
+The formula for Bee Movespeed is: \(speed=baseSpeed\times (1+0.03\times (level-1))\times (1+shinobiBonus+playtimeBonus)\), where *baseSpeed* is the bee's base movespeed, *level* is its level, *shinobiBonus* is the Blessed Shinobi Bee hive bonus and *playtimeBonus* is the Playtime Badge bonus.
 
 ## Attack
 
 **Attack** is how much damage the bee will do when fighting mobs. Attack remains constant at all levels, but can be boosted through various accessories, [items](items.md), [amulets](amulet.md), certain [blessed hive bonuses](blessed-bee.md#list-of-hive-bonuses) and ability tokens. Blessed bees have 50% more attack.
 
-The formula for a bee's Attack is: (Base Attack Damage + Attack Buffs) \* Attack multiplier (\* 1.5 If the bee is blessed)
+The formula for a bee's Attack is: \(attack=(baseAttack+attackBuffs)\times attackMultiplier\), times 1.5 if the bee is blessed. *baseAttack* is the bee's base attack damage, *attackBuffs* is the flat attack from buffs and *attackMultiplier* is the player's attack multiplier.
 
 ## Gather Amount
 
 **Gather Amount** describes how much pollen a bee will collect from a flower and how quickly it does so. The amount collected increases by 10% for each level above 1. Gather amount may be increased with; amulets, certain Blessed Bee bonuses, [Gamepasses,](robux-shop.md) or items.
 
-The formula for Gather Amount is: *Base Gather Amount \* (1 + .10 \* (Level - 1)) \* Blessed Multiplier*
+The formula for Gather Amount is: \(gather=baseGather\times (1+0.1\times (level-1))\times blessedMultiplier\), where *baseGather* is the bee's base gather amount, *level* is its level and *blessedMultiplier* is the bonus for being blessed.
 
 ## Production Amount
 
 **Production Amount** describes how much pollen a bee will convert into [honey](honey.md) at the hive and how quickly it does so. The amount converted increases by 10% for each level above 1.
 
-The formula for Production Amount is: *(Base Production Amount + Production Amount) \* (1 + .10 \* (Level - 1)) \* Conversion Rate \* Blessed Multiplier*
+The formula for Production Amount is: \(production=(baseProduction+productionBonus)\times (1+0.1\times (level-1))\times conversionRate\times blessedMultiplier\), where *baseProduction* is the bee's base production amount, *productionBonus* is the flat production amount from other sources, *level* is its level, *conversionRate* is the player's conversion rate and *blessedMultiplier* is the bonus for being blessed.
 
 ## Mutations
 

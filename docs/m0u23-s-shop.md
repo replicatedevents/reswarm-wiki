@@ -14,13 +14,13 @@ tags: ["Shops", "Locations"]
 </div>
 </aside>
 
-**M0U23's Shop** is a [shop](shops.md) run by [M0U23](m0u23.md) located right of the [Red HQ](red-hq.md), next to the [Rose Field](rose-field.md). This shop sells all of the [drives](chips.md), and [Cyber Bee](cyber-bee.md). It was added alongside the rest of M0U23's area in the 2022-12-26 update.
+**M0U23's Shop** is a [shop](shops.md) run by [M0U23](m0u23.md) located right of the [Red HQ](red-hq.md), next to the [Rose Field](rose-field.md). This shop sells all of the [chips](chips.md), and [Cyber Bee](cyber-bee.md). It was added alongside the rest of M0U23's area in the 2022-12-26 update.
 
 M0U23's Shop is not the official name of the shop; it is only called this (assumably) because the owner of the shop is M0U23.
 
-The formula for the price of each colored drive in honey is \(P(n) = 250{,}000n^{2}\)
+The formula for the price of each colored chip in honey is \(P(n) = 250{,}000n^{2}\)
 
-where *n* represents the *n*th drive of that type to purchase (1st is 250,000, 2nd is 1,000,000, 3rd is 2,250,000, etc.). The price for Glitched Chips begins at *n + 1*.
+where *n* represents the *n*th chip of that type to purchase (1st is 250,000, 2nd is 1,000,000, 3rd is 2,250,000, etc.). The price for Glitched Chips begins at \(n+1\).
 
 <table class="article-table">
 <tbody><tr>

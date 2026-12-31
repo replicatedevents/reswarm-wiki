@@ -277,11 +277,11 @@ There are 16 quests in the initial series and 15 in the [Translator](translator.
 
 The formula for the Production Rate is as follows:
 
-25(*n*+1)%, where *n* is the Level of Science Enhancement.
+\(25(n+1)\%\), where *n* is the Level of Science Enhancement.
 
 The formula for the [Honey](honey.md) per Second (Starter Bee) is as follows:
 
-5(*n*+5)%, where *n* is the Level of Science Enhancement.
+\(5(n+5)\%\), where *n* is the Level of Science Enhancement.
 
 ### Initial Quest List (16)
 

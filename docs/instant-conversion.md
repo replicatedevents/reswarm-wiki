@@ -74,7 +74,7 @@ For example, if a player has **50%** of **four** different conversion variants a
 
 * When instant conversion is in effect, and pollen text is turned on, the player will see yellow numbers in addition to the blue/red/white pollen numbers while they're working in the [fields](fields.md). Those yellow numbers are the amount of pollen that instantly became honey; Collected honey amounts also show up in yellow, but those are also listed in the bottom right corner of the player's screen.
 
-* The formula for the effective increase in capacity given by instant conversion is: (x/(100-x)), where x is the player's total instant conversion.
+* The formula for the effective increase in capacity given by instant conversion is: \({\frac {x}{100-x}}\), where *x* is the player's total instant conversion.
 
 <table class="article-table">
 <tbody><tr>

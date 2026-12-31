@@ -47,7 +47,7 @@ Nectar Bee likes the [Mountain Top Field](mountain-top-field.md) and the [Pumpki
 
 ### Abilities
 
-* <img alt="Honey Stash" src="img/Honey_Gift.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Stash](ability-tokens.md#honey-stash)** Sometimes spawns a honey token. The amount of honey is equal to 100x (x being the bee's level).
+* <img alt="Honey Stash" src="img/Honey_Gift.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Stash](ability-tokens.md#honey-stash)** Sometimes spawns a honey token. The amount of honey is equal to \(100x\), where *x* is the bee's level.
 * <img alt="Honey Zone" src="img/Honey_Mark.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Zone](ability-tokens.md#mark)** Zones a random area on the [Field](fields.md) for 7 seconds (+0.2s per Level) that grants 2 Conversion Links and x1.25 [Convert Rate](system-page.md#convert-rate) when you stand in it. Stacks up to 3 times.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">

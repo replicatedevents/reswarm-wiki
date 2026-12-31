@@ -125,12 +125,12 @@ When a slot refreshes, it picks one beequip at random, with equal odds, from the
 
 ### Prices
 
-The price depends on the beequip and its potential. With q = potential ÷ 5:
+The price depends on the beequip and its potential. Let *min* and *max* be the beequip's lowest and highest price, and \(q={\frac {potential}{5}}\):
 
-* **[Honey](honey.md)** = min × (max ÷ min)<sup>q</sup>, rounded to 2 significant digits. Honey cost rises exponentially with potential.
-* **[Tickets](ticket.md)** = min + (max − min) × q, rounded. Ticket cost rises in a straight line.
+* **[Honey](honey.md)**: \(min\times \left({\frac {max}{min}}\right)^{q}\), rounded to 2 significant digits. Honey cost rises exponentially with potential.
+* **[Tickets](ticket.md)**: \(min+(max-min)\times q\), rounded. Ticket cost rises in a straight line.
 
-For example, a 2.5★ [Bottle Cap](bottle-cap.md) (q = 0.5) costs about 2.5M × 1000<sup>0.5</sup> ≈ 79M Honey and 18 Tickets.
+For example, a 2.5★ [Bottle Cap](bottle-cap.md) (\(q=0.5\)) costs about \(2.5\text{M}\times 1000^{0.5}\approx 79\text{M}\) Honey and 18 Tickets.
 
 | Beequip | Slots (potential range in stars) | Honey (0★–5★) | Tickets (0★–5★) |
 |---|---|---|---|

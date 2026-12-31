@@ -46,7 +46,7 @@ Crystal Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Pineapp
 ### Abilities
 
 * <img alt="Blue Bloom" src="img/Blue_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Bloom](ability-tokens.md#boost)** Grants x1.2 pollen from Blue flowers for 15 seconds. Stacks up to 10 times.
-* <img alt="Honey Stash+" src="img/Honey_Gift+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Stash+](ability-tokens.md#honey-stash)** Sometimes spawns a Honey Token. The amount of honey is equal to 250 \* bee level \* bee level. (250 times the bee's level squared)
+* <img alt="Honey Stash+" src="img/Honey_Gift+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Stash+](ability-tokens.md#honey-stash)** Sometimes spawns a Honey Token. The amount of honey is equal to \(250\times level^{2}\), where *level* is the bee's level.
 * **[Passive: Golden Glaze](passive-abilities.md#golden-glaze)** When converting at the hive, this bee grants 25% bonus honey (+2.5% per level). This bonus is doubled if Blessed. This is noticeable by the light blue conversion link when converting.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
