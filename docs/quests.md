@@ -6216,7 +6216,7 @@ This was removed from the game.
 <li>Collect 25,000 Pollen from the <a href="bamboo-field.html">Bamboo Field</a>.</li></ul>
 </td>
 <td>
-<ul><li>Silly Bee Mask</li>
+<ul><li>Silly Bee hat</li>
 <li>100x <a href="sweets.html">Sweet</a></li>
 <li>100,000 <a href="honey.html">Honey</a></li>
 <li>Beesmas Overachiever Badge</li></ul>

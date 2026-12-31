@@ -137,7 +137,6 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 * Around the Beesmas 2022 update, if the player had beaten their record of how fast they had defeated the crab, their record would not have been recorded and would revert to their former best time before the update. This was the same case as Mondo Chick's.
 * This, Mondo Chick and Puffshrooms are the only mobs that scatter their loot on the field when defeated instead of a ring, being in the form of rings if it is outside the field.
 * Onett once accidentally put Coconut Crab's HP to 20.
-* If you jump out of the coconut field but quickly get back in it, the coconut crab's HP bar will be reset, but not its timer.
 * If [Cyber Bee](cyber-bee.md) stuns the Coconut Crab as it is dropping coconuts, it will immediately revert to the claw phase after the stun wears off.
 
 <table class="mw-collapsible NavTable">

@@ -22,6 +22,8 @@ tags: ["Mobs"]
 
 The **Rhino Beetle** is a mob that defends four different [fields](fields.md). It is the blue variant of the [Ladybug](ladybug.md).
 
+Just before it leaps at the player, the Rhino Beetle turns to face them and crouches, which gives a moment to dodge.
+
 This is one of the first mobs a player may encounter, as they are in 2 out of 5 of the [Starting Fields](starter-zone.md) (the others being [Ladybugs](ladybug.md) and the possibility of [Aphids](aphid.md), [Wild Gale Bee](wild-gale-bee.md), and [Rogue Spiked Bee](rogue-spiked-bee.md)).
 
 It takes 5 minutes for a rhino beetle to respawn after being defeated (4 minutes 15 seconds with [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)). Defeating it gives 1 [Battle Point](battle-points.md) and about 75 [Honey](honey.md) spread across 4 honey tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).

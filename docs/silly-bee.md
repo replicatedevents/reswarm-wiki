@@ -104,7 +104,7 @@ This was removed from the game.
 <li>Collect 25,000 Pollen from the <a href="spider-field.html">Spider Field</a>.</li>
 <li>Collect 25,000 Pollen from the <a href="bamboo-field.html">Bamboo Field</a>.</li></ul>
 </td>
-<td><span typeof="mw:Error mw:File"></span> Silly Bee Mask<br/>
+<td><span typeof="mw:Error mw:File"></span> Silly Bee hat<br/>
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <span typeof="mw:Error mw:File"></span> Beesmas Overachiever Badge
@@ -179,7 +179,7 @@ This was removed from the game.
 <li>Collect 250 Tokens from <a href="stick-bug.html">Stick Bug</a>.</li>
 <li>Defeat 1 <a href="mossback-turtle.html">Mossback Turtle</a>.</li></ul>
 </td>
-<td><span typeof="mw:Error mw:File"></span> Mondo Silly Bee Mask<br/>
+<td><span typeof="mw:Error mw:File"></span> Mondo Silly Bee hat<br/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>14 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <img alt="Jolly Bean" height="25" src="img/Festive_Bean.png" width="25"/>1 <a href="jolly-bean.html"><span class="color-template color-template-festive-bean color-template-background-clip">Jolly Bean</span></a><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>122,471 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>

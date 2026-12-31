@@ -81,6 +81,7 @@ The Glitched Chip, when used, grants the following boosts during a single round 
 * Completing 10 or more rounds of M0U23's Challenge has a chance to reward a Glitched Chip, increased chance as the player finishes the challenge on a higher round.
   * 1 Glitched Chip is guaranteed as a reward once a day after completing round 20.
   * 1 Glitched Chip is guaranteed upon completing round 25, with a 1/7 chance for a second.
+  * In [endless rounds](m0u23-challenge.md#endless-rounds), every five rounds finished after round 25 add one more Glitched Chip to the rewards.
 * Completing [Professor Buck](professor-buck.md)'s "Corrupting The Glitched Chip" quest gives 1 Glitched Chip (Requires you to complete [Professor Buck](professor-buck.md)'s White Chip quest, [Madame Velvet](madame-velvet.md)'s Blue Chip quest, and [Bambo](bambo.md)'s Red Chip quest).
 * As a reward for finishing your own Robo Party.
 

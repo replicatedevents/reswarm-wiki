@@ -17,6 +17,20 @@ Each bee's hive slot has the face of the bee icon in the bee's color. The backgr
 
 The player can also customize their hive putting [stickers](sticker.md) on it, as well as changing the color of the hive using hive Skin Stickers, they may also change the appearance of their [Cub Buddy](cub-buddy.md#Skins) by placing Cub Buddy Skin Stickers in their hive.
 
+## Hive Combos
+
+Hive combos are bonuses for placing certain bees next to each other in a set shape. There are 129 of them, and the [Hive Builder](hive-builder.md) lists every one with its shape and bonus.
+
+* **Shape:** each combo needs certain bees on certain cells relative to each other. The shape can sit anywhere in the hive as long as every cell is inside it. Some combos also count when turned; the rest only count exactly as drawn, and mirrored shapes never count.
+* **Requirements:** some combos ask for a minimum bee level, a [Blessed](blessed-bee.md) bee on a certain cell, or the same [mutation](mutation.md) on every bee.
+* **No sharing:** each bee counts for one combo only. If two combos want the same bee, the layout with the most combos wins, then the one that uses more bees.
+* **No stacking:** the same combo counts once per hive, however many copies of it you build.
+
+The combos are on the **Combos** tab of the hive page. Each combo has a tile and a card showing its shape, bonus and the bees it needs, and there is a search bar for names, bonuses and bees. Combo outlines always show on the hive. Every player can see the combos on other players' hives, with the name and bonus on hover.
+
+* **Auto:** finds the combos your bees can make, filtered by red, blue or white, and arranges the hive for you. Undo puts every bee back.
+* **Moving combos:** with the Combos tool, drag a combo to another part of your hive, or click it and then the new spot. Other combos make room, right-click cancels, and "Undo last move" puts it back.
+
 ## Trivia
 
 * Once a player dies, all of their bees return to the hive to rest, but do not recover energy. This is to prevent abusing resetting to get all bees to max energy.

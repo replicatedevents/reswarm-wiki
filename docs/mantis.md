@@ -22,6 +22,8 @@ tags: ["Mobs"]
 
 The **Mantis** is a [mob](mobs.md) that defends the [Pineapple Patch](pineapple-patch.md) and the [Pine Tree Forest](pine-tree-forest.md).
 
+Just before it leaps at the player, the Mantis turns to face them and crouches, which gives a moment to dodge.
+
 It takes 20 minutes for a Mantis to respawn after being defeated (17 minutes if the player has a [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)).
 
 This Mob's level can range from 4-6 depending on the field it is located at.

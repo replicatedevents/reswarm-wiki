@@ -24,6 +24,8 @@ tags: ["Mobs"]
 
 The **Spider** is a level 4 [mob](mobs.md) that can only be found in the [Spider Field](spider-field.md).
 
+Just before it leaps at the player, the Spider turns to face them and crouches, which gives a moment to dodge.
+
 It takes 30 minutes for the spider to respawn after being defeated (25 minutes 30 seconds with a [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)). Defeating it gives 10 [Battle Points](battle-points.md) and 1,000 [Honey](honey.md) spread across as 5 [Honey](honey.md) tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).
 
 ## Locations

@@ -38,6 +38,8 @@ The primary use of the Hang Glider is to glide to places on the map that would o
 
 The Hang Glider's gliding speed is not affected by boosts that enhance the player's movement speed, such as [Swiftness](ability-tokens.md#Haste), Swiftness+, [Bear Suit](ability-tokens.md#Bear_Morph) or [Sunflower Oil](sunflower-oil.md).
 
+The player holds the Hang Glider above their head with raised hands, and it leaves trails behind it while gliding. It stays visible if the player turns into a bear in mid-air.
+
 ## Trivia
 
 * The Hang Glider and the [Leaf Parachute](leaf-parachute.md) are the only gliding tools in the game, excluding the unobtainable Debug Hang Glider.

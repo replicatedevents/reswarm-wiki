@@ -22,6 +22,8 @@ tags: ["Mobs"]
 
 The **Scorpion** is a [mob](mobs.md) that spawns in the [Rose Field](rose-field.md).
 
+Just before it leaps at the player, the Scorpion turns to face them and crouches, which gives a moment to dodge.
+
 It takes 20 minutes for a scorpion to respawn after being defeated (17 minutes with [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)). Defeating it guarantees 5 [Battle Points](battle-points.md) and 1000 [Honey](honey.md). Various other rewards are possible with their probability increasing with [Loot Luck](loot-luck.md). It deals 25 damage to the player (before accounting [Defense](system-page.md#Defense)).
 
 ## Locations

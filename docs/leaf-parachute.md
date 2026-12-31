@@ -40,6 +40,8 @@ Though it is slower than walking, the Leaf Parachute enables the player to glide
 
 The Leaf Parachute's gliding speed is not affected by [haste](ability-tokens.md#Haste), [haste+](buffs-debuffs.md#From_Areas), [bear suit](ability-tokens.md#Bear_Morph), or other speed boosts.
 
+The player holds the Leaf Parachute above their head with raised hands. It stays visible if the player turns into a bear in mid-air.
+
 ## Trivia
 
 * It has an upgraded form called the [Hang Glider](hang-glider.md), which can be purchased in the [Mountain Top Shop](mountain-top-shop.md).

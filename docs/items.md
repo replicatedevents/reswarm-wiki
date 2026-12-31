@@ -597,7 +597,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="obstacle-courses.html#Cloud_Obby">Cloud Obby</a>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;">Silly Bee Mask
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;">Silly Bee hat
 </div></td>
 <td>
 <ul><li>+75,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
@@ -610,7 +610,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="silly-bee.html">Silly Bee</a>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;">Mondo Silly Bee Mask
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;">Mondo Silly Bee hat
 </div></td>
 <td>
 <ul><li>+500,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>

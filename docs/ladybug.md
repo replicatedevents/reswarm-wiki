@@ -22,6 +22,8 @@ tags: ["Mobs"]
 
 The **ladybug** is a mob that defends three different [fields](fields.md).
 
+Just before it leaps at the player, the ladybug turns to face them and crouches, which gives a moment to dodge.
+
 This is one of the first mobs a player will encounter, as they are in 2 out of 5 of the [starting fields](starter-zone.md) (the others being [Rhino Beetles](rhino-beetle.md) and the possibility of [aphids](aphid.md), [Wild Gale Bee](wild-gale-bee.md), and [Rogue Spiked Bee](rogue-spiked-bee.md)).
 
 It takes 5 minutes for a ladybug to respawn after being defeated (4 minutes 15 seconds with a [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)). Defeating one gives 1 [Battle Point](battle-points.md) and about 75 [Honey](honey.md) (increased by [Honey From Tokens](system-page.md#Honey_From_Tokens)) spread across 4 honey tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).

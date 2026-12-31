@@ -15,6 +15,8 @@ The **System Page** is shown by clicking the gear in the menu bar. It is in betw
 
 ## Character Stats
 
+Every stat opens to show its base value and everything that changes it. Bees and [hive combos](hive.md#hive-combos) each have their own group. Numbers from 1,000 up are shown with commas.
+
 The tab also lists many of the player's active stat values, though not all of them. The following values are listed and explained:
 
 ### Convert Amount
@@ -282,6 +284,12 @@ A stat boost which increases chances of obtaining [Tickets](ticket.md), can be o
 ### Attack Total
 
 The total attack of all of your bees combined (after attack modifiers).
+
+## Settings
+
+* **Search:** a search bar at the top of the System Page finds settings and stats by name.
+* **GUI size:** a slider sets the size of the game's menus. It is saved separately for computers and touch devices.
+* **Max Movespeed and Max Jump Power:** two sliders under Quality Of Life. Bonuses above the limit you set no longer make you faster or jump higher. Your stats stay the same, and "No Limit" turns the cap off.
 
 ## Auto-Jelly Settings
 
