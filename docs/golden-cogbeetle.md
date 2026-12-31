@@ -142,7 +142,7 @@ A Golden Cogbeetle's level can range from 6-22, depending on what round of M0U23
 * Golden Cogbeetles don't aim for the player, allowing players to easily sidestep them.
 * Stand near the Golden Cogbeetle, this will allow your bees to lock on to the Golden Cogbeetle and quickly deal damage.
 * [Spiked Bee](spiked-bee.md) provides very strong single-target damage. [Cyber Bee](cyber-bee.md) can also stun the Golden Cogbeetle in place and allow it to take extra damage via [Overload](ability-tokens.md#Mind_Hack) (this still allows the Golden Cogbeetle to take half the damage from critical hits).
-* After starting a round, quickly use the [Red Cannon](red-cannon.md) to check all fields for a Golden Cogbeetle. The cogs it drops can help you afford 1 or 2 extra upgrades during the challenge.
+* After starting a round, quickly use the [Red Cannon](red-cannon.md) to check all fields for a Golden Cogbeetle. The gears it drops can help you afford 1 or 2 extra upgrades during the challenge.
 
 ## Trivia
 

@@ -23,7 +23,7 @@ Upon entering the challenge, the player receives 2 quests, which can be rerolled
 
 
 
-To start the M0U23 Challenge, the player must spend a [Robo Pass](robo-pass.md). Once spent, the player receives 10 free [Gears](gear.md) and a Quest Reroll. Then, the player has to select one of two quests. After this, the player will select one of the three selected bees in the player's hive (the player must select 3 bees in the first round and 2 bees in subsequent rounds) and can be rerolled at the expense of cogs. This expense increases as it is used more. The bees in the selection is shown their hive level, their blessed status, their equipped [Beequip](beequip.md) and their mutation. After choosing the three bees, the player can purchase upgrades for cogs, there are three different upgrades the player can choose from and can also be rerolled for cogs that also has an expense increasing as it is used more.
+To start the M0U23 Challenge, the player must spend a [Robo Pass](robo-pass.md). Once spent, the player receives 10 free [Gears](gear.md) and a Quest Reroll. Then, the player has to select one of two quests. After this, the player will select one of the three selected bees in the player's hive (the player must select 3 bees in the first round and 2 bees in subsequent rounds) and can be rerolled at the expense of gears. This expense increases as it is used more. The bees in the selection is shown their hive level, their blessed status, their equipped [Beequip](beequip.md) and their mutation. After choosing the three bees, the player can purchase upgrades for gears, there are three different upgrades the player can choose from and can also be rerolled for gears that also has an expense increasing as it is used more.
 
 The cost of rerolling bees and upgrades depends how high the player's current round is, and how many rerolls the player has done within the round. More specifically, let *rnd* be the player's current round, and *cnt* be the number of rerolls the player has done within the round:
 
@@ -36,7 +36,7 @@ After starting the round, the player will receive the quest, the [M0U23 Challeng
 
 The player has 5 minutes to finish each quest. During the Challenge, the player is unable to harvest [planters](planter.md) and use Beesmas Decorations. All Beesmas-related buffs ([Honeyday Event](buffs-debuffs.md#Honeyday_Event), [Galentine's Blessing](buffs-debuffs.md#Galentine's_Blessing), [Festive Nymph Blessing](buffs-debuffs.md#Festive_Nymph_Blessing), [Robo Party Blessing](buffs-debuffs.md#Robo_Party_Blessing) and [Beesmas Repentance](buffs-debuffs.md#Beesmas_Repentance) as of the time of writing) will also be disabled during this period.
 
-Upon completion of the quest, the round ends, and the player will receive cogs based on how many cogs the quest said it would give, along with bonus cogs depending on how fast the player finished the quest. The cogs from the Round Speed Bonus is given if the player completes the quest within 3 minutes and 45 seconds and the amount of cogs given is calculated proportionately. If the player has upgrades that grant bonus cogs, they will also be granted bonus cogs based on the total amount of cogs from all Upgrades.
+Upon completion of the quest, the round ends, and the player will receive gears based on how many gears the quest said it would give, along with bonus gears depending on how fast the player finished the quest. The gears from the Round Speed Bonus is given if the player completes the quest within 3 minutes and 45 seconds and the amount of gears given is calculated proportionately. If the player has upgrades that grant bonus gears, they will also be granted bonus gears based on the total amount of gears from all Upgrades.
 
 After a round is finished or if the challenge ends, all mobs exclusive in the challenge will be gone along with the upgrades and the M0U23 Challenge Debuff. This process will repeat again in subsequent rounds, but the player can only select two bees to add on to the bees they already selected.
 
@@ -44,11 +44,24 @@ After a round is finished or if the challenge ends, all mobs exclusive in the ch
 * **Upon reaching Round 10**, there is a guaranteed quest that requires the Player to defeat 10 Cogbeetles that are spread out throughout the mountain and collect 60,000,000 of a certain color of Pollen. This Round grants the Player a [Silver Gear Amulet](gear-amulet.md#Silver_Cog_Amulet) upon completion.
 * **Upon reaching Round 15**, there is a guaranteed quest that requires the Player to defeat 10 Mega Buzzkills and collect 2,000,000,000 of a certain color of Pollen. This Round grants the Player a [Gold Gear Amulet](gear-amulet.md#Gold_Cog_Amulet) upon completion.
 * **Upon reaching Round 20**, there is a guaranteed quest that requires the Player to defeat 20 Cogbeetles and collect 60,000,000,000 of a certain color of Pollen. This Round grants the Player a [Diamond Gear Amulet](gear-amulet.md#Diamond_Cog_Amulet) upon completion.
-* **Upon completing Round 25**, the Challenge ends and grants the Player a [Supreme Gear Amulet](gear-amulet.md#Supreme_Cog_Amulet) and the [Robo Bear Cub Buddy](cub-buddy.md) (If not already owned) upon completion.
+* **Upon completing Round 25**, the Player is granted the Player a [Supreme Gear Amulet](gear-amulet.md#Supreme_Cog_Amulet) and the [Robo Bear Cub Buddy](cub-buddy.md) (If not already owned) upon completion.
 
-During and between rounds, cogs may be spent at [M0U23's Shop](m0u23-s-shop.md).
+### Endless Rounds
 
-All cogs in the player's inventory are removed once the challenge ends, which happens when either the player hatches or transforms a bee, the timer of the challenge quest runs out, if the player leaves the game, or if the player presses the “Quit” button which appears on the challenge quest box.
+Round 25 is no longer the end. After it, and again after every fifth round (30, 35, 40 and so on), you choose between claiming your rewards and carrying on. Giving up or running out of time later still pays for every round you finished.
+
+* **Enemy Points:** in endless rounds M0U23 buys the robots with points. A [Buzzkill](buzzkill.md) costs 1, a [Cogbeetle](cogbeetle.md) 3, a [Pillbuggy](pillbuggy.md) 4, a [Bugapult](bugapult.md) 4 and a [Mega Buzzkill](mega-buzzkill.md) 6. Round *r* has floor(130 + 12 × (*r* − 25) + 0.5 × (*r* − 25)²) points: 142 in round 26, 300 in round 35, 742 in round 50 and 3,842 in round 100. The quest screen shows the points of the round.
+* **Robots on the field:** up to 26 robots are alive at once in round 26 and 50 from round 50 on. The rest come as you defeat them.
+* **Tougher robots:** robots get 5% more health for each round after 25. Their level stays at 22, so bees don't miss more often.
+* **Quests:** pollen goals grow by 12% a round, every fifth round asks for robots, and quests pay a few more Gears.
+* **Rewards:** every five endless rounds you finish add a [Glitched Chip](chips.md#Glitched_Drive) and, up to three times, one more material. One [Golden Cogbeetle](golden-cogbeetle.md) comes in every five rounds.
+* **Round 40:** the [Web Crawler](web-crawler.md) boss appears. He takes 300 of the round's 422 Enemy Points, so fewer other robots come, and the round's quests ask for half the usual pollen and pay 20 more Gears.
+
+The [Loot Multiplier](loot-luck.md) does not count in the M0U23 Challenge, so Gears, Golden Cogbeetle Gears and the end rewards are exactly what the screen shows. The [Robo Party](robo-party-cake.md) still uses it.
+
+During and between rounds, gears may be spent at [M0U23's Shop](m0u23-s-shop.md).
+
+All gears in the player's inventory are removed once the challenge ends, which happens when either the player hatches or transforms a bee, the timer of the challenge quest runs out, if the player leaves the game, or if the player presses the “Quit” button which appears on the challenge quest box.
 
 
 
@@ -754,6 +767,8 @@ Cogbeetle
 Bugapult
 Mega Buzzkill
 Golden Cogbeetle
+Pillbuggy
+Web Crawler
 </tabview>
 
 ## Tips
@@ -763,7 +778,7 @@ Golden Cogbeetle
 * If you are aiming for a high score, you should **use consumables**, such as Mega Smoothies. You are also able to use field boosts and winds during a round. Even if you're not aiming for a high score, doing so can still be useful.
   * Giving Chicken a Gift Box grants the Mega Smoothie buff as well as a 3x Mountain Top Field buff. It also gives a free Robo Pass.
 * Attempt to **save your quest rerolls** or get the Reboot upgrade for an extra quest re-roll. Quest re-rolls are important if you get bad quests (i.e. being a red hive and getting two quests related to blue pollen, or a convert at hive quest).
-* Don't be afraid to **save up cogs** if the options are bad. They can be spent later on other re-rolls, upgrades, or drives.
+* Don't be afraid to **save up gears** if the options are bad. They can be spent later on other re-rolls, upgrades, or drives.
 * **Use the lock feature when necessary.** If there is an upgrade that you need but cannot afford it, this feature will allow that specific upgrade to stay where it is until you select it. There is a lock beside each upgrade.
 * **Prioritize attack bees** such as Sniper Bees, Inferno Bees, Spiked Bee, and Gale Bee. Spiked Bee is especially useful as it can attack entire swarms of mobs with Spike Trap. Gale Bee provides excellent crowd control by damaging multiple mobs at a time with Whirlwind.
 * Cyber Bee can freeze enemies and makes them receive more damage.
@@ -772,8 +787,8 @@ Golden Cogbeetle
 ### Tips During Rounds
 
 * **Always keep on your toes!** Mechsquitoes will apply Buzzkill Toxin on you, which reduces Pollen and Player movespeed. This can quickly accumulate in later rounds and severely hamper your collection. Mega Mechsquitoes can also do considerable damage to a still player.
-* **Prioritize Bugapults** if possible. Bugapults can make large swathes of the field dangerous with their rolling cogs, so try to stay near them so your Bees will attack them and take them down before they pile up and make the field impossible to navigate.
-  * In addition, Bugapults only shoot their rolling cogs forward, to the left, to the right or backwards, so tracking where the rolling cogs will go and avoiding those spaces can be very helpful in dodging their cogs.
+* **Prioritize Bugapults** if possible. Bugapults can make large swathes of the field dangerous with their rolling gears, so try to stay near them so your Bees will attack them and take them down before they pile up and make the field impossible to navigate.
+  * In addition, Bugapults only shoot their rolling gears forward, to the left, to the right or backwards, so tracking where the rolling gears will go and avoiding those spaces can be very helpful in dodging their gears.
 * If the Cogbeetle/Cogturret spam is becoming too great, **use Star Blade (if you have it).** Star Blade circles around you for 30 seconds after activation, and while it's difficult to hit Mechsquitoes and Mega Mechsquitoes (owing to their flying hitboxes), Cogbeetles and Bugapults can easily be hit with it, allowing you to quickly take down these threats if the Bees are preoccupied with Mechsquitoes and Mega Mechsquitoes.
 * **Finish the round quickly!** A fast and decisive completion is key to a good run. As the round drags on, waves of enemies will pile up on each other, making them harder to clear. This in turn leads to a more cluttered field and a higher chance of death, ending in a death spiral that's sure to end in defeat (especially in later rounds).
 * If you're a Blue Hive or a mid-game Blast Hive, make sure to use both Crimson and Azure Bee as the synchronize upgrade can save you. Also, in general there are a ton of upgrades that synergize around bombs and Crimson and Cobalt bee.
@@ -886,7 +901,7 @@ After the challenge ends, a message box displays the rewards. The number of rewa
   * However, despite being used to transform bees, using a [Blessing Sweet](blessing-sweet.md) on a bee in between M0U23 Challenge rounds will not cause this message to be prompted, and the bee can be blessed without ending the M0U23 Challenge.
 * When in the quest picking menu, your bees are frozen in place.
 * If the player ended the session through disconnecting, the player will not obtain the amulet of the session until they claim their hive when they rejoined.
-* You can obtain [Gears](gear.md) outside of M0U23's Challenge. To do this, end the challenge right after you kill a [Golden Cogbeetle](golden-cogbeetle.md), however the cogs won't transfer into the next challenge.
+* You can obtain [Gears](gear.md) outside of M0U23's Challenge. To do this, end the challenge right after you kill a [Golden Cogbeetle](golden-cogbeetle.md), however the gears won't transfer into the next challenge.
 * When you complete a round your balloon boon will refresh.
 * TurboTobyTwo was the first player to complete the M0U23 Challenge.
 * While receiving a quest, the players movespeed is set to 0, meaning it's impossible for them to move.

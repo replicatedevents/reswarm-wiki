@@ -394,8 +394,8 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </td>
 <td>No
 </td>
-<td>Shoots a giant cog that destroys flowers and deals 25 damage to the player upon hit. It also deals damage to the player upon contact.<br/>
-<p>After shooting a cog, it sinks into the ground, rendering it invulnerable as it cannot be targeted or damaged.
+<td>Shoots a giant gear that destroys flowers and deals 25 damage to the player upon hit. It also deals damage to the player upon contact.<br/>
+<p>After shooting a gear, it sinks into the ground, rendering it invulnerable as it cannot be targeted or damaged.
 </p>
 </td></tr>
 <tr>
@@ -579,8 +579,8 @@ Rewards and pollen scale up by level and rarity.
 </td>
 <td>No
 </td>
-<td>Shoots a giant cog that destroys flowers and deals damage to the player upon hit. It also deals damage to the player upon contact.<br/>
-<p>After shooting a cog, it sinks into the ground, rendering it invulnerable as it cannot be targeted or damaged.
+<td>Shoots a giant gear that destroys flowers and deals damage to the player upon hit. It also deals damage to the player upon contact.<br/>
+<p>After shooting a gear, it sinks into the ground, rendering it invulnerable as it cannot be targeted or damaged.
 </p>
 </td></tr>
 <tr>

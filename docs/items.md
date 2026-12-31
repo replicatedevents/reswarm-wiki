@@ -1168,7 +1168,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="gear-amulet.html">Gear Amulet</a>
 </div></td>
-<td>The Gear Amulet is an amulet that can be obtained from the M0U23 Challenge. In order to obtain these amulets, the player will need to beat certain rounds during the M0U23 Challenge. The more rounds the player beats, the higher the tier of the Gear Amulet. The average stats of the amulet also scale higher the more cogs you collect in a round.
+<td>The Gear Amulet is an amulet that can be obtained from the M0U23 Challenge. In order to obtain these amulets, the player will need to beat certain rounds during the M0U23 Challenge. The more rounds the player beats, the higher the tier of the Gear Amulet. The average stats of the amulet also scale higher the more gears you collect in a round.
 </td>
 <td><img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>1 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Pass</span></a>
 </td>

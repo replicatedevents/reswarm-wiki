@@ -361,7 +361,7 @@ Access to <a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
   * If counting event quests, he is surpassed by [Silly Bee](silly-bee.md), who gives 4 of them and [Stick Bug](stick-bug.md), who gives only 3.
 * Chicken is currently the fourth to last quest giver to be accessed in the game, the third to last being Silly Bee, the second to last being Mrs. Petalita, and the last being [Madame Velvet](madame-velvet.md).
 * During the Beesmas events 2018-2021, Chicken wore a wreath around his head.
-* During Beesmas 2022, Chicken wore a robot mask and a cog on his belt.
+* During Beesmas 2022, Chicken wore a robot mask and a gear on his belt.
 * During Beesmas, once the player finished all of their quests, the player could give him a [Gift Box](gift-box.md). However, there was a temporary glitch where it wasn't possible to give him one.
 * Onett, Tunnel Bear, and Jelly Ant Queen were "Naughty" in 2018, as stated by Santa Claws.
   * Chicken was also the only NPC who could have been given a present to who was on Santa Claws's "naughty" list.

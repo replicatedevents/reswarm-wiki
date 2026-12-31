@@ -33,7 +33,7 @@ A robo pass can be used by talking to M0U23 and initiating Round 1 of the M0U23 
 * There is also a [Robo Pass Dispenser](robo-pass-dispenser.md) to the right of the Free Robo Pass Dispenser which gives a Robo Pass for 50 [Tickets](ticket.md) with no cooldown.
 * As a rare drop from [Rhino Beetles](rhino-beetle.md), [Ladybugs](ladybug.md), [Spiders](spider.md), [Scorpions](scorpion.md), [Coconut Crab](coconut-crab.md), [Tunnel Bear](tunnel-bear.md), [King Beetle](king-beetle.md), or [Armored Aphids](aphid.md#Armored_Aphids).
 * There is a Robo Pass token hidden behind a rock in the [Coconut Cave](coconut-cave.md).
-* There is a Robo Pass token on the green cog near the [Star Hall](star-hall.md).
+* There is a Robo Pass token on the green gear near the [Star Hall](star-hall.md).
 * As a possible reward from the [Ant Challenge](ant-challenge.md).
 * As a possible drop from [Puffshrooms](puffshroom.md).
 * As a stack reward for adding a certain Sticker to the Sticker Stack

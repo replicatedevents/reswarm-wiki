@@ -110,7 +110,7 @@ There are several upgrades that can be bought with [Gears](gear.md) during the M
 
 #### Debuffs
 
-There are certain upgrades that can be bought with cogs during the M0U23 Challenge which can downgrade Critical Chance.
+There are certain upgrades that can be bought with gears during the M0U23 Challenge which can downgrade Critical Chance.
 
 * Rare Upgrades:
   * SSD: Blue: This upgrade starts at -3% Critical Chance and maxes at 3 upgrades with -6% Critical Chance.
@@ -196,7 +196,7 @@ There are several upgrades that can be bought with [Gears](gear.md) during the M
 
 #### Debuffs
 
-There are certain upgrades that can be bought with cogs during the M0U23 Challenge which can downgrade Critical Power.
+There are certain upgrades that can be bought with gears during the M0U23 Challenge which can downgrade Critical Power.
 
 * Common Upgrades:
   * Defragment: This upgrade starts at x0.9 Critical Power and maxes at 10 upgrades with x0.5 Critical Power.

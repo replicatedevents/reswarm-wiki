@@ -140,7 +140,7 @@ There are several ways to get a buff to capacity such as inventory items, [abili
 
 ### M0U23 Challenge Upgrades
 
-There are several upgrades that can be bought with [cogs](gear.md) during the M0U23 Challenge which can upgrade Capacity.
+There are several upgrades that can be bought with [gears](gear.md) during the M0U23 Challenge which can upgrade Capacity.
 
 * Common Upgrades:
   * Defragment: This upgrades starts at x1.5 Capacity and maxes at 10 upgrades with x6 Capacity.
@@ -200,7 +200,7 @@ There is a debuff that reduces the Capacity of the player.
 
 * The M0U23 Challenge Debuff reduces the Capacity by a depending on what round the player is on in the M0U23 Challenge. At Round 1, it has a x0.1 Capacity Multiplier and increases by 0.015 per round to a total of a x0.46 Capacity Multiplier.
 
-There are certain upgrades that can be bought with cogs during the M0U23 Challenge which can downgrade Capacity.
+There are certain upgrades that can be bought with gears during the M0U23 Challenge which can downgrade Capacity.
 
 * Common Upgrades:
   * Overfit: Red: This upgrades starts at x0.9 Capacity and maxes at 10 upgrades with x0.5 Capacity.

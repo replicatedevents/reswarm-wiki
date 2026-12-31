@@ -164,7 +164,7 @@ The **Party Bugapult** is one of the mobs exclusive to the Robo Party. It behave
 
 ## Strategies
 
-* Party Bugapults aim for where the player is, not where the player will be. Because of this, moving to the side after they fire a cog will often result in Party Bugapults missing their attack.
+* Party Bugapults aim for where the player is, not where the player will be. Because of this, moving to the side after they fire a gear will often result in Party Bugapults missing their attack.
 * Party Bugapults will always shoot straight at where they are facing so you can avoid their attacks simply by not being in front of them.
 * Stand near the Party Bugapults, this will allow your bees to lock on to the Party Bugapults and quickly deal damage.
 * [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Party Bugapults often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Party Bugapults at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).

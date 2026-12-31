@@ -291,7 +291,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 </td>
 <td>Peppermint Robo Cub Skin
 </td>
-<td>"A clockwork cub composed of cogs and candycanes."
+<td>"A clockwork cub composed of gears and candycanes."
 </td>
 <td>​+10,000 Capacity
 </td>
@@ -4880,7 +4880,7 @@ Stickers, hive skins and cub skins added in Re://:Swarm. The Painter Bee set is 
 |---|---|---|---|---|---|
 | ![Basic Hive Skin](img/Basic_Hive_Skin.png){ width=40 } | Basic Hive Skin |  | +1% Honey At Hive | 5 [Tickets](ticket.md) | The default hive skin. Everyone has it. |
 |  | Veridian Crowned Hive Skin | *"A Crowned hive with a Veridian sheen"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Beating Round 25 of [M0U23's Challenge](m0u23-challenge.md): 1 in 10 every time. |
-| ![Robo Comb Hive Skin](img/Robo_Comb_Hive_Skin.png){ width=40 } | Robo Comb Hive Skin | *"A Hive with petruding cogs"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Dropped by [Bugapults](bugapult.md) in M0U23's Challenge: 1 in 2,000. |
+| ![Robo Comb Hive Skin](img/Robo_Comb_Hive_Skin.png){ width=40 } | Robo Comb Hive Skin | *"A Hive with petruding gears"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Dropped by [Bugapults](bugapult.md) in M0U23's Challenge: 1 in 2,000. |
 
 ### New cub skins
 

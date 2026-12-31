@@ -165,7 +165,7 @@ This was the final reward of Santa Claws's March 2022 quests.
 <td><span class="color-template color-template-peppermint-robo-cub color-template-background-clip">Peppermint Robo Cub</span>
 </td>
 <td>
-<p>A clockwork cub composed of cogs and candycanes.
+<p>A clockwork cub composed of gears and candycanes.
 This was the final reward of Santa Claws's April 2023 quests.
 </p>
 </td></tr>

@@ -24,15 +24,15 @@ N/A
 * Completing quests in the M0U23 Challenge.
   * Starting a challenge gives 10 Gears.
   * The harder the quest, the more Gears it gives.
-  * You may get bonus cogs for completing a quest within the first two minutes.
-  * You may also get bonus cogs from certain upgrades you can purchase in the challenge.
+  * You may get bonus gears for completing a quest within the first two minutes.
+  * You may also get bonus gears from certain upgrades you can purchase in the challenge.
 * Defeating a [Golden Cogbeetle](golden-cogbeetle.md) guarantees at least 14 Gears and scales up to 18.
 
 ## Trivia
 
 * This is the first [item](items.md) to be added that is not only exclusively rewarded in a challenge, but also used as a temporary form of currency.
-  * This is no longer the case, as you can now get a cog outside of the M0U23 Challenge from [Silly Bee](silly-bee.md).
-* The item slightly resembles the cog on top of the [Noob Shop](noob-shop.md).
+  * This is no longer the case, as you can now get a gear outside of the M0U23 Challenge from [Silly Bee](silly-bee.md).
+* The item slightly resembles the gear on top of the [Noob Shop](noob-shop.md).
 
 <table class="NavTable">
 <tbody><tr>

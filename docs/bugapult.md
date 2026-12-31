@@ -22,7 +22,7 @@ A **Bugapult** is a mob that appears during [M0U23 Challenge](m0u23-challenge.md
 
 This is the third type of mob the Player will encounter while doing the challenge, first appearing at round 11.
 
-Bugapults always position themselves on the field's edge and follow the player similar to cogbeetles where they descend to the former field and ascend to the current/recent field the player has visited. Bugapults behavior is a fixed cycle. First, Bugapults hide under the field and move along the field's edges, either randomly or at the player, during this state, bugapults cannot be targeted. Then, they ascend and become targetable again. After a few seconds, they blast a giant red cog projectile in a straight line that destroys flowers, removing all layers of the flower and any goo covering it. After this, the Bugapult hides again and repeats the cycle.
+Bugapults always position themselves on the field's edge and follow the player similar to cogbeetles where they descend to the former field and ascend to the current/recent field the player has visited. Bugapults behavior is a fixed cycle. First, Bugapults hide under the field and move along the field's edges, either randomly or at the player, during this state, bugapults cannot be targeted. Then, they ascend and become targetable again. After a few seconds, they blast a giant red gear projectile in a straight line that destroys flowers, removing all layers of the flower and any goo covering it. After this, the Bugapult hides again and repeats the cycle.
 
 Bugapults' level can range from 11 to 22 depending on the current round of the M0U23 Challenge.
 
@@ -97,7 +97,7 @@ Bugapults' level can range from 11 to 22 depending on the current round of the M
 
 ## Strategies
 
-* Bugapults aim either at the player or randomly and have a delay on attacking whenever they ascend. Because of this, moving to the side after they fire a cog will often result in Bugapults missing their attack.
+* Bugapults aim either at the player or randomly and have a delay on attacking whenever they ascend. Because of this, moving to the side after they fire a gear will often result in Bugapults missing their attack.
 * Bugapults will always shoot straight at where they are facing so you can avoid their attacks simply by not being in front of them.
 * Stand near the Bugapults, this allows your bees to lock on to the Bugapults and quickly deal damage.
 * [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since Bugapults often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many Bugapults at once and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).

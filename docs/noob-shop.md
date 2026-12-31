@@ -191,8 +191,8 @@ The [music](music.md) here is "Vendor", which also plays inside the [Pro Shop](p
 
 ## Trivia
 
-* After the 2018-05-12 update, a green cog appeared on top of this shop. This is a hint for the [code](codes.md) "cog".
-  * On top of this cog, there is a [Robo Pass](robo-pass.md) token.
+* After the 2018-05-12 update, a green gear appeared on top of this shop. This is a hint for the [code](codes.md) "gear".
+  * On top of this gear, there is a [Robo Pass](robo-pass.md) token.
 * Out of the three shops that have a shop bear, this is the only one that doesn't sell a Gliding Tool.
 * The [Worker's Hardhat](worker-s-hardhat.md) is the most expensive item in the Noob Shop.
 * This is the only shop that has automatically equipped items, which are the [Starter Spade](starter-spade.md) and the [Pouch](pouch.md).

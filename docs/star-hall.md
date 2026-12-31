@@ -29,7 +29,7 @@ Outside of the Star Hall, there is a [Royal Serum](royal-serum.md) token to the 
 
 
 * The room gets its name from the [music](music.md) playing inside it: "[starhall](https://www.roblox.com/library/2062483297/starhall)".
-* The cog outside the Star Hall is a hint to the in-game [code](codes.md), "Gear".
+* The gear outside the Star Hall is a hint to the in-game [code](codes.md), "Gear".
 * This room contains 5 of the 6 Amulet Generators in the game, the last one being the [Moon Amulet Generator](moon-amulet-generator.md).
 * Before the 2019-09-28 update, the Royal Serum Dispenser inside the Star Hall gave out 1 [Royal Serum](royal-serum.md) per Blessed Bee type, rather than the number of blessed bees you have.
 * Before the 2020-04-06 update, the [Ant Pass](ant-pass.md) token used to be behind the Diamond Star Amulet Generator. This is because of how the Diamond Star Amulet Generator sat in the location of the Supreme Star Amulet generator before the 2020-06-06 update.
