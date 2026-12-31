@@ -212,7 +212,7 @@ It can be increased with amulets.
 ### Honey From Tokens
 
 Boosts [Honey](honey.md) that you receive from all [Honey](honey.md) giving tokens (Honey Stash, Honey Stash+, [Spike Trap](ability-tokens.md#spike-trap), mob loot, [Honey Spill](passive-abilities.md#honey-spill), [Honeystorm](honeystorm.md), and others).  
-Example: A level 2 [Crystal Bee](crystal-bee.md) will give 2,000 [Honey](honey.md) with its Honey Stash+ token. With 200% [Honey](honey.md) From Tokens, it will give 4,000 [Honey](honey.md) instead.  
+Example: A level 2 [Crystal Bee](crystal-bee.md) will give 1,000 [Honey](honey.md) with its Honey Stash+ token (\(250\times 2^{2}\)). With 200% [Honey](honey.md) From Tokens, it will give 2,000 [Honey](honey.md) instead.  
 It can be increased with amulets, Blessed [Nectar Bee](nectar-bee.md), or with certain items.
 
 ### [Bee Attack](bee-attack.md#regular-bee-attack)
