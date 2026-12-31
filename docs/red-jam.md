@@ -15,7 +15,7 @@ COOLDOWN
 
 10 minutes
 
-A **Red Jam** is an inventory item that was added in the 2018-11-25 update. The purpose of it is to use it as a material to craft accessories, or for a 10-minute boost that grants x1.25 [Red Pollen](system-page.md#Red_Pollen). The [buff](buffs-debuffs.md#From_Items) cannot stack and will only reset its timer if you used a **Red Jam** when there is another one active. Using a [Purple Jam](purple-jam.md) or [Mega Smoothie](mega-smoothie.md) will override the buff.
+A **Red Jam** is an inventory item that was added in the 2018-11-25 update. The purpose of it is to use it as a material to craft accessories, or for a 10-minute boost that grants x1.25 [Red Pollen](system-page.md#red-pollen). The [buff](buffs-debuffs.md#from-items) cannot stack and will only reset its timer if you used a **Red Jam** when there is another one active. Using a [Purple Jam](purple-jam.md) or [Mega Smoothie](mega-smoothie.md) will override the buff.
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="red extract" src="img/Red_Extract.png" width="60"/><figcaption><p class="caption">A red jam token.</p></figcaption></figure>
 
@@ -25,20 +25,20 @@ A **Red Jam** is an inventory item that was added in the 2018-11-25 update. The 
 * Crafting it via [Blender](blender.md) for:
   * 50 [Strawberries](strawberry.md)
   * 10 [Royal Serums](royal-serum.md)
-* Matching a pair of red jams in [Mega Memory Match](memory-match.md#Mega_Memory_Match) (worth 1 red jam) or [Extreme Memory Match](memory-match.md#Extreme_Memory_Match) (worth 3 red jams).
+* Matching a pair of red jams in [Mega Memory Match](memory-match.md#mega-memory-match) (worth 1 red jam) or [Extreme Memory Match](memory-match.md#extreme-memory-match) (worth 3 red jams).
 * As a reward from the [Wind Shrine](wind-shrine.md).
 * As a Stack Reward for adding certain [Stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):
-  * [Flying Groovy Bee Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Round Scamp Bee Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Flying Jolly Bee Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Little Scorpion Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Red X Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [AFK Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Small Flame Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Shrugging Heart Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Red Doodle Person Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Crimson Cutter Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
-  * [Scorching Hot Scythe Sticker](sticker.md#Sticker_Index) rewards 1 red jam.
+  * [Flying Groovy Bee Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Round Scamp Bee Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Flying Jolly Bee Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Little Scorpion Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Red X Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [AFK Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Small Flame Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Shrugging Heart Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Red Doodle Person Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Crimson Cutter Sticker](sticker.md#sticker-index) rewards 1 red jam.
+  * [Scorching Hot Scythe Sticker](sticker.md#sticker-index) rewards 1 red jam.
 
 
 ### Drops
@@ -47,11 +47,11 @@ A **Red Jam** is an inventory item that was added in the 2018-11-25 update. The 
   * [Ladybug](ladybug.md) (Rare)
   * [Scorpion](scorpion.md) (Rare)
   * [King Beetle](king-beetle.md)
-  * [Fury Aphid](aphid.md#Rage_Aphid)
+  * [Fury Aphid](aphid.md#fury-aphid)
 * Farming in the [Mushroom Field](mushroom-field.md), [Strawberry Field](strawberry-field.md), [Rose Field](rose-field.md), or the [Pepper Patch](pepper-patch.md) can rarely drop red jams.
   * A rare drop from [leaves](leaves.md) in the Mushroom Field, Strawberry Field, or the Rose Field.
 * As a rare drop from [sprouts](sprout.md) (the odds increase depending on the rarity of the sprout and if the sprout is located in red fields).
-* As a drop from a [Jolly Gifts](ability-tokens.md#Festive_Gift) (if [Jolly Bee](jolly-bee.md) is [blessed](blessed-bee.md)) or [Jolly Zone](ability-tokens.md#Festive_Mark).
+* As a drop from a [Jolly Gifts](ability-tokens.md#jolly-gifts) (if [Jolly Bee](jolly-bee.md) is [blessed](blessed-bee.md)) or [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a rare gift from a [cub buddy](cub-buddy.md).
 * As a guaranteed drop from the certain [planters](planter.md):
   * [Crimson Crackpot](crimson-crackpot.md)
@@ -62,7 +62,7 @@ A **Red Jam** is an inventory item that was added in the 2018-11-25 update. The 
 
 ### Quests
 
-* Completing any of [Blessed Crimson Captain Bee's quests](blessed-crimson-captain-bee.md#Quests) will always reward one Red Jam.
+* Completing any of [Blessed Crimson Captain Bee's quests](blessed-crimson-captain-bee.md#quests) will always reward one Red Jam.
 * [Honey Bear](honey-bear.md) gives Red Jams on the following quests:
   * Get Red-y gives 1 **Red Jam** and other items.
   * Rocky Red Mountain gives 1 **Red Jam** and other items.
@@ -250,7 +250,7 @@ Total required for all single-purchase items: 3,083 **Red Jams**
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -270,7 +270,7 @@ Total required for all single-purchase items: 3,083 **Red Jams**
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -297,7 +297,7 @@ Total required for all single-purchase items: 3,083 **Red Jams**
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

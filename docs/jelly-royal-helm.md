@@ -18,7 +18,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Goo", "Colorless"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>
-<div class="pi-data-value pi-font">5,000,000,000 <a href="honey.html">Honey</a>, 250 <a href="taffy.html">Taffy</a>, 100 <a href="catalyst.html">Catalyst</a>, 100 <a href="sunflower-oil.html">Sunflower Oil</a>, 100 <a href="moon-dust.html">Moon Dust</a> and 1 <a href="nectar-vial.html#Satisfying_Vial">Rich Syrup</a>.</div>
+<div class="pi-data-value pi-font">5,000,000,000 <a href="honey.html">Honey</a>, 250 <a href="taffy.html">Taffy</a>, 100 <a href="catalyst.html">Catalyst</a>, 100 <a href="sunflower-oil.html">Sunflower Oil</a>, 100 <a href="moon-dust.html">Moon Dust</a> and 1 <a href="nectar-vial.html#rich-syrup">Rich Syrup</a>.</div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>
@@ -26,7 +26,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Goo", "Colorless"]
 </div>
 </aside>
 
-The **Jelly Royal Helm** is a mask available for purchase in [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md). It can be reached by touching the [Jelly Bee](jelly-bee.md) model on the [Jelly Bee Claimer](jelly-bee-claimer.md) and using [fruit drops](fruit-drops.md) if the player has obtained the [Goo Hotshot](badges.md#Goo_Badge) badge.
+The **Jelly Royal Helm** is a mask available for purchase in [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md). It can be reached by touching the [Jelly Bee](jelly-bee.md) model on the [Jelly Bee Claimer](jelly-bee-claimer.md) and using [fruit drops](fruit-drops.md) if the player has obtained the [Goo Hotshot](badges.md#goo-badges) badge.
 
 <table class="article-table">
 <tbody><tr>
@@ -49,16 +49,16 @@ The appearance of the Jelly Royal Helm has a teal gumdrop on top emitting tiny b
 ## Stats
 
 * +75% [Goo](goo.md)
-* +10% [Goo Conversion](system-page.md#Goo_Conversion)
-* x1.25 [White Pollen](system-page.md#White_Pollen)
+* +10% [Goo Conversion](system-page.md#goo-conversion)
+* x1.25 [White Pollen](system-page.md#white-pollen)
 * +25% [Pollen](pollen.md)
 * x1.5 [Capacity](capacity.md)
 * x1.5 [White Field Capacity](field-capacity.md)
-* +30% [Defense](system-page.md#Defense)
-* +20% [Bee Ability Rate](system-page.md#Bee_Ability_Rate)
-* [+Passive: Honey Spill](passive-abilities.md#Coin_Scatter) (Requires [Nectar Visor](nectar-visor.md) in order to use):
-  * The passive is activated every 20 [Mark Tokens](ability-tokens.md#Mark). When it does, 300% of the player's total [Hive Convert Amount](system-page.md#Convert_Total) will be converted and scattered into honey tokens, which cannot be collected through a [Token Magnet](ability-tokens.md#Token_Link) (visible only to the player, Honey Tokens last one minute). The passive has a cooldown of two minutes before being able to be used again.
-* [+Passive: Jelly Bear Form](passive-abilities.md#Gummy_Morph):
+* +30% [Defense](system-page.md#defense)
+* +20% [Bee Ability Rate](system-page.md#bee-ability-rate)
+* [+Passive: Honey Spill](passive-abilities.md#honey-spill) (Requires [Nectar Visor](nectar-visor.md) in order to use):
+  * The passive is activated every 20 [Mark Tokens](ability-tokens.md#mark). When it does, 300% of the player's total [Hive Convert Amount](system-page.md#convert-total) will be converted and scattered into honey tokens, which cannot be collected through a [Token Magnet](ability-tokens.md#token-magnet) (visible only to the player, Honey Tokens last one minute). The passive has a cooldown of two minutes before being able to be used again.
+* [+Passive: Jelly Bear Form](passive-abilities.md#jelly-bear-form):
   * The Jelly Royal Helm will trigger every 30 [fruit drops](fruit-drops.md) used OR 10 [Jelly Bee](jelly-bee.md) ability tokens collected (+1 stack per fruit drops used, +3 stacks every Jelly Bee ability). When it triggers, it will turn you into [Jelly Ant Queen](jelly-ant-queen.md), your Jelly Bee will glow and leave a trail. In addition, the field will be fully covered in goo. As Jelly Ant Queen, you will gain +75% goo, instantly converting all of it, and have increased jump power and player speed. As Jelly Bee glows, it will gather 1000% more pollen, gain +300 attack, and move 200% faster for 10 seconds. This passive does not have any cooldown time.
 
 ## Gallery
@@ -72,7 +72,7 @@ The appearance of the Jelly Royal Helm has a teal gumdrop on top emitting tiny b
 * This is the only mask that represents an [Event bee](bees-event.md) (Jelly Bee), as the other masks are based on [Epic](bees-epic.md) and [Legendary Bees](bees-legendary.md).
 * The Jelly Royal Helm was nerfed in the 2019-04-05 Update because it was too powerful.
   * It was later buffed a little in the 2019-04-17 Update, as people were complaining that it was extremely bad with the nerf.
-* Before the 2019-09-28 Update, if the [Unlimited Fruit Drops](buffs-debuffs.md#From_Areas) buff is active, the passive ability would not be activated from fruit drops. This is because fruit drops in the inventory weren't technically consumed upon use with the Unlimited Fruit Drops buff.
+* Before the 2019-09-28 Update, if the [Unlimited Fruit Drops](buffs-debuffs.md#from-areas) buff is active, the passive ability would not be activated from fruit drops. This is because fruit drops in the inventory weren't technically consumed upon use with the Unlimited Fruit Drops buff.
   * After the update, it can now be activated with Unlimited Fruit Drops.
 * The [music](music.md) that plays when the Jelly Bear Suit is active is a slight rendition of [Jelly Ant Queen's](jelly-ant-queen.md) theme that plays in the Jelly Ant Queen's Lair.
 * This and the [Nectar Visor](nectar-visor.md) are the only masks in the game that requires a badge to access and purchase.
@@ -105,7 +105,7 @@ The appearance of the Jelly Royal Helm has a teal gumdrop on top emitting tiny b
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -125,7 +125,7 @@ The appearance of the Jelly Royal Helm has a teal gumdrop on top emitting tiny b
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -152,7 +152,7 @@ The appearance of the Jelly Royal Helm has a teal gumdrop on top emitting tiny b
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

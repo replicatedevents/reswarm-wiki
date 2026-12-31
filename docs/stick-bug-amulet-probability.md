@@ -24,7 +24,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+25,000 - +100,000<br/>Intervals of 25,000
 </td>
@@ -33,7 +33,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.05 - x1.1<br/>Intervals of 0.01
 </td>
@@ -42,7 +42,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+1% - +4%<br/>Intervals of 1%
 </td>
@@ -51,14 +51,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="2">Select at most 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>1% (50% pick, then 2% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1
 </td>
@@ -67,28 +67,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+1% - +3%<br/>Intervals of 1%
 </td>
@@ -97,42 +97,42 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="6">Select 1
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+20% - +40%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+3% - +5%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+5% - +8%<br/>Intervals of 1%
 </td>
@@ -2297,7 +2297,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+100,000 - +150,000<br/>Intervals of 25,000
 </td>
@@ -2306,7 +2306,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.1 - x1.15<br/>Intervals of 0.01
 </td>
@@ -2315,7 +2315,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+5% - +10%<br/>Intervals of 1%
 </td>
@@ -2331,7 +2331,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>16.6667% (50% pick, then 33.3% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+2% - +3%<br/>Intervals of 1%
 </td>
@@ -2340,14 +2340,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="2">Select at most 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>5% (50% pick, then 10% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1
 </td>
@@ -2356,28 +2356,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+3% - +5%<br/>Intervals of 1%
 </td>
@@ -2386,42 +2386,42 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="6">Select 1
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+41% - +60%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+5% - +7%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+8% - +12%<br/>Intervals of 1%
 </td>
@@ -6043,7 +6043,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+150,000 - +200,000<br/>Intervals of 25,000
 </td>
@@ -6052,7 +6052,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.15 - x1.2<br/>Intervals of 0.01
 </td>
@@ -6061,7 +6061,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+10% - +15%<br/>Intervals of 1%
 </td>
@@ -6077,14 +6077,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+4% - +6%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td><a href="system-page.html#bee-attack">Bee Attack</a>
 </td>
 <td>+1
 </td>
@@ -6093,28 +6093,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select at most 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>8.3333% (25% pick, then 33.3% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>8.3333% (25% pick, then 33.3% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1 - +2<br/>Intervals of 1
 </td>
 <td>2.5% (25% pick, then 10% roll)
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1 - +2<br/>Intervals of 1
 </td>
@@ -6123,28 +6123,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+5% - +8%<br/>Intervals of 1%
 </td>
@@ -6153,42 +6153,42 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="6">Select 1
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+61% - +80%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+7% - +9%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+20% - +25%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+12% - +15%<br/>Intervals of 1%
 </td>
@@ -14882,7 +14882,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+200,000 - +300,000<br/>Intervals of 25,000<br/>Low values more likely (bias 3:1)
 </td>
@@ -14891,7 +14891,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.2 - x1.25<br/>Intervals of 0.01
 </td>
@@ -14900,7 +14900,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Potentially
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+15% - +20%<br/>Intervals of 1%
 </td>
@@ -14916,14 +14916,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+8% - +15%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td><a href="system-page.html#bee-attack">Bee Attack</a>
 </td>
 <td>+1
 </td>
@@ -14932,28 +14932,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+1
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+2
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+2
 </td>
@@ -14962,28 +14962,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+8% - +10%<br/>Intervals of 1%
 </td>
@@ -14992,42 +14992,42 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="6">Select 1
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+81% - +100%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+9% - +10%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+25% - +30%<br/>Intervals of 1%
 </td>
 <td>16.6667%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+15%
 </td>
@@ -53764,7 +53764,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Capacity_Multiplier">Capacity</a>
+<td><a href="system-page.html#capacity-multiplier">Capacity</a>
 </td>
 <td>+500,000 - +750,000<br/>Intervals of 25,000<br/>Low values more likely (bias 3:1)
 </td>
@@ -53773,7 +53773,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Convert_Rate">Convert Rate</a>
+<td><a href="system-page.html#convert-rate">Convert Rate</a>
 </td>
 <td>x1.35 - x1.5<br/>Intervals of 0.01
 </td>
@@ -53782,7 +53782,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td>Guaranteed
 </td>
-<td><a href="system-page.html#Tool_Pollen">Pollen From Tools</a>
+<td><a href="system-page.html#tool-pollen">Pollen From Tools</a>
 </td>
 <td>+30% - +40%<br/>Intervals of 1%
 </td>
@@ -53798,14 +53798,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bond_From_Battle">Bond From Battle</a>
+<td><a href="system-page.html#bond-from-battle">Bond From Battle</a>
 </td>
 <td>+25% - +40%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td><a href="system-page.html#bee-attack">Bee Attack</a>
 </td>
 <td>+2 - +3<br/>Intervals of 1
 </td>
@@ -53814,14 +53814,14 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="2">Select 1
 </td>
-<td><a href="system-page.html#Red_Attack">Red Bee Attack</a>
+<td><a href="system-page.html#red-attack">Red Bee Attack</a>
 </td>
 <td>+3 - +4<br/>Intervals of 1
 </td>
 <td>50%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Attack">Blue Bee Attack</a>
+<td><a href="system-page.html#blue-attack">Blue Bee Attack</a>
 </td>
 <td>+3 - +4<br/>Intervals of 1
 </td>
@@ -53830,28 +53830,28 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="4">Select 1
 </td>
-<td><a href="system-page.html#White_Pollen">White Pollen</a>
+<td><a href="system-page.html#white-pollen">White Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Pollen">Red Pollen</a>
+<td><a href="system-page.html#red-pollen">Red Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Pollen">Blue Pollen</a>
+<td><a href="system-page.html#blue-pollen">Blue Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>25%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Pollen">Pollen</a>
+<td><a href="system-page.html#pollen">Pollen</a>
 </td>
 <td>+18% - +25%<br/>Intervals of 1%
 </td>
@@ -53860,42 +53860,42 @@ The tables below give the percentage of a certain stat having a specific strengt
 <tr>
 <td rowspan="6">Select 2
 </td>
-<td><a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>
+<td><a href="system-page.html#honey-from-tokens">Honey From Tokens</a>
 </td>
 <td>+150% - +200%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Attack_Multiplier">Bee Attack</a>
+<td><a href="system-page.html#attack-multiplier">Bee Attack</a>
 </td>
 <td>+18% - +25%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a>
+<td><a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a>
+<td><a href="system-page.html#red-blast-pollen">Red Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>
+<td><a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>
 </td>
 <td>+45% - +60%<br/>Intervals of 1%
 </td>
 <td>33.3333%
 </td></tr>
 <tr>
-<td><a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
+<td><a href="system-page.html#blast-pollen">Blast Pollen</a>
 </td>
 <td>+30% - +40%<br/>Intervals of 1%
 </td>

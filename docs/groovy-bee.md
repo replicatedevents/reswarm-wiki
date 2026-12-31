@@ -42,12 +42,12 @@ Groovy Bee likes the [Rose Field](rose-field.md) and the [Mushroom Field](mushro
 
 * Collects 13 [pollen](pollen.md) in 4 seconds.
 * Makes 80 [honey](honey.md) in 3 seconds.
-* +25% convert speed, +3 [gather amount](stats.md#Gather_Amount).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.1 [Red Pollen](system-page.md#Red_Pollen).
+* +25% convert speed, +3 [gather amount](stats.md#gather-amount).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.1 [Red Pollen](system-page.md#red-pollen).
 
 ### Abilities
 
-* <img alt="Red Bloom" src="img/Red_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Bloom](ability-tokens.md#Boost)** Grants x1.2 pollen from red [flowers](flowers.md) for 15s. Stacks up to 10 times.
+* <img alt="Red Bloom" src="img/Red_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Bloom](ability-tokens.md#boost)** Grants x1.2 pollen from red [flowers](flowers.md) for 15s. Stacks up to 10 times.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -377,23 +377,23 @@ Groovy Bee likes the [Rose Field](rose-field.md) and the [Mushroom Field](mushro
 </td><td>Base Probability
 </td><td>Probability of getting a particular rare bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>10%
 </td><td>1.11111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>64.9%
 </td><td>7.21111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -417,7 +417,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 * Groovy Bee used to have the entry: "A stylish bee with a taste for red flowers. Everyone wants to be him." This was changed to the current entry in the 2018-11-25 update.
 * Its blue counterpart is [Chill Bee](chill-bee.md).
-* A [special jelly](royal-serum.md#Specific_Bee_Jelly) that changes a bee into a Groovy Bee can be obtained from the codes, 'Nonchalant' and 'Strawbeary' (both expired).
+* A [special jelly](royal-serum.md#specific-bee-serum-variants) that changes a bee into a Groovy Bee can be obtained from the codes, 'Nonchalant' and 'Strawbeary' (both expired).
 * This bee has the same field preferences as [Scamp Bee](scamp-bee.md).
 
 <table class="mw-collapsible mw-collapsed NavTable">

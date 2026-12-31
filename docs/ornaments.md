@@ -38,9 +38,9 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A replica of an expensive jar of artisanal honey.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="sunflower-field.html">Sunflower Field</a> Capacity</li>
-<li>+5% <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a></li></ul>
+<li>+5% <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a></li></ul>
 </td></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
@@ -52,9 +52,9 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A silky heart with lacy frills, representing the bond between you and your bees.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="strawberry-field.html">Strawberry Field</a> Capacity</li>
-<li>+10% <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a></li></ul>
+<li>+10% <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a></li></ul>
 </td></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
@@ -66,9 +66,9 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A plastic replica of a Royal Serum jar with Ted's face on it.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="clover-field.html">Clover Field</a> Capacity</li>
-<li>+20% <a href="system-page.html#Bomb_Pollen">Blast Pollen</a></li></ul>
+<li>+20% <a href="system-page.html#blast-pollen">Blast Pollen</a></li></ul>
 </td></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
@@ -80,9 +80,9 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A miniture <i>[sic]</i> boxing glove with the word "POW" engraved on it.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="bamboo-field.html">Bamboo Field</a> Capacity</li>
-<li>+5% <a href="system-page.html#Bee_Attack">Bee Attack</a></li></ul>
+<li>+5% <a href="system-page.html#bee-attack">Bee Attack</a></li></ul>
 </td></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
@@ -94,9 +94,9 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A small replica of an Erlenmeyer flask - a glass vessel used in precise laboratory experiments.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="pineapple-patch.html">Pineapple Patch</a> Capacity</li>
-<li>+25% <a href="system-page.html#Convert_Rate_At_Hive">Convert Rate At Hive</a></li></ul>
+<li>+25% <a href="system-page.html#convert-rate-at-hive">Convert Rate At Hive</a></li></ul>
 </td></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
@@ -108,7 +108,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A miniature cast iron skillet - a type of pan that's naturally non-stick and great for browning.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="pumpkin-patch.html">Pumpkin Field</a> Capacity</li>
 <li>+3% Colorless Bee Pollen</li></ul>
 </td></tr>
@@ -122,7 +122,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A sheer mesh pouch webbed with decorative wire, filled with fragrant dried petals, leaves and pinecones.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="dandelion-field.html">Dandelion Field</a> Capacity</li>
 <li>+5% <a href="nectar.html">Nectar</a></li></ul>
 </td></tr>
@@ -136,7 +136,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A peppermint candy cane with plastic googly-eyes and antlers made of pipe-cleaners.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="mountain-top-field.html">Mountain Top Field</a> Capacity</li>
 <li>+20% <a href="system-page.html">Tool Pollen</a></li></ul>
 </td></tr>
@@ -150,7 +150,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A glass ornament given to the top 100 Memory Match players in 1983.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="stump-field.html">Stump Field</a> Capacity</li>
 <li>+5% <a href="system-page.html">Bee Ability Pollen</a></li></ul>
 </td></tr>
@@ -164,7 +164,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A holiday edition of a virtual keychain pet. It's got a low resolution LCD screen and only 3 buttons.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Capacity">Capacity</a></li>
+<ul><li>+10% <a href="system-page.html">Capacity</a></li>
 <li>+25% <a href="spider-field.html">Spider Field</a> Capacity</li>
 <li>+10% Event Bee Pollen</li>
 <li>+5% <a href="cyber-bee.html">Duped Ability Pollen</a></li></ul>
@@ -179,7 +179,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A light-up replica of a holiday candle. It's powered by a single AA battery.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="mushroom-field.html">Mushroom Field</a> Capacity</li>
 <li>+25% <a href="rose-field.html">Rose Field</a> Capacity</li>
 <li>+15% <a href="flame.html">Flame</a> Pollen</li></ul>
@@ -194,10 +194,10 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A felt snow man with a face resembling Glacier Bee.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="blue-flower-field.html">Blue Flower Field</a> Capacity</li>
 <li>+25% <a href="pine-tree-forest.html">Pine Tree Forest</a> Capacity</li>
-<li>+15% <a href="system-page.html#Bubble_Pollen">Bubble Pollen</a></li></ul>
+<li>+15% <a href="system-page.html#bubble-pollen">Bubble Pollen</a></li></ul>
 </td></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
@@ -209,10 +209,10 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A clearly hand-crafted ornament representing the first of the "12 Days of Beesmas".
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+25% <a href="cactus-field.html">Cactus Field</a> Capacity</li>
 <li>+25% <a href="pepper-patch.html">Pepper Patch</a> Capacity</li>
-<li>+5% <a href="system-page.html#Pollen">Blessed Bee Pollen</a></li></ul>
+<li>+5% <a href="system-page.html#pollen">Blessed Bee Pollen</a></li></ul>
 </td></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
@@ -224,9 +224,9 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A sandwich bag filled with honey. A very happy Nectar Bee floats inside.
 </td>
 <td>
-<ul><li>+25% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
-<li>+10% <a href="system-page.html#Pollen">Epic Bee Pollen</a></li>
-<li>+10% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
+<ul><li>+25% <a href="system-page.html#convert-rate">Convert Rate</a></li>
+<li>+10% <a href="system-page.html#pollen">Epic Bee Pollen</a></li>
+<li>+10% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
 <li>+1% Honey Per Goo</li></ul>
 </td></tr>
 <tr>
@@ -239,10 +239,10 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <td>A figurine of the ideal planet covered entirely in goo.
 </td>
 <td>
-<ul><li>+10% <a href="system-page.html#Capacity">Capacity</a></li>
+<ul><li>+10% <a href="system-page.html">Capacity</a></li>
 <li>+25% <a href="coconut-field.html">Coconut Field</a> Capacity</li>
-<li>+10% <a href="system-page.html#Goo">Goo</a></li>
-<li>+1% <a href="system-page.html#Super-Crit_Chance">Super-Crit Chance</a></li></ul>
+<li>+10% <a href="system-page.html#goo">Goo</a></li>
+<li>+1% <a href="system-page.html#super-crit-chance">Super-Crit Chance</a></li></ul>
 </td></tr></tbody></table>
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
@@ -264,7 +264,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -284,7 +284,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -311,7 +311,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

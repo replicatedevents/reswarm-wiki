@@ -40,12 +40,12 @@ Buzzy Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Stump Fie
 
 * Collects 18 [pollen](pollen.md) in 4 seconds
 * Makes 80 [honey](honey.md) in 4 seconds.
-* +100% [energy](energy.md), +8 [gather amount](stats.md#Gather_Amount), -25% [movespeed](stats.md#Speed).
+* +100% [energy](energy.md), +8 [gather amount](stats.md#gather-amount), -25% [movespeed](stats.md#speed).
 * 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.1 [Capacity](capacity.md).
 
 ### Abilities
 
-* <img alt="Blue Blast" src="img/Blue_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast](ability-tokens.md#Bomb)** Collects 10 pollen from 13 surrounding blue [Flowers](flowers.md) (+10% pollen per lvl). Combine with other bombs to increase power.
+* <img alt="Blue Blast" src="img/Blue_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Blast](ability-tokens.md#blast)** Collects 10 pollen from 13 surrounding blue [Flowers](flowers.md) (+10% pollen per lvl). Combine with other bombs to increase power.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
@@ -375,23 +375,23 @@ Buzzy Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Stump Fie
 </td><td>Base Probability
 </td><td>Probability of getting a particular rare bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>10%
 </td><td>1.11111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>64.9%
 </td><td>7.21111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -401,7 +401,7 @@ Buzzy Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Stump Fie
 </td></tr>
 </tbody></table>
 
-* 100% Obtainable from the [Buzzy Bee Eggs](egg.md#Bumble_Bee_Egg)
+* 100% Obtainable from the [Buzzy Bee Eggs](egg.md#buzzy-bee-egg)
 
 ## Stickers
 
@@ -421,8 +421,8 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 * Buzzy Bee has the same skin color as the [Cobalt Captain Bee](cobalt-captain-bee.md).
 * Buzzy Bee is the blue counterpart of the [Scamp Bee](scamp-bee.md).
-* Defeated [Rhino Beetles](rhino-beetle.md) will sometimes drop [Buzzy Bee Eggs](egg.md#Bumble_Bee_Egg).
-* A [special jelly](royal-serum.md#Royal_Jelly_Variants) that changes a bee into a Buzzy Bee could have been obtained from [Silly Bee](silly-bee.md) and the [code](codes.md), 'BeeDay2019' and 'Cubly' (expired).
+* Defeated [Rhino Beetles](rhino-beetle.md) will sometimes drop [Buzzy Bee Eggs](egg.md#buzzy-bee-egg).
+* A [special jelly](royal-serum.md#specific-bee-serum-variants) that changes a bee into a Buzzy Bee could have been obtained from [Silly Bee](silly-bee.md) and the [code](codes.md), 'BeeDay2019' and 'Cubly' (expired).
 * Buzzy Bee, [Timber Bee](timber-bee.md), and [Nectar Bee](nectar-bee.md) are named after their real-life counterparts.
 * Buzzy Bee, Cobalt Captain Bee, and [Jester Bee](jester-bee.md) are the only blue bees to like at least three fields.
 * Buzzy Bee is the slowest rare bee.

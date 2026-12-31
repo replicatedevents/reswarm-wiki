@@ -67,10 +67,10 @@ There is a [Royal Serum](royal-serum.md) token on the roof and a [Ticket](ticket
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>10 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
 </p>
 </td>
-<td>A rare and precious Port-O-Jar that boosts <a href="system-page.html#White_Pollen">white pollen</a>.
+<td>A rare and precious Port-O-Jar that boosts <a href="system-page.html#white-pollen">white pollen</a>.
 <ul><li>+6,000,000 Capacity.</li>
-<li>+250% <a href="system-page.html#Convert_Rate">Convert Rate</a>.</li>
-<li>+10% <a href="system-page.html#Instant_Conversion">Instant Conversion</a>.</li>
+<li>+250% <a href="system-page.html#convert-rate">Convert Rate</a>.</li>
+<li>+10% <a href="system-page.html#instant-conversion">Instant Conversion</a>.</li>
 <li>+50% White Pollen.</li>
 <li>x1.25 Convert Rate at Hive.</li></ul>
 </td></tr></tbody></table>
@@ -95,10 +95,10 @@ There is a [Royal Serum](royal-serum.md) token on the roof and a [Ticket](ticket
 </p>
 </td>
 <td>A veiled hat only worn by real-deal beekeepers.
-<ul><li>+20% <a href="system-page.html#Pollen">Pollen</a>.</li>
+<ul><li>+20% <a href="system-page.html#pollen">Pollen</a>.</li>
 <li>+20% Bee Gather Pollen.</li>
-<li>+10% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>.</li>
-<li>+25% <a href="system-page.html#Defense">Defense</a>.</li></ul>
+<li>+10% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a>.</li>
+<li>+25% <a href="system-page.html#defense">Defense</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Grand Explorer's Pack" data-image-key="Mondo_Belt_Bag.png" data-image-name="Mondo Belt Bag.png" data-relevant="1" height="80" src="img/Mondo_Belt_Bag.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="grand-explorer-s-pack.html">Grand Explorer's Pack</a></div>
@@ -112,10 +112,10 @@ There is a [Royal Serum](royal-serum.md) token on the roof and a [Ticket](ticket
 </td>
 <td>A highly-embelished [sic] Satchel imported from a far away land.
 <ul><li>+100,000 Capacity.</li>
-<li>+50 <a href="system-page.html#Convert_Amount">Convert Amount</a>.</li>
-<li>+75% <a href="system-page.html#Loot_Luck">Loot Luck</a>.</li>
-<li>+10% <a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>.</li>
-<li>+1 <a href="system-page.html#Colorless_Attack">Colorless Bee Attack</a>.</li></ul>
+<li>+50 <a href="system-page.html#convert-amount">Convert Amount</a>.</li>
+<li>+75% <a href="system-page.html#loot-luck">Loot Luck</a>.</li>
+<li>+10% <a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>.</li>
+<li>+1 <a href="system-page.html#colorless-attack">Colorless Bee Attack</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Grand Explorer's Striders" data-image-key="Beekeeper%27s_Boots.png" data-image-name="Beekeeper's Boots.png" data-relevant="1" height="80" src="img/Beekeeper's_Boots.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="grand-explorer-s-striders.html">Grand Explorer's Striders</a></div>
@@ -127,11 +127,11 @@ There is a [Royal Serum](royal-serum.md) token on the roof and a [Ticket](ticket
 </p>
 </td>
 <td>Practical and stylish boots that aid in the beekeeping process.
-<ul><li>+25% <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>.</li>
-<li>+6 <a href="system-page.html#Movespeed">Player Movespeed</a>.</li>
-<li>+20 <a href="system-page.html#Jump_Power">Jump Power</a>.</li>
+<ul><li>+25% <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>.</li>
+<li>+6 <a href="system-page.html#movespeed">Player Movespeed</a>.</li>
+<li>+20 <a href="system-page.html#jump-power">Jump Power</a>.</li>
 <li>+10 <a href="movement-collection.html">Movement Collection</a>.</li>
-<li>+1 <a href="system-page.html#Bee_Attack">Bee Attack</a>.</li></ul>
+<li>+1 <a href="system-page.html#bee-attack">Bee Attack</a>.</li></ul>
 </td></tr></tbody></table>
 
 ### Other
@@ -209,6 +209,6 @@ There is a [Royal Serum](royal-serum.md) token on the roof and a [Ticket](ticket
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

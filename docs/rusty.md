@@ -86,4 +86,4 @@ Rusty has a similar appearance to [Barnaby](barnaby.md) and [Hazel](hazel.md): y
 
 * Rusty is one of the four bears in the [10 Bee Area](valor-bee-gate.md), the others being [Professor Buck](professor-buck.md), [Madame Velvet](madame-velvet.md), and [Tunnel Bear](tunnel-bear.md).
 * This bear, Barnaby, Hazel, and [Shadow Bear](shadow-bear.md) are the only bears without a function whatsoever.
-* Behind Rusty, there is a [maze](mazes.md#Pro_Shop_Maze) that contains a [royal serum](royal-serum.md) token, sunflower seed token, and has the ability to host [hidden stickers](sticker.md#Hidden_Stickers).
+* Behind Rusty, there is a [maze](mazes.md#pro-shop-maze) that contains a [royal serum](royal-serum.md) token, sunflower seed token, and has the ability to host [hidden stickers](sticker.md#hidden-stickers).

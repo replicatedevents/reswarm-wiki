@@ -93,9 +93,9 @@ There's a store in the Blue HQ that sells nine items. To open the store, press E
 </td>
 <td>A Port-O-Jar dipped in shiney <i>[sic]</i> blue paint.
 <ul><li>+400,000 Capacity.</li>
-<li>+150% <a href="system-page.html#Convert_Rate">Convert Rate</a>.</li>
+<li>+150% <a href="system-page.html#convert-rate">Convert Rate</a>.</li>
 <li>+10% Blue Bee Convert Rate.</li>
-<li>+10% <a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a>.</li>
+<li>+10% <a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a>.</li>
 <li>+10% Blue Pollen.</li></ul>
 </td></tr></tbody></table>
 
@@ -122,11 +122,11 @@ There's a store in the Blue HQ that sells nine items. To open the store, press E
 <td>Harness the power of the sea to enhance your Blue pollen gathering.
 <ul><li>x1.5 Blue Pollen.</li>
 <li>+15% Instant Blue Conversion.</li>
-<li>x1.5 <a href="system-page.html#Capacity_Multiplier">Capacity</a>.</li>
-<li>x2 <a href="system-page.html#Pollen_From_Bubbles">Bubble Pollen</a>.</li>
-<li>+30% <a href="system-page.html#Defense">Defense</a>.</li>
-<li>+15% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>.</li>
-<li><a href="passive-abilities.html#Bubble_Bombs">+Passive: Foam Burst</a>.</li></ul>
+<li>x1.5 <a href="system-page.html#capacity-multiplier">Capacity</a>.</li>
+<li>x2 <a href="system-page.html">Bubble Pollen</a>.</li>
+<li>+30% <a href="system-page.html#defense">Defense</a>.</li>
+<li>+15% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a>.</li>
+<li><a href="passive-abilities.html#foam-burst">+Passive: Foam Burst</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Azure Pauldron" data-image-key="Blue_Guard.png" data-image-name="Blue Guard.png" data-relevant="1" height="80" src="img/Blue_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="azure-pauldron.html">Azure Pauldron</a>
@@ -140,9 +140,9 @@ There's a store in the Blue HQ that sells nine items. To open the store, press E
 <td>A durable pad worn on the right shoulder of Blue Beekeepers.
 <ul><li>[Right Shoulder]</li>
 <li>+25,000 Capacity.</li>
-<li>+15% <a href="system-page.html#Blue_Pollen">Blue Pollen</a>.</li>
-<li>+5% <a href="system-page.html#Defense">Defense</a>.</li>
-<li>+1 <a href="system-page.html#Blue_Attack">Blue Bee Attack</a>.</li></ul>
+<li>+15% <a href="system-page.html#blue-pollen">Blue Pollen</a>.</li>
+<li>+5% <a href="system-page.html#defense">Defense</a>.</li>
+<li>+1 <a href="system-page.html#blue-attack">Blue Bee Attack</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Royal Azure Pauldron" data-image-key="Elite_Blue_Guard.png" data-image-name="Elite Blue Guard.png" data-relevant="1" height="80" src="img/Elite_Blue_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="royal-azure-pauldron.html">Royal Azure Pauldron</a></div>
@@ -159,7 +159,7 @@ There's a store in the Blue HQ that sells nine items. To open the store, press E
 <li>+75,000 Capacity.</li>
 <li>+25% Blue Pollen.</li>
 <li>+7% Defense.</li>
-<li>+50% <a href="system-page.html#Critical_Power">Critical Power</a>.</li>
+<li>+50% <a href="system-page.html#critical-power">Critical Power</a>.</li>
 <li>+1 Blue Bee Attack.</li></ul>
 </td></tr>
 <tr>
@@ -228,7 +228,7 @@ There's a store in the Blue HQ that sells nine items. To open the store, press E
 ## Music
 
 
-The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Mountain Top Shop](mountain-top-shop.md), [Badge Bearer's Guild](badge-bearer-s-guild.md), Blue HQ, [Red HQ](red-hq.md), [Petal Shop](petal-shop.md), [Hive Hub](hive-hub.md), and in the [Blue Maze](mazes.md#Blue_Maze).
+The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Mountain Top Shop](mountain-top-shop.md), [Badge Bearer's Guild](badge-bearer-s-guild.md), Blue HQ, [Red HQ](red-hq.md), [Petal Shop](petal-shop.md), [Hive Hub](hive-hub.md), and in the [Blue Maze](mazes.md#blue-maze).
 
 ## Trivia
 
@@ -280,6 +280,6 @@ The [music](music.md) here is "Vendor", which also plays inside the [Barnaby's S
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

@@ -116,8 +116,8 @@ to<br/>
 <tr>
 <td style="text-align:center;">Rare (Silver)
 </td>
-<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a><br/>
-<p><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a><br/>
+<p><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 Crafting Materials
 </p>
 </td>
@@ -138,8 +138,8 @@ to<br/>
 <tr>
 <td style="text-align:center;">Epic (Gold)
 </td>
-<td><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a><br/>
-<p><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<td><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a><br/>
+<p><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 Crafting Materials
 </p>
 </td>
@@ -160,8 +160,8 @@ to<br/>
 <tr>
 <td style="text-align:center;">Legendary (Teal)
 </td>
-<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a><br/>
-<p><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a><br/>
+<p><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 Crafting Materials
 </p>
 </td>
@@ -207,7 +207,7 @@ to<br/>
 </td>
 <td><img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 <p><img alt="Moon Cake" height="35" src="img/Moon_Charm.png" width="35"/><a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a><br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/><a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberry</span></a>
 </p>
 </td>
@@ -228,8 +228,8 @@ to<br/>
 <tr>
 <td style="text-align:center;">Supreme (Luminescent Green)
 </td>
-<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a><br/>
-<p><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<td><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a><br/>
+<p><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 Crafting Materials
 </p>
 </td>
@@ -272,8 +272,8 @@ to<br/>
 <tr>
 <td style="text-align:center;">Festive (White and Red Stripes)
 </td>
-<td><img alt="Jolly Cheer" height="35" src="img/Festive_Blessing.png" width="35"/><a href="ability-tokens.html#Festive_Blessing"><span class="color-template color-template-festive-blessing color-template-background-clip">Jolly Cheer</span></a><br/>
-<p><img alt="Beesmas Cheer" height="35" src="img/Beesmas_Cheer.png" width="35"/><a href="ability-tokens.html#Beesmas_Cheer"><span class="color-template color-template-beesmas-cheer color-template-background-clip">Beesmas Cheer</span></a><br/>
+<td><img alt="Jolly Cheer" height="35" src="img/Festive_Blessing.png" width="35"/><a href="ability-tokens.html#jolly-cheer"><span class="color-template color-template-festive-blessing color-template-background-clip">Jolly Cheer</span></a><br/>
+<p><img alt="Beesmas Cheer" height="35" src="img/Beesmas_Cheer.png" width="35"/><a href="ability-tokens.html#beesmas-cheer"><span class="color-template color-template-beesmas-cheer color-template-background-clip">Beesmas Cheer</span></a><br/>
 <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/><a href="snowflake.html"><span class="color-template color-template-snowflake color-template-background-clip">Snowflakes</span></a><br/>
 <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/><a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
@@ -297,15 +297,15 @@ to<br/>
 <tr>
 <td style="text-align:center;">Sticker Sprout (Rainbow)
 </td>
-<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a><br/>
-<p><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a><br/>
-<img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a><br/>
-<img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a><br/>
-<img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a><br/>
+<td><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a><br/>
+<p><img alt="Blessed Silver Egg" height="35" src="img/Gifted_Silver_Egg.png" width="35"/><a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a><br/>
+<img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a><br/>
+<img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a><br/>
+<img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a><br/>
 <img alt="Stickers" height="35" src="img/Stickers.png" width="35"/> <a href="sticker.html">Stickers</a><br/>
 <img alt="Resins" height="35" src="img/Waxes.png" width="35"/> <a href="resins.html">Resins</a><br/>
 <img alt="Sticker Stash" height="35" src="img/Sticker_Planter.png" width="35"/><a href="sticker-stash.html"><span class="color-template color-template-sticker-planter color-template-background-clip">Sticker Stashs</span></a><br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 Crafting Materials
 </p>
 </td>
@@ -329,17 +329,17 @@ Crafting Materials
 * Various items, abilities, and equipment can boost player movespeed, helping to collect tokens more efficiently before they despawn.
   * Using [Sunflower Oils](sunflower-oil.md) grants 1.2x player movespeed.
   * Equipping the [Swifty Pauldron](swifty-pauldron.md) grants 1.1x player movespeed.
-  * Having [haste](buffs-debuffs.md#From_Ability_Tokens) can increase the player's [movespeed](system-page.md#Movespeed) up to 2x.
-    * [Swiftness producing bees](ability-tokens.md#Haste) are the primary source of this buff.
+  * Having [haste](buffs-debuffs.md#from-ability-tokens) can increase the player's [movespeed](system-page.md#movespeed) up to 2x.
+    * [Swiftness producing bees](ability-tokens.md#swiftness) are the primary source of this buff.
     * The Honey, Sweet, Strawberry, and Blueberry [Dispensers](dispensers.md) give 5 stacks of Swiftness.
     * The [Royal Serum Dispenser](royal-serum-dispenser.md) gives 10 stacks of Swiftness.
-  * If the player and has either the [Tropical Sneakers](tropical-sneakers.md) or the [Jelly Sneakers](jelly-sneakers.md) equipped, they can have a coconut fall on them and grant the player a short burst of [Coconut Rush Surge](passive-abilities.md#Coconut_Haste).
-  * [Cub Bee's](cub-bee.md) [Bear Suit](ability-tokens.md#Bear_Morph) [ability](ability-tokens.md) can significantly increase player movespeed as well.
+  * If the player and has either the [Tropical Sneakers](tropical-sneakers.md) or the [Jelly Sneakers](jelly-sneakers.md) equipped, they can have a coconut fall on them and grant the player a short burst of [Coconut Rush Surge](passive-abilities.md#coconut-rush).
+  * [Cub Bee's](cub-bee.md) [Bear Suit](ability-tokens.md#bear-suit) [ability](ability-tokens.md) can significantly increase player movespeed as well.
   * The Free Royal Serum Dispenser gives a stack of Swiftness+.
 * [Polliwog Bee](polliwog-bee.md) and the [Boxes-O-Frogs](box-o-frogs.md) can summon [frogs](frog.md) that collect sprout tokens.
-* The [Star Blade](passive-abilities.md#Star_Saw) can collect massive amounts of sprout tokens.
-* [Gale Bee's](gale-bee.md) [Whirlwind](ability-tokens.md#Tornado) can also collect massive amounts of sprout tokens.
-* [Cub Buddies](cub-buddy.md#Skins) can also collect sprout tokens.
+* The [Star Blade](passive-abilities.md#star-blade) can collect massive amounts of sprout tokens.
+* [Gale Bee's](gale-bee.md) [Whirlwind](ability-tokens.md#whirlwind) can also collect massive amounts of sprout tokens.
+* [Cub Buddies](cub-buddy.md#skins) can also collect sprout tokens.
 * For Sticker Sprouts in particular, try to stick to one spot, and collect whatever loot spawns close to you. Loot that spawns too far from you will almost certainly be picked up by another player before you reach it, so stick to whatever's in reach.
 
 ## Gallery
@@ -376,7 +376,7 @@ Onett is able to plant sprouts server-wide throughout the game. Some of them hav
 
 ## Trivia
 
-* If a [Jolly Bean](jolly-bean.md) is planted by a player, the [Jolly Cheer](ability-tokens.md#Festive_Blessing) and [Beesmas Cheer](ability-tokens.md#Beesmas_Cheer) buffs are only obtainable by the player that planted it.
+* If a [Jolly Bean](jolly-bean.md) is planted by a player, the [Jolly Cheer](ability-tokens.md#jolly-cheer) and [Beesmas Cheer](ability-tokens.md#beesmas-cheer) buffs are only obtainable by the player that planted it.
   * If the sprout is planted by Onett, anyone can collect the tokens.
 * Jelly Sprouts are the only sprouts that are translucent.
 * Most sprout notifications are displayed in gold, but a few have unique displays:
@@ -389,7 +389,7 @@ Onett is able to plant sprouts server-wide throughout the game. Some of them hav
 * The Supreme Sprout previously required half the [pollen](pollen.md) that a Legendary Sprout would need. It now requires 50% more pollen than a Legendary Sprout.
 * Since the 2019-23-12 update, Onett has been able to plant sprouts server-wide throughout the game. They can be planted under unique names.
 * Supreme Sprouts were formerly named "Mythical Sprouts" before the 2019-12-23 update.
-* If the player turned in [Stick Bug's Egg Hunt 2019 Quest](stick-bug.md#Egg_Hunt_2019_Quest), Stick Bug spawned an Epic, Legendary, and a Supreme Sprout.
+* If the player turned in [Stick Bug's Egg Hunt 2019 Quest](stick-bug.md), Stick Bug spawned an Epic, Legendary, and a Supreme Sprout.
 * The "[Special Sprout Summoner](special-sprout-summoner.md)" was formerly called "Sprout Summoner", and it would plant any type of sprout randomly except for Debug, Festive and Sticker Sprouts.
 * The Debug Sprout is the only sprout that does not drop honey tokens.
 * If a sprout spawns before a player joins the server, the sprout and the sprout's pollen counter will be invisible to that player, however it can still be popped by the player.

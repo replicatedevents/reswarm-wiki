@@ -29,7 +29,7 @@ Feed these to bees for bond, or to change them.
 <a class="wiki-card" href="moon-cake.html"><img src="img/Moon_Charm.png" alt="" loading="lazy"><span>Moon Cake</span></a>
 <a class="wiki-card" href="glowberry.html"><img src="img/Neonberry.png" alt="" loading="lazy"><span>Glowberry</span></a>
 <a class="wiki-card" href="gingerbread-cub.html"><img src="img/Gingerbread_Bear.png" alt="" loading="lazy"><span>Gingerbread Cub</span></a>
-<a class="wiki-card" href="aged-gingerbread-bear.html"><img src="img/Aged_Gingerbread_Bear.png" alt="" loading="lazy"><span>Aged Gingerbread Bear</span></a>
+<a class="wiki-card" href="aged-gingerbread-cub.html"><img src="img/Aged_Gingerbread_Bear.png" alt="" loading="lazy"><span>Aged Gingerbread Cub</span></a>
 <a class="wiki-card" href="mutation-sweet.html"><img src="img/Atomic_Treat.png" alt="" loading="lazy"><span>Mutation Sweet</span></a>
 <a class="wiki-card" href="gathering-mutation-sweet.html"><img src="img/Gathering_Atomic_Treat.png" alt="" loading="lazy"><span>Gathering Mutation Sweet</span></a>
 <a class="wiki-card" href="energy-mutation-sweet.html"><img src="img/Energized_Atomic_Treat.png" alt="" loading="lazy"><span>Energy Mutation Sweet</span></a>

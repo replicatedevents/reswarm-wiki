@@ -31,7 +31,7 @@ It is called the Petal Shop because of the giant petals draped across the back w
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/><span style="border-bottom:1px dotted;" title="1,500,000,000">1.5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Spirit Petal" height="25" src="img/Spirit_Petal.png" width="25"/>1 <a href="spirit-petal.html"><span class="color-template color-template-spirit-petal color-template-background-clip">Spirit Petal</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>25 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 <img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>75 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </p>
@@ -42,21 +42,21 @@ It is called the Petal Shop because of the giant petals draped across the back w
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Blossom Weaver's Sash" data-image-key="Petal_Belt.png" data-image-name="Petal Belt.png" data-relevant="1" height="80" src="img/Petal_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="blossom-weaver-s-sash.html">Blossom Weaver's Sash</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/><span style="border-bottom:1px dotted;" title="15,000,000,000">15B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>25 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>25 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>50 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>100 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
 <img alt="Spirit Petal" height="25" src="img/Spirit_Petal.png" width="25"/>1 <a href="spirit-petal.html"><span class="color-template color-template-spirit-petal color-template-background-clip">Spirit Petal</span></a>
 </p>
 </td>
 <td>Drape these petals about your waist to harness unlimited flower power.
-<ul><li>+250,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a>.</li>
+<ul><li>+250,000 <a href="system-page.html#capacity-multiplier">Capacity</a>.</li>
 <li>+50% Capacity.</li>
-<li>+100 <a href="system-page.html#Convert_Amount">Convert Amount</a>.</li>
+<li>+100 <a href="system-page.html#convert-amount">Convert Amount</a>.</li>
 <li>+100% <a href="loot-luck.html">Loot Luck</a>.</li>
-<li>+75% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a>.</li>
-<li>+25% <a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a>.</li>
-<li>+1 <a href="system-page.html#Colorless_Attack">Colorless Bee Attack</a>.</li>
-<li><a href="passive-abilities.html#Petal_Storm">+Passive: Petal Barrage</a>.</li></ul>
+<li>+75% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a>.</li>
+<li>+25% <a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a>.</li>
+<li>+1 <a href="system-page.html#colorless-attack">Colorless Bee Attack</a>.</li>
+<li><a href="passive-abilities.html#petal-barrage">+Passive: Petal Barrage</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center"><img alt="Petal Pedestal" src="img/Petal_Planter.png" width="60"/></figure><div style="text-align: center;"><a href="petal-pedestal.html"><span class="color-template color-template-petal-planter color-template-background-clip">Petal Pedestal</span></a></div>
@@ -81,7 +81,7 @@ Grants bonus <a href="candy-beans.html">Candy Beans</a>, <a href="field-dice.htm
 
 ## Trivia
 
-* The wall behind the Petal Shop is semi-transparent and can be walked through. Behind it, there's a corridor which leads to a [blessed serum](royal-serum.md#Star_Jelly) token that can be seen in the [Blue Maze](mazes.md#Blue_Maze), from where the jellybeans token is found. The token awards one blessed serum.
+* The wall behind the Petal Shop is semi-transparent and can be walked through. Behind it, there's a corridor which leads to a [blessed serum](royal-serum.md#blessed-serum) token that can be seen in the [Blue Maze](mazes.md#blue-maze), from where the jellybeans token is found. The token awards one blessed serum.
   * There used to be the Mysterious Figure in the place of the Blessed Serum.
 * Occasionally, rain from clouds in the [Pepper Patch](pepper-patch.md) may be visible in the Petal Shop.
   * The beam of a [sprout](sprout.md) can also be seen behind the semi-transparent wall.
@@ -128,5 +128,5 @@ Grants bonus <a href="candy-beans.html">Candy Beans</a>, <a href="field-dice.htm
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

@@ -53,13 +53,13 @@ The Stockings are located at the bottom of the hill where Ted stands, next to th
 <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>1 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jam</span></a> (~3.7%)<br/>
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>10 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> (~3.7%)<br/>
 Critter In A Stocking Sticker (~0.07%)<br/>
-<img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a> (~0.07%)<br/>
-<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> (~0.04%)<br/>
+<img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a> (~0.07%)<br/>
+<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> (~0.04%)<br/>
 <img alt="Dusk Bell" height="25" src="img/Night_Bell.png" width="25"/>1 <a href="dusk-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a> (~0.04%)<br/>
 <img alt="Box-O-Frogs" height="25" src="img/Box-O-Frogs.png" width="25"/>1 <a href="box-o-frogs.html"><span class="color-template color-template-box-o-frogs color-template-background-clip">Box-O-Frogs</span></a> (~0.02%)<br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (~0.004%)<br/>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>1 <a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (~0.004%)<br/>
 <img alt="Jolly Bean" height="25" src="img/Festive_Bean.png" width="25"/>1 <a href="jolly-bean.html"><span class="color-template color-template-festive-bean color-template-background-clip">Jolly Bean</span></a> (~0.001%)<br/>
-<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a> (~0.0004%)<br/>
+<img alt="Mythic Egg" height="25" src="img/Mythic_Egg.png" width="25"/>1 <a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a> (~0.0004%)<br/>
 <img alt="Blessing Sweet" height="25" src="img/Star_Treat.png" width="25"/>1 <a href="blessing-sweet.html"><span class="color-template color-template-star-treat color-template-background-clip">Blessing Sweet</span></a> (~4.0E-5%)<br/>
 </p>
 </td></tr></tbody></table>
@@ -68,5 +68,5 @@ Critter In A Stocking Sticker (~0.07%)<br/>
 
 * If the player attempts to use the Stockings before the player completed Ted's Beesmas quest, it will display text saying *"This mantle looks so barren without Stockings on the hooks..."*
 * Every time the player uses the Stockings, they can only get 1 of each item, excluding fruit drops and moon cakes.
-* Tokens spawned by the Stockings can be collected by a [Token Magnet](ability-tokens.md#Token_Link).
+* Tokens spawned by the Stockings can be collected by a [Token Magnet](ability-tokens.md#token-magnet).
 * [Loot Luck](loot-luck.md) does not affect the Stocking drops.

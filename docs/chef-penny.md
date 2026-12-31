@@ -83,7 +83,7 @@ tags: ["NPC", "Bears", "Quest Giver"]
 
 He is the seventh quest bear to be accessed in the game, located halfway up the hill between the [Nectar Bee Gate](nectar-bee-gate.md) and the [Lionel Bee Gate](lionel-bee-gate.md) and above the Cactus Field.
 
-To reach Chef Penny, the player needs to go past the [Nectar Bee Gate](nectar-bee-gate.md), then go up the ramp that starts next to the [Pumpkin Patch](pumpkin-patch.md). Turn right, then follow the path between the snow/ice blocks. The player will eventually find him before turning left up to the Lionel Bee Gate. As another simpler shortcut, players can use the [Red Cannon](red-cannon.md) and a [Leaf Parachute](leaf-parachute.md)/[Hang Glider](hang-glider.md) to reach Chef Penny or if the player has enough [Jump Power](system-page.md#Jump_Power), they can jump off the tallest cactus in the [Cactus Field](cactus-field.md).
+To reach Chef Penny, the player needs to go past the [Nectar Bee Gate](nectar-bee-gate.md), then go up the ramp that starts next to the [Pumpkin Patch](pumpkin-patch.md). Turn right, then follow the path between the snow/ice blocks. The player will eventually find him before turning left up to the Lionel Bee Gate. As another simpler shortcut, players can use the [Red Cannon](red-cannon.md) and a [Leaf Parachute](leaf-parachute.md)/[Hang Glider](hang-glider.md) to reach Chef Penny or if the player has enough [Jump Power](system-page.md#jump-power), they can jump off the tallest cactus in the [Cactus Field](cactus-field.md).
 
 ## Quests
 
@@ -115,7 +115,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 1 <a href="werewolf.html">Werewolf</a>.</li></ul>
 </td>
 <td>125,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a>
 </p>
@@ -128,7 +128,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 12 <a href="scorpion.html">Scorpions</a>.</li></ul>
 </td>
 <td>160,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -141,7 +141,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 8 <a href="scorpion.html">Scorpions</a>.</li></ul>
 </td>
 <td>132,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -153,7 +153,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Collect 160,000 <a href="pollen.html">Pollen</a> from the <a href="pineapple-patch.html">Pineapple Patch</a>.</li></ul>
 </td>
 <td>120,000 Honey<br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -166,7 +166,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 8 <a href="mantis.html">Mantises</a>.</li></ul>
 </td>
 <td>132,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -180,7 +180,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 8 <a href="rhino-beetle.html">Rhino Beetles</a>.</li></ul>
 </td>
 <td>155,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -194,7 +194,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 6 <a href="ladybug.html">Ladybugs</a>.</li></ul>
 </td>
 <td>163,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -207,7 +207,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 2 <a href="werewolf.html">Werewolfs</a>.</li></ul>
 </td>
 <td>150,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a>
 </p>
@@ -233,7 +233,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 12 <a href="mantis.html">Mantises</a>.</li></ul>
 </td>
 <td>160,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -245,7 +245,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 3 <a href="spider.html">Spiders</a>.</li></ul>
 </td>
 <td>100,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a>
 </p>
@@ -260,7 +260,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Collect 40,000 <a href="pollen.html">Pollen</a> from the <a href="clover-field.html">Clover Field</a>.</li></ul>
 </td>
 <td>135,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -274,7 +274,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 1 <a href="spider.html">Spider</a>.</li></ul>
 </td>
 <td>230,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -287,7 +287,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 1 <a href="werewolf.html">Werewolf</a>.</li></ul>
 </td>
 <td>190,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -299,7 +299,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Collect 85,000 <a href="pollen.html">Pollen</a> from the <a href="pumpkin-patch.html">Pumpkin Patch</a>.</li></ul>
 </td>
 <td>85,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -328,7 +328,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Defeat 2 <a href="werewolf.html">Werewolves</a>.</li></ul>
 </td>
 <td>260,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 2x <a href="ticket.html">Ticket</a>
 </p>
@@ -340,7 +340,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <ul><li>Collect 430,000 <a href="pollen.html">Pollen</a> from the <a href="cactus-field.html">Cactus Field</a>.</li></ul>
 </td>
 <td>155,000 <a href="honey.html">Honey</a><br/>
-<p>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<p>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
 </p>
 </td></tr>
@@ -353,7 +353,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Catch 10 <a href="bloom.html">Cyan Bloom Petals</a>.</li>
 <li>Defeat 1 <a href="spider.html">Spider</a>.</li></ul>
 </td>
-<td>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<td>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>2 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a>
 </p>
@@ -366,7 +366,7 @@ Chef Penny has 20 different quests that he will randomly assign and can be compl
 <li>Catch 10 <a href="bloom.html">Pink Bloom Petals</a>.</li>
 <li>Defeat 4 <a href="rhino-beetle.html">Rhino Beetles</a>.</li></ul>
 </td>
-<td>1x <i><a href="buffs-debuffs.html#From_NPCs">Polar Power</a></i><br/>
+<td>1x <i><a href="buffs-debuffs.html#from-npcs">Polar Power</a></i><br/>
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a>
 </p>
@@ -523,10 +523,10 @@ Oh, there you are! The ovens [sic] been waiting. ...(chop)...(chop)... ...(sizzl
 ## Trivia
 
 * When Chef Penny spawns a sticker, the notification will read "Chef Penny has spawned something in the Pumpkin Patch".
-* There was a bug which prevented Chef Penny's [Quests](quests.md) counting towards the [Quest Badge](badges.md#Quest_Badge). This has now been fixed.
+* There was a bug which prevented Chef Penny's [Quests](quests.md) counting towards the [Quest Badge](badges.md#quest-badges). This has now been fixed.
 * He's the last bear with a list of endless repeating quests, the other two being [Honey Bear](honey-bear.md) and [Ted](ted.md).
 * Chef Penny uses the [Cartoony Animation Package](https://www.roblox.com/catalog/837018588/Cartoony-Animation-Package).
-* He's one of the two bears to give a unique ability ([Polar Power](buffs-debuffs.md#From_NPCs)) after every quest, the other being [Professor Buck](professor-buck.md), who gives the Science Enhancement.
+* He's one of the two bears to give a unique ability ([Polar Power](buffs-debuffs.md#from-npcs)) after every quest, the other being [Professor Buck](professor-buck.md), who gives the Science Enhancement.
 * He is one of the only 3 bears to give repeating quests. He, [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Nectar Bee (NPC)](nectar-bee-npc.md), [Honey Bear](honey-bear.md), and [Ted](ted.md) are the only quest givers to give repeating quests
   * He, Blessed Cobalt Captain Bee, Blessed Crimson Captain Bee, and Nectar Bee (NPC) are the only [Quest Givers](quest-givers.md) that give repeating quests without a cooldown.
 * His quest "Thick Smoothie" is the only mention of a smoothie in a game other than the [Mega Smoothie](mega-smoothie.md).

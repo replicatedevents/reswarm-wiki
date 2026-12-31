@@ -52,7 +52,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+25% <a href="system-page.html#Red_Pollen">Red Pollen</a><br/>
+<td>+25% <a href="system-page.html#red-pollen">Red Pollen</a><br/>
 <p>Increases by 12.5% per stack
 </p>
 </td>
@@ -63,7 +63,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+25% <a href="system-page.html#Blue_Pollen">Blue Pollen</a><br/>
+<td>+25% <a href="system-page.html#blue-pollen">Blue Pollen</a><br/>
 <p>Increases by 12.5% per stack
 </p>
 </td>
@@ -74,7 +74,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+25% <a href="system-page.html#White_Pollen">White Pollen</a><br/>
+<td>+25% <a href="system-page.html#white-pollen">White Pollen</a><br/>
 <p>Increases by 12.5% per stack
 </p>
 </td>
@@ -85,7 +85,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+3% <a href="system-page.html#Critical_Chance">Critical Chance</a><br/>
+<td>+3% <a href="system-page.html#critical-chance">Critical Chance</a><br/>
 <p>Increases by 1% per stack
 </p>
 </td>
@@ -107,7 +107,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+25% <a href="system-page.html#Bomb_Pollen">Blast Pollen</a><br/>
+<td>+25% <a href="system-page.html#blast-pollen">Blast Pollen</a><br/>
 <p>Increases by 12.5% per stack
 </p>
 </td>
@@ -118,7 +118,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+25% <a href="system-page.html#Instant_Bomb_Conversion">Instant Blast Conversion</a><br/>
+<td>+25% <a href="system-page.html#instant-blast-conversion">Instant Blast Conversion</a><br/>
 <p>Increases by 5% per stack
 </p>
 </td>
@@ -151,7 +151,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+10% <a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a><br/>
+<td>+10% <a href="system-page.html#instant-red-conversion">Instant Red Conversion</a><br/>
 <p>Increases by 2.5% per stack
 </p>
 </td>
@@ -162,7 +162,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+10% <a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a><br/>
+<td>+10% <a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a><br/>
 <p>Increases by 2.5% per stack
 </p>
 </td>
@@ -173,7 +173,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+10% <a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a><br/>
+<td>+10% <a href="system-page.html#instant-white-conversion">Instant White Conversion</a><br/>
 <p>Increases by 2.5% per stack
 </p>
 </td>
@@ -206,7 +206,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>-30% <a href="stats.html#Speed">Bee Movespeed</a>
+<td>-30% <a href="stats.html#speed">Bee Movespeed</a>
 </td>
 <td>~0.02%
 </td></tr>
@@ -215,7 +215,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td>+100% <a href="system-page.html#Convert_Rate">Convert Rate</a>, +10% White Pollen, +10% Red Pollen and +10% Blue Pollen
+<td>+100% <a href="system-page.html#convert-rate">Convert Rate</a>, +10% White Pollen, +10% Red Pollen and +10% Blue Pollen
 </td>
 <td>N/A (To get this bonus, the player must let another player take a dropped Candy Bean that the player used)
 <p>The length of this boost depends on the amount of candy beans another player has picked up, eventually capping out at 30 minutes.
@@ -228,9 +228,9 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 * A common reward from [M0U23 Challenge](m0u23-challenge.md).
 * As a reward from [Memory Match](memory-match.md).
 * As a Stack Reward for adding the following [stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):
-  * [Standing Bean Bug Sticker](sticker.md#Sticker_Index) grants 5 Candy Beans.
-  * [Baseball Swing Sticker](sticker.md#Sticker_Index) grants 5 Candy Beans.
-  * [Colorful Buttons Sticker](sticker.md#Sticker_Index) grants 5 Candy Beans.
+  * [Standing Bean Bug Sticker](sticker.md#sticker-index) grants 5 Candy Beans.
+  * [Baseball Swing Sticker](sticker.md#sticker-index) grants 5 Candy Beans.
+  * [Colorful Buttons Sticker](sticker.md#sticker-index) grants 5 Candy Beans.
 
 ### Drops
 
@@ -266,7 +266,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 
 ### Tokens
 
-* Going into the [Blue Maze](mazes.md#Blue_Maze) next to the [Ticket Tent](ticket-tent.md). Taking the path to the right will lead to a candy bean token.
+* Going into the [Blue Maze](mazes.md#blue-maze) next to the [Ticket Tent](ticket-tent.md). Taking the path to the right will lead to a candy bean token.
 * Going into the [Coconut Cave](coconut-cave.md) on top of the [Coconut Dispenser](coconut-dispenser.md) there will be a hole, Going through the hole has candy beans and others.
 
 ## Trivia
@@ -274,7 +274,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 * [Bean Bugs](bean-bug.md) are passive mobs that spawn in random fields. They scatter candy bean tokens around their current field. They are the second and only other way of getting candy bean tokens.
 * When picking up a candy bean item token (the consumable), it said "You found a Candy Beans!" instead of "You found Candy Beans!" or "You found a Candy Bean!". This was an error, fixed at an unknown date.
 * The Merigold Candy Bean is misspelled throughout the game. The correct spelling should be 'Marigold'.
-* The hearts in the Candy Bean Sharing Bonus buff are similar to the heart of the [Cuddle ability token](ability-tokens.md#Baby_Love), but they are not blushing.
+* The hearts in the Candy Bean Sharing Bonus buff are similar to the heart of the [Cuddle ability token](ability-tokens.md#cuddle), but they are not blushing.
 * Rarer candy beans emit sparkles when being thrown into a field, and the token will also emit a sparkle effect.
 * Prior to the 2019-09-28 update, Candy Beans did not have a maximum capacity and players could obtain them in an unlimited amount.
 * If the player donates any number of Candy Beans for the first time to the [Wind Shrine](wind-shrine.md), it gives back 7 Candy Beans.
@@ -303,7 +303,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <strong class="mw-selflink selflink">Candy Beans</strong> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <strong class="mw-selflink selflink">Candy Beans</strong> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -323,7 +323,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -350,7 +350,7 @@ All candy bean types stack up to 3 times, except for Spoiled Candy Bean, which o
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

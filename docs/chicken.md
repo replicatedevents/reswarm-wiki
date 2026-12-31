@@ -33,7 +33,7 @@ tags: ["NPC", "Quest Giver"]
 </table>
 </td></tr></tbody></table>
 
-*This is the quest-giver Onett. To see the developer page of Onett, click here.*
+*This is the quest giver Chicken. To see the developer page of Onett, click here.*
 
 **Chicken** is a quest giver located past the [Bear Gate](bear-gate.md). He gives out a series of five challenging [quests](quests.md). The rewards for the last quest include a [Blessing Sweet](blessing-sweet.md). His quests require the player to complete different tasks, requesting the player to collect 3,673,750,000 [pollen](pollen.md), 136,000,000 [goo](goo.md), 153,000 [tokens](ability-tokens.md), and to defeat 940 [mobs](mobs.md) throughout all of his Star Journey quests.
 
@@ -60,7 +60,7 @@ Chicken currently has 5 quests.
 <li>Collect 1,000,000 <a href="goo.html">Goo</a> from White Flowers.</li>
 <li>Collect 2,500 Swiftness Tokens.</li>
 <li>Collect 100 Honey Tokens.</li>
-<li>Defeat 10 <a href="ants.html#Giant_Ant">Giant Ants</a>.</li>
+<li>Defeat 10 <a href="ants.html#giant-ants">Giant Ants</a>.</li>
 <li>Defeat 5 <a href="werewolf.html">Werewolves</a>.</li></ul>
 </td>
 <td>5,000,000 <a href="honey.html">Honey</a><br/>
@@ -79,10 +79,10 @@ Chicken currently has 5 quests.
 <li>Collect 12,500,000 Pollen from the <a href="strawberry-field.html">Strawberry Field</a>.</li>
 <li>Collect 6,250,000 Pollen from the <a href="mushroom-field.html">Mushroom Field</a>.</li>
 <li>Collect 5,000,000 <a href="goo.html">Goo</a> from Red Flowers.</li>
-<li>Collect 5,000 <a href="ability-tokens.html#Boost">Red Bloom</a> Tokens.</li>
+<li>Collect 5,000 <a href="ability-tokens.html#boost">Red Bloom</a> Tokens.</li>
 <li>Collect 150 <a href="strawberry.html">Strawberry</a> Tokens.</li>
 <li>Collect 500 Honey Tokens.</li>
-<li>Defeat 100 <a href="ants.html#Fire_Ant">Fire Ants</a>.</li>
+<li>Defeat 100 <a href="ants.html#fire-ants">Fire Ants</a>.</li>
 <li>Defeat 100 <a href="ladybug.html">Ladybugs</a>.</li>
 <li>Use the <a href="red-teleporter.html">Red Portal</a> 10 Times.</li>
 <li>Use the <a href="red-field-booster.html">Red Field Booster</a> 5 Times.</li></ul>
@@ -105,7 +105,7 @@ Chicken currently has 5 quests.
 <li>Collect 7,500 Blue Bloom Tokens.</li>
 <li>Collect 250 <a href="blueberry.html">Blueberry</a> Tokens.</li>
 <li>Collect 1,000 Honey Tokens.</li>
-<li>Defeat 200 <a href="ants.html#Flying_Ant">Flying Ants</a>.</li>
+<li>Defeat 200 <a href="ants.html#flying-ants">Flying Ants</a>.</li>
 <li>Defeat 200 <a href="rhino-beetle.html">Rhino Beetles</a>.</li>
 <li>Defeat 1 <a href="king-beetle.html">King Beetle</a>.</li>
 <li>Use the <a href="blue-teleporter.html">Blue Portal</a> 20 Times.</li>
@@ -128,7 +128,7 @@ Chicken currently has 5 quests.
 <li>Collect 5,000 Keen Eye Tokens.</li>
 <li>Collect 5,000 Token Magnets.</li>
 <li>Collect 5,000 Honey Tokens.</li>
-<li>Defeat 150 <a href="ants.html#Army_Ant">Army Ants</a>.</li>
+<li>Defeat 150 <a href="ants.html#army-ants">Army Ants</a>.</li>
 <li>Defeat 30 <a href="mantis.html">Mantises</a>.</li>
 <li>Defeat 30 <a href="scorpion.html">Scorpions</a>.</li>
 <li>Defeat 3 <a href="king-beetle.html">King Beetles</a>.</li>
@@ -309,9 +309,9 @@ This was removed from the game.
 <li>Catch 1,000 <a href="bloom.html">Petals</a> in the <a href="mountain-top-field.html">Mountain Top Field</a>.</li>
 <li>Collect 10,000,000 <a href="pollen.html">Pollen</a> with <a href="buzzy-bee.html">Buzzy Bees</a>.</li>
 <li>Collect 12 Hours of Motivating <a href="nectar.html">Nectar</a>.</li>
-<li>Collect 250 Stacks of <a href="ability-tokens.html#Inspire">Rally</a>.</li>
-<li>Collect 250 <a href="ability-tokens.html#Baby_Love">Cuddle</a> Tokens.</li>
-<li>Collect 25 <a href="ability-tokens.html#Tabby_Love">Calico Pride</a> Tokens.</li>
+<li>Collect 250 Stacks of <a href="ability-tokens.html#rally">Rally</a>.</li>
+<li>Collect 250 <a href="ability-tokens.html#cuddle">Cuddle</a> Tokens.</li>
+<li>Collect 25 <a href="ability-tokens.html#calico-pride">Calico Pride</a> Tokens.</li>
 <li>Boost the Mountain Top Field 10 times.</li>
 <li>Defeat 3 <a href="giant-ant.html">Giant Ants</a>.</li>
 <li>Defeat 2 <a href="king-beetle.html">King Beetles</a>.</li>
@@ -320,9 +320,9 @@ This was removed from the game.
 </td>
 <td>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>500,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
+<img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
 <img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>1 <a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Garden</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a><br/>
 <img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a><br/>
 <img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>5 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
 Access to <a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
@@ -348,9 +348,9 @@ Access to <a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
 * He is the first and only robloxian-species [quest giver](quest-givers.md).
   * He and the Mysterious Figure are the only NPCs of the robloxian-species.
   * He is the only quest giver whose appearance changes during every event.
-* There is a [Statue of Onett](easter-eggs.md#Onett_Statue) on top of the 6th [hive](hive.md) (from Left to Right) with the [Honey Dipper](honey-dipper.md) and the [Port-O-Jar](port-o-jar.md) as a backpack, while the Chicken NPC has a [Grandmaster's Dipper](grandmaster-s-dipper.md), [Grandmaster's Backpack](grandmaster-s-backpack.md), [Grand Explorer's Pack](grand-explorer-s-pack.md), [Briar Pauldron](briar-pauldron.md), [Bramble Guard](bramble-guard.md), [Apiarist's Veil](apiarist-s-veil.md), and [Grand Explorer's Striders](grand-explorer-s-striders.md).
+* There is a [Statue of Onett](easter-eggs.md#onett-statue) on top of the 6th [hive](hive.md) (from Left to Right) with the [Honey Dipper](honey-dipper.md) and the [Port-O-Jar](port-o-jar.md) as a backpack, while the Chicken NPC has a [Grandmaster's Dipper](grandmaster-s-dipper.md), [Grandmaster's Backpack](grandmaster-s-backpack.md), [Grand Explorer's Pack](grand-explorer-s-pack.md), [Briar Pauldron](briar-pauldron.md), [Bramble Guard](bramble-guard.md), [Apiarist's Veil](apiarist-s-veil.md), and [Grand Explorer's Striders](grand-explorer-s-striders.md).
   * The pollen in the backpack of said statue is a [Code](codes.md).
-* Star Journey 1 was originally planned for players to collect 500 [haste tokens](ability-tokens.md#Haste), not 5,000. But because of a scripting error, the requirement was set to 5,000 haste tokens.
+* Star Journey 1 was originally planned for players to collect 500 [haste tokens](ability-tokens.md#swiftness), not 5,000. But because of a scripting error, the requirement was set to 5,000 haste tokens.
   * The requirement was later reduced to 2,500 haste tokens.
 * The total amount of [pollen](pollen.md) required to complete his quests is 3,673,750,000 pollen and the total amount of [Goo](goo.md) required to complete the quests is 136,000,000 goo.
 * The amount of pollen in Onett's backpack (32318) represents the date when [Re://:Swarm](re-swarm.md) was first released (on March 23, 2018).
@@ -369,7 +369,7 @@ Access to <a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
 * He is one of the two quest givers who did not give an Egg Hunt quest, the other being [Nectar Bee](nectar-bee-npc.md).
 * During the Egg Hunt 2020 Event, Chicken wore the Swarming Egg of the Hive, which given to players when they completed the egg hunt with [Leon](leon.md).
 * When you give Chicken a present in Beesmas 2020, the present you gave him includes a collection of Korean skin care products. The detail that states the products are specifically Korean refers to how Korean skin care products are generally very high-quality.
-* Onett the quest giver and the statue are the only NPCs with a bag.
+* Chicken the quest giver and the statue are the only NPCs with a bag.
 * During Beesmas 2020, there was a temporary glitch which allowed players to claim the Honeyday Event buff and other stuff from Chicken by talking to him (or rejoining the game) multiple times. This glitch was soon fixed after a shutdown.
 * Chicken and [Chef Penny](chef-penny.md) are the only NPCs whose interaction have been a requirement to complete a [quest](quests.md).
   * The player needs to talk to Chicken for [Miss Buttercup's](miss-buttercup.md) "⌛Waiting With Leon (5/6): And Miss Buttercup. Again" quest.

@@ -230,17 +230,17 @@ In addition to [Red Jam](red-jam.md) and [Honey](honey.md) for completing each q
 <tr>
 <td>25
 </td>
-<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
+<td><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </td></tr>
 <tr>
 <td>50
 </td>
-<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
+<td><img alt="Blessed Gold Egg" height="25" src="img/Gifted_Gold_Egg.png" width="25"/>1 <a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
 </td></tr>
 <tr>
 <td>64
 </td>
-<td><img alt="Basic Red Hive Skin" height="25" src="img/Basic_Red_Hive_Skin.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-red-hive-skin color-template-background-clip">Basic Red Hive Skin</span></a>
+<td><img alt="Basic Red Hive Skin" height="25" src="img/Basic_Red_Hive_Skin.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-basic-red-hive-skin color-template-background-clip">Basic Red Hive Skin</span></a>
 </td></tr>
 <tr>
 <td>75
@@ -250,7 +250,7 @@ In addition to [Red Jam](red-jam.md) and [Honey](honey.md) for completing each q
 <tr>
 <td>100
 </td>
-<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </td></tr>
 <tr>
 <td>111
@@ -287,17 +287,17 @@ In addition to [Red Jam](red-jam.md) and [Honey](honey.md) for completing each q
 <tr>
 <td>250
 </td>
-<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 <p>Access to the <img alt="Scorching Hot Scythe" height="35" src="img/Dark_Scythe.png" width="35"/> <a href="scorching-hot-scythe.html">Scorching Hot Scythe</a>
 </p>
 </td></tr>
 <tr>
 <td>500, 750, 1000
 </td>
-<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
+<td><img alt="Blessed Crystal Egg" height="25" src="img/Gifted_Diamond_Egg.png" width="25"/>1 <a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </td></tr></tbody></table>
 
-* If it isn't a milestone, the game checks if the current quest's rank is divisible by 25, and rewards a [Blessed Serum](royal-serum.md#Star_Jelly) if true.
+* If it isn't a milestone, the game checks if the current quest's rank is divisible by 25, and rewards a [Blessed Serum](royal-serum.md#blessed-serum) if true.
 * Else, the game checks if the current quest's rank is divisible by 5, and rewards an item picked from this table, where Q is the number of quests the player has completed plus 1. An item is also rewarded at a 5% probability for any other quest.
 
 <table class="article-table mw-collapsible mw-collapsed">

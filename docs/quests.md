@@ -9,7 +9,7 @@ tags: ["Mechanics"]
 
 
 
-**Quests** are a major [mechanic](mechanics.md) in Re://:Swarm. It allows the player to do tasks in order to receive various rewards that allow them to progress further into the game. Quests are not necessary for progression, but are highly recommended. There are a few exceptions, such as [Professor Buck](professor-buck.md)'s [Translator](professor-buck.md#Translator_Quest_List_(15)) questline, and [Mrs. Petalita](mrs-petalita.md)'s questline, which are required to complete to progress.
+**Quests** are a major [mechanic](mechanics.md) in Re://:Swarm. It allows the player to do tasks in order to receive various rewards that allow them to progress further into the game. Quests are not necessary for progression, but are highly recommended. There are a few exceptions, such as [Professor Buck](professor-buck.md)'s [Translator](professor-buck.md#translator-quest-list-15)) questline, and [Mrs. Petalita](mrs-petalita.md)'s questline, which are required to complete to progress.
 
 Quests can be obtained and turned in through conversing with various [quest givers](quest-givers.md). As of now, 8 active quest bears, 3 quest bees, [Chicken](chicken.md), and 1 [machine](sticker-seeker-quest-machine.md) can give out quests. Traveling bears and other various creatures also give quests but were only available for a limited time in the game.
 
@@ -1625,7 +1625,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>25 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees.</li>
 <li>Feed <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>25 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to your Bees.</li></ul>
 </td>
-<td>1x <a href="egg.html#Star_Egg">Blessed Egg</a><br/>
+<td>1x <a href="egg.html#blessed-egg">Blessed Egg</a><br/>
 <p>500,000 Honey<br/>
 50x Sweet<br/>
 6x Ticket<br/>
@@ -2571,7 +2571,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 <li>Collect 240,000 Red Pollen.</li>
 <li>Collect 240,000 Blue Pollen.</li>
 <li>Collect 240,000 Pollen from the Clover Field.</li>
-<li>Collect 100 Red <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
+<li>Collect 100 Red <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
 <li>Collect 100 Blue Bloom Tokens.</li></ul>
 </td>
 <td>229,558 Honey<br/>
@@ -2619,8 +2619,8 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 <li>Collect 820,020 Blue Pollen.</li>
 <li>Collect 720,020 White Pollen.</li>
 <li>Collect 320,020 Pollen from the Sunflower Field.</li>
-<li>Collect 100 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
-<li>Collect 100 <a href="ability-tokens.html#Focus">Keen Eye Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#swiftness">Swiftness Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#keen-eye">Keen Eye Tokens</a>.</li>
 <li>Defeat 3 Spiders.</li></ul>
 </td>
 <td>453,236 Honey<br/>
@@ -3369,7 +3369,7 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <p><br/>
 50,000,000 Honey<br/>
 1x Moon Dust<br/>
-1x <a href="royal-serum.html#Royal_Jelly_Variants">Blessed Serum</a>
+1x <a href="royal-serum.html#specific-bee-serum-variants">Blessed Serum</a>
 </p>
 </td></tr>
 <tr>
@@ -3591,7 +3591,7 @@ x25 Moon Cakes<br/>
 <li>Collect 25,000,000 Goo from Red Flowers.</li>
 <li>Collect <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>400 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> Tokens.</li>
 <li>Use 3 Cloud Jars.</li>
-<li>Donate <img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>100,000,000 Honey<br/>
 <p>2x Moon Dust<br/>
@@ -3693,7 +3693,7 @@ x25 Moon Cakes<br/>
 <li>Use 5 Blue Jams.</li>
 <li>Use 10 Field Dice.</li>
 <li>Collect 600 Tokens from Sprouts.</li>
-<li>Donate <img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a> to the Wind Shrine.</li>
 <li>Donate <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>2x Moon Dust (Upon receiving quest)----
@@ -3760,7 +3760,7 @@ x25 Moon Cakes<br/>
 <li>Collect <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a> Token.</li>
 <li>Collect 800 Tokens from Sprouts.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>250 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees.</li>
-<li>Donate <img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> to the Wind Shrine.</li>
 <li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>10 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
 <li>Match 15 Pairs in Memory Match Games.</li></ul>
 </td>
@@ -3857,7 +3857,7 @@ Summons Wild Gale Bee
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>1,000 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees.</li>
 <li>Collect 350 Tokens from Leaves.</li>
 <li>Share 250 Candy Bean Tokens.</li>
-<li>Donate <img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>1,500,000,000 Honey<br/>
 <p>5x Moon Dust<br/>
@@ -3951,9 +3951,9 @@ Summons Wild Gale Bee
 <li>Catch 100 Falling Coconuts.</li>
 <li>Collect 500 Rally Tokens.</li>
 <li>Donate <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>1,500 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Silver Egg" height="25" src="img/Silver_Egg.png" width="25"/>1 <a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>5,000,000,000 Honey<br/>
 <p>5x Moon Dust<br/>
@@ -4234,8 +4234,8 @@ x1 <a href="purple-jam.html">Purple Jam</a>
 <li>Collect 70,000,000 <a href="pollen.html">Blue Pollen</a>.</li>
 <li>Collect 30 Tokens from <a href="planter.html">Planters</a> in the <a href="stump-field.html">Stump Field</a>.</li>
 <li>Collect 30 Tokens from <a href="planter.html">Planters</a> in the <a href="rose-field.html">Rose Field</a></li>
-<li>Collect 5,000 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
-<li>Collect 100 <a href="ability-tokens.html#Inspire">Rally Tokens</a>.</li>
+<li>Collect 5,000 <a href="ability-tokens.html#boost">Boost Tokens</a>.</li>
+<li>Collect 100 <a href="ability-tokens.html#rally">Rally Tokens</a>.</li>
 <li>Use 25 <a href="field-dice.html">Field Dice</a>.</li>
 <li>Collect 20 <a href="sweets.html">Glowberries</a>.</li>
 <li>Grant a Bee a <a href="mutation.html">Mutation</a> 2 times.</li>
@@ -4298,7 +4298,7 @@ x1 <a href="purple-jam.html">Purple Jam</a>
 <p>1x Beequip Case Slot (or x1 <a href="ticket-tumbler.html">Ticket Tumbler</a> if player already had atleast 10 slots)
 </p><p>x1 <a href="soothing-syrup.html">Soothing Syrup</a>
 </p><p>x1 <a href="loaded-dice.html">Loaded Dice</a>
-</p><p>x1 <a href="royal-serum.html#Star_Jelly">Blessed Serum</a>
+</p><p>x1 <a href="royal-serum.html#blessed-serum">Blessed Serum</a>
 </p><p>x1 <a href="marbled-resin.html">Marbled Resin</a>
 </p><p>x1 <a href="corrosive-resin.html">Corrosive Resin</a>
 </p><p>x1 <a href="white-balloon.html">White Balloon</a>
@@ -4324,7 +4324,7 @@ The only quest it can give is **🔎 Sticker-Seeker: Rank *X***, where *X* repre
 </th></tr>
 <tr>
 <td>
-<ul><li>Find a number of <a href="sticker.html#Seeker_Stickers">Seeker Stickers</a> Hidden <i>[sic]</i> in [any number of any bee zones, which can also include shops, or HQ's].
+<ul><li>Find a number of <a href="sticker.html#seeker-stickers">Seeker Stickers</a> Hidden <i>[sic]</i> in [any number of any bee zones, which can also include shops, or HQ's].
 <ul><li>The amount of Seeker Stickers to find depends on the player's rank:
 <ul><li>Rank 1-4: 2 Seeker Stickers</li>
 <li>Rank 5-10: 3 Seeker Stickers</li>
@@ -4713,7 +4713,7 @@ Below is a list of all possible requirements:
 <li>Collect 1,000,000 <a href="goo.html">Goo</a> from White Flowers.</li>
 <li>Collect 2,500 Swiftness Tokens.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>100 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
-<li>Defeat 10 <a href="ants.html#Giant_Ant">Giant Ants</a>.</li>
+<li>Defeat 10 <a href="ants.html#giant-ants">Giant Ants</a>.</li>
 <li>Defeat 5 <a href="werewolf.html">Werewolves</a>.</li></ul>
 </td>
 <td>5,000,000 <a href="honey.html">Honey</a><br/>
@@ -4758,7 +4758,7 @@ Below is a list of all possible requirements:
 <li>Collect 7,500 Blue Bloom Tokens.</li>
 <li>Collect 250 <a href="blueberry.html">Blueberry</a> Tokens.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
-<li>Defeat 200 <a href="ants.html#Flying_Ant">Flying Ants</a>.</li>
+<li>Defeat 200 <a href="ants.html#flying-ants">Flying Ants</a>.</li>
 <li>Defeat 200 <a href="rhino-beetle.html">Rhino Beetles</a>.</li>
 <li>Defeat 1 <a href="king-beetle.html">King Beetle</a>.</li>
 <li>Use the <a href="blue-teleporter.html">Blue Portal</a> 20 Times.</li>
@@ -4781,7 +4781,7 @@ Below is a list of all possible requirements:
 <li>Collect 5,000 Keen Eye Tokens.</li>
 <li>Collect 5,000 Token Magnets.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
-<li>Defeat 150 <a href="ants.html#Army_Ant">Army Ants</a>.</li>
+<li>Defeat 150 <a href="ants.html#army-ants">Army Ants</a>.</li>
 <li>Defeat 30 <a href="mantis.html">Mantises</a>.</li>
 <li>Defeat 30 <a href="scorpion.html">Scorpions</a>.</li>
 <li>Defeat 3 <a href="king-beetle.html">King Beetles</a>.</li>
@@ -4809,7 +4809,7 @@ Below is a list of all possible requirements:
 <li>Collect 1,000 Cuddle Tokens.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>10,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
 <li>Defeat 50 <a href="spider.html">Spiders</a>.</li>
-<li>Defeat 50 <a href="ants.html#Giant_Ant">Giant Ants</a>.</li>
+<li>Defeat 50 <a href="ants.html#giant-ants">Giant Ants</a>.</li>
 <li>Defeat 5 <a href="king-beetle.html">King Beetles</a>.</li>
 <li>Defeat 5 <a href="tunnel-bear.html">Tunnel Bears</a>.</li></ul>
 </td>
@@ -4856,7 +4856,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <td>Bring On The Blasts
 </td>
 <td>
-<ul><li>Collect 25 <a href="ability-tokens.html#Bomb">Blast Tokens</a>.</li>
+<ul><li>Collect 25 <a href="ability-tokens.html#blast">Blast Tokens</a>.</li>
 <li>Collect 5,000 <a href="pollen.html">Pollen</a> from the <a href="dandelion-field.html">Dandelion Field</a>.</li></ul>
 </td>
 <td>
@@ -4878,7 +4878,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <td>A Need For Swiftness
 </td>
 <td>
-<ul><li>Collect 75 <a href="ability-tokens.html#Haste">Swiftness Tokens</a>.</li>
+<ul><li>Collect 75 <a href="ability-tokens.html#swiftness">Swiftness Tokens</a>.</li>
 <li>Defeat 12 <a href="rhino-beetle.html">Rhino Beetles</a>.</li>
 <li>Collect 31,000 Pollen from the <a href="clover-field.html">Clover Field</a>.</li></ul>
 </td>
@@ -5697,7 +5697,7 @@ Beesmas Beeliever Badge
 </td>
 <td>
 <ul><li>Collect 150,000 Pollen</li>
-<li>Collect 100 <a href="ability-tokens.html#Haste">Swiftness</a> Tokens</li>
+<li>Collect 100 <a href="ability-tokens.html#swiftness">Swiftness</a> Tokens</li>
 <li>Collect 10 Tokens from <a href="sprout.html">Sprouts</a></li></ul>
 </td>
 <td>1x Swift Bee Serum (Upon receiving quest)----
@@ -5951,7 +5951,7 @@ Beesmas Beeliever Badge
 1x Dusk Bell<br/>
 5x Moon Dusts<br/>
 5x Wonder Beans<br/>
-<a href="cub-buddy.html">Bee Bear Cub Buddy Skin</a>
+<a href="cub-buddy.html">Bee Cub Skin</a>
 </p>
 </td></tr></tbody></table>
 
@@ -5988,7 +5988,7 @@ This was removed from the game.
 <td>Patient Plundering
 </td>
 <td>
-<ul><li>Collect 5 <a href="ability-tokens.html#Honey_Gift">Honey Tokens</a>.</li>
+<ul><li>Collect 5 <a href="ability-tokens.html#honey-stash">Honey Tokens</a>.</li>
 <li>Collect 2,000 <a href="goo.html">Goo</a>.</li></ul>
 </td>
 <td>

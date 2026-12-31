@@ -114,8 +114,8 @@ On every full harvest:
 | <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Flying Valor Bee</a> <small>(sticker)</small> | 1 | 0.05% |
 | <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Drooping Grumpy Bee</a> <small>(sticker)</small> | 1 | 0.05% |
 | <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Shocked Hive Slot</a> <small>(sticker)</small> | 1 | 0.05% |
-| <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Honey Bee Bear</a> <small>(sticker)</small> | 1 | 0.05% |
-| <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Bomber Bee Bear</a> <small>(sticker)</small> | 1 | 0.05% |
+| <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Nectar Bee Bear</a> <small>(sticker)</small> | 1 | 0.05% |
+| <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Demolition Bee Bear</a> <small>(sticker)</small> | 1 | 0.05% |
 | <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Squashed Head Bear</a> <small>(sticker)</small> | 1 | 0.05% |
 | <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Stretched Head Bear</a> <small>(sticker)</small> | 1 | 0.05% |
 | <img alt="" src="img/Sticker.png" width="20" height="20"> <a href="sticker.html">Small Blue Chick</a> <small>(sticker)</small> | 1 | 0.05% |

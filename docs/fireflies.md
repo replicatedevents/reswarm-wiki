@@ -34,7 +34,7 @@ The player can chase a firefly from its position by walking close to it, forcing
 <td>Rare
 </td></tr>
 <tr>
-<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
+<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </td>
 <td>Very Rare
 </td></tr>
@@ -49,27 +49,27 @@ The player can chase a firefly from its position by walking close to it, forcing
 <td>1/1,000,000<sup class="reference" id="cite_ref-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></sup>
 </td></tr>
 <tr>
-<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-waxing-crescent-moon-sticker color-template-background-clip">Waxing Crescent Moon Sticker</span></a>
+<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-waxing-crescent-moon-sticker color-template-background-clip">Waxing Crescent Moon Sticker</span></a>
 </td>
 <td>Rare
 </td></tr>
 <tr>
-<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-glowing-smile-sticker color-template-background-clip">Glowing Smile Sticker</span></a>
+<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-glowing-smile-sticker color-template-background-clip">Glowing Smile Sticker</span></a>
 </td>
 <td>Extremely Rare
 </td></tr>
 <tr>
-<td><img alt="Star Signs" height="35" src="img/Star_Signs.png" width="35"/><a href="sticker.html#Sticker_Index">Star Signs</a>
+<td><img alt="Star Signs" height="35" src="img/Star_Signs.png" width="35"/><a href="sticker.html#sticker-index">Star Signs</a>
 </td>
 <td>Extremely Rare
 </td></tr>
 <tr>
-<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-cyan-star-sticker">Cyan Star Sticker</span></a>
+<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-cyan-star-sticker">Cyan Star Sticker</span></a>
 </td>
 <td>Exceptionally Rare
 </td></tr>
 <tr>
-<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-shining-star-sticker color-template-background-clip">Shining Star Sticker</span></a>
+<td><img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-shining-star-sticker color-template-background-clip">Shining Star Sticker</span></a>
 </td>
 <td>Exceptionally Rare
 </td></tr>
@@ -80,7 +80,7 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 ## Trivia
 
 * The face of a firefly is the same decal that a [Jelly Bee](jelly-bee.md) has, however the color of the latter's face is teal, whereas the former's is black.
-* Fireflies, [frogs](frog.md), [Chicks](chicks.md#Chick), [Hostage Chicks](chicks.md#Hostage_Chick), [Spotted Chicks](chicks.md#Spotted_Chick), and Bean Bugs are the only passive mobs in the game.
+* Fireflies, [frogs](frog.md), [Chicks](chicks.md#chick), [Hostage Chicks](chicks.md#hostage-chick), [Spotted Chicks](chicks.md#spotted-chick), and Bean Bugs are the only passive mobs in the game.
   * Fireflies were the first passive mob introduced to the game.
   * Fireflies are also the only passive mobs to spawn exclusively at night.
 * If a player uses a [Dusk Bell](dusk-bell.md) when a group of fireflies are leaving, another group will replace them. In an unknown update, the old group will come back instead of a new one.
@@ -102,17 +102,17 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -132,7 +132,7 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -144,5 +144,5 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

@@ -37,7 +37,7 @@ DISLIKE
 
 The **Sunflower Field** is one of the five [starting](starter-zone.md) [fields](fields.md) that any player can visit upon starting the game. There are no [mobs](mobs.md) that protect this [field](fields.md).
 
-This field can spawn [sunflower seed](sunflower-seed.md), [ticket](ticket.md), [red bloom](ability-tokens.md#Boost), [blue bloom](ability-tokens.md#Boost), [oil](sunflower-oil.md), and [wonder bean](wonder-bean.md) tokens when gathering [pollen](pollen.md).
+This field can spawn [sunflower seed](sunflower-seed.md), [ticket](ticket.md), [red bloom](ability-tokens.md#boost), [blue bloom](ability-tokens.md#boost), [oil](sunflower-oil.md), and [wonder bean](wonder-bean.md) tokens when gathering [pollen](pollen.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -167,7 +167,7 @@ This is a 20×33 field, containing 660 [flowers](flowers.md). The [flowers](flow
 
 * This is the only [field](fields.md) in the game where the player can find [sunflower seeds](sunflower-seed.md) that spawn naturally, without the need of [sprouts](sprout.md).
 * This is the first field [Honey Bear](honey-bear.md) assigns a [quest](quests.md) to.
-* The [Sunflower badges](badges.md#Sunflower_Badge) and the [Pumpkin badges](badges.md#Pumpkin_Badge) are used 3 times for chances in [Memory Match](memory-match.md), the most for any field badges.
+* The [Sunflower badges](badges.md#sunflower-badges) and the [Pumpkin badges](badges.md#pumpkin-badges) are used 3 times for chances in [Memory Match](memory-match.md), the most for any field badges.
 * This was the second-biggest field in the game, the biggest one being the [Clover Field](clover-field.md). After the 2018-07-11 update, this isn't the case anymore.
   * Similar to why the [Clover Field](clover-field.md) was shrunk, this field was decreased in size to make room for [Miss Buttercup](miss-buttercup.md) and the [Sweet Shop](sweet-shop.md), which can be found at the end of the field.
 * This field along with the [Pineapple Patch](pineapple-patch.md) and the [Pumpkin Patch](pumpkin-patch.md) are the only fields where an object may come to life and shoot [sparkles](sparkles.md).
@@ -215,6 +215,6 @@ This is a 20×33 field, containing 660 [flowers](flowers.md). The [flowers](flow
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

@@ -40,14 +40,14 @@ Crystal Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Pineapp
 
 * Collects 10 [Pollen](pollen.md) in 4 seconds.
 * Makes 1000 [Honey](honey.md) in 4 seconds.
-* +920 [Convert Amount](system-page.md#Convert_Amount).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.2 [Convert Rate](system-page.md#Convert_Rate).
+* +920 [Convert Amount](system-page.md#convert-amount).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.2 [Convert Rate](system-page.md#convert-rate).
 
 ### Abilities
 
-* <img alt="Blue Bloom" src="img/Blue_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Bloom](ability-tokens.md#Boost)** Grants x1.2 pollen from Blue flowers for 15 seconds. Stacks up to 10 times.
-* <img alt="Honey Stash+" src="img/Honey_Gift+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Stash+](ability-tokens.md#Honey_Gift)** Sometimes spawns a Honey Token. The amount of honey is equal to 250 \* bee level \* bee level. (250 times the bee's level squared)
-* **[Passive: Golden Glaze](passive-abilities.md#Shimmering_Honey)** When converting at the hive, this bee grants 25% bonus honey (+2.5% per level). This bonus is doubled if Blessed. This is noticeable by the light blue conversion link when converting.
+* <img alt="Blue Bloom" src="img/Blue_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blue Bloom](ability-tokens.md#boost)** Grants x1.2 pollen from Blue flowers for 15 seconds. Stacks up to 10 times.
+* <img alt="Honey Stash+" src="img/Honey_Gift+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Stash+](ability-tokens.md#honey-stash)** Sometimes spawns a Honey Token. The amount of honey is equal to 250 \* bee level \* bee level. (250 times the bee's level squared)
+* **[Passive: Golden Glaze](passive-abilities.md#golden-glaze)** When converting at the hive, this bee grants 25% bonus honey (+2.5% per level). This bonus is doubled if Blessed. This is noticeable by the light blue conversion link when converting.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
@@ -377,23 +377,23 @@ Crystal Bee likes the [Blue Flower Field](blue-flower-field.md) and the [Pineapp
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>5%
 </td><td>0.625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -427,7 +427,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Crystal Bee is the blue counterpart of [Fiend Bee](fiend-bee.md).
 * Crystal Bee and Jelly Bee are the only bees to have a sparkle effect.
 * Crystal Bee has a unique conversion link color (cyan/light blue). It is the only bee to have a conversion link that is not yellow.
-* Crystal Bee is one of only two bees to have the same name as an [egg](egg.md) they can hatch from; the other being [Starter Bee](starter-bee.md), and those eggs being the [Crystal Egg](egg.md#Diamond_Egg) and [Starter Egg](egg.md#Basic_Egg) respectively.
+* Crystal Bee is one of only two bees to have the same name as an [egg](egg.md) they can hatch from; the other being [Starter Bee](starter-bee.md), and those eggs being the [Crystal Egg](egg.md#crystal-egg) and [Starter Egg](egg.md#starter-egg) respectively.
 * Diamond bee may like the [Pineapple Patch](pineapple-patch.md) because pineapples have historically been symbols of wealth.
 
 <table class="mw-collapsible mw-collapsed NavTable">

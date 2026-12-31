@@ -40,12 +40,12 @@ Scamp Bee likes the [Rose Field](rose-field.md) and the [Mushroom Field](mushroo
 
 * Collects 10 [pollen](pollen.md) in 4 seconds.
 * Makes 80 [honey](honey.md) in 4 seconds.
-* +15% [movespeed](stats.md#Speed), +2 [attack](stats.md#Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Red Blast Pollen](system-page.md#Red_Bomb_Pollen).
+* +15% [movespeed](stats.md#speed), +2 [attack](stats.md#attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Red Blast Pollen](system-page.md#red-blast-pollen).
 
 ### Abilities
 
-* <img alt="Red Blast" src="img/Red_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast](ability-tokens.md#Bomb)** Collects 10 pollen from 13 surrounding red [flowers](flowers.md) (+10% pollen per level). Combo with other bombs to increase power.
+* <img alt="Red Blast" src="img/Red_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast](ability-tokens.md#blast)** Collects 10 pollen from 13 surrounding red [flowers](flowers.md) (+10% pollen per level). Combo with other bombs to increase power.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -375,23 +375,23 @@ Scamp Bee likes the [Rose Field](rose-field.md) and the [Mushroom Field](mushroo
 </td><td>Base Probability
 </td><td>Probability of getting a particular rare bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>10%
 </td><td>1.11111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>64.9%
 </td><td>7.21111%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -423,9 +423,9 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Scamp Bee is one of Chicken's favorite [bee](bees.md) types because he likes its facial expression.
 * In Chicken's inventory, it is revealed that Scamp Bee was originally going to have a different face.
 * In Scamp Bee's description, "misch**i**evous" is written as "mischev**i**ous", a common misspelling of the word.
-* Defeated [ladybugs](ladybug.md) will sometimes drop [Scamp Bee eggs](egg.md#Specific_Bee_Eggs).
+* Defeated [ladybugs](ladybug.md) will sometimes drop [Scamp Bee eggs](egg.md#specific-non-event-bee-eggs).
 * Scamp Bee has the second highest attack of all Rare bees, only behind [Valor Bee](valor-bee.md).
-* A [special jelly](royal-serum.md#Specific_Bee_Jelly) that changes a bee into a Scamp Bee could have been obtained from the [code](codes.md) 'MischiefMaker' (expired).
+* A [special jelly](royal-serum.md#specific-bee-serum-variants) that changes a bee into a Scamp Bee could have been obtained from the [code](codes.md) 'MischiefMaker' (expired).
 * Scamp Bee has the same field preferences as [Groovy Bee](groovy-bee.md).
 
 <table class="mw-collapsible mw-collapsed NavTable">

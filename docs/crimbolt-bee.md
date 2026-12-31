@@ -29,7 +29,7 @@ tags: ["Bees", "Event", "Colorless", "Re://:Swarm"]
 
 Its egg description reads: *"The symbol of all colors in unison. Uses Token Magnet, Swiftness, and Rocket Volley, and empowers its hive through Combined Forces."*
 
-It fires rockets at the field with its own ability, Rocket Volley, and also has [Token Magnet](ability-tokens.md#token-link) and [Swiftness](ability-tokens.md#haste). Its passive, Combined Forces, boosts Instant Conversion of all three colours and your critical hits.
+It fires rockets at the field with its own ability, Rocket Volley, and also has [Token Magnet](ability-tokens.md#token-magnet) and [Swiftness](ability-tokens.md#swiftness). Its passive, Combined Forces, boosts Instant Conversion of all three colours and your critical hits.
 
 Crimbolt Bee has no favourite sweet. It likes the [Rose Field](rose-field.md) and the [Clover Field](clover-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).md). Only one can be in a hive.
 
@@ -68,7 +68,7 @@ The rockets fire 0.45 seconds apart and land on 3 different flowers. Each impact
 
 Each rocket that lands in a field has a 1 in 1,750 chance to give the [Menacing Crimbolt Bee](sticker.md) sticker and a 1 in 10,000 chance to give the [Explosion](sticker.md) sticker.
 
-See [Ability Tokens](ability-tokens.md#crimbolt-rockets) for more.
+See [Ability Tokens](ability-tokens.md#rocket-volley) for more.
 
 ### Token Magnet
 
@@ -143,7 +143,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 ## See also
 
-* [Ability Tokens](ability-tokens.md#crimbolt-rockets)
+* [Ability Tokens](ability-tokens.md#rocket-volley)
 * [Bees/Event](bees-event.md)
 * [Leon](leon.md#crimbolt-quests-15)
 * [Mortar Bee](mortar-bee.md), which uses the same rocket code but fires one rocket at a time and makes no Crimbolt Flames

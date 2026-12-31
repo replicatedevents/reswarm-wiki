@@ -22,7 +22,7 @@ The following items are not usable in the Hive Hub:
 
 * [Sprinklers](sprinklers.md)
 * [Snowflakes](snowflake.md)
-* [Stingers](stinger.md) (This means that [Star Blade](passive-abilities.md#Star_Saw) cannot be activated here).
+* [Stingers](stinger.md) (This means that [Star Blade](passive-abilities.md#star-blade) cannot be activated here).
 * [Cloud Jars](cloud-jar.md)
 * [Field Dice](field-dice.md), [Smooth Dice](smooth-dice.md), and [Loaded Dice](loaded-dice.md).
 * [Pinwheels](pinwheel.md)
@@ -33,8 +33,8 @@ The following items are not usable in the Hive Hub:
 ## Trivia
 
 * During Beesmas, the hexagonal platform at the end of the obby in the Hive Hub has a [Gingerbread Cub](gingerbread-cub.md) token.
-  * In Summer Beesmas 2024, the Celestial [Gift Box](gift-boxes.md#2024_(Summer)) was on the hexagonal platform.
-  * In Winter Beesmas 2024, the Speckled [Gift Box](gift-boxes.md#2024_(Winter)) was on the hexagonal platform.
+  * In Summer Beesmas 2024, the Celestial [Gift Box](gift-boxes.md)) was on the hexagonal platform.
+  * In Winter Beesmas 2024, the Speckled [Gift Box](gift-boxes.md)) was on the hexagonal platform.
   * Both Gift Boxes, along with the [Gingerbread Cub](gingerbread-cub.md) token, have been removed after their respective Beesmas.
 * Placing a [planter](planter.md) used to prompt, “Cannot use (type) Planter in Challenge”. This was fixed in an unknown update.
 * The [Sticker-Seeker Quest Machine](sticker-seeker-quest-machine.md), [Sticker Board](public-sticker-board.md), [Gift Boxes](gift-boxes.md), & other Hive Hub structures can be seen behind the Bee Swarm Mountain, beyond the TP barrier at the edge of the base plate on the main map.
@@ -85,5 +85,5 @@ The following items are not usable in the Hive Hub:
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

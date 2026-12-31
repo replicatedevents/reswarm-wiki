@@ -91,10 +91,10 @@ On every full harvest:
 * As a reward from certain [quests](quests.md):
   * If the player completes Madame Velvet's quests and they already got Beequip slots from [Santa Claws](santa-claws.md) in previous years, they get a Ticket Tumbler for each Beequip slot.
   * Santa Claws's "Searching For Snowflakes" quest rewards 1 Ticket Tumbler and other items.
-* As a rare drop from [Sticker Sprouts](sprout.md#Variants).
+* As a rare drop from [Sticker Sprouts](sprout.md#variants).
 * As a Stack Reward for adding certain stickers to the [Sticker Stack](sticker-stack.md):
-  * [Dapper From Above Sticker](sticker.md#Sticker_Index) rewards 1 Ticket Tumbler.
-  * [Ticket Voucher](sticker.md#Sticker_Index) rewards 1 Ticket Tumbler
+  * [Dapper From Above Sticker](sticker.md#sticker-index) rewards 1 Ticket Tumbler.
+  * [Ticket Voucher](sticker.md#sticker-index) rewards 1 Ticket Tumbler
 * Buying the Tempting Ticket Pack from [Santa Claws's Catalog](santa-claws-s-catalog.md) for 55,555 [Snowflakes](snowflake.md) gives 5 Ticket Tumblers and other items.
 * As a drop from Madame Velvet's [Samovar](samovar.md) after every 5th use (except for the 25th, which drops a [turpentine](turpentine.md) instead).
 

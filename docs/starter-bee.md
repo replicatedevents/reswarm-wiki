@@ -32,7 +32,7 @@ tags: ["Bees", "Common", "Colorless", "Re://:Swarm"]
 
 **Starter Bee** is a Colorless [Common bee](bees-common.md). It is usually the first bee to be discovered and hatched.
 
-Starter Bee can be only hatched from a [Starter Egg](egg.md#Basic_Egg), a [Blessed Egg](egg.md#Star_Egg), or obtained through the currently unobtainable Starter Bee Serum. It cannot be obtained from normal [Royal Serums](royal-serum.md) or [Blessed Serums](royal-serum.md#Star_Jelly).
+Starter Bee can be only hatched from a [Starter Egg](egg.md#starter-egg), a [Blessed Egg](egg.md#blessed-egg), or obtained through the currently unobtainable Starter Bee Serum. It cannot be obtained from normal [Royal Serums](royal-serum.md) or [Blessed Serums](royal-serum.md#blessed-serum).
 
 Starter Bee's favorite sweet is [Sunflower Seeds](sunflower-seed.md).
 
@@ -308,23 +308,23 @@ Starter Bee likes the [Clover Field](clover-field.md), the [Sunflower Field](sun
 </td><td>Base Probability
 </td><td>Probability of getting a particular common bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>87%
 </td><td>87%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -359,15 +359,15 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Starter Bee is one of three bees to have an official plushie on the [Official Bee Swarm Simulator Website](https://shop.beeswarm.com/), the others being Calico Bee and Spiked Bee.
 * The statistics for all other [bees](bees.md) are described in terms of their difference from Starter Bee’s statistics. For example, +20 collection means that the bee it's describing has collected 20 more pollen than Starter Bee.
 * Starter Bee and [Valor Bee](valor-bee.md) are the only bees without abilities.
-  * However, if they are in their [blessed](blessed-bee.md) forms, they still can produce [Rally tokens](ability-tokens.md#Inspire).
-  * And specific [Beequips](beequip.md) grants abilities like [Keen Eye](ability-tokens.md#Focus) or [Crescendo](ability-tokens.md#Melody) tokens.
+  * However, if they are in their [blessed](blessed-bee.md) forms, they still can produce [Rally tokens](ability-tokens.md#rally).
+  * And specific [Beequips](beequip.md) grants abilities like [Keen Eye](ability-tokens.md#keen-eye) or [Crescendo](ability-tokens.md#crescendo) tokens.
   * Because of this, during [Santa Claws's](santa-claws.md) "Ability Token Tidings" quest [Santa Claws](santa-claws.md) refers to Starter Bee and [Valor Bee](valor-bee.md) as "Poor little merely mortal bees".
     * Santa Claws also says they aren't magic due to this fact.
 * Starter Bee and [Event Bees](bees-event.md) are the only types of bee that cannot be obtained from a normal royal serum since Starter Bee is a Common Bee.
-* The [code](codes.md), "DontUseThisJelly" (expired) gave a [Starter Bee jelly](royal-serum.md#Royal_Jelly_Variants) that could be used on a bee to transform any bee into a Starter Bee.
+* The [code](codes.md), "DontUseThisJelly" (expired) gave a [Starter Bee jelly](royal-serum.md#specific-bee-serum-variants) that could be used on a bee to transform any bee into a Starter Bee.
 * Starter Bee and [Sapper Bee](sapper-bee.md) share the same skin color pattern when they are not in their blessed forms.
 * Starter Bee and [Nectar Bee](nectar-bee.md) possess the same colors but in a different pattern.
-* Starter Bee's blessed bonus used to give +20% [Pollen](system-page.md#Pollen), but it later got buffed after the 2019-04-05 update into x1.2 Pollen, so it can now increase with any additional pollen multipliers that the player has.
+* Starter Bee's blessed bonus used to give +20% [Pollen](system-page.md#pollen), but it later got buffed after the 2019-04-05 update into x1.2 Pollen, so it can now increase with any additional pollen multipliers that the player has.
 * An image of a winking Starter Bee face appears at the end of the White Tunnel.
   * This may refer to the currently valid code called "Wink".
   * This also appeared in the thumbnail of the 2018-06-02 update.

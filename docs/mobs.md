@@ -11,19 +11,19 @@ There are many different kinds of **enemies/creatures/monsters** (colloquially c
 
 The most abundant mob in terms of spawn points is the [rhino beetle](rhino-beetle.md), as there are five spawn points for them in the game, with [Ladybugs](ladybug.md) being the second, with four spawn points. The mob with the longest spawn time is the [Mossback Turtle](mossback-turtle.md), respawning in 96 hours.
 
-The 8 entities that can attack other mobs are [bees](bees.md), [flames](flame.md), [frogs](frog.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Wild Gale Bee](wild-gale-bee.md), [abilities](ability-tokens.md), [passives](passive-abilities.md), [coconuts](coconut.md), and the coal summoned from the [Naughty List](naughty-list.md) during Beesmas. One method for defeating mobs that reliably works for any mob that defends a field (everything other than the [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), [cave monsters](cave-monster.md), [Stick Bug](stick-bug.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Wild Gale Bee](wild-gale-bee.md), and the [Commando Chick](chicks.md#Commando_Chick)), with the exception of the [Coconut Crab](coconut-crab.md) and [Mondo Chick](chicks.md#Mondo_Chick), is to jump continuously. It is one of the glitches where when jumping, mobs will freeze and not attack which leads to the player's bees thinking the mob isn't a threat and not attack it. Players would have to make sure their bees "know" to attack a mob before starting to jump - if the mob has not started attacking them - by waiting for their bees to begin attacking the mob before jumping.
+The 8 entities that can attack other mobs are [bees](bees.md), [flames](flame.md), [frogs](frog.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Wild Gale Bee](wild-gale-bee.md), [abilities](ability-tokens.md), [passives](passive-abilities.md), [coconuts](coconut.md), and the coal summoned from the [Naughty List](naughty-list.md) during Beesmas. One method for defeating mobs that reliably works for any mob that defends a field (everything other than the [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), [cave monsters](cave-monster.md), [Stick Bug](stick-bug.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Wild Gale Bee](wild-gale-bee.md), and the [Commando Chick](chicks.md#commando-chick)), with the exception of the [Coconut Crab](coconut-crab.md) and [Mondo Chick](chicks.md#mondo-chick), is to jump continuously. It is one of the glitches where when jumping, mobs will freeze and not attack which leads to the player's bees thinking the mob isn't a threat and not attack it. Players would have to make sure their bees "know" to attack a mob before starting to jump - if the mob has not started attacking them - by waiting for their bees to begin attacking the mob before jumping.
 
-Before the 2019-02-01 update, rewards from defeating any mob were sent to the player's inventory right after the mob was defeated. After the update, the mobs were altered to drop a ring of tokens around it instead ([battle points](battle-points.md) do not spawn as tokens). Other players cannot collect tokens dropped by the mob if the mob was not spawned by them. The tokens can be collected by a [token magnet](ability-tokens.md#Token_Link), unless the rewards are from public mobs, meaning other players can collect the drops regardless of whether they attacked it or not.
+Before the 2019-02-01 update, rewards from defeating any mob were sent to the player's inventory right after the mob was defeated. After the update, the mobs were altered to drop a ring of tokens around it instead ([battle points](battle-points.md) do not spawn as tokens). Other players cannot collect tokens dropped by the mob if the mob was not spawned by them. The tokens can be collected by a [token magnet](ability-tokens.md#token-magnet), unless the rewards are from public mobs, meaning other players can collect the drops regardless of whether they attacked it or not.
 
 Mobs have levels that are shown next to their name. If a player's bees are at a lower level than the mob they are attacking, they have a higher chance of missing their attacks depending on how far the level of the bee is from the level of the mob being attacked. This means that the lower the level of the bee, the more likely a mob that has a higher level than the bee attacking will deflect or dodge the bee's attacks.
 
-Some mobs are considered passive. This means that they will not attack the player, nor the player will attack them. These include bean bugs, [frogs](frog.md), [fireflies](fireflies.md), with the exception of [Chicks](chicks.md#Chick), [Spotted Chicks](chicks.md#Spotted_Chick), and [Hostage Chicks](chicks.md#Hostage_Chick).
+Some mobs are considered passive. This means that they will not attack the player, nor the player will attack them. These include bean bugs, [frogs](frog.md), [fireflies](fireflies.md), with the exception of [Chicks](chicks.md#chick), [Spotted Chicks](chicks.md#spotted-chick), and [Hostage Chicks](chicks.md#hostage-chick).
 
 While some mobs are considered bosses, others do not qualify for this designation. These mobs are called mini bosses, distinct from regular mobs but not qualifying as a boss. Wild Gale Bee, Rogue Spiked Bee, [Snowbear](snowbear.md), Commando Chick, and Mossback Turtle are all in this category.
 
 Daylight Saving Time will affect the respawn time of the Mossback Turtle, King Beetle, and Tunnel Bear.
 
-[Loot Luck](loot-luck.md) has the ability to directly affect the quantity and quality of the rewards that mobs drop upon defeat but will not affect honey dropped by mobs (that is instead affected by [Honey from Tokens](system-page.md#Honey_From_Tokens).)
+[Loot Luck](loot-luck.md) has the ability to directly affect the quantity and quality of the rewards that mobs drop upon defeat but will not affect honey dropped by mobs (that is instead affected by [Honey from Tokens](system-page.md#honey-from-tokens).)
 
 When the Mondo Chick and Commando Chick use their egg block ability, it will block almost all bees' attacks, even if the bee is the same level or a higher level than it.
 
@@ -181,7 +181,7 @@ Guaranteed to be spawned if a <a href="dusk-bell.html">Dusk Bell</a> is used.
 <td>Can spawn naturally every two in-game <a href="day-night-cycle.html">Day/Night Cycles</a> or from an offering to the <a href="wind-shrine.html">Wind Shrine</a>.
 </td></tr>
 <tr>
-<td><a href="chicks.html#Commando_Chick">Commando Chick</a>
+<td><a href="chicks.html#commando-chick">Commando Chick</a>
 </td>
 <td>3-25+
 </td>
@@ -253,7 +253,7 @@ Bosses exhibit special properties, or otherwise drop unique rewards that makes t
 <td>2 days
 </td></tr>
 <tr>
-<td><a href="chicks.html#Mondo_Chick">Mondo Chick</a>
+<td><a href="chicks.html#mondo-chick">Mondo Chick</a>
 </td>
 <td>8
 </td>
@@ -328,9 +328,9 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </td>
 <td>No
 </td>
-<td><a href="aphid.html#Rage_Aphid">Fury Aphid</a>: Massive damage<br/>
-<p><a href="aphid.html#Armored_Aphid">Armored Aphid</a>: Greater defense<br/>
-<a href="aphid.html#Diamond_Aphid">Diamond Aphid</a>: Greater health
+<td><a href="aphid.html#fury-aphid">Fury Aphid</a>: Massive damage<br/>
+<p><a href="aphid.html#armored-aphid">Armored Aphid</a>: Greater defense<br/>
+<a href="aphid.html#diamond-aphid">Diamond Aphid</a>: Greater health
 </p>
 </td></tr>
 <tr>
@@ -545,7 +545,7 @@ Takes half as much damage from <a href="critical-hits.html">Critical Hits</a>.
 </td>
 <td>No
 </td>
-<td>Shoots a barrage of small projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
+<td>Shoots a barrage of small projectiles at the player that gives <a href="buffs-debuffs.html#debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
 <p>Deals damage upon contact.
 </p>
 </td></tr>
@@ -558,7 +558,7 @@ Takes half as much damage from <a href="critical-hits.html">Critical Hits</a>.
 </td>
 <td>No
 </td>
-<td>Shoots a barrage of 6 projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
+<td>Shoots a barrage of 6 projectiles at the player that gives <a href="buffs-debuffs.html#debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
 <p>Deals damage upon contact.<br/>
 Has a long cooldown between shots.
 </p>
@@ -632,7 +632,7 @@ Rewards and pollen scale up by level and rarity.
 </td>
 <td>No
 </td>
-<td>Shoots a barrage of small projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
+<td>Shoots a barrage of small projectiles at the player that gives <a href="buffs-debuffs.html#debuffs">Buzzkill Toxin</a> debuff when hit.<br/>
 <p>Deals damage upon contact.
 </p>
 </td></tr>
@@ -645,7 +645,7 @@ Rewards and pollen scale up by level and rarity.
 </td>
 <td>No
 </td>
-<td>Shoots a barrage a barrge of 6 projectiles at the player that gives <a href="buffs-debuffs.html#Debuffs">Buzzkill Toxin</a> debuff when hit. Deals damage upon contact.<br/>
+<td>Shoots a barrage a barrge of 6 projectiles at the player that gives <a href="buffs-debuffs.html#debuffs">Buzzkill Toxin</a> debuff when hit. Deals damage upon contact.<br/>
 <p>Has a long cooldown between shots.
 </p>
 </td></tr>

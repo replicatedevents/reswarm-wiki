@@ -7,7 +7,7 @@ tags: ["Mechanics"]
 
 ![Buffs & Debuffs](img/Buffs_&_Debuffs.png){ align=right width=150 }
 
-**Buffs and Debuffs** are one of the core gameplay [mechanics](mechanics.md). The player can obtain them from [amulets](amulet.md), [quest givers](quest-givers.md), [items](items.md), [ability tokens](ability-tokens.md), [codes](codes.md), and different dispensers. Some buffs and debuffs are exclusive to one source, such as the Splinter Trap can only be obtained from the [Stick Bug Challenge](stick-bug-challenge.md), while others can be obtained in different ways, such as [blue blooms](ability-tokens.md#Boost) can be obtained from the [Blueberry Dispenser](blueberry-dispenser.md), [bees](bees.md), and [flowers](flowers.md).
+**Buffs and Debuffs** are one of the core gameplay [mechanics](mechanics.md). The player can obtain them from [amulets](amulet.md), [quest givers](quest-givers.md), [items](items.md), [ability tokens](ability-tokens.md), [codes](codes.md), and different dispensers. Some buffs and debuffs are exclusive to one source, such as the Splinter Trap can only be obtained from the [Stick Bug Challenge](stick-bug-challenge.md), while others can be obtained in different ways, such as [blue blooms](ability-tokens.md#boost) can be obtained from the [Blueberry Dispenser](blueberry-dispenser.md), [bees](bees.md), and [flowers](flowers.md).
 
 All status effects can be found in the top margin of the screen, above the main menu. The effects are sorted from left to right, with newer effects appearing on the right. Hovering over the icon for a buff/debuff will give information on the stack amount, effect, and duration (if possible). On certain devices, icons for accessories can also be found here instead of next to the hotbar.
 
@@ -46,7 +46,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td>Ability tokens from specific red or blue bees or <a href="gale-bee.html">Gale Bee</a>, tokens from red or blue <a href="flowers.html">flowers</a>, and tokens from <a href="balloon.html">Balloons</a> during a <a href="jester-bee.html">Balloon Bash</a>.
 </td>
-<td>x1.2 <a href="system-page.html#Red_Pollen">Red</a>, <a href="system-page.html#Blue_Pollen">Blue</a>, or <a href="system-page.html#White_Pollen">White Pollen</a> (depends on boost color)
+<td>x1.2 <a href="system-page.html#red-pollen">Red</a>, <a href="system-page.html#blue-pollen">Blue</a>, or <a href="system-page.html#white-pollen">White Pollen</a> (depends on boost color)
 </td>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="10 Stacks">x3 Red, White, or Blue Pollen</span>
 </td>
@@ -57,7 +57,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Collecting any <a href="ability-tokens.html#Bomb">bomb ability tokens</a>, catching <a href="ability-tokens.html#Fuzz_Bombs">fluff balls</a>, and tokens from <a href="balloon.html">Balloons</a> during a <a href="jester-bee.html">Balloon Bash</a>.
+<td>Collecting any <a href="ability-tokens.html#blast">bomb ability tokens</a>, catching <a href="ability-tokens.html#fluff-balls">fluff balls</a>, and tokens from <a href="balloon.html">Balloons</a> during a <a href="jester-bee.html">Balloon Bash</a>.
 </td>
 <td>x1.25 <span style="border-bottom:1px dotted;" title="Increases the amount of pollen Blast tokens collect from flowers. Note that this is different from the Blast Pollen stat, since flowers have a cap to how much pollen can be gathered from them before they have to regrow.">Blast Power</span>
 </td>
@@ -70,9 +70,9 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Ability tokens from <a href="swift-bee.html">Hasty</a>, <a href="jolted-bee.html">Shocked</a>, <a href="shinobi-bee.html">Ninja</a>, and <a href="electron-bee.html">Electron Bees</a>, and bees with the <a href="toy-drum.html">Toy Drum</a> <a href="beequip.html">Beequip</a> equipped.
+<td>Ability tokens from <a href="swift-bee.html">Swift</a>, <a href="jolted-bee.html">Jolted</a>, <a href="shinobi-bee.html">Shinobi</a>, and <a href="electron-bee.html">Electron Bees</a>, and bees with the <a href="toy-drum.html">Toy Drum</a> <a href="beequip.html">Beequip</a> equipped.
 </td>
-<td>x1.1 <a href="system-page.html#Movespeed">Player Movespeed</a>
+<td>x1.1 <a href="system-page.html#movespeed">Player Movespeed</a>
 </td>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="10 Stacks">x2 Player Movespeed</span>
 </td>
@@ -83,9 +83,9 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Ability tokens from <a href="observant-bee.html">Looker</a>, <a href="marshal-bee.html">Commander</a>, and <a href="melody-bee.html">Melody Bees</a>, and <a href="doggy-bee.html">Doggy Bee</a> with the <a href="reindeer-antlers.html">Reindeer Antlers</a> Beequip equipped.
+<td>Ability tokens from <a href="observant-bee.html">Observant</a>, <a href="marshal-bee.html">Marshal</a>, and <a href="melody-bee.html">Melody Bees</a>, and <a href="doggy-bee.html">Doggy Bee</a> with the <a href="reindeer-antlers.html">Reindeer Antlers</a> Beequip equipped.
 </td>
-<td>+3% <a href="system-page.html#Critical_Chance">Critical Chance</a>
+<td>+3% <a href="system-page.html#critical-chance">Critical Chance</a>
 </td>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="10 Stacks">+30% Critical Chance</span>
 </td>
@@ -98,7 +98,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td>Ability tokens from Melody Bee, bees with the <a href="toy-horn.html">Toy Horn</a> Beequip equipped, and tokens from <a href="balloon.html">Balloons</a> during a <a href="jester-bee.html">Balloon Bash</a>.
 </td>
-<td>+100% <a href="system-page.html#Critical_Power">Critical Power</a>
+<td>+100% <a href="system-page.html#critical-power">Critical Power</a>
 </td>
 <td>-
 </td>
@@ -111,7 +111,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td>Ability tokens from <a href="fury-bee.html">Fury Bee</a> and <a href="inferno-bee.html">Inferno Bee</a>.
 </td>
-<td>+1 <a href="system-page.html#Bee_Attack">Bee Attack</a>
+<td>+1 <a href="system-page.html#bee-attack">Bee Attack</a>
 </td>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="4 Stacks">+4 Bee Attack</span>
 </td>
@@ -124,7 +124,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td>Ability tokens from <a href="newborn-bee.html">Newborn Bee</a> and <a href="blessed-bee.html">Blessed</a> <a href="polliwog-bee.html">Polliwog Bee</a>.
 </td>
-<td>x2 <a href="system-page.html#Pollen">Pollen</a> and +50% <a href="system-page.html#Loot_Luck">Loot Luck</a>
+<td>x2 <a href="system-page.html#pollen">Pollen</a> and +50% <a href="system-page.html#loot-luck">Loot Luck</a>
 </td>
 <td>-
 </td>
@@ -215,7 +215,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td>Stand in range of a Honey Zone.
 </td>
-<td>x1.25 <a href="system-page.html#Convert_Rate">Convert Rate</a>, 2 Conversion Links which convert pollen through random bees
+<td>x1.25 <a href="system-page.html#convert-rate">Convert Rate</a>, 2 Conversion Links which convert pollen through random bees
 </td>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="3 Stacks">x1.75 Convert Rate, 6 Conversion Links</span>
 </td>
@@ -239,7 +239,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Ability tokens from <a href="azure-bee.html">Cobalt</a> and <a href="scarlet-bee.html">Scarlet Bees</a>.
+<td>Ability tokens from <a href="azure-bee.html">Azure</a> and <a href="scarlet-bee.html">Scarlet Bees</a>.
 </td>
 <td>+10% red/blue pollen (depends on color)
 <p>+10% instant red/ blue conversion (depends on color)
@@ -258,7 +258,7 @@ Allow red/blue bombs (depends on color) to collect from white <a href="flowers.h
 <td>Ability tokens from <a href="cub-bee.html">Cub Bee</a> and through <a href="codes.html">codes</a>.
 </td>
 <td>x2 Pollen <br/>
-<p>Set the player's <a href="system-page.html#Movespeed">base movespeed</a> to 24, and <a href="system-page.html#Jump_Power">base jump power</a> to 65
+<p>Set the player's <a href="system-page.html#movespeed">base movespeed</a> to 24, and <a href="system-page.html#jump-power">base jump power</a> to 65
 </p>
 </td>
 <td>-
@@ -273,7 +273,7 @@ Allow red/blue bombs (depends on color) to collect from white <a href="flowers.h
 <td>Ability tokens from Blessed Cub Bee and through codes.
 </td>
 <td>x2 Pollen, +1 Conversion Link <br/>
-<p>Set the player's <a href="system-page.html#Movespeed">base movespeed</a> to 24, and <a href="system-page.html#Jump_Power">base jump power</a> to 65
+<p>Set the player's <a href="system-page.html#movespeed">base movespeed</a> to 24, and <a href="system-page.html#jump-power">base jump power</a> to 65
 </p>
 </td>
 <td>-
@@ -287,8 +287,8 @@ Allow red/blue bombs (depends on color) to collect from white <a href="flowers.h
 </td>
 <td>Ability tokens from Blessed Cub Bee and through codes.
 </td>
-<td>x2.5 pollen, x1.5 <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a> <br/>
-<p>Set the player's <a href="system-page.html#Movespeed">base movespeed</a> to 24, and <a href="system-page.html#Jump_Power">base jump power</a> to 65
+<td>x2.5 pollen, x1.5 <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a> <br/>
+<p>Set the player's <a href="system-page.html#movespeed">base movespeed</a> to 24, and <a href="system-page.html#jump-power">base jump power</a> to 65
 </p>
 </td>
 <td>-
@@ -313,7 +313,7 @@ Allow red/blue bombs (depends on color) to collect from white <a href="flowers.h
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td><a href="ability-tokens.html#Festive_Gift">Jolly Gifts</a> and <a href="jolly-bean.html">Festive Sprout</a>.
+<td><a href="ability-tokens.html#jolly-gifts">Jolly Gifts</a> and <a href="jolly-bean.html">Festive Sprout</a>.
 </td>
 <td>+100% Instant Conversion, x2 Convert Rate
 </td>
@@ -331,7 +331,7 @@ Up to 5 minutes
 </td>
 <td>Jolly Gifts (when <a href="jolly-bee.html">Jolly Bee</a> is blessed) and <a href="jolly-bean.html">Festive Sprout</a>.
 </td>
-<td>x2 <a href="stats.html#Speed">Bee Movespeed</a> and x1.5 Pollen
+<td>x2 <a href="stats.html#speed">Bee Movespeed</a> and x1.5 Pollen
 </td>
 <td>-
 </td>
@@ -348,7 +348,7 @@ Up to 5 minutes
 <td>Ability tokens from <a href="inferno-bee.html">Blessed Inferno Bee</a>.
 </td>
 <td>x1.5 Flame Duration;<br/>
-<p>When <a href="passive-abilities.html#Gathering_Flames">flames</a> are created, they instantly convert 50,000 +5% of <a href="system-page.html#Convert_Total">Convert Total</a>
+<p>When <a href="passive-abilities.html#ember-trail">flames</a> are created, they instantly convert 50,000 +5% of <a href="system-page.html#convert-total">Convert Total</a>
 </p>
 </td>
 <td>-
@@ -360,7 +360,7 @@ Up to 5 minutes
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>The <a href="ability-tokens.html#Snowglobe_Shake">Snow Day</a> ability token from bees with the <a href="snowglobe.html">Snowglobe</a> Beequip equipped.
+<td>The <a href="ability-tokens.html#snow-day">Snow Day</a> ability token from bees with the <a href="snowglobe.html">Snowglobe</a> Beequip equipped.
 </td>
 <td>+10% Convert Rate At Hive, +5% Tool Pollen, +5% Bee Gather Pollen, +1% Honey Per Pollen, +1% Loot Luck, x1.25 Capacity (fixed to x1.25)
 </td>
@@ -375,7 +375,7 @@ Up to 5 minutes
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Making combos with <a href="ability-tokens.html#Fetch">Reindeer Kickball</a> from Doggy Bee with the Reindeer Antlers Beequip equipped.
+<td>Making combos with <a href="ability-tokens.html#kickball">Reindeer Kickball</a> from Doggy Bee with the Reindeer Antlers Beequip equipped.
 </td>
 <td>x1.01 Capacity
 </td>
@@ -508,7 +508,7 @@ Buffs obtained from certain [Passive Abilities](passive-abilities.md).
 </td>
 <td>Triggers every 10th <a href="jelly-bee.html">Jelly Bee</a> ability token or 30th fruit drops with the <a href="jelly-royal-helm.html">Jelly Royal Helm</a> equipped.
 </td>
-<td>+24 Movespeed, +60 Jump Power, +75% <a href="system-page.html#Goo">Goo</a>, +200% <a href="system-page.html#Goo_Conversion">Instant Goo Conversion</a>, +200% Jelly Bee speed, +1000% Jelly Bee gather amount, and +300 Jelly Bee attack.
+<td>+24 Movespeed, +60 Jump Power, +75% <a href="system-page.html#goo">Goo</a>, +200% <a href="system-page.html#goo-conversion">Instant Goo Conversion</a>, +200% Jelly Bee speed, +1000% Jelly Bee gather amount, and +300 Jelly Bee attack.
 </td>
 <td>-
 </td>
@@ -547,7 +547,7 @@ Buffs obtained from certain [Passive Abilities](passive-abilities.md).
 </td>
 <td>Taking damage with the <a href="coconut-delight-canister.html">Coconut Delight Canister</a> equipped.
 </td>
-<td>x1.25 <a href="system-page.html#Attack_Multiplier">Bee Attack Power</a>, +100% <a href="system-page.html#Defense">Defense</a>.
+<td>x1.25 <a href="system-page.html#attack-multiplier">Bee Attack Power</a>, +100% <a href="system-page.html#defense">Defense</a>.
 </td>
 <td>-
 </td>
@@ -558,7 +558,7 @@ Buffs obtained from certain [Passive Abilities](passive-abilities.md).
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Standing next to a flame emanated from either a bee passive or from <a href="passive-abilities.html#X-Flame">Cross Blaze</a>/<a href="passive-abilities.html#Ignite">Ember Burst</a>.
+<td>Standing next to a flame emanated from either a bee passive or from <a href="passive-abilities.html#cross-blaze">Cross Blaze</a>/<a href="passive-abilities.html#ember-burst">Ember Burst</a>.
 </td>
 <td>x1.2 Red Pollen, +5% Bee Attack.
 </td>
@@ -603,7 +603,7 @@ Buffs obtained from certain [Passive Abilities](passive-abilities.md).
 </td>
 <td>2% chance when using fruit drops (or on the 75th gumdrop if not triggered yet) with the Jelly Star passive applied. Stack increased by the amount of goo collected.
 </td>
-<td>+10% <a href="system-page.html#Goo_Conversion">Goo Conversion</a>, +10% Instant White Conversion
+<td>+10% <a href="system-page.html#goo-conversion">Goo Conversion</a>, +10% Instant White Conversion
 </td>
 <td>x2 Goo, x2 White Pollen, +10% Goo Conversion, +10% Instant White Conversion.
 </td>
@@ -629,7 +629,7 @@ Buffs obtained from certain [Passive Abilities](passive-abilities.md).
 </td>
 <td>Popping bubbles while Foam Star Aura is active.
 </td>
-<td>x1 Blue Field Capacity, x1 <a href="system-page.html#Hive_Convert_Rate">Convert Rate at Hive</a>
+<td>x1 Blue Field Capacity, x1 <a href="system-page.html#convert-rate-at-hive">Convert Rate at Hive</a>
 </td>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="x6">x6 Blue Field Capacity, x6 Hive Convert Rate</span>
 </td>
@@ -738,7 +738,7 @@ Buffs that can be obtained from completing quests from quest givers.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Standing in a field Professor Buck corrupts while on the <a href="professor-buck.html#Drive_Quest_List">Corrupting The Glitched Chip</a> quest.
+<td>Standing in a field Professor Buck corrupts while on the <a href="professor-buck.html#chip-quest-list">Corrupting The Glitched Chip</a> quest.
 </td>
 <td>+8% Ability Duplication Chance, x1.1 Duped Ability Pollen, +20% Instant Duped Ability Conversion
 </td>
@@ -753,9 +753,9 @@ Buffs that can be obtained from completing quests from quest givers.
 </td>
 <td><img alt="Silly Bee's Blessing" height="50" src="img/BBM_Blessing.png" width="50"/>
 </td>
-<td>Reward for completing <a href="silly-bee.html#bbm-isnt-sorry">Silly Bee's</a> Beesmas quest "Silly Bee isn't sorry", which unlocks after finishing all 15 other Beesmas 2025 quests.
+<td>Reward for completing <a href="silly-bee.html">Silly Bee's</a> Beesmas quest "Silly Bee isn't sorry", which unlocks after finishing all 15 other Beesmas 2025 quests.
 </td>
-<td>x2 Pollen, x100 <a href="system-page.html#Hive_Convert_Rate">Convert Rate at Hive</a>, x20 Capacity, x50 Blue Pollen, x10 Pollen From Bubbles, x2.5 Goo, x10 Honey at Hive, +25% Instant Blue Conversion
+<td>x2 Pollen, x100 <a href="system-page.html#convert-rate-at-hive">Convert Rate at Hive</a>, x20 Capacity, x50 Blue Pollen, x10 Pollen From Bubbles, x2.5 Goo, x10 Honey at Hive, +25% Instant Blue Conversion
 </td>
 <td>Does not stack
 </td>
@@ -860,7 +860,7 @@ Buffs that can be obtained from using a consumable [item](items.md).
 </td>
 <td>Using the glue item.
 </td>
-<td>x1.25 <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a> and <a href="system-page.html#Tool_Pollen">Tools</a>
+<td>x1.25 <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a> and <a href="system-page.html#tool-pollen">Tools</a>
 </td>
 <td>-
 </td>
@@ -886,7 +886,7 @@ Buffs that can be obtained from using a consumable [item](items.md).
 </td>
 <td>Using the purple jam item.
 </td>
-<td>x1.25 <a href="system-page.html#Capacity_Multiplier">Capacity</a>, x1.5 Red Pollen, x1.5 Blue Pollen, x1.3 Bee Gather Pollen, and x1.3 Tool Pollen
+<td>x1.25 <a href="system-page.html#capacity-multiplier">Capacity</a>, x1.5 Red Pollen, x1.5 Blue Pollen, x1.3 Bee Gather Pollen, and x1.3 Tool Pollen
 </td>
 <td>-
 </td>
@@ -899,7 +899,7 @@ Buffs that can be obtained from using a consumable [item](items.md).
 </td>
 <td>Using the mega smoothie item.
 </td>
-<td>x1.5 Capacity, x1.6 Red Pollen, x1.6 Blue Pollen, x1.6 White Pollen, x1.4 Bee Gather Pollen, x1.4 Tool Pollen, x2 Convert Rate, x1.5 Convert Rate At Hive, +12% <a href="system-page.html#Instant_Conversion">Instant Conversion</a>, +7% Critical Chance, x1.25 Bee Movespeed, x1.25 Player Movespeed, +1% Super-Crit Chance
+<td>x1.5 Capacity, x1.6 Red Pollen, x1.6 Blue Pollen, x1.6 White Pollen, x1.4 Bee Gather Pollen, x1.4 Tool Pollen, x2 Convert Rate, x1.5 Convert Rate At Hive, +12% <a href="system-page.html#instant-conversion">Instant Conversion</a>, +7% Critical Chance, x1.25 Bee Movespeed, x1.25 Player Movespeed, +1% Super-Crit Chance
 </td>
 <td>-
 </td>
@@ -936,7 +936,7 @@ Buffs that can be obtained from using a consumable [item](items.md).
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>By the <a href="snowglobe.html">Snowglobe</a> <a href="beequip.html">Beequip</a>'s <a href="ability-tokens.html#Snowglobe_Shake">Snow Day</a>, or by using the <a href="snowflake.html">Snowflake</a> item (Beesmas only).
+<td>By the <a href="snowglobe.html">Snowglobe</a> <a href="beequip.html">Beequip</a>'s <a href="ability-tokens.html#snow-day">Snow Day</a>, or by using the <a href="snowflake.html">Snowflake</a> item (Beesmas only).
 </td>
 <td>+10% Convert Rate At Hive, +5% Tool Pollen, +5% Bee Gather Pollen, +1% Honey Per Pollen, +1% Loot Luck, x1.25 Capacity (fixed to x1.25)
 </td>
@@ -1124,7 +1124,7 @@ Buffs that can be obtained from anything around the mountain, such as dispensers
 </td>
 <td>Using the <a href="wealth-clock.html">Wealth Clock</a> or through codes.
 </td>
-<td>x1.01 <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a>
+<td>x1.01 <a href="system-page.html#honey-per-pollen">Honey Per Pollen</a>
 </td>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="5 Stacks">x1.05 Honey Per Pollen</span>
 </td>
@@ -1233,7 +1233,7 @@ Buffs that can be obtained from anything around the mountain, such as dispensers
 <td>+20% Convert Rate, +10% Capacity, +5% Pollen
 </td>
 <td><div style="max-height:600px;overflow-y:auto">
-<p>See <a href="sticker-stack.html#Usage">Sticker Stack#Usage</a>
+<p>See <a href="sticker-stack.html#usage">Sticker Stack#Usage</a>
 </p>
 </div></td>
 <td>15 minutes, +10 seconds for every different sticker
@@ -1363,7 +1363,7 @@ Buffs that are obtained by using certain [tool](tools.md) abilities, different f
 
 ### From Nectars
 
-*Main article: [Nectar#Types](nectar.md#Types)*
+*Main article: [Nectar#Types](nectar.md#types)*
 
 Buffs that can be obtained through bees sipping nectar from planters, using [Nectar Vial](nectar-vial.md) or by claiming them through the [Samovar](samovar.md) (Beesmas only).
 

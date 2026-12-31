@@ -174,11 +174,11 @@ This is a 17x33 field, containing 561 [flowers](flowers.md). The flowers are whi
   * BeeDay2019 (Gave Pumpkin Patch Boost x4 + other stuff).
   * Leftovers (Gave Pumpkin Patch Boost x3 and Pumpkin Patch Winds x3 + other stuff).
   * Boo swarm (Gives 4x Pumpkin Patch Boost + 15x Pumpkin Patch Winds + other stuff)
-* Purchasing a Pumpkin Patch [Market Boost](buffs-debuffs.md#From_Areas) from the [Boost Market](boost-market.md) will give x1.5 [Pumpkin Patch Capacity](field-capacity.md), x1.25 Pumpkin Patch Pollen, x1.25 [Capacity](system-page.md#Capacity_Multiplier), and +50 [Convert Amount](system-page.md#Convert_Amount).
+* Purchasing a Pumpkin Patch [Market Boost](buffs-debuffs.md#from-areas) from the [Boost Market](boost-market.md) will give x1.5 [Pumpkin Patch Capacity](field-capacity.md), x1.25 Pumpkin Patch Pollen, x1.25 [Capacity](system-page.md#capacity-multiplier), and +50 [Convert Amount](system-page.md#convert-amount).
 
 ## Trivia
 
-* This [field's badge](badges.md#Pumpkin_Badge) and the [Sunflower Badge](badges.md#Sunflower_Badge) are used 3 times for chances in [Memory Match](memory-match.md), the most out of any field badges.
+* This [field's badge](badges.md#pumpkin-badges) and the [Sunflower Badge](badges.md#sunflower-badges) are used 3 times for chances in [Memory Match](memory-match.md), the most out of any field badges.
 * There is a [Royal Serum](royal-serum.md) token behind the two pumpkins in the corner.
 * This is one of the 3 fields to have objects come to life. The others are [Pineapple Patch](pineapple-patch.md) and [Sunflower Field](sunflower-field.md).
 * Before the 2018-04-27 update, the Pumpkin Patch had the same mix of [flowers](flowers.md) as the Cactus Field.
@@ -229,5 +229,5 @@ This is a 17x33 field, containing 561 [flowers](flowers.md). The flowers are whi
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

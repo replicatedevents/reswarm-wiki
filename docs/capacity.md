@@ -126,9 +126,9 @@ There are several ways to get a buff to capacity such as inventory items, [abili
 * Using a [Purple Jam](purple-jam.md) gives a x1.25 Capacity Multiplier. The buff can also be given from certain codes.
 * Using a [Mega Smoothie](mega-smoothie.md) gives a x1.5 Capacity Multiplier. The buff can also be given from certain codes.
 * Using a [Pudding Bee](pudding-bee.md) gives +50% Capacity. The buff can also be given from certain codes.
-* Using a [Snowflake](snowflake.md) or collecting the [Snow Day](ability-tokens.md#Snowglobe_Shake) ability token from the [Snowglobe](snowglobe.md) Beequip gives a x1.25 Capacity Multiplier.
-* Using a [Glitched Chip](chips.md#Glitched_Drive) during the [M0U23 Challenge](m0u23-challenge.md) gives a x1.25 Capacity Multiplier.
-* Making combos with [Reindeer Kickball](ability-tokens.md#Fetch) from [Doggy Bee](doggy-bee.md) with the [Reindeer Antlers](reindeer-antlers.md) Beequip equipped can give from a x1.01 Capacity Multiplier up to a x1.1 Capacity Multiplier.
+* Using a [Snowflake](snowflake.md) or collecting the [Snow Day](ability-tokens.md#snow-day) ability token from the [Snowglobe](snowglobe.md) Beequip gives a x1.25 Capacity Multiplier.
+* Using a [Glitched Chip](chips.md#glitched-chip) during the [M0U23 Challenge](m0u23-challenge.md) gives a x1.25 Capacity Multiplier.
+* Making combos with [Reindeer Kickball](ability-tokens.md#kickball) from [Doggy Bee](doggy-bee.md) with the [Reindeer Antlers](reindeer-antlers.md) Beequip equipped can give from a x1.01 Capacity Multiplier up to a x1.1 Capacity Multiplier.
 * Defeating the [Mondo Chick](mondo-chick.md) for the Mondo Chick Blessing can give from a x1.02 Capacity Multiplier up to a x1.2 Capacity Multiplier.
 * Balloon Boon can give from a x1.03 capacity multiplier up to a x4 Capacity Multiplier.
 * Galentine's Blessing (Beesmas only) gives +50% Capacity.

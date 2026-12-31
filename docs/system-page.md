@@ -29,13 +29,13 @@ It can be boosted with [amulets](amulet.md), the [Nectar Visor](nectar-visor.md)
 
 Boosts your bees conversion by the following percentage.  
 Example: A Starter Bee with 200% Convert Rate will convert 160 [Honey](honey.md) in 4 seconds instead of 80 [Honey](honey.md) in 4 seconds.  
-It can be boosted with amulets, [Catalyst](catalyst.md), [Pudding Bees](pudding-bee.md), [Mega Smoothies](mega-smoothie.md), [Science Enhancement](buffs-debuffs.md#From_NPCs), the Conversion Buff, the [Honeyday Event buff](buffs-debuffs.md#From_Other), the [Honey Badge](badges.md#Honey_Badge), [Blessed](blessed-bee.md) [Crystal Bee](crystal-bee.md), the Yellow [Jellybean](candy-beans.md), Jellybean Sharing Bonus, certain [Stickers](sticker.md) in the [Sticker Stack](sticker-stack.md), some [beequips](beequip.md) and most [Bags](bags.md). This stat was formerly named 'Conversion Rate' until it was changed in the Beesmas 2019 update.
+It can be boosted with amulets, [Catalyst](catalyst.md), [Pudding Bees](pudding-bee.md), [Mega Smoothies](mega-smoothie.md), [Science Enhancement](buffs-debuffs.md#from-npcs), the Conversion Buff, the [Honeyday Event buff](buffs-debuffs.md#from-other), the [Honey Badge](badges.md#honey-badges), [Blessed](blessed-bee.md) [Crystal Bee](crystal-bee.md), the Yellow [Jellybean](candy-beans.md), Jellybean Sharing Bonus, certain [Stickers](sticker.md) in the [Sticker Stack](sticker-stack.md), some [beequips](beequip.md) and most [Bags](bags.md). This stat was formerly named 'Conversion Rate' until it was changed in the Beesmas 2019 update.
 
 ### Convert Rate At Hive
 
 Boosts your bees’ conversion by the following percentage at the [hive](hive.md). This stat can stack with Convert Rate.  
 Example: A level 1 Starter Bee with 200% Convert Rate and 200% Hive Convert Rate will convert 320 [Honey](honey.md) in 4 seconds while converting at the hive, but it will only convert 160 [Honey](honey.md) outside of the hive.  
-It can be increased with the [Pumpkin Badge](badges.md#Pumpkin_Badge), Foam Swell and certain items. This buff was used to be "Hive Convert Rate" until the 2021-12-26 update.
+It can be increased with the [Pumpkin Badge](badges.md#pumpkin-badges), Foam Swell and certain items. This buff was used to be "Hive Convert Rate" until the 2021-12-26 update.
 
 ### Bonus Convert Amount
 
@@ -44,27 +44,27 @@ Increases the base conversion of the player's bees. It can be increased by certa
 ### [Loot Luck](loot-luck.md)
 
 Loot Luck is a passive attribute that increases the chances of receiving rewards from defeated [mobs](mobs.md).   
-It can be increased with [Cuddle](ability-tokens.md#Baby_Love), the [Clover Badge](badges.md#Clover_Badge), [Newborn Bee's](newborn-bee.md) Blessed Hive Bonus and certain items.  
+It can be increased with [Cuddle](ability-tokens.md#cuddle), the [Clover Badge](badges.md#clover-badges), [Newborn Bee's](newborn-bee.md) Blessed Hive Bonus and certain items.  
 This stat was formerly named 'Luck' until it was changed in the 2019-04-05 update.
 
-### [Critical Chance](critical-hits.md#Critical_Chance)
+### [Critical Chance](critical-hits.md#critical-chance)
 
 The chance of your bees hitting stronger or collecting more pollen. More accurately - by how big your Critical Power is.  
 Example: A Starter Bee with 50% Critical Chance will hit with increased damage half of the time.  
-It can be boosted with amulets, [Piña Coladas](pina-colada.md), [Keen Eye](ability-tokens.md#Focus), the [Green Jellybean](candy-beans.md), Blessed [Marshal Bee](marshal-bee.md) and certain items. Currently, the highest critical chance a player can have at a time is 88%.
+It can be boosted with amulets, [Piña Coladas](pina-colada.md), [Keen Eye](ability-tokens.md#keen-eye), the [Green Jellybean](candy-beans.md), Blessed [Marshal Bee](marshal-bee.md) and certain items. Currently, the highest critical chance a player can have at a time is 88%.
 
-### [Critical Power](critical-hits.md#Critical_Power)
+### [Critical Power](critical-hits.md#critical-power)
 
 This stat multiplies how strong a Critical Hit will be.
 It applies to fighting and pollen collecting.  
 Example: Starter Bee with 300% Critical Power (on critical hit) will hit with the power of 3 Starter Bees (3 damage).  
-It can be boosted with the Ant Amulet, [Crescendo](ability-tokens.md#Melody), the [Battle Badge](badges.md#Battle_Badge), Blessed [Calico Bee](calico-bee.md), Blessed [Observant Bee](observant-bee.md) and with certain items. The calculated max Critical Power is 695%.
+It can be boosted with the Ant Amulet, [Crescendo](ability-tokens.md#crescendo), the [Battle Badge](badges.md#battle-badges), Blessed [Calico Bee](calico-bee.md), Blessed [Observant Bee](observant-bee.md) and with certain items. The calculated max Critical Power is 695%.
 
-### [Super-Crit Chance](critical-hits.md#Super-Crit_Chance)
+### [Super-Crit Chance](critical-hits.md#super-crit-chance)
 
 The possibility for a critical hit to Super-Crit. Super-Crits deals 33% more damage and collect twice as much pollen as a regular critical hit, and are instantly converted. When a hit is a Super-Crit, there will be a purple color indicating the damage and the **!** sign next to it. It can be boosted by having a Blessed Sniper Bee, Calico Pride Bonus, Steady Aim, a sniper zone, the Bruteforce upgrade in the [M0U23 Challenge](m0u23-challenge.md) or using a [Mega Smoothie](mega-smoothie.md). The max possible Super-Crit Chance you can have at a time is 53% (assuming you are in the M0U23 Challenge).
 
-### [Super-Crit Power](critical-hits.md#Super-Crit_Power)
+### [Super-Crit Power](critical-hits.md#super-crit-power)
 
 The amount pollen is multiplied by when performing Super-Crits (after applying Critical Power). Super-crit attacks are only increased by 33% as much as Pollen Super-crits. It can only be boosted by the [Whistle](whistle.md) and Kazoo Beequips, a [Gear Amulet](gear-amulet.md) or temporarily boosted by the [Scorching Hot Scythe](scorching-hot-scythe.md).
 
@@ -78,29 +78,29 @@ Bee ability rate can be boosted by Star Amulets, Motivating Nectar, certain mask
 
 Increases pollen from all sources (both from [bees](bees.md) and [tools](tools.md)).  
 Example: With 100% pollen, the player can collect 1,000 pollen, and with 110% pollen, it will able to collect 1,100 pollen from the same amount of time and [flowers](flowers.md).  
-It can be increased with amulets, [Bear Suit](ability-tokens.md#Bear_Morph), [Rally](ability-tokens.md#Inspire), Cuddle, [Pollen Zones](ability-tokens.md#Mark), the [Honeyday Event buff](buffs-debuffs.md#From_Other), from Clouds, Blessed Starter Bee, Blessed Cub Bee, the [Periwinkle Jellybean](candy-beans.md) or with certain items.
+It can be increased with amulets, [Bear Suit](ability-tokens.md#bear-suit), [Rally](ability-tokens.md#rally), Cuddle, [Pollen Zones](ability-tokens.md#mark), the [Honeyday Event buff](buffs-debuffs.md#from-other), from Clouds, Blessed Starter Bee, Blessed Cub Bee, the [Periwinkle Jellybean](candy-beans.md) or with certain items.
 
 ### White Pollen
 
-Boosts your white pollen collection. It can be increased with amulets, [Piña Coladas](pina-colada.md), [Pudding Bees](pudding-bee.md), [White Bloom](ability-tokens.md#Boost), the [Spider Badge](badges.md#Spider_Badge), the [Coconut Badge](badges.md#Coconut_Badge), Blessed [Jolted Bee](jolted-bee.md), the [White Jellybean](candy-beans.md), Wind Boosts, or with certain items.
+Boosts your white pollen collection. It can be increased with amulets, [Piña Coladas](pina-colada.md), [Pudding Bees](pudding-bee.md), [White Bloom](ability-tokens.md#boost), the [Spider Badge](badges.md#spider-badges), the [Coconut Badge](badges.md#coconut-badges), Blessed [Jolted Bee](jolted-bee.md), the [White Jellybean](candy-beans.md), Wind Boosts, or with certain items.
 
 ### Red Pollen
 
-Boosts your red pollen collection. It can be increased with amulets, [Red Jams](red-jam.md), [Red Bloom](ability-tokens.md#Boost), [Flame Heat](buffs-debuffs.md#From_Passives), the [Strawberry Badge](badges.md#Strawberry_Badge), Blessed Groovy Bee or with certain items.
+Boosts your red pollen collection. It can be increased with amulets, [Red Jams](red-jam.md), [Red Bloom](ability-tokens.md#boost), [Flame Heat](buffs-debuffs.md#from-passives), the [Strawberry Badge](badges.md#strawberry-badges), Blessed Groovy Bee or with certain items.
 
 ### Blue Pollen
 
-Boosts your blue pollen collection. It can be increased with Amulets, [Blue Jams](blue-jam.md), [Blue Bloom](ability-tokens.md#Boost), with the [Bamboo Badge](badges.md#Bamboo_Badge), Blessed Chill Bee or with certain items.
+Boosts your blue pollen collection. It can be increased with Amulets, [Blue Jams](blue-jam.md), [Blue Bloom](ability-tokens.md#boost), with the [Bamboo Badge](badges.md#bamboo-badges), Blessed Chill Bee or with certain items.
 
 ### Blast Pollen
 
 Boosts your pollen collection from all bombs.  
 Example: If the player collects 5,000 pollen with a Pollen Blast token, with 200% Blast Pollen they will collect 10,000 pollen from the same flowers.  
-It can be increased with Amulets, [Blast Combos](buffs-debuffs.md#From_Ability_Tokens), Blessed Demolition Bee, Jolly Zone, Black Candy Bean or with certain items.
+It can be increased with Amulets, [Blast Combos](buffs-debuffs.md#from-ability-tokens), Blessed Demolition Bee, Jolly Zone, Black Candy Bean or with certain items.
 
 ### Pollen Blast Pollen
 
-Boosts your pollen collection from Pollen Blasts and [Fluff Balls](ability-tokens.md#Fuzz_Bombs). It can be increased with amulets, Blessed Sapper Bee, or with certain items.
+Boosts your pollen collection from Pollen Blasts and [Fluff Balls](ability-tokens.md#fluff-balls). It can be increased with amulets, Blessed Sapper Bee, or with certain items.
 
 ### Red Blast Pollen
 
@@ -110,13 +110,13 @@ Boosts your pollen collection from Red Blasts. It can be increased with Amulets,
 
 Boosts your pollen collection from Blue Blasts. It can be increased with Amulets, Blessed Glacier Bee, or with certain items.
 
-### [Bubble Pollen](bubble.md#Bubble_Pollen)
+### [Bubble Pollen](bubble.md#bubble-pollen)
 
 Boosts your pollen collection from [bubbles](bubble.md).  
 Example: If the player collects 5,000 pollen with a bubble, with 200% Pollen from Bubbles they will collect 10,000 pollen from the same flowers.  
 It can be increased with Blessed [Suds Bee](suds-bee.md), [Gear Amulet](gear-amulet.md), [Foam Visor](foam-visor.md) or the [Crystal Scuba Helm](crystal-scuba-helm.md).
 
-### [Flame Pollen](flame.md#Flame_Pollen)
+### [Flame Pollen](flame.md#flame-pollen)
 
 Boosts your pollen collection from [flames](flame.md) created by bees, [ability tokens](ability-tokens.md), and [passive abilities](passive-abilities.md).  
 Example: If the flames collect 1,000 over time, with 200% Pollen from Flames they will collect 2,000 pollen from the same flowers.  
@@ -137,35 +137,35 @@ It can be increased with Blessed [Timid Bee](timid-bee.md) Hive Bonus, certain B
 
 Boosts your pollen collection from your tool.  
 Example: With 100% (base) Tool Pollen, the player will collect 1,000 pollen with their tool at once. With 125% Tool Pollen player will collect 1,250 pollen with their tool at once at the same place.  
-It can be increased with amulets, [Taffies](taffy.md), Blessed [Timber Bee](timber-bee.md), with the [Stump Badge](badges.md#Stump_Badge) or with certain items.
+It can be increased with amulets, [Taffies](taffy.md), Blessed [Timber Bee](timber-bee.md), with the [Stump Badge](badges.md#stump-badges) or with certain items.
 
 ### [Instant Conversion](instant-conversion.md)
 
 Instantly converts your pollen when you are collecting pollen on a field.  
 Example: a Starter Bee with 50% Instant Conversion that collects 10 pollen will make half of it instantly convert into [Honey](honey.md). You will have 5 [Honey](honey.md) and 5 pollen, so you can collect more pollen.  
-It can be boosted with amulets, [Catalyst](catalyst.md), the [Dandelion Badge](badges.md#Dandelion_Badge), the [Cactus Badge](badges.md#Cactus_Badge), Blessed [Electron Bee](electron-bee.md), [Jolly Cheer](ability-tokens.md#Festive_Blessing) buff, or with certain items.
+It can be boosted with amulets, [Catalyst](catalyst.md), the [Dandelion Badge](badges.md#dandelion-badges), the [Cactus Badge](badges.md#cactus-badges), Blessed [Electron Bee](electron-bee.md), [Jolly Cheer](ability-tokens.md#jolly-cheer) buff, or with certain items.
 
 ### Instant White Conversion
 
-Instantly converts white pollen you collect, in addition to Instant Conversion. It can be boosted with amulets, the [Pineapple Badge](badges.md#Pineapple_Badge), Blessed [Gale Bee](gale-bee.md), or with the [Coconut Delight Canister](coconut-delight-canister.md).
+Instantly converts white pollen you collect, in addition to Instant Conversion. It can be boosted with amulets, the [Pineapple Badge](badges.md#pineapple-badges), Blessed [Gale Bee](gale-bee.md), or with the [Coconut Delight Canister](coconut-delight-canister.md).
 
 ### Instant Red Conversion
 
-Instantly converts red pollen you collect, in addition to Instant Conversion. It can be boosted with amulets, the [Mushroom Badge](badges.md#Mushroom_Badge), Blessed [Scarlet Bee](scarlet-bee.md), or with certain items.
+Instantly converts red pollen you collect, in addition to Instant Conversion. It can be boosted with amulets, the [Mushroom Badge](badges.md#mushroom-badges), Blessed [Scarlet Bee](scarlet-bee.md), or with certain items.
 
 ### Instant Blue Conversion
 
-Instantly converts blue pollen you collect, in addition to Instant Conversion. It can be boosted with amulets, the [Blue Flower Badge](badges.md#Blue_Flower_Badge), Blessed [Azure Bee](azure-bee.md), [Crystal Scuba Helm](crystal-scuba-helm.md), or with certain items.
+Instantly converts blue pollen you collect, in addition to Instant Conversion. It can be boosted with amulets, the [Blue Flower Badge](badges.md#blue-flower-badges), Blessed [Azure Bee](azure-bee.md), [Crystal Scuba Helm](crystal-scuba-helm.md), or with certain items.
 
 ### Instant Blast Conversion
 
-Instantly converts pollen collected by the player's bomb. It can be temporarily boosted by standing in a [jolly zone](ability-tokens.md#Festive_Mark), or can be permanently increased by owning a Blessed [Fiend Bee](fiend-bee.md).
+Instantly converts pollen collected by the player's bomb. It can be temporarily boosted by standing in a [jolly zone](ability-tokens.md#jolly-zone), or can be permanently increased by owning a Blessed [Fiend Bee](fiend-bee.md).
 
-### [Instant Flame Conversion](flame.md#Instant_Flame_Conversion)
+### [Instant Flame Conversion](flame.md#instant-flame-conversion)
 
-Instantly converts pollen collected by the player's summoned flames. It can be boosted by having the Battle Fiend Helm equipped, or you can temporarily get 50% Instant Flame Conversion by triggering the [Blaze Star Passive](passive-abilities.md#Scorching_Star).
+Instantly converts pollen collected by the player's summoned flames. It can be boosted by having the Battle Fiend Helm equipped, or you can temporarily get 50% Instant Flame Conversion by triggering the [Blaze Star Passive](passive-abilities.md#blaze-star).
 
-### [Instant Bubble Conversion](bubble.md#Instant_Bubble_Conversion)
+### [Instant Bubble Conversion](bubble.md#instant-bubble-conversion)
 
 Instantly converts pollen collected by the player's popped bubbles. There are currently no ways to obtain it.
 
@@ -173,15 +173,15 @@ Instantly converts pollen collected by the player's popped bubbles. There are cu
 
 Allows you to make more [Honey](honey.md) from the same amount of pollen, which works on conversion, [Instant Converters](instant-converter.md), [Pocket Converters](pocket-converter.md), and Instant Conversion.  
 Example: With 200% [Honey](honey.md) Per Pollen, a player will make 2,000 [Honey](honey.md) from 1,000 Pollen.  
-It can be increased with the [Moon Amulet](moon-amulet.md), the [Wealth Clock](wealth-clock.md), the [Goo Badge](badges.md#Goo_Badge), Blessed [Jelly Bee](jelly-bee.md) or Nectar.
+It can be increased with the [Moon Amulet](moon-amulet.md), the [Wealth Clock](wealth-clock.md), the [Goo Badge](badges.md#goo-badges), Blessed [Jelly Bee](jelly-bee.md) or Nectar.
 
 ### Honey At Hive
 
-Increases the [Honey](honey.md) you convert when converting at hive. You can boost this stat with Satisfying Nectar and Balloon Boon. [Crystal Bee](crystal-bee.md)'s Shimmering [Honey](honey.md) directly multiplies this stat.
+Increases the [Honey](honey.md) you convert when converting at hive. You can boost this stat with Satisfying Nectar and Balloon Boon. [Crystal Bee](crystal-bee.md)'s Golden Glaze directly multiplies this stat.
 
 ### Movespeed
 
-Movespeed of your character in studs. It can be increased with amulets, [Sunflower Oil](sunflower-oil.md), [Mega Smoothie](mega-smoothie.md), Swiftness or Swiftness+, Bear Suit, [Coconut Rush](passive-abilities.md#Coconut_Haste), Blessed [Swift Bee](swift-bee.md), or with boots.
+Movespeed of your character in studs. It can be increased with amulets, [Sunflower Oil](sunflower-oil.md), [Mega Smoothie](mega-smoothie.md), Swiftness or Swiftness+, Bear Suit, [Coconut Rush](passive-abilities.md#coconut-rush), Blessed [Swift Bee](swift-bee.md), or with boots.
 
 ### Movement Collection
 
@@ -195,7 +195,7 @@ Jump power of your character in studs. It can be increased with Bear Suit, all b
 
 Reduces the damage that you take.  
 Example: If a mob deals 50 damage, with 50% Defense it will deal 25 damage instead.  
-It can be increased with the [Shell Amulet](shell-amulet.md), hats, or with guards. Having 100% defense means that you take no damage and can be achieved by activating the [coconut guard](passive-abilities.md#Emergency_Coconut_Shield) passive. The maximum defense without the coconut guard is 60%. This is achieved by having the [Battle Fiend Helm](battle-fiend-helm.md) or [Crystal Scuba Helm](crystal-scuba-helm.md) (+35%), both the [Crimson](supreme-scarlet-pauldron.md) and [Supreme Azure Pauldrons](supreme-azure-pauldron.md) (+10% each), and +5% on a Shell Amulet. Defense was originally Damage Reduction.
+It can be increased with the [Shell Amulet](shell-amulet.md), hats, or with guards. Having 100% defense means that you take no damage and can be achieved by activating the [coconut guard](passive-abilities.md#coconut-guard) passive. The maximum defense without the coconut guard is 60%. This is achieved by having the [Battle Fiend Helm](battle-fiend-helm.md) or [Crystal Scuba Helm](crystal-scuba-helm.md) (+35%), both the [Crimson](supreme-scarlet-pauldron.md) and [Supreme Azure Pauldrons](supreme-azure-pauldron.md) (+10% each), and +5% on a Shell Amulet. Defense was originally Damage Reduction.
 
 ### Bond From Sweets
 
@@ -211,35 +211,35 @@ It can be increased with amulets.
 
 ### Honey From Tokens
 
-Boosts [Honey](honey.md) that you receive from all [Honey](honey.md) giving tokens (Honey Stash, Honey Stash+, [Spike Trap](ability-tokens.md#Impale), mob loot, [Honey Spill](passive-abilities.md#Coin_Scatter), [Honeystorm](honeystorm.md), and others).  
+Boosts [Honey](honey.md) that you receive from all [Honey](honey.md) giving tokens (Honey Stash, Honey Stash+, [Spike Trap](ability-tokens.md#spike-trap), mob loot, [Honey Spill](passive-abilities.md#honey-spill), [Honeystorm](honeystorm.md), and others).  
 Example: A level 2 [Crystal Bee](crystal-bee.md) will give 2,000 [Honey](honey.md) with its Honey Stash+ token. With 200% [Honey](honey.md) From Tokens, it will give 4,000 [Honey](honey.md) instead.  
 It can be increased with amulets, Blessed [Nectar Bee](nectar-bee.md), or with certain items.
 
-### [Bee Attack](bee-attack.md#Regular_Bee_Attack)
+### [Bee Attack](bee-attack.md#regular-bee-attack)
 
 Makes all your bees, regardless of their colors, deal more damage per hit. It will add one bee attack (Damage) per bee attack stat that you have.   
 Example: With +4 Bee Attack, Starter Bee will attack with the power of 5 Starter Bees (Base Attack + Bee Attack multiplier).  
 It can be increased with amulets, with Fury, or Blessed [Valor Bee](valor-bee.md), or with certain items buffs and beequips.
 
-### [Red Attack](bee-attack.md#Red_Bee_Attack)
+### [Red Attack](bee-attack.md#red-bee-attack)
 
 Same as Bee Attack, but applies only for Red bees. It can be boosted with amulets or certain items.
 
-### [Blue Attack](bee-attack.md#Blue_Bee_Attack)
+### [Blue Attack](bee-attack.md#blue-bee-attack)
 
 Same as Bee Attack, but applies only for Blue bees. It can be boosted with amulets or certain items.
 
-### [Colorless Attack](bee-attack.md#Colorless_Bee_Attack)
+### [Colorless Attack](bee-attack.md#colorless-bee-attack)
 
 Same as Bee Attack, but applies only for Colorless bees. It can be boosted with amulets, or certain items.
 
-### [Attack Multiplier](bee-attack.md#Bee_Attack_Multiplier)
+### [Attack Multiplier](bee-attack.md#bee-attack-multiplier)
 
-Multiplies attack of all bees, but with a percentage. It can be increased with Amulets, [Stingers](stinger.md), Flame Heat, [Coconut Guard](passive-abilities.md#Emergency_Coconut_Field) , Blessed Fury Bee or the [Battle Fiend Helm](battle-fiend-helm.md).
+Multiplies attack of all bees, but with a percentage. It can be increased with Amulets, [Stingers](stinger.md), Flame Heat, [Coconut Guard](passive-abilities.md) , Blessed Fury Bee or the [Battle Fiend Helm](battle-fiend-helm.md).
 
 ### [Goo](goo.md)
 
-Multiplies all collected goo. It can be increased with the Shell Amulet, [Jelly Bear Form](passive-abilities.md#Gummy_Morph), [Jelly Royal Helm](jelly-royal-helm.md), [Jelly Sneakers](jelly-sneakers.md), [Jelly Star](passive-abilities.md#Gummy_Star), or [Jelly Impactor](jelly-impactor.md).
+Multiplies all collected goo. It can be increased with the Shell Amulet, [Jelly Bear Form](passive-abilities.md#jelly-bear-form), [Jelly Royal Helm](jelly-royal-helm.md), [Jelly Sneakers](jelly-sneakers.md), [Jelly Star](passive-abilities.md#jelly-star), or [Jelly Impactor](jelly-impactor.md).
 
 ### Goo Conversion
 
@@ -249,7 +249,7 @@ Instantly converts pollen equal to the goo gathered, which can convert all the p
 
 Gives additional pollen storage by the amount of the percentages.  
 Example: If your backpack can hold up to 200,000 pollen, with 200% Capacity Multiplier, your backpack can hold up to 400,000 instead.  
-It can be increased with amulets, [Sunflower Badge](badges.md#Sunflower_Badge), [Quest Badge](badges.md#Quest_Badge), [Buzzy Bee](buzzy-bee.md)'s Blessed Hive Bonus, [Jester Bee](jester-bee.md)'s Blessed Hive Bonus and with certain items. If your capacity multiplier is a decimal percentage, it doesn't show the decimal and rounds the number, but the rounding doesn't affect your capacity.
+It can be increased with amulets, [Sunflower Badge](badges.md#sunflower-badges), [Quest Badge](badges.md#quest-badges), [Buzzy Bee](buzzy-bee.md)'s Blessed Hive Bonus, [Jester Bee](jester-bee.md)'s Blessed Hive Bonus and with certain items. If your capacity multiplier is a decimal percentage, it doesn't show the decimal and rounds the number, but the rounding doesn't affect your capacity.
 
 ### [White Field Capacity](field-capacity.md)
 
@@ -279,7 +279,7 @@ The total gather amounts of all of your bees combined (before pollen modifiers).
 
 ### Ticket Chance
 
-A stat boost which increases chances of obtaining [Tickets](ticket.md), can be obtained through the [Moon Amulet](moon-amulet.md), Festive Wreath, stacking the [Ticket Vouchers](sticker.md#Sticker_Index) and the now unobtainable Ticket Chance gamepass.
+A stat boost which increases chances of obtaining [Tickets](ticket.md), can be obtained through the [Moon Amulet](moon-amulet.md), Festive Wreath, stacking the [Ticket Vouchers](sticker.md#sticker-index) and the now unobtainable Ticket Chance gamepass.
 
 ### Attack Total
 
@@ -297,7 +297,7 @@ The total attack of all of your bees combined (after attack modifiers).
 
 
 
-The **Auto-Jelly Settings** can be found at the bottom of the System Page. There are options for [Royal Serums](royal-serum.md) or [Blessed Serums](royal-serum.md#Star_Jelly) to auto roll until the requirements are fulfilled. It can be used to help players obtain a bee they desire quickly. There are options for the requirement the jelly will roll into:
+The **Auto-Jelly Settings** can be found at the bottom of the System Page. There are options for [Royal Serums](royal-serum.md) or [Blessed Serums](royal-serum.md#blessed-serum) to auto roll until the requirements are fulfilled. It can be used to help players obtain a bee they desire quickly. There are options for the requirement the jelly will roll into:
 
 * Until Legendary: Jellies will auto roll until you get a [Legendary](bees-legendary.md) or [Mythic](bees-mythic.md) Bee.
 * Until Mythic: Jellies will auto roll until you get a Mythic Bee.
@@ -324,4 +324,4 @@ If you turn on the following options, an extra pop-up will warn the player that 
 
 
 
-When using a [Blessed Serum](royal-serum.md#Star_Jelly) on a bee, another pop-up will appear, reminding the player that an auto-jelly setting is on and will use as many blessed serums as it needs in order to fulfill its requirement. This pop-up will appear even if only the Until Blessed option is turned on. If you are using the Require Blessed option with [Blessed Serums](royal-serum.md#Star_Jelly), you will still receive the warning, but nothing will happen.
+When using a [Blessed Serum](royal-serum.md#blessed-serum) on a bee, another pop-up will appear, reminding the player that an auto-jelly setting is on and will use as many blessed serums as it needs in order to fulfill its requirement. This pop-up will appear even if only the Until Blessed option is turned on. If you are using the Require Blessed option with [Blessed Serums](royal-serum.md#blessed-serum), you will still receive the warning, but nothing will happen.

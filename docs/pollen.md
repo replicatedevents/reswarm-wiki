@@ -91,13 +91,13 @@ In order to get more pollen per collection, collect the biggest flowers on the f
 <td style="text-align:center;">90
 </td></tr></tbody></table>
 
-Collection amount and efficiency can be increased by using better tools (either collecting in a large area or multiplying pollen collection. For example, the [Crimson Cutter](crimson-cutter.md) and the [Triple Bubble Blower](triple-bubble-blower.md) each collect double red and blue pollen, respectively). Collecting [Bear Suit](ability-tokens.md#Bear_Morph), [Rally](ability-tokens.md#Inspire), [Beesmas Cheer](ability-tokens.md#Beesmas_Cheer), [Cuddle](ability-tokens.md#Baby_Love) ability tokens, [Cub Bee](cub-bee.md) and [Starter Bee](starter-bee.md) [blessed](blessed-bee.md) bonuses, badges, using game [mechanics](mechanics.md), expanding the hive, different [amulets](amulet.md), using [items](items.md), and different [passive abilities](passive-abilities.md) can all lead to better pollen collection.
+Collection amount and efficiency can be increased by using better tools (either collecting in a large area or multiplying pollen collection. For example, the [Crimson Cutter](crimson-cutter.md) and the [Triple Bubble Blower](triple-bubble-blower.md) each collect double red and blue pollen, respectively). Collecting [Bear Suit](ability-tokens.md#bear-suit), [Rally](ability-tokens.md#rally), [Beesmas Cheer](ability-tokens.md#beesmas-cheer), [Cuddle](ability-tokens.md#cuddle) ability tokens, [Cub Bee](cub-bee.md) and [Starter Bee](starter-bee.md) [blessed](blessed-bee.md) bonuses, badges, using game [mechanics](mechanics.md), expanding the hive, different [amulets](amulet.md), using [items](items.md), and different [passive abilities](passive-abilities.md) can all lead to better pollen collection.
 
 ## Pollination
 
 Main article: [Pollination](pollination.md)
 
-When a flower is pollinated, it upgrades any kind of flower, with star flowers being the exception. Flowers can be pollinated by [Fluffy Bee](fluffy-bee.md), The [Crystal Siphon](passive-abilities.md#Diamond_Drain) Passive, bees with the [Poinsettia](poinsettia.md) or [Lei](lei.md) beequip, and [Wander Star](passive-abilities.md#Guiding_Star).
+When a flower is pollinated, it upgrades any kind of flower, with star flowers being the exception. Flowers can be pollinated by [Fluffy Bee](fluffy-bee.md), The [Crystal Siphon](passive-abilities.md#crystal-siphon) Passive, bees with the [Poinsettia](poinsettia.md) or [Lei](lei.md) beequip, and [Wander Star](passive-abilities.md#wander-star).
 
 ## Trivia
 

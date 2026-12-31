@@ -40,12 +40,12 @@ Lionel Bee likes the [Pineapple Patch](pineapple-patch.md) and the [Ant Field](a
 
 * Collects 20 [Pollen](pollen.md) in 4 seconds.
 * Makes 180 [Honey](honey.md) in 2 seconds.
-* +200% [Energy](energy.md), +40% [Movespeed](stats.md#Speed), +50% convert speed, +100 [Convert Amount](system-page.md#Convert_Amount), +10 [Gather Amount](stats.md#Gather_Amount), +9 [Attack](stats.md#Attack).
+* +200% [Energy](energy.md), +40% [Movespeed](stats.md#speed), +50% convert speed, +100 [Convert Amount](system-page.md#convert-amount), +10 [Gather Amount](stats.md#gather-amount), +9 [Attack](stats.md#attack).
 * 🌟[Blessed Hive Bonus](blessed-bee.md): +5% Blessed Bee Pollen
 
 ### Abilities
 
-* <img alt="Pollen Blast+" src="img/Buzz_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast+](ability-tokens.md#Bomb)** Collects 7 pollen from 29 surrounding [Flowers](flowers.md) (+10% pollen per level). Combo with other bombs to increase power.
+* <img alt="Pollen Blast+" src="img/Buzz_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Pollen Blast+](ability-tokens.md#blast)** Collects 7 pollen from 29 surrounding [Flowers](flowers.md) (+10% pollen per level). Combo with other bombs to increase power.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #000 solid">
 <tbody><tr>
@@ -307,23 +307,23 @@ Lionel Bee likes the [Pineapple Patch](pineapple-patch.md) and the [Ant Field](a
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>5%
 </td><td>0.625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>

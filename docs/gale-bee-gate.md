@@ -26,7 +26,7 @@ tags: ["Locations", "Gates"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="extras">
 <h3 class="pi-data-label pi-secondary-font">Extras</h3>
-<div class="pi-data-value pi-font"><ul><li><a href="wind-shrine.html">Wind Shrine</a></li><li>Daily Top White Collectors</li><li>All-Time Top White Collectors</li><li><a href="memory-match.html#Extreme_Memory_Match">Extreme Memory Match</a></li><li><a href="coconut-dispenser.html">Coconut Dispenser</a></li><li><a href="mazes.html#Blue_Maze">Blue Maze</a></li><li>Fastest Crab Slayers Leaderboard</li><li><a href="nectar-condenser.html">Nectar Condenser</a></li></ul></div>
+<div class="pi-data-value pi-font"><ul><li><a href="wind-shrine.html">Wind Shrine</a></li><li>Daily Top White Collectors</li><li>All-Time Top White Collectors</li><li><a href="memory-match.html#extreme-memory-match">Extreme Memory Match</a></li><li><a href="coconut-dispenser.html">Coconut Dispenser</a></li><li><a href="mazes.html#blue-maze">Blue Maze</a></li><li>Fastest Crab Slayers Leaderboard</li><li><a href="nectar-condenser.html">Nectar Condenser</a></li></ul></div>
 </div>
 </aside>
 
@@ -36,14 +36,14 @@ Inside this Gate is the [Coconut Field](coconut-field.md), the [Pepper Patch](pe
 
 ## Music
 
-The soundtrack "[overflowin4](music.md#Overflowin4)" plays past this gate.
+The soundtrack "[overflowin4](music.md)" plays past this gate.
 
 ## Trivia
 
 * This gate is the first and currently the only gate in the game that has an [Event bee](bees-event.md) representing it.
 * This gate, along with the [Bear Gate](bear-gate.md), are currently the only gates that require purchasing [hive slots](hive-slot.md) to pass.
   * The gate also plays the same music as the Bear Gate.
-* This gate gives access to the blocked off area in the [Blue Maze](mazes.md#Blue_Maze) through the [Petal Shop](petal-shop.md).
+* This gate gives access to the blocked off area in the [Blue Maze](mazes.md#blue-maze) through the [Petal Shop](petal-shop.md).
 * This gate is the only place where sprouts can't appear naturally or be planted with the [Special Sprout Summoner](special-sprout-summoner.md).
 * The sprouts planted by a player require more pollen to grow than in other locations for better loot and guaranteed more drops.
 
@@ -89,5 +89,5 @@ The soundtrack "[overflowin4](music.md#Overflowin4)" plays past this gate.
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

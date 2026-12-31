@@ -39,7 +39,7 @@ The **Mountain Top Field** is a [field](fields.md) located past the [Lionel Bee 
 
 This field grants Invigorating [Nectar](nectar.md) when a [planter](planter.md) is planted and harvested here.
 
-This field can spawn [Red Bloom](ability-tokens.md#Boost), [Blue Bloom](ability-tokens.md#Boost), [Honey](honey.md), [Wonder Bean](wonder-bean.md), [Ticket](ticket.md), [Sourberry](sourberry.md), and [Glowberry](glowberry.md) Tokens while collecting pollen.
+This field can spawn [Red Bloom](ability-tokens.md#boost), [Blue Bloom](ability-tokens.md#boost), [Honey](honey.md), [Wonder Bean](wonder-bean.md), [Ticket](ticket.md), [Sourberry](sourberry.md), and [Glowberry](glowberry.md) Tokens while collecting pollen.
 
 [Bees](bees.md) that like the Mountain Top Field are [Starter Bee](starter-bee.md), [Observant Bee](observant-bee.md), [Glacier Bee](glacier-bee.md), [Nectar Bee](nectar-bee.md), [Sniper Bee](sniper-bee.md), [Jester Bee](jester-bee.md), [Cyber Bee](cyber-bee.md), [Jolly Bee](jolly-bee.md) and [Jelly Bee](jelly-bee.md). Bees that dislike the Mountain Top Field are [Timber Bee](timber-bee.md) and [Fiend Bee](fiend-bee.md).
 
@@ -210,5 +210,5 @@ This is a 24×28 field, containing 672 [flowers](flowers.md). The flowers are re
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

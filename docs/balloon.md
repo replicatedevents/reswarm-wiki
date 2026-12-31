@@ -11,19 +11,19 @@ tags: ["Mechanics", "Items", "Inventory", "Consumables", "Balloons"]
 
 Balloons float around the [field](fields.md), similar to Clouds, and cast a 5-tile radius shadow on flowers underneath them. Pollen collected from these flowers is absorbed by the balloons above them. If multiple balloons have control over the same flower, the pollen is absorbed by the balloon with the lowest pollen amount in it. Balloons cannot absorb pollen from other players.
 
-The pollen in balloons can also be increased by Jester Bee's [Pump Up](ability-tokens.md#Inflate_Balloons) ability, though this can only happen 10 times maximum per balloon.
+The pollen in balloons can also be increased by Jester Bee's [Pump Up](ability-tokens.md#pump-up) ability, though this can only happen 10 times maximum per balloon.
 
-Standing underneath any player's balloon grants a stack of the [Balloon Aura](buffs-debuffs.md#From_Ability_Tokens) buff. Each balloon the player is in radius of gives 1 stack of the buff, capping at x10 Balloon Aura. Each stack gives x1.02 pollen and +2% honey from tokens, capping at x1.2 pollen and +20% honey from tokens.
+Standing underneath any player's balloon grants a stack of the [Balloon Aura](buffs-debuffs.md#from-ability-tokens) buff. Each balloon the player is in radius of gives 1 stack of the buff, capping at x10 Balloon Aura. Each stack gives x1.02 pollen and +2% honey from tokens, capping at x1.2 pollen and +20% honey from tokens.
 
-Blessed [Frogs](ability-tokens.md#Summon_Frog) from [Blessed](blessed-bee.md) [Polliwog Bee](polliwog-bee.md), the [Bubble Breaker](bubble-breaker.md)'s waves and [Gale Bee](gale-bee.md)'s [Whirlwind](ability-tokens.md#Tornado) can also convert some pollen in the player's balloon into honey tokens. If the balloon is returning to the hive, it can still be converted from, and will drop its tokens around its last location on the field.
+Blessed [Frogs](ability-tokens.md#call-frog) from [Blessed](blessed-bee.md) [Polliwog Bee](polliwog-bee.md), the [Bubble Breaker](bubble-breaker.md)'s waves and [Gale Bee](gale-bee.md)'s [Whirlwind](ability-tokens.md#whirlwind) can also convert some pollen in the player's balloon into honey tokens. If the balloon is returning to the hive, it can still be converted from, and will drop its tokens around its last location on the field.
 
-When a [balloon bash](ability-tokens.md#Surprise_Party) activates, all balloons (regardless of color) will generate random ability tokens for a few seconds. These can be white and blue bloom tokens, buzz and blue blasts, marks, Swiftness, Token Magnet, and Crescendo tokens. The boost tokens spawned seem to be based off the primary color of the field.
+When a [balloon bash](ability-tokens.md#balloon-bash) activates, all balloons (regardless of color) will generate random ability tokens for a few seconds. These can be white and blue bloom tokens, buzz and blue blasts, marks, Swiftness, Token Magnet, and Crescendo tokens. The boost tokens spawned seem to be based off the primary color of the field.
 
 ## Hive Balloon
 
-When a balloon reaches the player's hive, it becomes part of the "Hive Balloon". The Hive Balloon will float in place, waiting to be converted. Once the player begins converting, their [bees](bees.md) will first convert anything in their [bag](items.md#Bags) before beginning to convert the hive balloon.
+When a balloon reaches the player's hive, it becomes part of the "Hive Balloon". The Hive Balloon will float in place, waiting to be converted. Once the player begins converting, their [bees](bees.md) will first convert anything in their [bag](items.md#bags) before beginning to convert the hive balloon.
 
-The hive balloon grants [Balloon Boon](buffs-debuffs.md#From_Ability_Tokens) when fully converted, which grants [Capacity](system-page.md#Capacity) and [Honey at Hive](system-page.md#Honey_At_Hive). The buffs given increase as the pollen needed for another stack increases. It takes 10 trillion pollen stored in the Hive Balloon to reach the maximum stack (x100) of Balloon Boon, which grants x4 Capacity and x2.5 Honey at Hive. When granting the buff, it displays " 🎈The hive balloon granted you x{stacks} of Balloon Boon! "
+The hive balloon grants [Balloon Boon](buffs-debuffs.md#from-ability-tokens) when fully converted, which grants [Capacity](system-page.md) and [Honey at Hive](system-page.md#honey-at-hive). The buffs given increase as the pollen needed for another stack increases. It takes 10 trillion pollen stored in the Hive Balloon to reach the maximum stack (x100) of Balloon Boon, which grants x4 Capacity and x2.5 Honey at Hive. When granting the buff, it displays " 🎈The hive balloon granted you x{stacks} of Balloon Boon! "
 
 If the blessing of hive balloon is lower than what the player currently has, fully converting it will instead refresh their balloon boon timer, with the message " 🎈The hive balloon refreshed your Balloon Boon! ".
 
@@ -31,7 +31,7 @@ Pollen in the hive balloon will begin to deplete depending on how big it is rela
 
 ## Gold Balloon
 
-Gold balloons are able to buff [bubbles](passive-abilities.md#Gathering_Bubbles) that they pass over, turning them into [gold bubbles](passive-abilities.md#Gathering_bubbles). Gold bubbles collect 1.5x more pollen, contribute 50% more time to [Foam Swell](buffs-debuffs.md#From_Passives) and have a 25% chance to create a honey token equal to the amount of pollen the bubble collected.
+Gold balloons are able to buff [bubbles](passive-abilities.md#foam-trail) that they pass over, turning them into [gold bubbles](passive-abilities.md#foam-trail). Gold bubbles collect 1.5x more pollen, contribute 50% more time to [Foam Swell](buffs-debuffs.md#from-passives) and have a 25% chance to create a honey token equal to the amount of pollen the bubble collected.
 
 ## Balloon Stats
 
@@ -125,9 +125,9 @@ Gold balloons are able to buff [bubbles](passive-abilities.md#Gathering_Bubbles)
 </td>
 <td>Drop from <a href="mobs.html">Mobs</a>
 </td>
-<td>Summoned by <a href="jester-bee.html">Jester Bee's</a> <a href="ability-tokens.html#Inflate_Balloons">Pump Up</a>
+<td>Summoned by <a href="jester-bee.html">Jester Bee's</a> <a href="ability-tokens.html#pump-up">Pump Up</a>
 </td>
-<td>Summoned by <a href="blessed-bee.html">Blessed</a> Jester Bee's Pump Up or <a href="ability-tokens.html#Surprise_Party">Balloon Bash</a>
+<td>Summoned by <a href="blessed-bee.html">Blessed</a> Jester Bee's Pump Up or <a href="ability-tokens.html#balloon-bash">Balloon Bash</a>
 </td></tr></tbody></table>
 
 ## Audio

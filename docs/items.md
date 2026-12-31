@@ -176,7 +176,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="1,500,000,000">1.5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Spirit Petal" height="25" src="img/Spirit_Petal.png" width="25"/>1 <a href="spirit-petal.html"><span class="color-template color-template-spirit-petal color-template-background-clip">Spirit Petal</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>10 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>25 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 <img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>75 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a>
 </p>
@@ -275,7 +275,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Gas Can" data-image-key="Canister.png" data-image-name="Canister.png" data-relevant="1" height="70" src="img/Canister.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="gas-can.html">Gas Can</a>
 </div></td>
 <td>Holds 100,000 <a href="pollen.html">pollen</a>.
-<ul><li>+30% <a href="system-page.html#Convert_Rate">Convert Rate</a></li></ul>
+<ul><li>+30% <a href="system-page.html#convert-rate">Convert Rate</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>22,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
@@ -285,7 +285,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Honey Barrel" data-image-key="Mega-Jug.png" data-image-name="Mega-Jug.png" data-relevant="1" height="70" src="img/Mega-Jug.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="honey-barrel.html">Honey Barrel</a>
 </div></td>
 <td>Holds 250,000 <a href="pollen.html">pollen</a>.
-<ul><li>+40% <a href="system-page.html#Convert_Rate">Convert Rate</a></li></ul>
+<ul><li>+40% <a href="system-page.html#convert-rate">Convert Rate</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>50,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
@@ -295,7 +295,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Compressor" data-image-key="Compressor.png" data-image-name="Compressor.png" data-relevant="1" height="70" src="img/Compressor.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="compressor.html">Compressor</a>
 </div></td>
 <td>Holds 500,000 <a href="pollen.html">pollen</a>.
-<ul><li>+55% <a href="system-page.html#Convert_Rate">Convert Rate</a></li></ul>
+<ul><li>+55% <a href="system-page.html#convert-rate">Convert Rate</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>160,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
@@ -305,7 +305,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Elite Barrel" data-image-key="Elite_Barrel.png" data-image-name="Elite Barrel.png" data-relevant="1" height="70" src="img/Elite_Barrel.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="elite-barrel.html">Elite Barrel</a>
 </div></td>
 <td>Holds 1,250,000 <a href="pollen.html">pollen</a>.
-<ul><li>+70% <a href="system-page.html#Convert_Rate">Convert Rate</a></li></ul>
+<ul><li>+70% <a href="system-page.html#convert-rate">Convert Rate</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>650,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
@@ -315,7 +315,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Port-O-Jar" data-image-key="Port-O-Hive.png" data-image-name="Port-O-Hive.png" data-relevant="1" height="70" src="img/Port-O-Hive.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="port-o-jar.html">Port-O-Jar</a>
 </div></td>
 <td>Holds 2,500,000 <a href="pollen.html">pollen</a>.
-<ul><li>+100% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+100% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+5% <a href="instant-conversion.html">Instant Conversion</a>.</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,250,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
@@ -326,9 +326,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Foamy Backpack" data-image-key="Blue_Port-O-Hive.png" data-image-name="Blue Port-O-Hive.png" data-relevant="1" height="70" src="img/Blue_Port-O-Hive.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="foamy-backpack.html">Foamy Backpack</a>
 </div></td>
 <td>Holds 4,000,000 <a href="pollen.html">pollen</a>.
-<ul><li>+150% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
-<li>+10% <a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a></li>
-<li>+10% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
+<ul><li>+150% <a href="system-page.html#convert-rate">Convert Rate</a></li>
+<li>+10% <a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a></li>
+<li>+10% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
 <li>+10% Blue Bee Convert Rate</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>12,500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -342,9 +342,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Flaming Backpack" data-image-key="Red_Port-O-Hive.png" data-image-name="Red Port-O-Hive.png" data-relevant="1" height="70" src="img/Red_Port-O-Hive.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="flaming-backpack.html">Flaming Backpack</a>
 </div></td>
 <td>Holds 4,000,000 <a href="pollen.html">pollen</a>.
-<ul><li>+150% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
-<li>+10% <a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a></li>
-<li>+10% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
+<ul><li>+150% <a href="system-page.html#convert-rate">Convert Rate</a></li>
+<li>+10% <a href="system-page.html#instant-red-conversion">Instant Red Conversion</a></li>
+<li>+10% <a href="system-page.html#red-pollen">Red Pollen</a></li>
 <li>+10% Red Bee Convert Rate</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>12,500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -358,9 +358,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Grandmaster's Backpack" data-image-key="Porcelain_Port-O-Hive.png" data-image-name="Porcelain Port-O-Hive.png" data-relevant="1" height="70" src="img/Porcelain_Port-O-Hive.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="grandmaster-s-backpack.html">Grandmaster's Backpack</a>
 </div></td>
 <td>Holds 6,000,000 <a href="pollen.html">pollen</a>.
-<ul><li>+250% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+250% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+10% <a href="instant-conversion.html">Instant Conversion</a></li>
-<li>+50% <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<li>+50% <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li>x1.25 Convert Rate at Hive</li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>250,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -375,14 +375,14 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Coconut Delight Canister" data-image-key="Coconut_Canister.png" data-image-name="Coconut Canister.png" data-relevant="1" height="70" src="img/Coconut_Canister.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="coconut-delight-canister.html">Coconut Delight Canister</a>
 </div></td>
 <td>Holds 10,000,000 <a href="pollen.html">pollen</a>.
-<ul><li>+400% <a href="system-page.html#Convert_Rate">Convert Rate</a></li>
+<ul><li>+400% <a href="system-page.html#convert-rate">Convert Rate</a></li>
 <li>+10% <a href="instant-conversion.html">Instant Conversion</a></li>
-<li>+10% <a href="system-page.html#Instant_White_Conversion">Instant White Conversion</a></li>
-<li>+100% <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<li>+10% <a href="system-page.html#instant-white-conversion">Instant White Conversion</a></li>
+<li>+100% <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li>x1.25 <a href="capacity.html">Capacity</a></li>
 <li>x1.5 Convert Rate At Hive</li>
-<li><a href="passive-abilities.html#Emergency_Coconut_Shield">+Passive: Coconut Guard</a></li>
-<li><a href="passive-abilities.html#Inspire_Coconuts">+Passive: Rally Coconuts</a></li></ul>
+<li><a href="passive-abilities.html#coconut-guard">+Passive: Coconut Guard</a></li>
+<li><a href="passive-abilities.html#rally-coconuts">+Passive: Rally Coconuts</a></li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="25,000,000,000">25B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>150 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
@@ -412,7 +412,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A hard hat that helps prevent head injuries.
 <ul><li>+10% <a href="pollen.html">Pollen</a></li>
-<li>+25% <a href="system-page.html#Defense">Defense</a></li></ul>
+<li>+25% <a href="system-page.html#defense">Defense</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>30,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>5 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
@@ -426,9 +426,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A playful hat that keeps the sun out of your eyes.
 <ul><li>+15% <a href="pollen.html">Pollen</a></li>
-<li>+5% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a></li>
-<li>+10% <a href="system-page.html#Defense">Defense</a></li>
-<li>+10 <a href="system-page.html#Jump_Power">Jump Power</a></li></ul>
+<li>+5% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a></li>
+<li>+10% <a href="system-page.html#defense">Defense</a></li>
+<li>+10 <a href="system-page.html#jump-power">Jump Power</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>25 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
@@ -443,9 +443,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A veiled hat only worn by real-deal beekeepers.
 <ul><li>+20% <a href="pollen.html">Pollen</a></li>
-<li>+20% <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a></li>
-<li>+10% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a></li>
-<li>+25% <a href="system-page.html#Defense">Defense</a></li></ul>
+<li>+20% <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a></li>
+<li>+10% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a></li>
+<li>+25% <a href="system-page.html#defense">Defense</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>20,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>5 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
@@ -460,19 +460,19 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>This handsome mask is guaranteed to bring satisfaction into your life.
 <ul><li>+25% <a href="pollen.html">Pollen</a></li>
-<li>+25% <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a></li>
-<li>x1.25 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+50% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
-<li>+80 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
-<li>+30% <a href="system-page.html#Defense">Defense</a></li>
-<li>+15% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a></li>
-<li><a href="passive-abilities.html#Coin_Scatter">+Passive: Honey Spill</a></li></ul>
+<li>+25% <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a></li>
+<li>x1.25 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+50% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
+<li>+80 <a href="system-page.html#convert-amount">Convert Amount</a></li>
+<li>+30% <a href="system-page.html#defense">Defense</a></li>
+<li>+15% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a></li>
+<li><a href="passive-abilities.html#honey-spill">+Passive: Honey Spill</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>9,999 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>50 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>25 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
-<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
+<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
 </p>
 </td>
 <td><a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a>
@@ -481,14 +481,14 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Scorching Visor" data-image-key="Fire_Mask.png" data-image-name="Fire Mask.png" data-relevant="1" height="70" src="img/Fire_Mask.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="scorching-visor.html">Scorching Visor</a>
 </div></td>
 <td>Ember Burst your mind to enhance your Red bees.
-<ul><li>x1.5 <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
-<li>+15% <a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a></li>
+<ul><li>x1.5 <a href="system-page.html#red-pollen">Red Pollen</a></li>
+<li>+15% <a href="system-page.html#instant-red-conversion">Instant Red Conversion</a></li>
 <li>x1.5 Capacity</li>
 <li>+50% Instant Flame Conversion</li>
-<li>+15% <a href="system-page.html#Red_Attack">Bee Attack</a></li>
-<li>+35% <a href="system-page.html#Defense">Defense</a></li>
-<li>+15% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a></li>
-<li><a href="passive-abilities.html#Ignite">+Passive: Ember Burst</a></li></ul>
+<li>+15% <a href="system-page.html#red-attack">Bee Attack</a></li>
+<li>+35% <a href="system-page.html#defense">Defense</a></li>
+<li>+15% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a></li>
+<li><a href="passive-abilities.html#ember-burst">+Passive: Ember Burst</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>500 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/>
@@ -503,13 +503,13 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Foam Visor" data-image-key="Bubble_Mask.png" data-image-name="Bubble Mask.png" data-relevant="1" height="70" src="img/Bubble_Mask.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="foam-visor.html">Foam Visor</a>
 </div></td>
 <td>Harness the power of the sea to enhance your Blue Pollen gathering.
-<ul><li>x1.5 <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
+<ul><li>x1.5 <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
 <li>x1.5 <a href="capacity.html">Capacity</a></li>
 <li>x1.25 <a href="field-capacity.html">Blue Field Capacity</a></li>
-<li>x1.25 <a href="bubble.html#Bubble_Pollen">Bubble Pollen</a></li>
-<li>+30% <a href="system-page.html#Defense">Defense</a></li>
-<li>+15% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a></li>
-<li><a href="passive-abilities.html#Bubble_Bombs">+Passive: Foam Burst</a></li></ul>
+<li>x1.25 <a href="bubble.html#bubble-pollen">Bubble Pollen</a></li>
+<li>+30% <a href="system-page.html#defense">Defense</a></li>
+<li>+15% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a></li>
+<li><a href="passive-abilities.html#foam-burst">+Passive: Foam Burst</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>500 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a><br/>
@@ -524,16 +524,16 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Jelly Royal Helm" data-image-key="Gummy_Mask.png" data-image-name="Gummy Mask.png" data-relevant="1" height="70" src="img/Gummy_Mask.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="jelly-royal-helm.html">Jelly Royal Helm</a>
 </div></td>
 <td>The official mask of a Jelly Soldier.
-<ul><li>+75% <a href="system-page.html#Goo">Goo</a></li>
-<li>+10% <a href="system-page.html#Goo_Conversion">Goo Conversion</a></li>
-<li>x1.25 <a href="system-page.html#White_Pollen">White Pollen</a></li>
+<ul><li>+75% <a href="system-page.html#goo">Goo</a></li>
+<li>+10% <a href="system-page.html#goo-conversion">Goo Conversion</a></li>
+<li>x1.25 <a href="system-page.html#white-pollen">White Pollen</a></li>
 <li>+25% <a href="pollen.html">Pollen</a></li>
 <li>x1.5 Capacity</li>
 <li>x1.5 <a href="field-capacity.html">White Field Capacity</a></li>
-<li>+30% <a href="system-page.html#Defense">Defense</a></li>
-<li>+20% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a></li>
+<li>+30% <a href="system-page.html#defense">Defense</a></li>
+<li>+20% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a></li>
 <li>+Passive: Honey Spill (Need Nectar Visor)</li>
-<li><a href="passive-abilities.html#Gummy_Morph">+Passive: Jelly Bear Form</a></li></ul>
+<li><a href="passive-abilities.html#jelly-bear-form">+Passive: Jelly Bear Form</a></li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="5,000,000,000">5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>250 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
@@ -549,18 +549,18 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Battle Fiend Helm" data-image-key="Demon_Mask.png" data-image-name="Demon Mask.png" data-relevant="1" height="70" src="img/Demon_Mask.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="battle-fiend-helm.html">Battle Fiend Helm</a>
 </div></td>
 <td>Embrace hate to take on the form of a Fiend Bee. Become both extremely unpleasant and powerful.
-<ul><li>x1.5 <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
+<ul><li>x1.5 <a href="system-page.html#red-pollen">Red Pollen</a></li>
 <li>+25% <a href="pollen.html">Pollen</a></li>
 <li>x1.5 Capacity</li>
 <li>x1.5 Red Field Capacity</li>
-<li>+20% <a href="system-page.html#Instant_Red_Conversion">Instant Red Conversion</a></li>
+<li>+20% <a href="system-page.html#instant-red-conversion">Instant Red Conversion</a></li>
 <li>+50% Instant Flame Conversion</li>
 <li>x1.25 Flame Pollen</li>
-<li>+25% <a href="system-page.html#Attack_Multiplier">Bee Attack</a></li>
-<li>+35% <a href="system-page.html#Defense">Defense</a></li>
-<li>+20% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a></li>
+<li>+25% <a href="system-page.html#attack-multiplier">Bee Attack</a></li>
+<li>+35% <a href="system-page.html#defense">Defense</a></li>
+<li>+20% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a></li>
 <li>+Passive: Ember Burst (Need Scorching Visor)</li>
-<li><a href="passive-abilities.html#X-Flame">+Passive: Cross Blaze</a></li></ul>
+<li><a href="passive-abilities.html#cross-blaze">+Passive: Cross Blaze</a></li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="5,000,000,000">5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>500 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
@@ -570,40 +570,40 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <img alt="Fierce Syrup" height="25" src="img/Invigorating_Vial.png" width="25"/>1 <a href="fierce-syrup.html"><span class="color-template color-template-invigorating-vial color-template-background-clip">Fierce Syrup</span></a>
 </p>
 </td>
-<td><a href="obstacle-courses.html#Lava_Obby">Lava Obby</a>
+<td><a href="obstacle-courses.html#lava-obby">Lava Obby</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Crystal Scuba Helm" data-image-key="Diamond_Mask.png" data-image-name="Diamond Mask.png" data-relevant="1" height="70" src="img/Diamond_Mask.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="crystal-scuba-helm.html">Crystal Scuba Helm</a>
 </div></td>
 <td>Proudly show your extreme wealth to the world. Shine so brightly that others will complain.
-<ul><li>x1.5 <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
+<ul><li>x1.5 <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
 <li>+25% <a href="pollen.html">Pollen</a></li>
-<li>+15% <a href="system-page.html#Instant_Blue_Conversion">Instant Blue Conversion</a></li>
-<li>x1.5 <a href="system-page.html#Pollen_From_Bubbles">Bubble Pollen</a></li>
-<li>x3 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+35% <a href="system-page.html#Defense">Defense</a></li>
-<li>+20% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a></li>
+<li>+15% <a href="system-page.html#instant-blue-conversion">Instant Blue Conversion</a></li>
+<li>x1.5 <a href="system-page.html">Bubble Pollen</a></li>
+<li>x3 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+35% <a href="system-page.html#defense">Defense</a></li>
+<li>+20% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a></li>
 <li>+Passive: <a href="passive-abilities.html">Foam Burst</a> (Needs Foam Visor)</li>
-<li><a href="passive-abilities.html#Diamond_Drain">+Passive: Crystal Siphon</a></li></ul>
+<li><a href="passive-abilities.html#crystal-siphon">+Passive: Crystal Siphon</a></li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="5,000,000,000">5B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>250 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>150 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>100 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a><br/>
+<img alt="Crystal Egg" height="25" src="img/Diamond_Egg.png" width="25"/>5 <a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Eggs</span></a><br/>
 <img alt="Soothing Syrup" height="25" src="img/Comforting_Vial.png" width="25"/>1 <a href="soothing-syrup.html"><span class="color-template color-template-comforting-vial color-template-background-clip">Soothing Syrup</span></a>
 </p>
 </td>
-<td><a href="obstacle-courses.html#Cloud_Obby">Cloud Obby</a>
+<td><a href="obstacle-courses.html#cloud-obby">Cloud Obby</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;">Silly Bee hat
 </div></td>
 <td>
-<ul><li>+75,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+25 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
-<li>+50% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
-<li>+1 <a href="system-page.html#Blue_Attack">Blue Bee Attack</a></li></ul>
+<ul><li>+75,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+25 <a href="system-page.html#convert-amount">Convert Amount</a></li>
+<li>+50% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
+<li>+1 <a href="system-page.html#blue-attack">Blue Bee Attack</a></li></ul>
 </td>
 <td>Obtained by completing <a href="silly-bee.html">Silly Bee's</a> quest, "Helping B.B.M." during the Beesmas 2018 Event.
 </td>
@@ -613,10 +613,10 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;">Mondo Silly Bee hat
 </div></td>
 <td>
-<ul><li>+500,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+50 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
-<li>+50% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
-<li>+1 <a href="system-page.html#Bee_Attack">Bee Attack</a></li></ul>
+<ul><li>+500,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+50 <a href="system-page.html#convert-amount">Convert Amount</a></li>
+<li>+50% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
+<li>+1 <a href="system-page.html#bee-attack">Bee Attack</a></li></ul>
 </td>
 <td>Obtained by completing Silly Bee's quest, "B.B.M. Mission", which was given out in the 30 Bee Zone during the Beesmas 2018 Event.
 </td>
@@ -642,9 +642,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A right shoulder pad crafted by a <a href="valor-bee.html">Valor Bee</a>.
 <ul><li>[Right Shoulder]</li>
-<li>+15,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+5% <a href="system-page.html#White_Pollen">White Pollen</a></li>
-<li>+1 <a href="system-page.html#Colorless_Attack">Colorless Bee Attack</a></li></ul>
+<li>+15,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+5% <a href="system-page.html#white-pollen">White Pollen</a></li>
+<li>+1 <a href="system-page.html#colorless-attack">Colorless Bee Attack</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>3 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a>
@@ -657,9 +657,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A right shoulder pad crafted by a <a href="swift-bee.html">Swift Bee</a>.
 <ul><li>[Right Shoulder]</li>
-<li>+15,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+1% <a href="stats.html#Speed">Bee Movespeed</a></li>
-<li>x1.1 <a href="system-page.html#Movespeed">Player Movespeed</a></li></ul>
+<li>+15,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+1% <a href="stats.html#speed">Bee Movespeed</a></li>
+<li>x1.1 <a href="system-page.html#movespeed">Player Movespeed</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
@@ -672,9 +672,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A left shoulder pad crafted by a <a href="demolition-bee.html">Demolition Bee</a>.
 <ul><li>[Left Shoulder]</li>
-<li>+15,000 <a href="system-page.html#Capacity_Multipler">Capacity</a></li>
-<li>+5% <a href="system-page.html#White_Pollen">White Pollen</a></li>
-<li>+15% <a href="system-page.html#Bomb_Pollen">Blast Pollen</a></li></ul>
+<li>+15,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+5% <a href="system-page.html#white-pollen">White Pollen</a></li>
+<li>+15% <a href="system-page.html#blast-pollen">Blast Pollen</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>25 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a>
@@ -687,9 +687,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A left shoulder pad crafted by a <a href="observant-bee.html">Observant Bee</a>.
 <ul><li>[Left Shoulder]</li>
-<li>+15,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+1% <a href="system-page.html#Critical_Chance">Critical Chance</a></li>
-<li>+25% <a href="system-page.html#Critical_Power">Critical Power</a></li></ul>
+<li>+15,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+1% <a href="system-page.html#critical-chance">Critical Chance</a></li>
+<li>+25% <a href="system-page.html#critical-power">Critical Power</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>25 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a>
@@ -702,10 +702,10 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A durable pad worn on the right shoulder of Blue Beekeepers.
 <ul><li>[Right Shoulder]</li>
-<li>+25,000 <a href="system-page.html#Capacity_Multipler">Capacity</a></li>
-<li>+15% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
-<li>+5% <a href="system-page.html#Defense">Defense</a></li>
-<li>+1 <a href="system-page.html#Blue_Attack">Blue Bee Attack</a></li></ul>
+<li>+25,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+15% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
+<li>+5% <a href="system-page.html#defense">Defense</a></li>
+<li>+1 <a href="system-page.html#blue-attack">Blue Bee Attack</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>50 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a><br/>
@@ -720,11 +720,11 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A Azure Pauldron reserved for the most dedicated Blue Beekeepers.
 <ul><li>[Right Shoulder]</li>
-<li>+75,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+25% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
-<li>+7% <a href="system-page.html#Defense">Defense</a></li>
-<li>+50% <a href="system-page.html#Critical_Power">Critical Power</a></li>
-<li>+1 <a href="system-page.html#Blue_Attack">Blue Bee Attack</a></li></ul>
+<li>+75,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+25% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
+<li>+7% <a href="system-page.html#defense">Defense</a></li>
+<li>+50% <a href="system-page.html#critical-power">Critical Power</a></li>
+<li>+1 <a href="system-page.html#blue-attack">Blue Bee Attack</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>3 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
@@ -740,11 +740,11 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A piece of armor forged by the leader of the Blue Bees!
 <ul><li>[Right Shoulder]</li>
-<li>+150,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+35% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
-<li>+10% <a href="system-page.html#Defense">Defense</a></li>
-<li>+75% <a href="system-page.html#Critical_Power">Critical Power</a></li>
-<li>+2 <a href="system-page.html#Blue_Attack">Blue Bee Attack</a></li></ul>
+<li>+150,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+35% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
+<li>+10% <a href="system-page.html#defense">Defense</a></li>
+<li>+75% <a href="system-page.html#critical-power">Critical Power</a></li>
+<li>+2 <a href="system-page.html#blue-attack">Blue Bee Attack</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>30,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>10 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
@@ -760,10 +760,10 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A durable pad worn on the left shoulder of Red Beekeepers.
 <ul><li>[Left Shoulder]</li>
-<li>+25,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+15% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
-<li>+5% <a href="system-page.html#Defense">Defense</a></li>
-<li>+1 <a href="system-page.html#Red_Attack">Red Bee Attack</a></li></ul>
+<li>+25,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+15% <a href="system-page.html#red-pollen">Red Pollen</a></li>
+<li>+5% <a href="system-page.html#defense">Defense</a></li>
+<li>+1 <a href="system-page.html#red-attack">Red Bee Attack</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>750,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>50 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/>
@@ -778,11 +778,11 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A Scarlet Pauldron reserved for the most dedicated Red Beekeepers.
 <ul><li>[Left Shoulder]</li>
-<li>+75,000 <a href="system-page.html#Capacity_Multipler">Capacity</a></li>
-<li>+25% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
-<li>+7% <a href="system-page.html#Defense">Defense</a></li>
-<li>+5% <a href="system-page.html#Critical_Chance">Critical Chance</a></li>
-<li>+1 <a href="system-page.html#Red_Attack">Red Bee Attack</a></li></ul>
+<li>+75,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+25% <a href="system-page.html#red-pollen">Red Pollen</a></li>
+<li>+7% <a href="system-page.html#defense">Defense</a></li>
+<li>+5% <a href="system-page.html#critical-chance">Critical Chance</a></li>
+<li>+1 <a href="system-page.html#red-attack">Red Bee Attack</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>3 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
@@ -798,11 +798,11 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A piece of armor forged by the leader of the Red Bees!
 <ul><li>[Left Shoulder]</li>
-<li>+150,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+35% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
-<li>+10% <a href="system-page.html#Defense">Defense</a></li>
-<li>+8% <a href="system-page.html#Critical_Chance">Critical Chance</a></li>
-<li>+2 <a href="system-page.html#Red_Attack">Red Bee Attack</a></li></ul>
+<li>+150,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+35% <a href="system-page.html#red-pollen">Red Pollen</a></li>
+<li>+10% <a href="system-page.html#defense">Defense</a></li>
+<li>+8% <a href="system-page.html#critical-chance">Critical Chance</a></li>
+<li>+2 <a href="system-page.html#red-attack">Red Bee Attack</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>30,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
@@ -818,13 +818,13 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A guard bestowed with the heroic power of Azure Bee - Defender of the Blue Bees.
 <ul><li>[Right Shoulder]</li>
-<li>+250,000 <a href="system-page.html#Capacity_Multipler">Capacity</a></li>
-<li>+50% <a href="system-page.html#Blue_Pollen">Blue Pollen</a></li>
-<li>+20% <a href="system-page.html#Blue_Bomb_Pollen">Blue Blast Pollen</a></li>
-<li>+3 <a href="system-page.html#Blue_Attack">Blue Bee Attack</a></li>
-<li>+10% <a href="system-page.html#Defense">Defense</a></li>
-<li>+100% <a href="system-page.html#Critical_Power">Critical Power</a></li>
-<li><a href="passive-abilities.html#Haste_Pulser">+Passive: Swift Chain</a></li></ul>
+<li>+250,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+50% <a href="system-page.html#blue-pollen">Blue Pollen</a></li>
+<li>+20% <a href="system-page.html#blue-blast-pollen">Blue Blast Pollen</a></li>
+<li>+3 <a href="system-page.html#blue-attack">Blue Bee Attack</a></li>
+<li>+10% <a href="system-page.html#defense">Defense</a></li>
+<li>+100% <a href="system-page.html#critical-power">Critical Power</a></li>
+<li><a href="passive-abilities.html#swift-chain">+Passive: Swift Chain</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>100 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
@@ -840,13 +840,13 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>A guard bestowed with the heroic power of Scarlet Bee - Defender of the Red Bees.
 <ul><li>[Left Shoulder]</li>
-<li>+250,000 <a href="system-page.html#Capacity_Multipler">Capacity</a></li>
-<li>+50% <a href="system-page.html#Red_Pollen">Red Pollen</a></li>
-<li>+20% <a href="system-page.html#Red_Bomb_Pollen">Red Blast Pollen</a></li>
-<li>+3 <a href="system-page.html#Red_Attack">Red Bee Attack</a></li>
-<li>+10% <a href="system-page.html#Defense">Defense</a></li>
-<li>+10% <a href="system-page.html#Critical_Chance">Critical Chance</a></li>
-<li><a href="passive-abilities.html#Focus_Pulser">+Passive: Keen Chain</a></li></ul>
+<li>+250,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+50% <a href="system-page.html#red-pollen">Red Pollen</a></li>
+<li>+20% <a href="system-page.html#red-blast-pollen">Red Blast Pollen</a></li>
+<li>+3 <a href="system-page.html#red-attack">Red Bee Attack</a></li>
+<li>+10% <a href="system-page.html#defense">Defense</a></li>
+<li>+10% <a href="system-page.html#critical-chance">Critical Chance</a></li>
+<li><a href="passive-abilities.html#keen-chain">+Passive: Keen Chain</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>100 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
@@ -874,8 +874,8 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Waistpouch" data-image-key="Belt_Pocket.png" data-image-name="Belt Pocket.png" data-relevant="1" height="70" src="img/Belt_Pocket.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="waistpouch.html">Waistpouch</a>
 </div></td>
 <td>Attaches to your waist to expand the size of your container.
-<ul><li>+5,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+10 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
+<ul><li>+5,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+10 <a href="system-page.html#convert-amount">Convert Amount</a></li>
 <li>+25% <a href="loot-luck.html">Loot Luck</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>14,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -890,8 +890,8 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>
 <p>A convenient pouch designed for easy access.
 </p>
-<ul><li>+25,000 <a href="system-page.html#Capacity_Multipler">Capacity</a></li>
-<li>+20 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
+<ul><li>+25,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+20 <a href="system-page.html#convert-amount">Convert Amount</a></li>
 <li>+50% <a href="loot-luck.html">Loot Luck</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>440,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -906,8 +906,8 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Grand Explorer's Pack" data-image-key="Mondo_Belt_Bag.png" data-image-name="Mondo Belt Bag.png" data-relevant="1" height="70" src="img/Mondo_Belt_Bag.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="grand-explorer-s-pack.html">Grand Explorer's Pack</a>
 </div></td>
 <td>A highly embelished Satchel imported from a far away land.
-<ul><li>+100,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
-<li>+50 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
+<ul><li>+100,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
+<li>+50 <a href="system-page.html#convert-amount">Convert Amount</a></li>
 <li>+75% <a href="loot-luck.html">Loot Luck</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>12,400,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -923,13 +923,13 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="HexCell Bandolier" data-image-key="Honeycomb_Belt.png" data-image-name="Honeycomb Belt.png" data-relevant="1" height="70" src="img/Honeycomb_Belt.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="hexcell-bandolier.html">HexCell Bandolier</a>
 </div></td>
 <td>A luxurious faux honeycombs you can wear as a belt to greatly enhance your pollen capacity.
-<ul><li>+150,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>+150,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li>+25% Capacity</li>
-<li>+75 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
+<li>+75 <a href="system-page.html#convert-amount">Convert Amount</a></li>
 <li>+100% <a href="loot-luck.html">Loot Luck</a></li>
-<li>+20% <a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a></li>
-<li>+50% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
-<li>+1 <a href="system-page.html#Colorless_Attack">Colorless Bee Attack</a></li></ul>
+<li>+20% <a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a></li>
+<li>+50% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
+<li>+1 <a href="system-page.html#colorless-attack">Colorless Bee Attack</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>75,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>50 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
@@ -943,17 +943,17 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Blossom Weaver's Sash" data-image-key="Petal_Belt.png" data-image-name="Petal Belt.png" data-relevant="1" height="70" src="img/Petal_Belt.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="blossom-weaver-s-sash.html">Blossom Weaver's Sash</a>
 </div></td>
 <td>Drape these petals about your waist to harness unlimited flower power.
-<ul><li>+250,000 <a href="system-page.html#Capacity_Multiplier">Capacity</a></li>
+<ul><li>+250,000 <a href="system-page.html#capacity-multiplier">Capacity</a></li>
 <li>+50% Capacity</li>
-<li>+100 <a href="system-page.html#Convert_Amount">Convert Amount</a></li>
+<li>+100 <a href="system-page.html#convert-amount">Convert Amount</a></li>
 <li>+101% <a href="loot-luck.html">Loot Luck</a></li>
-<li>+75% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
-<li>+30% <a href="system-page.html#Buzz_Bomb_Pollen">Pollen Blast Pollen</a></li>
-<li>+1 <a href="system-page.html#Colourless_Attack">Colorless Bee Attack</a></li>
-<li><a href="passive-abilities.html#Petal_Storm">+Passive: Petal Barrage</a></li></ul>
+<li>+75% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
+<li>+30% <a href="system-page.html#pollen-blast-pollen">Pollen Blast Pollen</a></li>
+<li>+1 <a href="system-page.html#colorless-attack">Colorless Bee Attack</a></li>
+<li><a href="passive-abilities.html#petal-barrage">+Passive: Petal Barrage</a></li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="15,000,000,000">15B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>25 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>25 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>50 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
 <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>100 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
 <img alt="Spirit Petal" height="25" src="img/Spirit_Petal.png" width="25"/>1 <a href="spirit-petal.html"><span class="color-template color-template-spirit-petal color-template-background-clip">Spirit Petal</span></a>
@@ -1004,7 +1004,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Novice Field Treads" data-image-key="Basic_Boots.png" data-image-name="Basic Boots.png" data-relevant="1" height="70" src="img/Basic_Boots.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="novice-field-treads.html">Novice Field Treads</a>
 </div></td>
 <td>Collect pollen as you walk through flowers!
-<ul><li>+4 <a href="system-page.html#Movespeed">Player Movespeed</a></li>
+<ul><li>+4 <a href="system-page.html#movespeed">Player Movespeed</a></li>
 <li>+2 <a href="movement-collection.html">Movement Collection</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>4,400 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -1018,8 +1018,8 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Trailblazer Striders" data-image-key="Hiking_Boots.png" data-image-name="Hiking Boots.png" data-relevant="1" height="70" src="img/Hiking_Boots.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="trailblazer-striders.html">Trailblazer Striders</a>
 </div></td>
 <td>A durable pair of boots helpful for traversing the mountain.
-<ul><li>+5 <a href="system-page.html#Movespeed">Player Movespeed</a></li>
-<li>+10 <a href="system-page.html#Jump_Power">Jump Power</a></li>
+<ul><li>+5 <a href="system-page.html#movespeed">Player Movespeed</a></li>
+<li>+10 <a href="system-page.html#jump-power">Jump Power</a></li>
 <li>+6 <a href="movement-collection.html">Movement Collection</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,200,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -1033,9 +1033,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Grand Explorer's Striders" data-image-key="Beekeeper%27s_Boots.png" data-image-name="Beekeeper's Boots.png" data-relevant="1" height="70" src="img/Beekeeper's_Boots.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="grand-explorer-s-striders.html">Grand Explorer's Striders</a>
 </div></td>
 <td>Practical and stylish boots that aid in the beekeeping process.
-<ul><li>+25% <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a></li>
-<li>+6 <a href="system-page.html#Movespeed">Player Movespeed</a></li>
-<li>+20 <a href="system-page.html#Jump_Power">Jump Power</a></li>
+<ul><li>+25% <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a></li>
+<li>+6 <a href="system-page.html#movespeed">Player Movespeed</a></li>
+<li>+20 <a href="system-page.html#jump-power">Jump Power</a></li>
 <li>+10 <a href="movement-collection.html">Movement Collection</a></li></ul>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>15,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -1051,13 +1051,13 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </div></td>
 <td>Kick around Coconuts with a pair of clunky kicks for a surge of speed.
 <ul><li>+15% <a href="pollen.html">Pollen</a></li>
-<li>x1.15 <a href="system-page.html#Coconut_Field">Coconut Field</a> Pollen</li>
-<li>+25% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
-<li>+2 <a href="system-page.html#Bee_Attack">Bee Attack</a></li>
-<li>+7 <a href="system-page.html#Movespeed">Player Movespeed</a></li>
-<li>+22 <a href="system-page.html#Jump_Power">Jump Power</a></li>
+<li>x1.15 <a href="system-page.html">Coconut Field</a> Pollen</li>
+<li>+25% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
+<li>+2 <a href="system-page.html#bee-attack">Bee Attack</a></li>
+<li>+7 <a href="system-page.html#movespeed">Player Movespeed</a></li>
+<li>+22 <a href="system-page.html#jump-power">Jump Power</a></li>
 <li>+14 <a href="movement-collection.html">Movement Collection</a></li>
-<li><a href="passive-abilities.html#Coconut_Haste">+Passive: Coconut Rush</a></li></ul>
+<li><a href="passive-abilities.html#coconut-rush">+Passive: Coconut Rush</a></li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="10,000,000,000">10B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Coconut" height="25" src="img/Coconut.png" width="25"/>150 <a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a><br/>
@@ -1075,13 +1075,13 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Squishy boots that leave a trail of Goo wherever you go.
 <ul><li>+25% <a href="goo.html">Goo</a></li>
 <li>+20% <a href="pollen.html">Pollen</a></li>
-<li>+3 <a href="system-page.html#Bee_Attack">Bee Attack</a></li>
-<li>+50% <a href="system-page.html#Honey_From_Tokens">Honey From Tokens</a></li>
-<li>+9 <a href="system-page.html#Movespeed">Player Movespeed</a></li>
-<li>+22 <a href="system-page.html#Jump_Power">Jump Power</a></li>
+<li>+3 <a href="system-page.html#bee-attack">Bee Attack</a></li>
+<li>+50% <a href="system-page.html#honey-from-tokens">Honey From Tokens</a></li>
+<li>+9 <a href="system-page.html#movespeed">Player Movespeed</a></li>
+<li>+22 <a href="system-page.html#jump-power">Jump Power</a></li>
 <li>+16 <a href="movement-collection.html">Movement Collection</a></li>
-<li><a href="passive-abilities.html#Coconut_Haste">+Passive: Coconut Rush</a></li>
-<li><a href="passive-abilities.html#Goo_Trail">+Passive: Goo Trail</a></li></ul>
+<li><a href="passive-abilities.html#coconut-rush">+Passive: Coconut Rush</a></li>
+<li><a href="passive-abilities.html#goo-trail">+Passive: Goo Trail</a></li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="100,000,000,000">100B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>500 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
@@ -1519,7 +1519,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>-
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="beequip.html#Beequip_Cases_and_Storage">Beequip Case</a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="beequip.html#beequip-case">Beequip Case</a>
 </div></td>
 <td>Holds accessories for your bees to wear!
 </td>
@@ -1614,7 +1614,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <tr>
 <td><figure class="mw-halign-center"><img alt="Coconut" src="img/Coconut.png" width="60"/></figure><div style="text-align: center;"><a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconut</span></a>
 </div></td>
-<td>Drops a huge Coconut into the field. Catch it to convert pollen to <a href="ability-tokens.html#Honey_Gift">Honey Tokens</a>.
+<td>Drops a huge Coconut into the field. Catch it to convert pollen to <a href="ability-tokens.html#honey-stash">Honey Tokens</a>.
 </td>
 <td>Varies
 </td>
@@ -1762,7 +1762,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Grants x1.5 Capacity, x1.6 Red Pollen, x1.6 Blue Pollen, x1.6 White Pollen, x1.4 Bee Gather Pollen, x1.4 Tool Pollen, x1.5 Convert Rate, x1.5 Convert Rate At Hive, +20% Instant Conversion, +1% Super-Crit Chance, +6% Critical Chance, x1.25 Bee Movespeed, and x1.25 Player Movespeed for 20 minutes.
 </td>
 <td><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>3 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/>
-<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<p><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>3 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a><br/>
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>6 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a>
 </p>
@@ -1794,7 +1794,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td>None
 </td>
-<td>Very rare chance from <a href="ability-tokens.html#Festive_Gift">Jolly Gifts</a>, certain Ornament Gift Boxes, gift boxes and packs during Beesmas.
+<td>Very rare chance from <a href="ability-tokens.html#jolly-gifts">Jolly Gifts</a>, certain Ornament Gift Boxes, gift boxes and packs during Beesmas.
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center"><img alt="Cloud Jar" src="img/Cloud_Vial.png" width="60"/></figure><div style="text-align: center;"><a href="cloud-jar.html"><span class="color-template color-template-cloud-vial color-template-background-clip">Cloud Jar</span></a>
@@ -2051,7 +2051,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Blender, mobs, Memory Match, Moon Sprouts, Meteors, Fireflies
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a>
 </div></td>
 <td>This cookie has aged an entire year or more! Gives 500 bond to the fed bee and has a 1.1% chance to turn that bee Blessed.
 </td>
@@ -2084,7 +2084,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <th>Source
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="chips.html#white-chip"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a>
 </div></td>
 <td>Grants the following boosts during a single round of M0U23's Challenge:
 <ul><li>x1.25 White Pollen</li>
@@ -2098,7 +2098,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="m0u23-s-shop.html">M0U23's Shop</a>, M0U23 Challenge
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="chips.html#red-chip"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a>
 </div></td>
 <td>Grants the following boosts during a single round of M0U23's Challenge:
 <ul><li>x1.25 Red Pollen</li>
@@ -2112,7 +2112,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="m0u23-s-shop.html">M0U23's Shop</a>, M0U23 Challenge
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="chips.html#blue-chip"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a>
 </div></td>
 <td>Grants the following boosts during a single round of M0U23's Challenge:
 <ul><li>x1.25 Blue Pollen</li>
@@ -2126,7 +2126,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="m0u23-s-shop.html">M0U23's Shop</a>, M0U23 Challenge
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="chips.html#glitched-chip"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a>
 </div></td>
 <td>Grants the following boosts during a single round of M0U23's Challenge:
 <ul><li>x1.25 Pollen</li>
@@ -2135,9 +2135,9 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> (Increases every time)<br/>
 <p><img alt="Gear" height="25" src="img/Cog.png" width="25"/>100 <a href="gear.html"><span class="color-template color-template-cog color-template-background-clip">Gears</span></a><br/>
-<img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>5 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a><br/>
-<img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>5 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a><br/>
-<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>5 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a>
+<img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>5 <a href="chips.html#red-chip"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a><br/>
+<img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>5 <a href="chips.html#blue-chip"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a><br/>
+<img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>5 <a href="chips.html#white-chip"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a>
 </p>
 </td>
 <td><a href="m0u23-s-shop.html">M0U23's Shop</a>, M0U23 Challenge
@@ -2274,7 +2274,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td>None
 </td>
-<td><a href="spider.html">Spider</a> (Exceptionally Rare), <a href="tunnel-bear.html">Tunnel Bear</a> (Exceptionally Rare), <a href="madame-velvet.html">Madame Velvet</a>'s quests, Sticking <img alt="Black Star Stickers" height="35" src="img/Black_Star_Stickers.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-black-star-sticker">Black Star Stickers</span></a> to the <a href="sticker-stack.html">Sticker Stack</a>
+<td><a href="spider.html">Spider</a> (Exceptionally Rare), <a href="tunnel-bear.html">Tunnel Bear</a> (Exceptionally Rare), <a href="madame-velvet.html">Madame Velvet</a>'s quests, Sticking <img alt="Black Star Stickers" height="35" src="img/Black_Star_Stickers.png" width="35"/><a href="sticker.html#sticker-index"><span class="color-template color-template-black-star-sticker">Black Star Stickers</span></a> to the <a href="sticker-stack.html">Sticker Stack</a>
 </td></tr></tbody></table>
 
 ### Resins
@@ -2357,7 +2357,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>10 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a><br/>
 <p><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>10 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a><br/>
-<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>100 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>100 <a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
 <img alt="Honeysuckle" height="25" src="img/Honeysuckle.png" width="25"/>1,000 <a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a>
 </p>
 </td>
@@ -2377,7 +2377,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <th>Source
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a>
 </div></td>
 <td>Usually hatches into a Starter Bee.
 </td>
@@ -2386,7 +2386,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="starter-egg-shop.html">Starter Egg Shop</a>, joining <a href="re-swarm.html">the game</a> for the first time
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#silver-egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a>
 </div></td>
 <td>Hatches into a Rare, Epic, Legendary, or Mythic Bee.
 </td>
@@ -2395,7 +2395,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="ticket-tent.html">Ticket Tent</a>, Drops from certain mobs, certain quests, certain codes, Rare Sprouts
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Gifted_Silver_Egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#blessed-silver-egg"><span class="color-template color-template-gifted-silver-egg color-template-background-clip">Blessed Silver Egg</span></a>
 </div></td>
 <td>Hatches into a Blessed Rare, Epic, Legendary, or Mythic Bee.
 </td>
@@ -2404,7 +2404,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Rare drop from <a href="tunnel-bear.html">Tunnel Bear</a>, <a href="mossback-turtle.html">Mossback Turtle</a>, <a href="werewolf.html">Werewolves</a>, and <a href="scorpion.html">Scorpions</a>. Reward for some <a href="quests.html">Quests</a>.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a>
 </div></td>
 <td>Hatches into an Epic, Legendary, or Mythic Bee.
 </td>
@@ -2413,7 +2413,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="ticket-tent.html">Ticket Tent</a>, drops from certain mobs, certain quests, Epic Sprouts, Memory Match
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#blessed-gold-egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a>
 </div></td>
 <td>Hatches into a Blessed Epic, Legendary, or Mythic Bee.
 </td>
@@ -2422,7 +2422,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Rare drop from <a href="tunnel-bear.html">Tunnel Bear</a>, <a href="mossback-turtle.html">Mossback Turtle</a>, <a href="coconut-crab.html">Coconut Crab</a>, and <a href="mantis.html">Mantises</a>. Reward for some <a href="quests.html">Quests</a>.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#crystal-egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a>
 </div></td>
 <td>Hatches into a Legendary or Mythic Bee.
 </td>
@@ -2431,7 +2431,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="ticket-tent.html">Ticket Tent</a>, Drops from certain mobs, certain quests, Legendary and Supreme Sprouts, Memory Match
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#blessed-crystal-egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a>
 </div></td>
 <td>Hatches into a Blessed Legendary, or Mythic Bee.
 </td>
@@ -2440,7 +2440,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Rare drop from <a href="tunnel-bear.html">Tunnel Bear</a>, <a href="mossback-turtle.html">Mossback Turtle</a>, and <a href="coconut-crab.html">Coconut Crab</a>. Reward for some <a href="quests.html">Quests</a>.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#mythic-egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a>
 </div></td>
 <td>Always hatches into a Mythic Bee.
 </td>
@@ -2449,7 +2449,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="ticket-tent.html">Ticket Tent</a>, Mythic Meteor, drops from certain bosses, certain quests, Ornament Gift Boxes
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Gifted_Mythic_Egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#blessed-mythic-egg"><span class="color-template color-template-gifted-mythic-egg color-template-background-clip">Blessed Mythic Egg</span></a>
 </div></td>
 <td>Hatches into a Blessed Mythic Bee.
 </td>
@@ -2458,7 +2458,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Reward for some <a href="quests.html">Quests</a>, bought from <a href="santa-claws-s-catalog.html">Santa Claws's Catalog</a> during Beesmas.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Choose-A-Mythic_Egg"><span class="color-template color-template-choose-a-mythic-egg color-template-background-clip">Mythic Pick Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#mythic-pick-egg"><span class="color-template color-template-choose-a-mythic-egg color-template-background-clip">Mythic Pick Egg</span></a>
 </div></td>
 <td>Always hatches into a Mythic Bee of your choice!
 </td>
@@ -2467,7 +2467,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Purchasing specific packs from the <a href="robux-shop.html">Robux Shop</a>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="egg.html#blessed-egg"><span class="color-template color-template-star-egg color-template-background-clip">Blessed Egg</span></a>
 </div></td>
 <td>Hatches into any non-owned blessed bee.
 </td>
@@ -2485,7 +2485,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="royal-serum-shop.html">Royal Serum Shop</a>, <a href="royal-serum-dispenser.html">Royal Serum Dispenser</a>, <a href="robux-shop.html">Robux Shop</a>, <a href="memory-match.html">Memory Match</a>, <a href="mythic-meteor-shower.html">Meteors</a>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a>
 </div></td>
 <td>Transforms a bee into a random <a href="blessed-bee.html">Blessed</a> Rare, Epic, or Legendary bee.
 </td>

@@ -553,7 +553,7 @@ A bloom's health depends strongly with its level as well as the field it spawns 
 
 Once the required amount of pollen is collected within the bloom's radius, it explodes, releasing multiple petals that scatter around in arranged in a ring around its position. Collecting these petals grants a stack of petal buff and honey, with the amount scaling based on the bloom's level and field it's on. Its petals are randomized but have altered chances depending on the field. However, the [Hub Field](hub-field.md)'s petals have nearly equal chances as each other.
 
-Additionally, each petal provides a temporary boost corresponding to its color, working similarly to [Candy Bean](candy-beans.md) boosts. These boosts can stack up to 100 times, with each individual stack lasting 10 seconds. Every stack grants at least +40% [Unique Instant Conversion](instant-conversion.md#Unique_Instant_Conversion).
+Additionally, each petal provides a temporary boost corresponding to its color, working similarly to [Candy Bean](candy-beans.md) boosts. These boosts can stack up to 100 times, with each individual stack lasting 10 seconds. Every stack grants at least +40% [Unique Instant Conversion](instant-conversion.md#unique-instant-conversion).
 
 <table class="mw-collapsible mw-collapsed fandom-table">
 <tbody><tr>
@@ -580,12 +580,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>1.25x <a href="system-page.html#Red_Pollen">Red Pollen</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>1.25x <a href="system-page.html#red-pollen">Red Pollen</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>2x <a href="system-page.html#Red_Pollen">Red Pollen</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>2x <a href="system-page.html#red-pollen">Red Pollen</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -603,12 +603,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>1.25x <a href="system-page.html#Blue_Pollen">Blue Pollen</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>1.25x <a href="system-page.html#blue-pollen">Blue Pollen</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>2x <a href="system-page.html#Blue_Pollen">Blue Pollen</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>2x <a href="system-page.html#blue-pollen">Blue Pollen</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -628,12 +628,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>1.25x <a href="system-page.html#White_Pollen">White Pollen</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>1.25x <a href="system-page.html#white-pollen">White Pollen</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>2x <a href="system-page.html#White_Pollen">White Pollen</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>2x <a href="system-page.html#white-pollen">White Pollen</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -645,12 +645,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>2x <a href="system-page.html#Flame_Pollen">Flames Pollen</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>2x <a href="system-page.html#flame-pollen">Flames Pollen</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>3x <a href="system-page.html#Flame_Pollen">Flames Pollen</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>3x <a href="system-page.html#flame-pollen">Flames Pollen</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -667,12 +667,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>2x <a href="system-page.html#Bubble_Pollen">Bubble Pollen</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>2x <a href="system-page.html#bubble-pollen">Bubble Pollen</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>3x <a href="system-page.html#Bubble_Pollen">Bubble Pollen</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>3x <a href="system-page.html#bubble-pollen">Bubble Pollen</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -690,11 +690,11 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 </p>
 </td>
 <td>2x Mark Ability Pollen
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
 <td>3x Mark Ability Pollen
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -711,12 +711,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>2x <a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>2x <a href="system-page.html#blast-pollen">Blast Pollen</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>3x <a href="system-page.html#Bomb_Pollen">Blast Pollen</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>3x <a href="system-page.html#blast-pollen">Blast Pollen</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -730,12 +730,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="bamboo-field.html">Bamboo Field</a> (Partial, Uncommon)<br/>
 </p>
 </td>
-<td>2x <a href="system-page.html#Tool_Pollen">Tool Pollen</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>2x <a href="system-page.html#tool-pollen">Tool Pollen</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>3x <a href="system-page.html#Tool_Pollen">Tool Pollen</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>3x <a href="system-page.html#tool-pollen">Tool Pollen</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -753,12 +753,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>+1% <a href="system-page.html#Critical_Chance">Critical Chance</a>
-<p>+ 40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>+1% <a href="system-page.html#critical-chance">Critical Chance</a>
+<p>+ 40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>+10% <a href="system-page.html#Critical_Chance">Critical Chance</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>+10% <a href="system-page.html#critical-chance">Critical Chance</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -772,12 +772,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>2x <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>2x <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>3x <a href="system-page.html#Bee_Gather_Pollen">Bee Gather Pollen</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>3x <a href="system-page.html#bee-gather-pollen">Bee Gather Pollen</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -797,12 +797,12 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="hub-field.html">Hub Field</a>
 </p>
 </td>
-<td>+5% <a href="system-page.html#Super-Crit_Chance">Super-Crit Chance</a>
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>+5% <a href="system-page.html#super-crit-chance">Super-Crit Chance</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
-<td>+10% <a href="system-page.html#Super-Crit_Chance">Super-Crit Chance</a>
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>+10% <a href="system-page.html#super-crit-chance">Super-Crit Chance</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr>
 <tr>
@@ -815,9 +815,9 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <a href="pepper-patch.html">Pepper Patch</a> (Partial, Very Rare)
 </p>
 </td>
-<td>+70% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>+70% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </td>
-<td>+90% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<td>+90% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </td></tr>
 <tr>
 <td>Periwinkle Petal
@@ -829,19 +829,19 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 </p>
 </td>
 <td>1.25x Mythic Bee Pollen
-<p>+40% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<p>+40% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td>
 <td>1.5x Mythic Bee Pollen
-<p>+60% <a href="instant-conversion.html#Unique_Instant_Conversion">Unique Instant Conversion</a>
+<p>+60% <a href="instant-conversion.html#unique-instant-conversion">Unique Instant Conversion</a>
 </p>
 </td></tr></tbody></table>
 
 ## Trivia
 
 * The Merigold Petal is misspelled throughout the game. The correct spelling should be 'Marigold'.
-  * The [Merigold Candy Bean](candy-beans.md#Types_and_Effects) also has this issue.
-  * The "Festive Fetching Frolic" quest given by [Santa Claws](santa-claws.md#2025) for Beesmas 2025 used the correct spelling prior to the 2026-01-16 update.
+  * The [Merigold Candy Bean](candy-beans.md#types-and-effects) also has this issue.
+  * The "Festive Fetching Frolic" quest given by [Santa Claws](santa-claws.md#2025-quests) for Beesmas 2025 used the correct spelling prior to the 2026-01-16 update.
 * Unique to others, Merigold, Scarlet, Violet and Periwinkle Petals have glitter-like particles when falling down.
 
 <table class="mw-collapsible NavTable">
@@ -856,17 +856,17 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -886,7 +886,7 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -898,5 +898,5 @@ Additionally, each petal provides a temporary boost corresponding to its color, 
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>

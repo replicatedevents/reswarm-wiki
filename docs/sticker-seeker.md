@@ -123,7 +123,7 @@ The **Sticker-Seeker** is a [tool](tools.md) that was released on the 2024-01-12
 </p>
 </td></tr></tbody></table>
 
-The **Sticker-Seeker** collects 10 pollen from 13 patches in 1 second. It has a chance to find [Stickers](sticker.md) in fields and unlocks the Sticker-Seeker quest. When you equip the Sticker-Seeker, you have the ability to find [Seeker-Stickers](sticker.md#Seeker_Stickers). Once you click on a Seeker-Sticker, there will be a message on the bottom-right hand corner saying:  
+The **Sticker-Seeker** collects 10 pollen from 13 patches in 1 second. It has a chance to find [Stickers](sticker.md) in fields and unlocks the Sticker-Seeker quest. When you equip the Sticker-Seeker, you have the ability to find [Seeker-Stickers](sticker.md#seeker-stickers). Once you click on a Seeker-Sticker, there will be a message on the bottom-right hand corner saying:  
 🔎You found a Seeker-Sticker! ({amount} to go)
 
 The Sticker-Seeker has a chance to dig up a sticker in the field you are in. Once you dig it up, like the Seeker-Sticker, it will say: 

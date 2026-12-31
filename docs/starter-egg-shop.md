@@ -12,7 +12,7 @@ tags: ["Machines", "Shops", "Locations", "Starter Zone"]
 <h2 class="pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background">Information</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="usage">
 <h3 class="pi-data-label pi-secondary-font">Usage</h3>
-<div class="pi-data-value pi-font">Obtaining <a href="hive-slot.html">Hive Slots</a> through <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a></div>
+<div class="pi-data-value pi-font">Obtaining <a href="hive-slot.html">Hive Slots</a> through <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="requirement">
 <h3 class="pi-data-label pi-secondary-font">Requirement(s)</h3>
@@ -29,7 +29,7 @@ tags: ["Machines", "Shops", "Locations", "Starter Zone"]
 </section>
 </aside>
 
-The **Starter Egg Shop** is a [shop](shops.md) located next to the [Sunflower Field](sunflower-field.md) and behind an [Instant Converter](instant-converter.md). It sells [Starter Eggs](egg.md#Basic_Egg) for increasing amounts of [honey](honey.md).
+The **Starter Egg Shop** is a [shop](shops.md) located next to the [Sunflower Field](sunflower-field.md) and behind an [Instant Converter](instant-converter.md). It sells [Starter Eggs](egg.md#starter-egg) for increasing amounts of [honey](honey.md).
 
 The cost begins at 1,000 honey and increases exponentially (see Formula section below), eventually capping off at 10,000,000 honey for the 22nd egg and beyond.
 
@@ -37,7 +37,7 @@ The cost begins at 1,000 honey and increases exponentially (see Formula section 
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
-<th><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a>
+<th><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Eggs</span></a>
 </th>
 <th><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </th></tr>
@@ -180,7 +180,7 @@ This does not work for Term 22, as the price caps out at 10,000,000 honey.
 
 ## Trivia
 
-* The Starter Egg Shop and stacking the [Round Starter Bee sticker](sticker.md#Stickers) are the only ways to obtain a [Starter Egg](egg.md#Basic_Egg), other than the one given to the player at the start of the game.
+* The Starter Egg Shop and stacking the [Round Starter Bee sticker](sticker.md#stickers) are the only ways to obtain a [Starter Egg](egg.md#starter-egg), other than the one given to the player at the start of the game.
 * Just like the other machine lookalikes, the model of the machine is a modified version of the [Gumball Machine](https://create.roblox.com/store/asset/126202248/Gumball-Machine) model by @wonderful72pike.
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -225,6 +225,6 @@ This does not work for Term 22, as the price caps out at 10,000,000 honey.
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

@@ -34,7 +34,7 @@ When it's defeated, a message announces:
 
 ## Attack Pattern and Rewards
 
-Rogue Spiked Bee attacks players by summoning spikes from the ground. It has two attack patterns - tracking and then attacking randomly. Rogue Spiked Bee sends out 3 spikes to each player in its range and faces the nearest player. After this, it sends out random spikes while spinning in a circle. After each volley of attacks, it moves to a different spot on the field. The higher the level the bee is, the greater the number of spikes summoned. Red circles indicate where a spike is about to appear. The spikes will do approximately 40 damage to players with no [Defense](system-page.md#Defense), and 50 if blessed.
+Rogue Spiked Bee attacks players by summoning spikes from the ground. It has two attack patterns - tracking and then attacking randomly. Rogue Spiked Bee sends out 3 spikes to each player in its range and faces the nearest player. After this, it sends out random spikes while spinning in a circle. After each volley of attacks, it moves to a different spot on the field. The higher the level the bee is, the greater the number of spikes summoned. Red circles indicate where a spike is about to appear. The spikes will do approximately 40 damage to players with no [Defense](system-page.md#defense), and 50 if blessed.
 
 ![Blessed Rogue Spiked Bee](img/mobs/Blessed_Rogue_Spiked_Bee.png){ align=right width=150 }
 
@@ -217,7 +217,7 @@ If Rogue Spiked Bee is in attack mode but there is nobody in its range, it will 
 * If the player exits the field while Rogue Spiked Bee is using its tracking attack, the base of the spike will be hovering in the air.
 * When Rogue Spiked Bee is in tracking mode, it will face where its last spike was. If more than one player is fighting it, it will instead face a random spike.
 * It will continue to attack the player even if they are outside of the field, but only if they are in close proximity to the field.
-* If the player touches the initial spike that sticks out of the ground of the field, they will take damage as if they are one of the bee's attacking spikes. This spike does not activate the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield).
+* If the player touches the initial spike that sticks out of the ground of the field, they will take damage as if they are one of the bee's attacking spikes. This spike does not activate the [Coconut Guard](passive-abilities.md#coconut-guard).
 * When it turns to night, even if Rogue Spiked Bee has recently spawned, there will still be a 1/3 chance of it spawning again.
 * Rogue Spiked Bee is slightly larger than all hive bees, including tamed Spiked Bees.
 * When Rogue Spiked Bee leaves, it makes the same puff of smoke as when other mobs do when they are defeated. The same occurs if its dormant spike is not triggered and despawns.
@@ -239,17 +239,17 @@ If Rogue Spiked Bee is in attack mode but there is nobody in its range, it will 
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#Normal_Aphid">Aphid</a> • <a href="aphid.html#Rage_Aphid">Fury Aphid</a> • <a href="aphid.html#Armored_Aphid">Armored Aphid</a> • <a href="aphid.html#Diamond_Aphid">Diamond Aphid</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="aphid.html#normal-aphid">Aphid</a> • <a href="aphid.html#fury-aphid">Fury Aphid</a> • <a href="aphid.html#armored-aphid">Armored Aphid</a> • <a href="aphid.html#diamond-aphid">Diamond Aphid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><strong class="mw-selflink selflink">Rogue Spiked Bee</strong> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><strong class="mw-selflink selflink">Rogue Spiked Bee</strong> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#commando-chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#Mondo_Chick">Mondo Chick</a></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><a href="king-beetle.html">King Beetle</a> • <a href="tunnel-bear.html">Tunnel Bear</a> • <a href="coconut-crab.html">Coconut Crab</a> • <a href="chicks.html#mondo-chick">Mondo Chick</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Challenges
@@ -269,7 +269,7 @@ If Rogue Spiked Bee is in attack mode but there is nobody in its range, it will 
 <td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
+<th class="NavCategory"><a href="robo-party-cake.html#robo-party">Robo Party</a>
 </th>
 <td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
@@ -281,6 +281,6 @@ If Rogue Spiked Bee is in attack mode but there is nobody in its range, it will 
 <tr>
 <th class="NavCategory">Removed
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#Chick">Chick</a> • <a href="chicks.html#Hostage_Chick">Hostage Chick</a> • <a href="chicks.html#Spotted_Chick">Spotted Chick</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="chicks.html#chick">Chick</a> • <a href="chicks.html#hostage-chick">Hostage Chick</a> • <a href="chicks.html#spotted-chick">Spotted Chick</a></b>
 </td></tr></tbody></table>
 

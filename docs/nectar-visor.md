@@ -18,7 +18,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Colorless"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="cost">
 <h3 class="pi-data-label pi-secondary-font">Cost</h3>
-<div class="pi-data-value pi-font">100,000,000 <a href="honey.html">Honey</a>, 9999 <a href="sweet.html">Sweets</a>, 50 <a href="sunflower-oil.html">Sunflower Oil</a>, 25 <a href="catalyst.html">Catalyst</a>, and 5 <a href="egg.html#Gold_Egg">Gold Eggs</a></div>
+<div class="pi-data-value pi-font">100,000,000 <a href="honey.html">Honey</a>, 9999 <a href="sweet.html">Sweets</a>, 50 <a href="sunflower-oil.html">Sunflower Oil</a>, 25 <a href="catalyst.html">Catalyst</a>, and 5 <a href="egg.html#gold-egg">Gold Eggs</a></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="stats">
 <h3 class="pi-data-label pi-secondary-font">Bonus Stats</h3>
@@ -37,7 +37,7 @@ The **Nectar Visor** is a hat accessory that can be purchased at the Ace Shop in
 <p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>9,999 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
 <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>50 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
 <img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>25 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
-<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
+<img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#gold-egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -47,14 +47,14 @@ A player must have at least one [Ace badge](badges.md) to enter the interior sto
 ## Stats
 
 * +25% [Pollen](pollen.md)
-* +25% [Bee Gather Pollen](system-page.md#Bee_Gather_Pollen)
+* +25% [Bee Gather Pollen](system-page.md#bee-gather-pollen)
 * x1.25 [Capacity](capacity.md)
-* +50% [Honey From Tokens](system-page.md#Honey_From_Tokens)
-* +80 [Convert Amount](system-page.md#Convert_Amount)
-* +30% [Defense](system-page.md#Defense)
-* +15% [Bee Ability Rate](system-page.md#Bee_Ability_Rate)
-* [+Passive: Honey Spill](passive-abilities.md#Coin_Scatter):
-  * The passive is activated every 20 [Mark Tokens](ability-tokens.md#Mark). When it does, 300% of the player's total [Convert Total](system-page.md#Convert_Total) will be converted and scattered into [Honey](honey.md) tokens (visible only to the player, Honey Tokens last one minute). (Cooldown: 2 Minutes)
+* +50% [Honey From Tokens](system-page.md#honey-from-tokens)
+* +80 [Convert Amount](system-page.md#convert-amount)
+* +30% [Defense](system-page.md#defense)
+* +15% [Bee Ability Rate](system-page.md#bee-ability-rate)
+* [+Passive: Honey Spill](passive-abilities.md#honey-spill):
+  * The passive is activated every 20 [Mark Tokens](ability-tokens.md#mark). When it does, 300% of the player's total [Convert Total](system-page.md#convert-total) will be converted and scattered into [Honey](honey.md) tokens (visible only to the player, Honey Tokens last one minute). (Cooldown: 2 Minutes)
 
 ## Gallery
 
@@ -64,10 +64,10 @@ A player must have at least one [Ace badge](badges.md) to enter the interior sto
 
 * The Nectar Visor, the [Foam Visor](foam-visor.md), [Scorching Visor](scorching-visor.md), [Bramble Guard](bramble-guard.md) and [Briar Pauldron](briar-pauldron.md) all represent [epic bees](bees-epic.md).
 * The Nectar Visor and the [Crystal Scuba Helm](crystal-scuba-helm.md) are the only [items](items.md) that require [eggs](egg.md) to be crafted.
-* After the 2019-04-05 update, the [Instant Conversion](system-page.md#Instant_Conversion) buff was removed from the mask, along with all of the other masks.
+* After the 2019-04-05 update, the [Instant Conversion](system-page.md#instant-conversion) buff was removed from the mask, along with all of the other masks.
 * After the 2019-09-28 update, the Honey Spill [passive ability](passive-abilities.md) was added to the mask.
   * If the player owns the Nectar Visor, its passive is inherited by the [Jelly Royal Helm](jelly-royal-helm.md).
-* If the ingredients to craft the Nectar Visor item were to be crafted, the Nectar Visor mask costs 100,000,000 [Honey](honey.md), 9,999 Sweets, 2,500 [Sunflower Seeds](sunflower-seed.md), 1,250 [Pineapples](pineapple.md), 750 [Royal Serums](royal-serum.md), and 5 [Gold Eggs](egg.md#Gold_Egg). It also takes approximately 375 minutes (6 hours and 15 minutes) to craft all of the required items.
+* If the ingredients to craft the Nectar Visor item were to be crafted, the Nectar Visor mask costs 100,000,000 [Honey](honey.md), 9,999 Sweets, 2,500 [Sunflower Seeds](sunflower-seed.md), 1,250 [Pineapples](pineapple.md), 750 [Royal Serums](royal-serum.md), and 5 [Gold Eggs](egg.md#gold-egg). It also takes approximately 375 minutes (6 hours and 15 minutes) to craft all of the required items.
 * The Honey & Jelly Masks are the only masks in the game that require a specific [Badge](badges.md) to access and purchase.
 * During Beesmas 2020 and Beesmas 2021, in order to give [Nectar Bee](nectar-bee-npc.md) a [Gift Box](gift-box.md), the player had to equip the Nectar Visor before doing so.
 * Token links can't collect honey tokens from Honey Spill. However, [Prism Bee's](prism-bee.md) Prism Snare can.
@@ -91,7 +91,7 @@ A player must have at least one [Ace badge](badges.md) to enter the interior sto
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#blessed-serum">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
@@ -111,7 +111,7 @@ A player must have at least one [Ace badge](badges.md) to enter the interior sto
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#white-chip">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#red-chip">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#blue-chip">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#glitched-chip">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
@@ -138,7 +138,7 @@ A player must have at least one [Ace badge](badges.md) to enter the interior sto
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

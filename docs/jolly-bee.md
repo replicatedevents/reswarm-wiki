@@ -32,7 +32,7 @@ tags: ["Bees", "Red", "Event"]
 
 **Jolly Bee** is a Red [Event bee](bees-event.md). It can be purchased in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Jolly Bee likes the [Mountain Top Field](mountain-top-field.md), the [Pine Tree Forest](pine-tree-forest.md), and the [Mushroom Field](mushroom-field.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
 
@@ -40,14 +40,14 @@ Jolly Bee likes the [Mountain Top Field](mountain-top-field.md), the [Pine Tree 
 
 * Collects 40 [Pollen](pollen.md) in 4 seconds.
 * Makes 150 [Honey](honey.md) in 1 second.
-* +20% [Movespeed](stats.md#Speed), +30 [Gather Amount](stats.md#Gather_Amount), +70 [Convert Amount](system-page.md#Convert_Amount), +75% [Convert Speed](system-page.md#Convert_Rate).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Convert Rate at Hive](system-page.md#Convert_Rate_At_Hive)
+* +20% [Movespeed](stats.md#speed), +30 [Gather Amount](stats.md#gather-amount), +70 [Convert Amount](system-page.md#convert-amount), +75% [Convert Speed](system-page.md#convert-rate).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.25 [Convert Rate at Hive](system-page.md#convert-rate-at-hive)
 
 ### Abilities
 
-* <img alt="Jolly Gifts" src="img/Festive_Gift.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Jolly Gifts](ability-tokens.md#Festive_Gift)**: Grants random gifts including [Sweets](sweets.md), honey, and "[Jolly Cheer](ability-tokens.md#Festive_Blessing)" to all players on the server. Gifts are improved with Level. A message will appear saying "🎁 Festive Gifts from [Player's Display Name]! 🎁". If Blessed, can grant rarer gifts and "[Beesmas Cheer](ability-tokens.md#Beesmas_Cheer)".
-* <img alt="Honey Zone" src="img/Honey_Mark.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Zone](ability-tokens.md#Mark)**  : Zones a random area on the [field](fields.md) for 7 seconds (+0.2s per level) that grants 2 Conversion Links and x1.25 Convert Rate while you stand in it. Stacks up to 3 times.
-* <img alt="Red Blast+" src="img/Red_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast+](ability-tokens.md#Bomb)**: Collects 10 pollen from 29 surrounding red [Flowers](flowers.md) (+10% pollen per level). You can combo with other bombs to increase power.
+* <img alt="Jolly Gifts" src="img/Festive_Gift.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Jolly Gifts](ability-tokens.md#jolly-gifts)**: Grants random gifts including [Sweets](sweets.md), honey, and "[Jolly Cheer](ability-tokens.md#jolly-cheer)" to all players on the server. Gifts are improved with Level. A message will appear saying "🎁 Festive Gifts from [Player's Display Name]! 🎁". If Blessed, can grant rarer gifts and "[Beesmas Cheer](ability-tokens.md#beesmas-cheer)".
+* <img alt="Honey Zone" src="img/Honey_Mark.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Honey Zone](ability-tokens.md#mark)**  : Zones a random area on the [field](fields.md) for 7 seconds (+0.2s per level) that grants 2 Conversion Links and x1.25 Convert Rate while you stand in it. Stacks up to 3 times.
+* <img alt="Red Blast+" src="img/Red_Bomb+.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast+](ability-tokens.md#blast)**: Collects 10 pollen from 29 surrounding red [Flowers](flowers.md) (+10% pollen per level). You can combo with other bombs to increase power.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -387,7 +387,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This bee likes the [Pine Tree Forest](pine-tree-forest.md). This is a reference due to most Christmas trees being pine trees.
   * This also makes it the only red bee to like this field.
 * This bee, [Jester Bee](jester-bee.md), and [Cyber Bee](cyber-bee.md) are the only bees that can apply buffs to the entire server. (More specifically, Balloons, Festive Gifts, and Field Corruption.)
-* This bee, [Fury Bee](fury-bee.md) and [Inferno Bee](inferno-bee.md) are the only red bees to produce tokens that don't give primary benefit to only red (Jolly Bee yields Honey Zone tokens and both Fury Bee and Inferno Bee yield [Fury](ability-tokens.md#Rage) tokens).
+* This bee, [Fury Bee](fury-bee.md) and [Inferno Bee](inferno-bee.md) are the only red bees to produce tokens that don't give primary benefit to only red (Jolly Bee yields Honey Zone tokens and both Fury Bee and Inferno Bee yield [Fury](ability-tokens.md#fury) tokens).
 * This was the second bee available to be bought for Robux, the first being [Cub Bee](cub-bee.md).
   * However, this was the first bee to be obtainable through both [quests](quests.md) and Robux; and the second bee to be obtained through quests overall, the first being Jelly Bee.
 * When Jolly Gifts activates, it plays the first few notes from the classic Christmas song "[Deck the Halls](https://en.wikipedia.org/wiki/Deck_the_Halls)".

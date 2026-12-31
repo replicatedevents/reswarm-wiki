@@ -40,12 +40,12 @@ Newborn Bee likes the [Dandelion Field](dandelion-field.md), the [Sunflower Fiel
 
 * Collects 10 [Pollen](pollen.md) in 5 seconds.
 * Makes 80 [Honey](honey.md) in 5 seconds.
-* -25% [Movespeed](stats.md#Speed), [Energy](energy.md), gather speed and convert speed. Can't attack.
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +25% [Loot Luck](system-page.md#Loot_Luck).
+* -25% [Movespeed](stats.md#speed), [Energy](energy.md), gather speed and convert speed. Can't attack.
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +25% [Loot Luck](system-page.md#loot-luck).
 
 ### Abilities
 
-* <img alt="Cuddle" src="img/Baby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Cuddle](ability-tokens.md#Baby_Love)** Grants x2 [Pollen](system-page.md#Pollen) and +50% Loot Luck for 30 seconds. Loot Luck increases your chance of obtaining prizes from defeating enemies.
+* <img alt="Cuddle" src="img/Baby_Love.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Cuddle](ability-tokens.md#cuddle)** Grants x2 [Pollen](system-page.md#pollen) and +50% Loot Luck for 30 seconds. Loot Luck increases your chance of obtaining prizes from defeating enemies.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #2fa0fc solid">
 <tbody><tr>
@@ -375,23 +375,23 @@ Newborn Bee likes the [Dandelion Field](dandelion-field.md), the [Sunflower Fiel
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>5%
 </td><td>0.625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -417,9 +417,9 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Newborn Bee is the only bee that cannot attack any [mobs](mobs.md), even if it has an attack mutation.
   * Newborn Bee used to be able to attack and could do damage if the player had any damage boosts. After the 2018-11-25 Update, this is no longer the case.
   * According to [Honey Bear](honey-bear.md), the reason why they don't attack is because "They're too dumb to notice" the mobs.
-  * Attack added to Newborn Bee still counts towards total attack even if it is not displayed in-game. This can help with passives that rely on total attack like [Star Blade](passive-abilities.md#Star_Saw).
+  * Attack added to Newborn Bee still counts towards total attack even if it is not displayed in-game. This can help with passives that rely on total attack like [Star Blade](passive-abilities.md#star-blade).
 * Newborn Bee's stats have many specialities:
-  * It has the second-lowest base energy (lowest being [Polliwog Bee](polliwog-bee.md)), second-lowest base [Convert Rate](system-page.md#Convert_Rate) (lowest being [Fluffy Bee](fluffy-bee.md)), and the lowest base gather amount in the game.
+  * It has the second-lowest base energy (lowest being [Polliwog Bee](polliwog-bee.md)), second-lowest base [Convert Rate](system-page.md#convert-rate) (lowest being [Fluffy Bee](fluffy-bee.md)), and the lowest base gather amount in the game.
   * It also has the second-slowest base gather speed (lowest being Polliwog Bee and Fluffy Bee).
   * It, along with [Buzzy Bee](buzzy-bee.md), [Fiend Bee](fiend-bee.md), and [Drowsy Bee](drowsy-bee.md), are tied as the slowest bees in the game.
 * Newborn Bee has the most field preferences in the game. It also dislikes the most [fields](fields.md).
@@ -433,7 +433,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * There is a small chance that a Newborn Bee egg will drop from [Tunnel Bear](tunnel-bear.md).
   * This is one of the only 4 bees that has a specific egg obtainable from mob drops, with the others being a Scamp Bee egg from ladybugs, a Buzzy Bee egg from rhino beetles, or a Nectar Bee egg from cave monsters.
 * Newborn Bee, along with [Starter Bee](starter-bee.md) and Buzzy Bee, are shown on [Chicken's Lid Art](chicken-s-lid-art.md).
-* When blessed and in the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Mushroom Field](mushroom-field.md), or [Blue Flower Field](blue-flower-field.md) it has a very rare chance to find a [Pale Heart Sticker](sticker.md#Sticker_Index).
+* When blessed and in the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Mushroom Field](mushroom-field.md), or [Blue Flower Field](blue-flower-field.md) it has a very rare chance to find a [Pale Heart Sticker](sticker.md#sticker-index).
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

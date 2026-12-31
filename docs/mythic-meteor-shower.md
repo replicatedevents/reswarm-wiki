@@ -23,13 +23,13 @@ A Mythic Meteor Shower has been summoned!
 
 Sometimes, usually before Beesmas ends, Chicken will summon Mythic Meteor Showers under an alias.
 
-A light purple fog will appear, and meteors will start raining down on 3 random [fields](fields.md), those of which will show white boxes falling from the sky onto them (similar to the [pollen mist](ability-tokens.md#Pollen_Haze) box). These boxes will appear vibrant from a distance but will dim when the player enters the field, and they indicate that meteors are falling onto those fields. The prizes scale with size, for the smaller the meteor, the higher the chance to get more valuable rewards. If the Meteor Shower was activated by a player, the meteors will collect and instantly convert pollen for them, and the amounts collected are based on the number of Mythic and [Blessed](blessed-bee.md) Mythic bees in their hive. If a player catches a meteor from a player-summoned mythic meteor shower, it will collect two times as much pollen from the field and give it to the player who summoned it. The event lasts for 3 minutes, and the chosen fields will swap a total of 3 times during that time period with the swap occurring approximately once every minute.
+A light purple fog will appear, and meteors will start raining down on 3 random [fields](fields.md), those of which will show white boxes falling from the sky onto them (similar to the [pollen mist](ability-tokens.md#pollen-mist) box). These boxes will appear vibrant from a distance but will dim when the player enters the field, and they indicate that meteors are falling onto those fields. The prizes scale with size, for the smaller the meteor, the higher the chance to get more valuable rewards. If the Meteor Shower was activated by a player, the meteors will collect and instantly convert pollen for them, and the amounts collected are based on the number of Mythic and [Blessed](blessed-bee.md) Mythic bees in their hive. If a player catches a meteor from a player-summoned mythic meteor shower, it will collect two times as much pollen from the field and give it to the player who summoned it. The event lasts for 3 minutes, and the chosen fields will swap a total of 3 times during that time period with the swap occurring approximately once every minute.
 
 If the player is on cooldown, the pad will prompt, "Summon a Mythic Meteor Shower ([time remaining])." If there is a Meteor Shower currently active and the player steps on the pad, whether or not the player is on or off cooldown, it will prompt, "A Meteor Shower is in progress".
 
 ## Drops
 
-When a player stands on the drop zone of a meteor (which is indicated by a purple circle), the reward tokens will be distributed in a line across the field, usually leading to the drop zone of another meteor. The number of tokens per meteor is determined by the number of Mythic bees in the summoner's hive, while the rarity of reward tokens changes with the size of the meteor drop zone (with rarer items tending to be more common the smaller the meteor). Tokens produced by the Meteors can be collected with [token magnets](ability-tokens.md#Token_Link) and other means of token collection. The drops are not affected by a player's [loot luck](loot-luck.md).
+When a player stands on the drop zone of a meteor (which is indicated by a purple circle), the reward tokens will be distributed in a line across the field, usually leading to the drop zone of another meteor. The number of tokens per meteor is determined by the number of Mythic bees in the summoner's hive, while the rarity of reward tokens changes with the size of the meteor drop zone (with rarer items tending to be more common the smaller the meteor). Tokens produced by the Meteors can be collected with [token magnets](ability-tokens.md#token-magnet) and other means of token collection. The drops are not affected by a player's [loot luck](loot-luck.md).
 
 * [Honey](honey.md)
 * [Fruit Drops](fruit-drops.md)
@@ -39,18 +39,18 @@ When a player stands on the drop zone of a meteor (which is indicated by a purpl
 * [Royal Serum](royal-serum.md)
 * [Ticket](ticket.md)
 * [Moon Dust](moon-dust.md) (Common).
-* [Blessed Serum](royal-serum.md#Star_Jelly) (Rare).
+* [Blessed Serum](royal-serum.md#blessed-serum) (Rare).
 * [Purple Jam](purple-jam.md) (Very Rare).
 * [Mutation Sweet](mutation-sweet.md) (Extremely Rare)
-* [Crystal Egg](egg.md#Diamond_Egg) (Exceptionally Rare).
-* [Blessed Crystal Egg](egg.md#Gifted_Diamond_Egg) (Unfathomably Rare).
-* [Mythic Egg](egg.md#Mythic_Egg) (Exceptionally Rare).
+* [Crystal Egg](egg.md#crystal-egg) (Exceptionally Rare).
+* [Blessed Crystal Egg](egg.md#blessed-crystal-egg) (Unfathomably Rare).
+* [Mythic Egg](egg.md#mythic-egg) (Exceptionally Rare).
 * [Mega Smoothie](mega-smoothie.md) (Unfathomably Rare).
 * [Blessing Sweet](blessing-sweet.md) (Nearly Impossible).
-* [Blessed Egg](egg.md#Star_Egg) (Nearly Impossible).
-* [Cool Backpack Sticker](sticker.md#Sticker_Index) (Extremely Rare).
-* [Squashed Head Bear Sticker](sticker.md#Sticker_Index) (Extremely Rare).
-* [Royal Symbol Sticker](sticker.md#Sticker_Index) (Unbelievably Rare)
+* [Blessed Egg](egg.md#blessed-egg) (Nearly Impossible).
+* [Cool Backpack Sticker](sticker.md#sticker-index) (Extremely Rare).
+* [Squashed Head Bear Sticker](sticker.md#sticker-index) (Extremely Rare).
+* [Royal Symbol Sticker](sticker.md#sticker-index) (Unbelievably Rare)
 * Star Sign Stickers (Depends on the date, Unbelievably Rare)
   * <img alt="Capricorn Star Sign" height="25" src="img/Capricorn_Star_Sign.png" width="25"/> Capricorn: December 22 to January 19
   * <img alt="Aquarius Star Sign" height="25" src="img/Aquarius_Star_Sign.png" width="25"/> Aquarius: January 20 to February 18
@@ -123,5 +123,5 @@ Chicken is able to manipulate the function of the Mythic Meteor Shower event to 
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

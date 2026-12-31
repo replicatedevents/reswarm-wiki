@@ -21,7 +21,7 @@ Some passive abilities have a cooldown. When in cooldown, the number of seconds 
 
 
 
-**Swift Chain** activates every 30th [Swiftness token](ability-tokens.md#Haste) collected.
+**Swift Chain** activates every 30th [Swiftness token](ability-tokens.md#swiftness) collected.
 
 When activated, it fires a blue chain that hops to each blue bee, identical to that of [Azure Bee](azure-bee.md).
 
@@ -33,7 +33,7 @@ If the player has no blue bees, then nothing happens.
 
 
 
-**Keen Chain** activates every 30th [Keen Eye token](ability-tokens.md#Focus) collected.
+**Keen Chain** activates every 30th [Keen Eye token](ability-tokens.md#keen-eye) collected.
 
 When activated, it fires a red chain that hops to each red bee, identical to that of [Scarlet Bee](scarlet-bee.md).
 
@@ -45,7 +45,7 @@ If the player has no red bees, then nothing happens.
 
 
 
-**Foam Burst** activates every 25th [Blast token](ability-tokens.md#Bomb) collected, with a 2-minute cooldown.
+**Foam Burst** activates every 25th [Blast token](ability-tokens.md#blast) collected, with a 2-minute cooldown.
 
 When activated, it spawns 25 [bubbles](bubble.md) randomly in the [field](fields.md) the player is in.
 
@@ -61,7 +61,7 @@ Bubble Blast is only granted by equipping the [Foam Visor](foam-visor.md), or th
 
 **Crystal Siphon** activates every 30th Blue [ability token](ability-tokens.md) collected, with a 45-second cooldown.
 
-When activated, it summons a giant diamond that instantly converts 5 million pollen plus the [total conversion amount](system-page.md#Convert_Total). The conversion amount increases by 10% for every Blue bee the player has and increases by 50% for every Blessed Blue bee type they have. It also pollinates 10 (+3 per Blue bee) blue flowers within the field.
+When activated, it summons a giant diamond that instantly converts 5 million pollen plus the [total conversion amount](system-page.md#convert-total). The conversion amount increases by 10% for every Blue bee the player has and increases by 50% for every Blessed Blue bee type they have. It also pollinates 10 (+3 per Blue bee) blue flowers within the field.
 
 Crystal Siphon is granted by equipping the [Crystal Scuba Helm](crystal-scuba-helm.md).
 
@@ -97,13 +97,13 @@ Cross Blaze is granted by equipping the [Battle Fiend Helm](battle-fiend-helm.md
 
 
 
-**Honey Spill** activates every 20th [Mark token](ability-tokens.md#Mark) collected, with a 2-minute cooldown.
+**Honey Spill** activates every 20th [Mark token](ability-tokens.md#mark) collected, with a 2-minute cooldown.
 
-When activated, it converts pollen equal to 300% of the player's [total conversion amount](system-page.md#Convert_Total), scattered into 24 honey tokens around the field the player was last in. The honey tokens last for 1 minute.
+When activated, it converts pollen equal to 300% of the player's [total conversion amount](system-page.md#convert-total), scattered into 24 honey tokens around the field the player was last in. The honey tokens last for 1 minute.
 
-Each token will give a minimum of 1000 honey, increasing with the amount of pollen converted and the player's [Honey From Tokens](system-page.md#Honey_From_Tokens) stat.
+Each token will give a minimum of 1000 honey, increasing with the amount of pollen converted and the player's [Honey From Tokens](system-page.md#honey-from-tokens) stat.
 
-The honey tokens cannot be collected by [Token Magnet](ability-tokens.md#Token_Link), but can be collected by [Prism Snare](ability-tokens.md#Triangulate).
+The honey tokens cannot be collected by [Token Magnet](ability-tokens.md#token-magnet), but can be collected by [Prism Snare](ability-tokens.md#prism-snare).
 
 Honey Spill is granted by equipping the [Nectar Visor](nectar-visor.md), or the [Jelly Royal Helm](jelly-royal-helm.md) if the player owns the Nectar Visor.
 
@@ -120,9 +120,9 @@ Honey Spill is granted by equipping the [Nectar Visor](nectar-visor.md), or the 
 
 When activated, the player will be transformed into [Jelly Ant Queen](jelly-ant-queen.md), Jelly Bee will glow, and the field will be covered fully in [goo](goo.md).
 
-As Jelly Ant Queen, the player will be granted +75% [Goo](system-page.md#Goo), +100% [Instant Goo Conversion](system-page.md#Goo_Conversion), +24 [Movespeed](system-page.md#Movespeed), and +60 [Jump Power](system-page.md#Jump_Power).
+As Jelly Ant Queen, the player will be granted +75% [Goo](system-page.md#goo), +100% [Instant Goo Conversion](system-page.md#goo-conversion), +24 [Movespeed](system-page.md#movespeed), and +60 [Jump Power](system-page.md#jump-power).
 
-As Jelly Bee glows, it is granted +1000% [Gather Amount](stats.md#Gather_Amount), +300 [Attack](stats.md#Attack), and +200% [Movespeed](stats.md#Speed) for 10 seconds. The Jelly Bee also leaves a trail while glowing.
+As Jelly Bee glows, it is granted +1000% [Gather Amount](stats.md#gather-amount), +300 [Attack](stats.md#attack), and +200% [Movespeed](stats.md#speed) for 10 seconds. The Jelly Bee also leaves a trail while glowing.
 
 Jelly Bear Form is granted by equipping the [Jelly Royal Helm](jelly-royal-helm.md).
 
@@ -133,7 +133,7 @@ Jelly Bear Form is granted by equipping the [Jelly Royal Helm](jelly-royal-helm.
 
 **Coconut Rush** activates whenever the player is hit by a falling [Coconut](coconut.md).
 
-When activated, the player gains a single stack of [Swiftness](buffs-debuffs.md#From_Ability_Tokens) and 2 seconds of [Coconut Surge](buffs-debuffs.md#From_Ability_Tokens), giving x1.5 [Bee Movespeed](stats.md#Speed) and +10 [Player Movespeed](system-page.md#Movespeed).
+When activated, the player gains a single stack of [Swiftness](buffs-debuffs.md#from-ability-tokens) and 2 seconds of [Coconut Surge](buffs-debuffs.md#from-ability-tokens), giving x1.5 [Bee Movespeed](stats.md#speed) and +10 [Player Movespeed](system-page.md#movespeed).
 
 Coconut Rush is granted from equipping the [Tropical Sneakers](tropical-sneakers.md) or [Jelly Sneakers](jelly-sneakers.md).
 
@@ -168,7 +168,7 @@ Coconut Guard is granted by equipping the [Coconut Delight Canister](coconut-del
 
 
 
-**Rally Coconuts** activates every 5th [Rally token](ability-tokens.md#Inspire), Meteor Shower's shooting stars or [Beesmas Light](twinkle-lights.md) collected.
+**Rally Coconuts** activates every 5th [Rally token](ability-tokens.md#rally), Meteor Shower's shooting stars or [Beesmas Light](twinkle-lights.md) collected.
 
 When activated, it summons 5 falling [Coconuts](coconut.md) in the field the player is last in.
 
@@ -180,7 +180,7 @@ Rally Coconuts is granted by equipping the [Coconut Delight Canister](coconut-de
 
 
 
-**Petal Barrage** activates every 30th [boost token](ability-tokens.md#Boost) collected, with a 30-second cooldown.
+**Petal Barrage** activates every 30th [boost token](ability-tokens.md#boost) collected, with a 30-second cooldown.
 
 When activated, it fires 30 Petal Darts around the player in a spiral pattern. When the shuriken passes through a bee, the bee instantly converts 10,000 pollen, increased by 7% of its conversion amount.
 
@@ -196,7 +196,7 @@ Petal Barrage is granted by equipping the [Blossom Weaver's Sash](blossom-weaver
 
 The 40th [Coconut](coconut.md) dropped becomes a Kickup Coconut. When caught by any player, the Kickup Coconut is kicked and either falls onto the summoner's field (if on the first drop, the coconut was caught within the blue circle) or onto another player's field.
 
-Every time it is kicked, it speeds up and gives the kicker stacks of [Kickup Streak](buffs-debuffs.md#From_Passives). Many more stacks are granted if caught by other players in fields with different colors:[1]
+Every time it is kicked, it speeds up and gives the kicker stacks of [Kickup Streak](buffs-debuffs.md#from-passives). Many more stacks are granted if caught by other players in fields with different colors:[1]
 
 * Gives 1 stack by default.
 * Gives 1 bonus stack if caught in a field different from where it was last caught.
@@ -223,11 +223,11 @@ Kickup Coconuts is granted by equipping the [Tropic Husk Girdle](tropic-husk-gir
 
 
 
-**Wander Star** activates every 250th [Boost token](ability-tokens.md#Boost) collected, with a 5-minute cooldown. Additionally, it permanently grants 1.25x capacity.
+**Wander Star** activates every 250th [Boost token](ability-tokens.md#boost) collected, with a 5-minute cooldown. Additionally, it permanently grants 1.25x capacity.
 
 When activated, it summons a Wander Star over 1 of the 5 fields the summoner has collected the least from for 10 minutes. The chance that a Wander Star falls on a field depends on how much pollen the summoner has collected on said field relative to other fields. Specifically, the *n-th* least collected field has a \((6-n)/15\) chance of being chosen.
 
-The Wander Star grants x2.5 [Pollen](system-page.md#Pollen), Convert Rate, and [Capacity](system-page.md#Capacity_Multiplier) to the player who summoned it, and x1.25 Pollen, Convert Rate, and Capacity to other players in that field. While active, the star pollinates 15 (+1 per Blessed Bee Type) flowers every 15 seconds. It will disappear if the player who summoned it leaves the server.
+The Wander Star grants x2.5 [Pollen](system-page.md#pollen), Convert Rate, and [Capacity](system-page.md#capacity-multiplier) to the player who summoned it, and x1.25 Pollen, Convert Rate, and Capacity to other players in that field. While active, the star pollinates 15 (+1 per Blessed Bee Type) flowers every 15 seconds. It will disappear if the player who summoned it leaves the server.
 
 Wander Star is granted by having a Diamond or Supreme Star Amulet with the Wander Star passive.
 
@@ -239,9 +239,9 @@ Wander Star can also be summoned if a player used [Chicken's Lid Art](chicken-s-
 
 
 
-**Meteor Shower** activates every 40th [Boost](ability-tokens.md#Boost) or [Mark](ability-tokens.md#Mark) token collected, with a 30-second cooldown. Additionally, it permanently grants 1.25x capacity.
+**Meteor Shower** activates every 40th [Boost](ability-tokens.md#boost) or [Mark](ability-tokens.md#mark) token collected, with a 30-second cooldown. Additionally, it permanently grants 1.25x capacity.
 
-When activated, 10 shooting stars will fall onto the field the player is standing on, which collect and instantly convert 30 pollen (+50% per Blessed Bee Type) from 5 flowers. Catching a shooting star grants a stack of [Rally](buffs-debuffs.md#From_Ability_Tokens) and instantly converts 1,000,000 pollen, added by 200% of the player's [total conversion amount](system-page.md#Convert_Total).
+When activated, 10 shooting stars will fall onto the field the player is standing on, which collect and instantly convert 30 pollen (+50% per Blessed Bee Type) from 5 flowers. Catching a shooting star grants a stack of [Rally](buffs-debuffs.md#from-ability-tokens) and instantly converts 1,000,000 pollen, added by 200% of the player's [total conversion amount](system-page.md#convert-total).
 
 Meteor Shower is granted by having a Diamond or Supreme Star Amulet with the Meteor Shower passive.
 
@@ -254,13 +254,13 @@ The passive is similar to the falling Twinkle Lights, which can be activated by 
 
 
 
-**Foam Star** activates every 30th [Boost token](ability-tokens.md#Boost) collected, with a 1-minute cooldown. Additionally, it permanently grants x1.25 Blue Field Capacity.
+**Foam Star** activates every 30th [Boost token](ability-tokens.md#boost) collected, with a 1-minute cooldown. Additionally, it permanently grants x1.25 Blue Field Capacity.
 
-When activated, it summons a Foam Star, which grants 10% [Instant Blue Conversion](system-page.md#Instant_Blue_Conversion) and x2 [Blue Pollen](system-page.md#Blue_Pollen) for 45 seconds.
+When activated, it summons a Foam Star, which grants 10% [Instant Blue Conversion](system-page.md#instant-blue-conversion) and x2 [Blue Pollen](system-page.md#blue-pollen) for 45 seconds.
 
-When the Foam Star is activated, it automatically applies 2 minutes of [Foam Swell](buffs-debuffs.md#From_Passives). While the Foam Star is active, every one of the player's bubbles popped increases the bonus Blue Pollen by 1% (up to x4.5 from x2) and grants 4 seconds of Foam Swell (6 seconds if the bubble is gold, 1 second if the bubble is not the player's).
+When the Foam Star is activated, it automatically applies 2 minutes of [Foam Swell](buffs-debuffs.md#from-passives). While the Foam Star is active, every one of the player's bubbles popped increases the bonus Blue Pollen by 1% (up to x4.5 from x2) and grants 4 seconds of Foam Swell (6 seconds if the bubble is gold, 1 second if the bubble is not the player's).
 
-Foam Swell increases [Blue Field Capacity](system-page.md#Blue_Field_Capacity) and [Convert Rate at Hive](system-page.md#Convert_Rate_At_Hive) by up to x6 for up to 2.5 hours.
+Foam Swell increases [Blue Field Capacity](system-page.md#blue-field-capacity) and [Convert Rate at Hive](system-page.md#convert-rate-at-hive) by up to x6 for up to 2.5 hours.
 
 When it ends, the Foam Star spawns several bubbles over the field that increase with the number of Bubbles popped.
 
@@ -275,7 +275,7 @@ Foam Star is granted by having a Supreme Star Amulet with the Foam Star passive.
 
 **Jelly Star** is activated at a 2% chance when using Fruit Drops, or at the 75th use after the cooldown ends, with a 1-minute cooldown. Additionally, it permanently grants x1.25 White Field Capacity.
 
-When activated, it summons a Jelly Star, which grants 10% Instant [White](system-page.md#White_Pollen) and Goo Conversion for 45 seconds. Collecting goo during this time will make the star grow, granting bonus White Pollen and Goo (up to x2).
+When activated, it summons a Jelly Star, which grants 10% Instant [White](system-page.md#white-pollen) and Goo Conversion for 45 seconds. Collecting goo during this time will make the star grow, granting bonus White Pollen and Goo (up to x2).
 
 After the 45 seconds are up, the Jelly Star will pop, scattering honey tokens and [Fruit Drops](fruit-drops.md) tokens on the field the player was last in. The honey tokens are worth, in total, a percentage of the goo collected during the Jelly Star's duration, equal to 1.5% per blessed colorless bee type on the player's hive. The number of [Fruit Drops](fruit-drops.md) tokens increases with the amount of goo collected.
 
@@ -288,9 +288,9 @@ Jelly Star is granted by having a Supreme Star Amulet with the Jelly Star passiv
 
 
 
-**Blaze Star** activates every 30th [Boost token](ability-tokens.md#Boost) collected, with a 1-minute cooldown. Additionally, it permanently grants x1.25 Red Field Capacity.
+**Blaze Star** activates every 30th [Boost token](ability-tokens.md#boost) collected, with a 1-minute cooldown. Additionally, it permanently grants x1.25 Red Field Capacity.
 
-When activated, it summons a Blaze Star for 45s, which grants 50% [Instant Flame Conversion](system-page.md#Instant_Flame_Conversion), +5 Conversion Links, and x2 [Red Pollen](system-page.md#Red_Pollen) and [Convert Rate](system-page.md#Convert_Rate).
+When activated, it summons a Blaze Star for 45s, which grants 50% [Instant Flame Conversion](system-page.md#instant-flame-conversion), +5 Conversion Links, and x2 [Red Pollen](system-page.md#red-pollen) and [Convert Rate](system-page.md#convert-rate).
 
 Standing near flames causes the star to grow, increasing the bonus Red Pollen and Convert Rate (up to x5 from x2) and the number of Conversion Links (up to 30 from 5).
 
@@ -309,7 +309,7 @@ Blaze Star is granted by having a Supreme Star Amulet with the Blaze Star passiv
 
 The 3rd Stinger used will be refunded, while also summoning a Star Blade that lasts for 30 seconds.
 
-The Star Blade circles around the player, damaging hostile mobs (equal to 15% of the player's [Total Attack](system-page.md#Total_Attack), with accuracy equal to the average bee level of the player's hive, not including summons), collecting tokens, and collecting and instantly converting 3 pollen (+0.5 for every 100 Total Attack) from 5 flowers 10 times a second. The saw instantly converts additional pollen equal to the amount it gathers.
+The Star Blade circles around the player, damaging hostile mobs (equal to 15% of the player's [Total Attack](system-page.md), with accuracy equal to the average bee level of the player's hive, not including summons), collecting tokens, and collecting and instantly converting 3 pollen (+0.5 for every 100 Total Attack) from 5 flowers 10 times a second. The saw instantly converts additional pollen equal to the amount it gathers.
 
 Star Blade is granted by having a Supreme Star Amulet with the Star Blade passive.
 
@@ -337,11 +337,11 @@ Main article: [Flame](flame.md)
 
 **[Flames](flame.md)** have a percentage chance to be spawned by certain bees when gathering.
 
-Flames spawned by this passive ability can be generated by the [Ember Bee](ember-bee.md), [Fiend Bee](fiend-bee.md), [Inferno Bee's](inferno-bee.md) [Blaze Ring](ability-tokens.md#Inferno), and bees with the [Electric Candle](electric-candle.md) Beequip. There is a 35% chance (50% if blessed) for Ember Bees to spawn a flame while gathering, and a 65% (85% if blessed) chance for Fiend Bees to spawn a flame while gathering.
+Flames spawned by this passive ability can be generated by the [Ember Bee](ember-bee.md), [Fiend Bee](fiend-bee.md), [Inferno Bee's](inferno-bee.md) [Blaze Ring](ability-tokens.md#blaze-ring), and bees with the [Electric Candle](electric-candle.md) Beequip. There is a 35% chance (50% if blessed) for Ember Bees to spawn a flame while gathering, and a 65% (85% if blessed) chance for Fiend Bees to spawn a flame while gathering.
 
 ### Steam Engine
 
-**Steam Engine** is a passive ability exclusive to Inferno Bee. It boosts any Inferno Bee's [speed](stats.md#Speed) by up to 100% with [Flame Heat](buffs-debuffs.md#From_Passives). While Steam Engine is active, Inferno Bee will increase the number of steam particles from its exhaust pipes proportionately with the amount of flame heat.
+**Steam Engine** is a passive ability exclusive to Inferno Bee. It boosts any Inferno Bee's [speed](stats.md#speed) by up to 100% with [Flame Heat](buffs-debuffs.md#from-passives). While Steam Engine is active, Inferno Bee will increase the number of steam particles from its exhaust pipes proportionately with the amount of flame heat.
 
 ### Fluffy Coat
 
@@ -359,29 +359,29 @@ Flames spawned by this passive ability can be generated by the [Ember Bee](ember
 
 ### Party Animal
 
-**Party Animal** is a passive ability exclusive to [Jester Bee](jester-bee.md). When converting from Balloons, this bee gains x3 its normal [convert amount](system-page.md#Convert_Amount). Additionally, this bee's base attack scales linearly up to x3 with [Balloon Boon](buffs-debuffs.md#From_Ability_Tokens).
+**Party Animal** is a passive ability exclusive to [Jester Bee](jester-bee.md). When converting from Balloons, this bee gains x3 its normal [convert amount](system-page.md#convert-amount). Additionally, this bee's base attack scales linearly up to x3 with [Balloon Boon](buffs-debuffs.md#from-ability-tokens).
 
 ### Sniper
 
-**Sniper** is a passive ability exclusive to [Sniper Bee](sniper-bee.md). In battle, this bee uses slow, long-range, more accurate shots and deals x2 damage. The accuracy is calculated as if the bee were 1 level higher (2 if blessed), and it can never be below 5%. If the shot is a [Critical Hit](critical-hits.md), the reload time after shots is cut in half. If it's a [Super-Crit](critical-hits.md#Super-Crit), it's reduced by 75%.
+**Sniper** is a passive ability exclusive to [Sniper Bee](sniper-bee.md). In battle, this bee uses slow, long-range, more accurate shots and deals x2 damage. The accuracy is calculated as if the bee were 1 level higher (2 if blessed), and it can never be below 5%. If the shot is a [Critical Hit](critical-hits.md), the reload time after shots is cut in half. If it's a [Super-Crit](critical-hits.md#super-crit), it's reduced by 75%.
 
 ### Chip Upgrade
 
 **Chip Upgrade** is a passive ability exclusive to [Cyber Bee](cyber-bee.md). Using a [Chip](chips.md) while this bee is active in [M0U23's Challenge](m0u23-challenge.md) corrupts the field you're standing in by an amount proportional to the number of flowers that match the Chip's color (Glitched Chips corrupt all fields equally). Additionally, it permanently enhances this bee, increasing the Corruption of its abilities and granting it the following stats:
   
-- Red Chip: +0.03 [Attack](stats.md#Attack)
+- Red Chip: +0.03 [Attack](stats.md#attack)
   
-- Blue Chip: +2 [Convert Amount](stats.md#Production_Amount)
+- Blue Chip: +2 [Convert Amount](stats.md#production-amount)
   
-- White Chip: +0.25 [Gather Amount](stats.md#Gather_Amount)
+- White Chip: +0.25 [Gather Amount](stats.md#gather-amount)
   
-- Glitched Chip: +0.05% [Ability Rate](system-page.md#Bee_Ability_Rate)
+- Glitched Chip: +0.05% [Ability Rate](system-page.md#bee-ability-rate)
 
-Every 10 [Glitched Chips](chips.md#Glitched_Drive) Enhancements grants a Hive Bonus of 0.03% Ability Duplication Chance.
+Every 10 [Glitched Chips](chips.md#glitched-chip) Enhancements grants a Hive Bonus of 0.03% Ability Duplication Chance.
 
 Cyber Bee can be enhanced with up to 500 of each type of Chip. You can view the number of enhancements by clicking on Cyber Bee's [hive slot](hive-slot.md).
 
-Upon maxing out with all 2000 Chips, Cyber Bee gains +10 [Movespeed](stats.md#Speed).
+Upon maxing out with all 2000 Chips, Cyber Bee gains +10 [Movespeed](stats.md#speed).
 
 ## Other Passives
 
@@ -389,7 +389,7 @@ Upon maxing out with all 2000 Chips, Cyber Bee gains +10 [Movespeed](stats.md#Sp
 
 
 
-**Free Fruit Drops** is a passive ability that can only be obtained through the [Unlimited Fruit Drops](buffs-debuffs.md#From_Areas) buff, which can be activated through certain [codes](codes.md) and the [Taffy Dispenser](taffy-dispenser.md).
+**Free Fruit Drops** is a passive ability that can only be obtained through the [Unlimited Fruit Drops](buffs-debuffs.md#from-areas) buff, which can be activated through certain [codes](codes.md) and the [Taffy Dispenser](taffy-dispenser.md).
 
 It allows the player to use their [Fruit Drops](fruit-drops.md) without losing any from their inventory. Having this buff active does not increase the amount of [Fruit Drops](fruit-drops.md) in the player's inventory.
 

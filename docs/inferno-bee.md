@@ -40,15 +40,15 @@ Inferno Bee likes the [Pepper Patch](pepper-patch.md). It dislikes the [Stump Fi
 
 * Collects 14 [Pollen](pollen.md) in 4 seconds.
 * Makes 300 [honey](honey.md) in 2 seconds.
-* +220 [Convert Amount](system-page.md#Convert_Amount), +50% Convert Speed, +4 Gather Amount, +4 [Attack](system-page.md#Bee_Attack).
-* 🌟 [Blessed Hive Bonus](blessed-bee.md): +25% [Flame Duration](flame.md#Flame_Duration).
+* +220 [Convert Amount](system-page.md#convert-amount), +50% Convert Speed, +4 Gather Amount, +4 [Attack](system-page.md#bee-attack).
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): +25% [Flame Duration](flame.md#flame-duration).
 
 ### Abilities
 
-* <img alt="Blaze Ring" src="img/Inferno.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blaze Ring](ability-tokens.md#Inferno)** Summons a ring of 6 [flames](flame.md), then [summons](bees.md#Summoned_Bees) 2 [Ember Bees](ember-bee.md) that last for 15s (+1s per Level) with levels equal to 2 less than this bee's level. If Blessed, each Ember Bee has a 10% (+1% per Level) chance of being Blessed as well. However, the blessed Ember Bees from inferno **DO NOT** grant their blessed hive bonus.
-* <img alt="Fury" src="img/Rage.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fury](ability-tokens.md#Rage)** Grants your bees +1 attack for 45s. Stacks up to 4 times.
-* [**[🌟Blessed Ability: Kindling]**](ability-tokens.md#Flame_Fuel) For 15 seconds, Inferno Bee tosses oil into any flames that spawn, causing them to last 50% longer and instantly convert 50k pollen and (10 + 5 per Field Boost stack)% of your [Hive's](hive.md) [Convert Amount](system-page.md#Convert_Amount). Unless converted to a [dark flame](flame.md#Dark_Flames), Inferno Bee won't throw oil into flames currently on the field.
-* **[Passive: Steam Engine](passive-abilities.md#Steam_Engine)** This bee's [Movespeed](stats.md#Speed) and gather speed drastically increases up to 100% with [Flame Heat](buffs-debuffs.md#Flame_Heat).
+* <img alt="Blaze Ring" src="img/Inferno.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Blaze Ring](ability-tokens.md#blaze-ring)** Summons a ring of 6 [flames](flame.md), then [summons](bees.md#summoned-bees) 2 [Ember Bees](ember-bee.md) that last for 15s (+1s per Level) with levels equal to 2 less than this bee's level. If Blessed, each Ember Bee has a 10% (+1% per Level) chance of being Blessed as well. However, the blessed Ember Bees from inferno **DO NOT** grant their blessed hive bonus.
+* <img alt="Fury" src="img/Rage.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Fury](ability-tokens.md#fury)** Grants your bees +1 attack for 45s. Stacks up to 4 times.
+* [**[🌟Blessed Ability: Kindling]**](ability-tokens.md#kindling) For 15 seconds, Inferno Bee tosses oil into any flames that spawn, causing them to last 50% longer and instantly convert 50k pollen and (10 + 5 per Field Boost stack)% of your [Hive's](hive.md) [Convert Amount](system-page.md#convert-amount). Unless converted to a [dark flame](flame.md#dark-flames), Inferno Bee won't throw oil into flames currently on the field.
+* **[Passive: Steam Engine](passive-abilities.md#steam-engine)** This bee's [Movespeed](stats.md#speed) and gather speed drastically increases up to 100% with [Flame Heat](buffs-debuffs.md#Flame_Heat).
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -378,23 +378,23 @@ Inferno Bee likes the [Pepper Patch](pepper-patch.md). It dislikes the [Stump Fi
 </td><td>Base Probability
 </td><td>Probability of getting a particular mythic bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>0.1%
 </td><td>0.01667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>1%
 </td><td>0.16667%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>5%
 </td><td>0.83333%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>100%
 </td><td>16.66667%
 </td></tr><tr>
@@ -416,7 +416,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This bee and [Fury Bee](fury-bee.md) are the only bees with the Fury Ability.
 * Inferno Bee's blessed color scheme resembles Fury Bee's blessed and Fury Aphids' color scheme.
 * This bee and Polliwog Bee are the only Bees who can summon other entities.
-  * This is the only bee that can [summon](bees.md#Summoned_Bees) other bees.
+  * This is the only bee that can [summon](bees.md#summoned-bees) other bees.
 * This bee was originally going to be themed like a train, hence the Steam Engine passive ability, train sounds the tokens make and exhaust pipes on the bee's body.[1]
 * While Steam Engine is active, Inferno Bee will emit a continuous trail of steam.
 * This bee, along with Prism Bee, Jester Bee, and Sniper bee emits light when blessed.

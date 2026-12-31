@@ -27,7 +27,7 @@ Cub Buddies age depending on how long it has been equipped while the player is i
 
 ## Ways to Obtain
 
-* Redeeming a [Cub Buddy Voucher](sticker.md#Sticker_Index) by:
+* Redeeming a [Cub Buddy Voucher](sticker.md#sticker-index) by:
   * Purchasing in the [Robux Shop](robux-shop.md) for 600 Robux.
   * An unfathomably rare reward from [M0U23's Challenge](m0u23-challenge.md).
   * Trading with other players.
@@ -38,7 +38,7 @@ Cub Buddies age depending on how long it has been equipped while the player is i
 * Obtainable by collecting 250,000 [Gears](gear.md), beating Round 25 in [M0U23 Challenge](m0u23-challenge.md), or placing Top 10 on the [Daily Top M0U23 Challenge Scores](daily-top-m0u23-challenge-scores.md) (gives the Robo Cub skin).
 * Obtainable by placing Top 50 on the Daily Stick Bug score leaderboard or as a drop from [Stick Bug](stick-bug.md) (Unbelievably Rare) (gives the Stick Cub skin).
   * For the end of challenge reward, the odds vary from around 1 in 25,000 (10 million score) to around 1 in 670 (over 1,000,000,000 score) [1]
-* Obtainable by sticking all 12 Star Signs to the [Sticker Stack](sticker-stack.md), rolling it from the [Sticker Printer](sticker-printer.md), or from purchasing a [Diamond Star Amulet](star-amulet.md#Diamond_Star_Amulet) (1 in 1,000,000 chance) (gives the Star Cub skin).
+* Obtainable by sticking all 12 Star Signs to the [Sticker Stack](sticker-stack.md), rolling it from the [Sticker Printer](sticker-printer.md), or from purchasing a [Diamond Star Amulet](star-amulet.md) (1 in 1,000,000 chance) (gives the Star Cub skin).
 
 ## Skins
 
@@ -351,7 +351,7 @@ Cub buddies will produce gifts in a ring of 5 tokens, which usually contain comm
 <td>Very Rare
 </td></tr>
 <tr>
-<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
+<td><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#blessed-serum"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a>
 </td>
 <td>1
 </td>
@@ -378,7 +378,7 @@ Cub buddies will produce gifts in a ring of 5 tokens, which usually contain comm
   * However, the Gingerbread cub skin looks like a bigger and more elaborate version of a [Gingerbread Cub](gingerbread-cub.md), and the Peppermint Robo cub is a reskin of the normal Robo cub.
   * The Doodle cub fits the sticker update, and goes with the Doodle Hive skin too.
 * Santa Claws has stated that a Snow Cub’s favorite sweet is [Starter Eggs](egg.md).
-* Cub buddies are affected by the player's [Swiftness](ability-tokens.md#Haste) stacks.
+* Cub buddies are affected by the player's [Swiftness](ability-tokens.md#swiftness) stacks.
 * The Robo Cub skin is the first of 3 skins to have 2 ways to be obtained, the other two being the Stick Cub and Star Cub, added in the same update.
   * It is also the first skin to have 3 ways of obtainment.
 * The Peppermint Robo Cub next to Santa Claws is the only NPC that does an emote originating from the Roblox catalog. The emote it does is the [Robot](https://www.roblox.com/catalog/3576721660/Robot).

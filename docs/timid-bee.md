@@ -40,14 +40,14 @@ Timid Bee likes the [Strawberry Field](strawberry-field.md) and the [Pumpkin Pat
 
 * Collects 10 [Pollen](pollen.md) in 2 seconds.
 * Makes 320 [Honey](honey.md) in 4 seconds.
-* +100% [Energy](energy.md), +30% [Movespeed](stats.md#Speed), +50% Gather Speed, +240 [Convert Amount](system-page.md#Convert_Amount), +1 [Attack](stats.md#Attack).
+* +100% [Energy](energy.md), +30% [Movespeed](stats.md#speed), +50% Gather Speed, +240 [Convert Amount](system-page.md#convert-amount), +1 [Attack](stats.md#attack).
 * 🌟[Blessed Hive Bonus](blessed-bee.md): +5% Bee Ability Pollen.
 
 ### Abilities
 
-* <img alt="Red Bloom" src="img/Red_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Bloom](ability-tokens.md#Boost)** Grants x1.2 pollen from red [Flowers](flowers.md) for 15s. Stacks up to 10 times.
-* <img alt="Red Blast" src="img/Red_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast](ability-tokens.md#Bomb)** Collects 10 pollen from 13 surrounding red flowers (+10% pollen per Level). Combo with other bombs to increase power.
-* **[Passive: Syrup Lover](passive-abilities.md#Nectar_Lover)** This bee is twice as likely to sip Nectar from Planters. When it does, it gathers twice as much Nectar and contributes twice as much growth to the Planter.
+* <img alt="Red Bloom" src="img/Red_Boost.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Bloom](ability-tokens.md#boost)** Grants x1.2 pollen from red [Flowers](flowers.md) for 15s. Stacks up to 10 times.
+* <img alt="Red Blast" src="img/Red_Bomb.png" style="height:1.6em;width:auto;vertical-align:middle"/> **[Red Blast](ability-tokens.md#blast)** Collects 10 pollen from 13 surrounding red flowers (+10% pollen per Level). Combo with other bombs to increase power.
+* **[Passive: Syrup Lover](passive-abilities.md#syrup-lover)** This bee is twice as likely to sip Nectar from Planters. When it does, it gathers twice as much Nectar and contributes twice as much growth to the Planter.
 
 <table style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px #af2136 solid">
 <tbody><tr>
@@ -377,23 +377,23 @@ Timid Bee likes the [Strawberry Field](strawberry-field.md) and the [Pumpkin Pat
 </td><td>Base Probability
 </td><td>Probability of getting a particular legendary bee.
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#Basic_Egg">Starter Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/><a href="egg.html#starter-egg">Starter Egg</a>
 </td><td>0.5%
 </td><td>0.0625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg">Silver Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#silver-egg">Silver Egg</a>
 </td><td>5%
 </td><td>0.625%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#Gold_Egg">Gold Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Gold Egg" height="35" src="img/Gold_Egg.png" width="35"/><a href="egg.html#gold-egg">Gold Egg</a>
 </td><td>20%
 </td><td>2.5%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg">Crystal Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#crystal-egg">Crystal Egg</a>
 </td><td>95%
 </td><td>11.875%
 </td></tr><tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg">Mythic Egg</a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#mythic-egg">Mythic Egg</a>
 </td><td>0%
 </td><td>0%
 </td></tr><tr>
@@ -420,7 +420,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This bee used to have a spelling or grammar mistake in its description, along with [Swift Bee](swift-bee.md), [Jolted Bee](jolted-bee.md), and [Scamp Bee](scamp-bee.md), but it was fixed in an update.
 * This bee is the only bee that has a smoke effect.
 * This bee is the red counterpart of Shinobi Bee.
-* A [Special Jelly](royal-serum.md#Specific_Bee_Jelly) that changes a bee into a Timid Bee could have been obtained from the code, 'NewMic' (expired).
+* A [Special Jelly](royal-serum.md#specific-bee-serum-variants) that changes a bee into a Timid Bee could have been obtained from the code, 'NewMic' (expired).
 * This bee, [Crystal Bee](crystal-bee.md) and [Fiend Bee](fiend-bee.md) are the only legendary bees with a passive ability.
 
 <table class="mw-collapsible mw-collapsed NavTable">

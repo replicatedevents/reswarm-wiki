@@ -83,7 +83,7 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 </td>
 <td>A humongous jug!
 <ul><li>+250,000 Capacity.</li>
-<li>+40% <a href="system-page.html#Convert_Rate">Convert Rate</a>.</li></ul>
+<li>+40% <a href="system-page.html#convert-rate">Convert Rate</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="compressor.html"><img alt="Compressor" data-image-key="Compressor.png" data-image-name="Compressor.png" data-relevant="1" height="80" src="img/Compressor.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="compressor.html">Compressor</a></div>
@@ -111,7 +111,7 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 <td>A miniature hive you can wear on your back! Instantly converts some pollen to honey.
 <ul><li>+2,500,000 Capacity.</li>
 <li>+100% Convert Rate.</li>
-<li>+5% <a href="system-page.html#Instant_Conversion">Instant Conversion</a>.</li></ul>
+<li>+5% <a href="system-page.html#instant-conversion">Instant Conversion</a>.</li></ul>
 </td></tr></tbody></table>
 
 ### Accessories
@@ -135,9 +135,9 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 </td>
 <td>A playful hat that keeps the sun out of your eyes.
 <ul><li>[Hat]</li>
-<li>+15% <a href="system-page.html#Pollen">Pollen</a>.</li>
-<li>+5% <a href="system-page.html#Bee_Ability_Rate">Bee Ability Rate</a>.</li>
-<li>+10 <a href="system-page.html#Jump_Power">Jump Power</a>.</li></ul>
+<li>+15% <a href="system-page.html#pollen">Pollen</a>.</li>
+<li>+5% <a href="system-page.html#bee-ability-rate">Bee Ability Rate</a>.</li>
+<li>+10 <a href="system-page.html#jump-power">Jump Power</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="valor-pauldron.html"><img alt="Valor Pauldron" data-image-key="Brave_Guard.png" data-image-name="Brave Guard.png" data-relevant="1" height="80" src="img/Brave_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="valor-pauldron.html">Valor Pauldron</a></div>
@@ -149,8 +149,8 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 <td>A right shoulder pad crafted by a <a href="valor-bee.html">Valor Bee</a>.
 <ul><li>[Right Shoulder]</li>
 <li>+15,000 Capacity.</li>
-<li>+5% <a href="system-page.html#White_Pollen">White Pollen</a>.</li>
-<li>+1 <a href="system-page.html#Colorless_Attack">Colorless Attack</a>.</li></ul>
+<li>+5% <a href="system-page.html#white-pollen">White Pollen</a>.</li>
+<li>+1 <a href="system-page.html#colorless-attack">Colorless Attack</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="swifty-pauldron.html"><img alt="Swifty Pauldron" data-image-key="Hasty_Guard.png" data-image-name="Hasty Guard.png" data-relevant="1" height="80" src="img/Hasty_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="swifty-pauldron.html">Swifty Pauldron</a></div>
@@ -162,8 +162,8 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 <td>A right shoulder pad crafted by a <a href="swift-bee.html">Swift Bee</a>.
 <ul><li>[Right Shoulder]</li>
 <li>+15,000 Capacity.</li>
-<li>+1% <a href="stats.html#Speed">Bee Movespeed</a>.</li>
-<li>x1.1 <a href="system-page.html#Movespeed">Player Movespeed</a>.</li></ul>
+<li>+1% <a href="stats.html#speed">Bee Movespeed</a>.</li>
+<li>x1.1 <a href="system-page.html#movespeed">Player Movespeed</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="demolition-pauldron.html"><img alt="Demolition Pauldron" data-image-key="Bomber_Guard.png" data-image-name="Bomber Guard.png" data-relevant="1" height="80" src="img/Bomber_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="demolition-pauldron.html">Demolition Pauldron</a></div>
@@ -176,7 +176,7 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 <ul><li>[Left Shoulder]</li>
 <li>+15,000 Capacity.</li>
 <li>+5% White Pollen.</li>
-<li>+15% <a href="system-page.html#Bomb_Pollen">Blast Pollen</a>.</li></ul>
+<li>+15% <a href="system-page.html#blast-pollen">Blast Pollen</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="observant-pauldron.html"><img alt="Observant Pauldron" data-image-key="Looker_Guard.png" data-image-name="Looker Guard.png" data-relevant="1" height="80" src="img/Looker_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="observant-pauldron.html">Observant Pauldron</a></div>
@@ -188,8 +188,8 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 <td>A left shoulder pad crafted by a <a href="observant-bee.html">Observant Bee</a>.
 <ul><li>[Left Shoulder]</li>
 <li>+15,000 Capacity.</li>
-<li>+1% <a href="system-page.html#Critical_Chance">Critical Chance</a>.</li>
-<li>+25% <a href="system-page.html#Critical_Power">Critical Power</a>.</li></ul>
+<li>+1% <a href="system-page.html#critical-chance">Critical Chance</a>.</li>
+<li>+25% <a href="system-page.html#critical-power">Critical Power</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="satchel.html"><img alt="Satchel" data-image-key="Belt_Bag.png" data-image-name="Belt Bag.png" data-relevant="1" height="80" src="img/Belt_Bag.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="satchel.html">Satchel</a></div>
@@ -203,8 +203,8 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 <td>A convenient pouch designed for easy access.
 <ul><li>[Belt]</li>
 <li>+25,000 Capacity.</li>
-<li>+20 <a href="system-page.html#Convert_Amount">Convert Amount</a>.</li>
-<li>+50% <a href="system-page.html#Loot_Luck">Loot Luck</a>.</li></ul>
+<li>+20 <a href="system-page.html#convert-amount">Convert Amount</a>.</li>
+<li>+50% <a href="system-page.html#loot-luck">Loot Luck</a>.</li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><a href="trailblazer-striders.html"><img alt="Trailblazer Striders" data-image-key="Hiking_Boots.png" data-image-name="Hiking Boots.png" data-relevant="1" height="80" src="img/Hiking_Boots.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="trailblazer-striders.html">Trailblazer Striders</a></div>
@@ -253,11 +253,11 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 ## Trivia
 
 * The [Slingshot](slingshot.md) will sometimes undershoot the player near [Bambo](bambo.md) or in the middle of the [Bamboo Field](bamboo-field.md). If the Slingshot does not undershoot, it will regularly shoot the player in front of the shop's door.
-* There are two [Royal Serum](royal-serum.md) tokens, one of them on top of the shop at the end of a dark passage and one within inside the shop, the latter being hidden in the [Maze](mazes.md#Pro_Shop_Maze) behind Rusty. The player can obtain it by going all the way to the end, turning right, going to the end, turning right, and going to the first corridor on the right and follow through it to find the token.
+* There are two [Royal Serum](royal-serum.md) tokens, one of them on top of the shop at the end of a dark passage and one within inside the shop, the latter being hidden in the [Maze](mazes.md#pro-shop-maze) behind Rusty. The player can obtain it by going all the way to the end, turning right, going to the end, turning right, and going to the first corridor on the right and follow through it to find the token.
 * Since the 2018-07-11 update, there is a [Sunflower Seed](sunflower-seed.md) token inside the maze that gives 10 [Sunflower Seeds](sunflower-seed.md). The player can obtain it by going right two times, just like the [Royal Serum](royal-serum.md), but on the second right, go to the end of the hall and follow through the last corridor to the right.
 * There is a giant pineapple near the Pro Shop, where there are 3 [Tickets](ticket.md) on top that can be collected by using the [Red Cannon](red-cannon.md) and the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) to glide down onto the top.
 * If the player stands on the piece of blue wall behind the backpack models and jumps high enough, they can go into the space between the roof and the ceiling.
-* [Spotted chicks](chicks.md#Spotted_Chick) were able to spawn here before they were removed.
+* [Spotted chicks](chicks.md#spotted-chick) were able to spawn here before they were removed.
   * Spotted chicks were also able to spawn in the space between the roof and the ceiling. When they spawned there, the feet of the chick would be visible.
 * With 18 items, the **Pro Shop** has the most purchasable items out of all of the shops.
 * Out of the three shops that have a shop bear, this is the only one that sells at least 1 type of guard.
@@ -304,5 +304,5 @@ As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly na
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

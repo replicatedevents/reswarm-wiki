@@ -26,7 +26,7 @@ tags: ["Locations", "Gates"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="extras">
 <h3 class="pi-data-label pi-secondary-font">Extras</h3>
-<div class="pi-data-value pi-font"><ul><li><a href="valor-bee-gate.html">Valor Bee Gate</a>.</li><li><a href="nectar-bee-gate.html">Nectar Bee Gate</a>.</li><li>Global Top Battlers Leaderboard.</li><li><a href="spiked-bee-claimer.html">Spiked Bee Claimer</a>.</li><li><a href="moon-amulet-generator.html">Moon Amulet Generator</a>.</li><li><a href="obstacle-courses.html#Bamboo_Field_Obby">Bamboo Field Obby</a>.</li></ul></div>
+<div class="pi-data-value pi-font"><ul><li><a href="valor-bee-gate.html">Valor Bee Gate</a>.</li><li><a href="nectar-bee-gate.html">Nectar Bee Gate</a>.</li><li>Global Top Battlers Leaderboard.</li><li><a href="spiked-bee-claimer.html">Spiked Bee Claimer</a>.</li><li><a href="moon-amulet-generator.html">Moon Amulet Generator</a>.</li><li><a href="obstacle-courses.html#bamboo-field-obby">Bamboo Field Obby</a>.</li></ul></div>
 </div>
 </aside>
 
@@ -44,7 +44,7 @@ The audio known as "[bpatrol](music.md)" plays in the daytime while you are past
 * [Silly Bee](silly-bee.md) used to be behind the Global Top Battlers leaderboard. However, he was removed after Beesmas 2018.
 * Before the 2020-06-06 update, [Nectar Bee](nectar-bee-npc.md) was located next to the ramp.
 * Underneath the ramp, on the side facing the [Blue HQ](blue-hq.md), there is a [ticket](ticket.md) token, previously a Plastic Egg.
-* Due to a glitch, the [Chicken statue](easter-eggs.md#Onett_NPC), located near the hives could have been seen near this gate. This glitch is now patched.
+* Due to a glitch, the [Chicken statue](easter-eggs.md), located near the hives could have been seen near this gate. This glitch is now patched.
 * This gate is the only gate that cannot have a [Wild Gale Bee](wild-gale-bee.md) spawn in any of its fields (without the assistance of Chicken, during Beesmas or flying there from another field) (not counting the [Ant Gate](ant-gate.md) as it has only a challenge field or [Bear Gate](bear-gate.md) as the Bear Gate does not have any fields).
 * This gate is the only gate that doesn't teleport you back to the spawn point if you don't have the required bees.
 * During Beesmas, the Starter Bee model is seen wearing a festive Santa hat.
@@ -94,5 +94,5 @@ The audio known as "[bpatrol](music.md)" plays in the daytime while you are past
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

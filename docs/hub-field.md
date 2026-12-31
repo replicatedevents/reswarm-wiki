@@ -153,12 +153,12 @@ Only through the use of glitches, this field grants Comforting [Nectar](nectar.m
 * This, the [Mountain Top Field](mountain-top-field.md), Ant Field, and the Coconut Field are the only fields that can't be given a field boost by [field boosters](field-booster.md).
 * This field is one of three fields with no decorations in it, indicating what field it is. The other two fields to do this are the Ant Field and the Mountain Top Field.
   * This field gets its name from the place it is located in, the [Hive Hub](hive-hub.md).
-* The Hub Field is the only field in the entire game without a truly unique field boost icon. Instead, the Hub Field’s icon is reused from its associated [field stamp](sticker.md#Stickers).
+* The Hub Field is the only field in the entire game without a truly unique field boost icon. Instead, the Hub Field’s icon is reused from its associated [field stamp](sticker.md#stickers).
 * You cannot use many types of consumable items while on this field.
   * The player cannot use [sprinklers](sprinklers.md), [stingers](stinger.md), [cloud jars](cloud-jar.md), [balloons](balloon.md), [snowflakes](snowflake.md), [planters](planter.md), [pinwheels](pinwheel.md), [dusk bells](dusk-bell.md) or any kind of dice while in this field.
     * As such, this is the only field in the game where [Sprinklers](sprinklers.md) are completely disabled.
     * However, you can use [Moon Dust](moon-dust.md), [Candy Beans](candy-beans.md), and [Box-O-Frogs](box-o-frogs.md).
-* This is the only field that instantly converts your collected pollen into honey (the Ant Field does not instantly convert your honey by itself, and it happens instead because of the [Ant Challenge Buff](buffs-debuffs.md#From_Areas)).
+* This is the only field that instantly converts your collected pollen into honey (the Ant Field does not instantly convert your honey by itself, and it happens instead because of the [Ant Challenge Buff](buffs-debuffs.md#from-areas)).
 * The Hub Field was used to test the max amount of Kickup Coconuts that could be caught from a single Kickup Coconuts Ability, the idea behind it was that 34 players can cover all spots on the field where Kickup Coconut could land, thus, if it could land infinitely, it would last forever, since in normal conditions Kickup Coconut accelerates too fast for players to even reach 40th coconut. So, the final result showed that Kickup Coconut can land a total of 50 Times, after which it will just finish as if players didn't catch it, but there won't be a message about the player missing it.
 * 5 minutes before a natural **Sticker Sprout** spawns, the following message will be displayed: [🌱 A Sticker Sprout is about to spawn in Public Server Hive Hubs… 🌱 ]
 * The Hub Field spawns the most colors of [Bloom](bloom.md) petals out of all fields. The only colors that the Hub Field can't spawn are yellow and merigold.

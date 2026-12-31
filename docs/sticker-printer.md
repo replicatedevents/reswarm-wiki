@@ -25,7 +25,7 @@ The **Sticker Printer** is a machine past the [Lionel Bee Gate](lionel-bee-gate.
 
 ## Mechanics
 
-The printer can print stickers depending on the type of egg donated, and the quality of the type of stickers from the printer is also affected by the type of the egg inserted. The types of [Hive Skin](sticker.md#Sticker_Index), Cub Skin or sticker chances can be checked when clicking on an egg before using it to print a sticker.
+The printer can print stickers depending on the type of egg donated, and the quality of the type of stickers from the printer is also affected by the type of the egg inserted. The types of [Hive Skin](sticker.md#sticker-index), Cub Skin or sticker chances can be checked when clicking on an egg before using it to print a sticker.
 
 To use the Sticker Printer, the user's Roblox account must be at least 7 days old and be members of the [Bee Swarm Simulator Club](https://www.roblox.com/communities/3982592/Bee-Swarm-Simulator-Club#!/about) in order to use it.
 
@@ -56,7 +56,7 @@ Different eggs reward different types of stickers when used in the Sticker Print
 
 <img alt="Silver Egg" src="img/Silver_Egg.png" width="180"/>
 
-* Flying Groovy Bee, Fork and Knife, Barcode, Bomber Bee Bear, Flying Valor Bee, Grey Diamond Logo (10.288%, or about 1/10)
+* Flying Groovy Bee, Fork and Knife, Barcode, Demolition Bee Bear, Flying Valor Bee, Grey Diamond Logo (10.288%, or about 1/10)
 * Basic Blue Hive Skin, Basic Red Hive Skin, Pink Chair, Green Circle (5.144%, or about 1/19)
 * Yellow Swirled Marble, Orange Swirled Marble, Blue and Green Marble (4.1152%, or about 1/24)
 * Blue Square (2.0576%, or about 1/49)
@@ -73,7 +73,7 @@ Different eggs reward different types of stickers when used in the Sticker Print
 * Orange Step Array, Orange Green Tri Deco (2.2766%, or about 1/44)
 * Blue Square (1.5177%, or about 1/66)
 * Basic Green Hive Skin, Basic Pink Hive Skin (1.5101%, or about 1/66)
-* Hourglass, Shy Brown Bear, Honey Bee Bear, Yellow Sticky Hand, Sitting Mother Bear (0.7588%, or about 1/132)
+* Hourglass, Shy Brown Bear, Nectar Bee Bear, Yellow Sticky Hand, Sitting Mother Bear (0.7588%, or about 1/132)
 * Basic White Hive Skin, Basic Black Hive Skin (0.7512%, or about 1/133)
 * Wavy Yellow Hive Skin (0.3794%, or about 1/264)
 * Left Gold Swirl Fleuron, Right Gold Swirl Fleuron (0.0843%, or about 1/1,186)
@@ -128,7 +128,7 @@ Different eggs reward different types of stickers when used in the Sticker Print
 
 <img alt="Blessed Gold Egg" src="img/Gifted_Gold_Egg.png" width="180"/>
 
-* Prehistoric Hand, Basic Black Hive Skin, Red Palm Hand, Prehistoric Boar, Honey Bee Bear (13.8768%, or about 1/7)
+* Prehistoric Hand, Basic Black Hive Skin, Red Palm Hand, Prehistoric Boar, Nectar Bee Bear (13.8768%, or about 1/7)
 * Shining Star, Cyan Star (6.9384%, or about 1/14)
 * Wavy Yellow Hive Skin (5.5507%, or about 1/18)
 * Cancer Star Sign, Taurus Star Sign, Aries Star Sign, Gemini Star Sign, Virgo Star Sign, Leo Star Sign, Calico From Behind (1.3876%, or about 1/72)
@@ -159,7 +159,7 @@ Different eggs reward different types of stickers when used in the Sticker Print
 
 ## Trivia
 
-* The Sticker Printer's restrictions based on group status and account age were added as a means of combatting farming [Star Sign Stickers](sticker.md#Sticker_Index) with bots.
+* The Sticker Printer's restrictions based on group status and account age were added as a means of combatting farming [Star Sign Stickers](sticker.md#sticker-index) with bots.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -203,5 +203,5 @@ Different eggs reward different types of stickers when used in the Sticker Print
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#galentine-shrine">Galentine Shrine</a> • <a href="memory-match.html#winter-memory-match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

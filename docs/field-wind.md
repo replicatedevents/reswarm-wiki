@@ -11,7 +11,7 @@ tags: ["Mechanics", "Fields"]
 
 A **Field Wind** is a stacking buff that grants a bonus to [pollen](pollen.md) and [instant conversion](instant-conversion.md) to a specific [field](fields.md). Each stack of a field wind increases pollen gained from its field by a set amount depending on the field, and also gives 3% instant conversion to the field starting with a base of 25%. Field winds last for 30 minutes. Field winds are obtained by donating certain [items](items.md) to the [Wind Shrine](wind-shrine.md) or using various [codes](codes.md). Field wind tokens from the Wind Shrine have a lifespan of 30 seconds.
 
-With each application, the field winds stacks add up, and the duration resets to 30 minutes. If there's another code that gives a boost for that same field, this can be used to extend or reset the timer for another 30 minutes. The max stack for field winds is x15. Field winds can stack up to x15 if the item donated is rare enough and the player has enough [favor](wind-shrine.md#Favor).
+With each application, the field winds stacks add up, and the duration resets to 30 minutes. If there's another code that gives a boost for that same field, this can be used to extend or reset the timer for another 30 minutes. The max stack for field winds is x15. Field winds can stack up to x15 if the item donated is rare enough and the player has enough [favor](wind-shrine.md#favor).
 
 Field winds can also be replenished with codes, for example, if the Wind Shrine and a code both grant field winds, it restarts the 30 minutes field winds timer.
 
