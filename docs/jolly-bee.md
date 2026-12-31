@@ -32,7 +32,7 @@ tags: ["Bees", "Red", "Event"]
 
 **Jolly Bee** is a Red [Event bee](bees-event.md). It can be purchased in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Jolly Bee likes the [Mountain Top Field](mountain-top-field.md), the [Pine Tree Forest](pine-tree-forest.md), and the [Mushroom Field](mushroom-field.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
 

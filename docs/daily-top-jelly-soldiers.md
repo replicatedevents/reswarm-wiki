@@ -11,7 +11,7 @@ The **Daily Top Jelly Soldiers** is one of the 64 [leaderboards](leaderboards.md
 
 ## Prizes
 
-If the player has reached the top 1 by the end of the day, they will be awarded with the [Glowering Gummy Bear Sticker](sticker.md#sticker-index).
+If the player has reached the top 1 by the end of the day, they will be awarded with the [Glowering Jelly Bear Sticker](sticker.md#sticker-index).
 
 If the player has reached the top 100 by the end of the day, they will be awarded with 50 [Tickets](ticket.md).
 

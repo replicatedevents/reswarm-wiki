@@ -34,7 +34,7 @@ tags: ["Bees", "Event", "Blue"]
 
 **Spiked Bee** is a Blue [Event bee](bees-event.md). It can be claimed for 250 [Stingers](stinger.md) at the [Spiked Bee Claimer](spiked-bee-claimer.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Spiked Bee likes the [Cactus Field](cactus-field.md) and the [Rose Field](rose-field.md). It dislikes the [Dandelion Field](dandelion-field.md).
 

@@ -34,7 +34,7 @@ tags: ["Bees", "Event", "Colorless"]
 
 **Cyber Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Cyber Bee egg](egg.md#specific-event-bee-eggs), which is available in the [M0U23's Shop](m0u23-s-shop.md) for 7,777,777 [Honey](honey.md), 5 [Red Chips](chips.md#red-chip), 5 [Blue Chips](chips.md#blue-chip), 5 [White Chips](chips.md#white-chip), and 5 [Glitched Chips](chips.md#glitched-chip). It also requires the player to unlock (not equip) the [Diamond Gear Amulet](gear-amulet.md) to unlock crafting it. If Cyber Bee is already owned, 1,000 [Tickets](ticket.md) will be granted instead.
 
-Unlike most other Event bees, Cyber Bee has favorite sweets: [Corrosive Resin](corrosive-resin.md), [Sunflower Seeds](sunflower-seed.md), [Pineapples](pineapple.md) and [Moon Cakes](moon-cake.md). It can also be made blessed by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Unlike most other Event bees, Cyber Bee has favorite sweets: [Corrosive Resin](corrosive-resin.md), [Sunflower Seeds](sunflower-seed.md), [Pineapples](pineapple.md) and [Moon Cakes](moon-cake.md). It can also be made blessed by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Cyber Bee's favorite sweets are [Corrosive Resin](corrosive-resin.md), [Sunflower Seeds](sunflower-seed.md), [Pineapples](pineapple.md) and [Moon Cakes](moon-cake.md).
 

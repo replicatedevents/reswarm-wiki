@@ -32,7 +32,7 @@ tags: ["Bees", "Colorless", "Event"]
 
 **Calico Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Calico Bee Egg](egg.md#calico-bee-egg), which is currently available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Calico Bee likes the [Clover Field](clover-field.md) and the [Spider Field](spider-field.md). It dislikes the [Cactus Field](cactus-field.md).
 

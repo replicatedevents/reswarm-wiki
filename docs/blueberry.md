@@ -11,7 +11,7 @@ Blueberry
 
 *"A plump blue berry. Feed it to a bee for +25 bond."*
 
-A **Blueberry** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.md) to raise its bond by 25. However, when fed to a [Bumble](buzzy-bee.md), [Cool](chill-bee.md), [Bubble](suds-bee.md), [Frosty](glacier-bee.md), [Cobalt Captain](cobalt-captain-bee.md), [Diamond](crystal-bee.md), [Music](melody-bee.md), [Polliwog](polliwog-bee.md), or [Jester](jester-bee.md) Bee, the amount of [bond](bond.md) they gain is doubled. These bees also have a small chance of becoming blessed when fed blueberries, though this only happens with a 0.0125% (1 in 8,000) chance for [Rare bees](bees-rare.md), 0.01% (1 in 10,000) chance for [Epic bees](bees-epic.md), 0.0083% (1 in 12,000) chance for [Common](bees-common.md) and [Legendary bees](bees-legendary.md), and 0.00417% (1 in 24,000) chance for [Mythic bees](bees-mythic.md) per blueberry. Feeding a radioactive bee a blueberry has a 0.004% (1 in 25,000) to [mutate](mutation.md) a bee.
+A **Blueberry** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.md) to raise its bond by 25. However, when fed to a [Buzzy](buzzy-bee.md), [Chill](chill-bee.md), [Suds](suds-bee.md), [Glacier](glacier-bee.md), [Cobalt Captain](cobalt-captain-bee.md), [Crystal](crystal-bee.md), [Melody](melody-bee.md), [Polliwog](polliwog-bee.md), or [Jester](jester-bee.md) Bee, the amount of [bond](bond.md) they gain is doubled. These bees also have a small chance of becoming blessed when fed blueberries, though this only happens with a 0.0125% (1 in 8,000) chance for [Rare bees](bees-rare.md), 0.01% (1 in 10,000) chance for [Epic bees](bees-epic.md), 0.0083% (1 in 12,000) chance for [Common](bees-common.md) and [Legendary bees](bees-legendary.md), and 0.00417% (1 in 24,000) chance for [Mythic bees](bees-mythic.md) per blueberry. Feeding a radioactive bee a blueberry has a 0.004% (1 in 25,000) to [mutate](mutation.md) a bee.
 
 ## Ways to Obtain
 
@@ -192,7 +192,7 @@ Total required for all single-purchase items: 753 **Blueberries**
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

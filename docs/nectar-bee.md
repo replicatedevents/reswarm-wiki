@@ -342,7 +342,7 @@ These are the stickers Nectar Bee can find for you. Odds are from the game's cod
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Honey Bee Bear](img/Honey_Bee_Bear.png){ width=40 } | [Honey Bee Bear](sticker.md) | Gathering in the [Mountain Top Field](mountain-top-field.md) | 1 in 100,000 per flower gathered |
+| ![Nectar Bee Bear](img/Honey_Bee_Bear.png){ width=40 } | [Nectar Bee Bear](sticker.md) | Gathering in the [Mountain Top Field](mountain-top-field.md) | 1 in 100,000 per flower gathered |
 | ![Saturn](img/Saturn.png){ width=40 } | [Saturn](sticker.md) | Having 10 Zones active at once (its Zones count toward this) | Guaranteed, once |
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).

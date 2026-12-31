@@ -7616,7 +7616,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 * The Diamond Star Amulet is the only Star Amulet that has received a buff after its release.
   * In the 2020-06-06 update, Diamond Star Amulets got a 1/100 chance of getting a passive when generated.
 
-* The summoned Jelly Star/Pop Star/Scorching Star rotates counterclockwise around the player.
+* The summoned Jelly Star/Foam Star/Blaze Star rotates counterclockwise around the player.
 * The background audio of Supreme Star Amulet passive abilities plays 3 times for Jelly and Scorching star, 1.5 times for Pop star and 7 times for Star Blade.
 
 * An [Ant Pass](ant-pass.md) token is located behind the Supreme Star Amulet Generator.
@@ -7696,7 +7696,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

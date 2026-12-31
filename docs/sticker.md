@@ -1020,9 +1020,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <ul><li>Reward from Chef Penny Quests (1 in 100 chance)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Honey Bee Bear" src="img/Honey_Bee_Bear.png" width="70"/>
+<td><img alt="Nectar Bee Bear" src="img/Honey_Bee_Bear.png" width="70"/>
 </td>
-<td>Honey Bee Bear
+<td>Nectar Bee Bear
 </td>
 <td>"Its looks are as large as its appetite."
 </td>
@@ -1036,9 +1036,9 @@ They can be placed on your hive or added to the Sticker Stack.
 <li>Sticker Printer (Gold Egg, Blessed Gold Egg)</li></ul>
 </div></td></tr>
 <tr>
-<td><img alt="Bomber Bee Bear" src="img/Bomber_Bee_Bear.png" width="70"/>
+<td><img alt="Demolition Bee Bear" src="img/Bomber_Bee_Bear.png" width="70"/>
 </td>
-<td>Bomber Bee Bear
+<td>Demolition Bee Bear
 </td>
 <td>"The Hero Bakudan Kuma."
 </td>

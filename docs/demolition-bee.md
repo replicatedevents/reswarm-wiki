@@ -339,7 +339,7 @@ These are the stickers Demolition Bee can find for you. Odds are from the game's
 
 | | Sticker | How | Chance |
 |---|---|---|---|
-| ![Bomber Bee Bear](img/Bomber_Bee_Bear.png){ width=40 } | [Bomber Bee Bear](sticker.md) | Gathering in the [Mountain Top Field](mountain-top-field.md) | 1 in 100,000 per flower gathered |
+| ![Demolition Bee Bear](img/Bomber_Bee_Bear.png){ width=40 } | [Demolition Bee Bear](sticker.md) | Gathering in the [Mountain Top Field](mountain-top-field.md) | 1 in 100,000 per flower gathered |
 | ![Explosion](img/Explosion.png){ width=40 } | [Explosion](sticker.md) | Collecting one of its Blast tokens | 1 in 100,000 per token |
 
 Like any bee, it can also find the stickers listed under [Bee sticker drops](sticker.md#bee-sticker-drops).

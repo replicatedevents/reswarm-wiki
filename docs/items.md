@@ -2051,7 +2051,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td>Blender, mobs, Memory Match, Moon Sprouts, Meteors, Fireflies
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a>
 </div></td>
 <td>This cookie has aged an entire year or more! Gives 500 bond to the fed bee and has a 1.1% chance to turn that bee Blessed.
 </td>

@@ -33,7 +33,7 @@ tags: ["NPC", "Quest Giver"]
 </table>
 </td></tr></tbody></table>
 
-*This is the quest-giver Onett. To see the developer page of Onett, click here.*
+*This is the quest giver Chicken. To see the developer page of Onett, click here.*
 
 **Chicken** is a quest giver located past the [Bear Gate](bear-gate.md). He gives out a series of five challenging [quests](quests.md). The rewards for the last quest include a [Blessing Sweet](blessing-sweet.md). His quests require the player to complete different tasks, requesting the player to collect 3,673,750,000 [pollen](pollen.md), 136,000,000 [goo](goo.md), 153,000 [tokens](ability-tokens.md), and to defeat 940 [mobs](mobs.md) throughout all of his Star Journey quests.
 
@@ -369,7 +369,7 @@ Access to <a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
 * He is one of the two quest givers who did not give an Egg Hunt quest, the other being [Nectar Bee](nectar-bee-npc.md).
 * During the Egg Hunt 2020 Event, Chicken wore the Swarming Egg of the Hive, which given to players when they completed the egg hunt with [Leon](leon.md).
 * When you give Chicken a present in Beesmas 2020, the present you gave him includes a collection of Korean skin care products. The detail that states the products are specifically Korean refers to how Korean skin care products are generally very high-quality.
-* Onett the quest giver and the statue are the only NPCs with a bag.
+* Chicken the quest giver and the statue are the only NPCs with a bag.
 * During Beesmas 2020, there was a temporary glitch which allowed players to claim the Honeyday Event buff and other stuff from Chicken by talking to him (or rejoining the game) multiple times. This glitch was soon fixed after a shutdown.
 * Chicken and [Chef Penny](chef-penny.md) are the only NPCs whose interaction have been a requirement to complete a [quest](quests.md).
   * The player needs to talk to Chicken for [Miss Buttercup's](miss-buttercup.md) "⌛Waiting With Leon (5/6): And Miss Buttercup. Again" quest.

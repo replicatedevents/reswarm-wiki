@@ -34,7 +34,7 @@ tags: ["Bees", "Event", "Blue"]
 
 Its abilities are enhanced when [Scarlet Bee](scarlet-bee.md) is also in the hive.
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Azure Bee likes the [Pine Tree Forest](pine-tree-forest.md) and the [Clover Field](clover-field.md). It dislikes the [Pineapple Patch](pineapple-patch.md).
 

@@ -13,7 +13,7 @@ Blessing Sweet
 
 
 
-A **Blessing Sweet** is a special type of [sweet](sweets.md) that, when fed to a [bee](bees.md), raises its [bond](bond.md) by 1,000 and transforms the bee into its [blessed form](blessed-bee.md). It is the only sweet in the game which is guaranteed to turn a bee blessed. It is also one of the only ways to get blessed [Event bees](bees-event.md), including [Gingerbread Cubs](gingerbread-cub.md) and [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+A **Blessing Sweet** is a special type of [sweet](sweets.md) that, when fed to a [bee](bees.md), raises its [bond](bond.md) by 1,000 and transforms the bee into its [blessed form](blessed-bee.md). It is the only sweet in the game which is guaranteed to turn a bee blessed. It is also one of the only ways to get blessed [Event bees](bees-event.md), including [Gingerbread Cubs](gingerbread-cub.md) and [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 ## Ways to Obtain
 
@@ -35,8 +35,8 @@ A **Blessing Sweet** is a special type of [sweet](sweets.md) that, when fed to a
 
 ## Trivia
 
-* This and the [Mutation Sweet](mutation-sweet.md) give the most [bond](bond.md) (1,000 bond) out of any sweet, followed by a single [Glowberry](glowberry.md) and [Aged Gingerbread Bears](aged-gingerbread-bear.md) (500 bond), then [Gingerbread Cubs](gingerbread-cub.md) and [Moon Cakes](moon-cake.md) (250 bond).
-* The star sweet, along with [Aged Gingerbread Bears](aged-gingerbread-bear.md) are the only sweets that cannot be obtained from sprouts.
+* This and the [Mutation Sweet](mutation-sweet.md) give the most [bond](bond.md) (1,000 bond) out of any sweet, followed by a single [Glowberry](glowberry.md) and [Aged Gingerbread Bears](aged-gingerbread-cub.md) (500 bond), then [Gingerbread Cubs](gingerbread-cub.md) and [Moon Cakes](moon-cake.md) (250 bond).
+* The star sweet, along with [Aged Gingerbread Bears](aged-gingerbread-cub.md) are the only sweets that cannot be obtained from sprouts.
 * The star sweet formerly gave 100 bond instead of 1,000.
 * Feeding a Blessing Sweet to a blessed [Cub Bee](cub-bee.md) has a 1/3 chance to spawn a Cub Bee Offer [sticker](sticker.md).
 
@@ -99,7 +99,7 @@ A **Blessing Sweet** is a special type of [sweet](sweets.md) that, when fed to a
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

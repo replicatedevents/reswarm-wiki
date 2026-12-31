@@ -615,7 +615,7 @@ Ways to obtain a Gale Bee Egg:
 * The star that appears on the Blessed Egg is slightly larger than the stars on the other types of blessed eggs.
 * The Mythic Egg is the only type of egg with the name of the bee rarity that it hatches into.
   * The Mythic Egg is also the only egg that has a 100% of hatching into a certain bee rarity (except for Event bee eggs and specific bee eggs). However, before mythic bees were added, Crystal Eggs used to have a 100% chance of hatching into a Legendary bee.
-* The Diamond and Starter Eggs are the only non-specific or event eggs that can hatch into a bee of their name (the [Diamond](crystal-bee.md) and Starter Bees, respectively), though you can get other bees from these eggs.
+* The Diamond and Starter Eggs are the only non-specific or event eggs that can hatch into a bee of their name (the [Crystal](crystal-bee.md) and Starter Bees, respectively), though you can get other bees from these eggs.
 * The Mythic Egg is also the only egg with a letter on it.
 * The Choose-a-Mythic Egg is the only egg that allows the player to choose which bee hatches.
 * The [Fluffy Bee](fluffy-bee.md), [Jester Bee](jester-bee.md), and the [Sniper Bee](sniper-bee.md) Eggs are the only (non-event) specific bee eggs that could have been bought from the Robux Shop.
@@ -693,7 +693,7 @@ Ways to obtain a Gale Bee Egg:
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

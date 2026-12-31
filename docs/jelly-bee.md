@@ -32,7 +32,7 @@ tags: ["Bees", "Event", "Colorless", "Jelly Invasion", "Goo"]
 
 **Jelly Bee** is a Colorless [Event bee](bees-event.md). It can be purchased for 2,500 [Fruit Drops](fruit-drops.md) from the [Jelly Bee Claimer](jelly-bee-claimer.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Jelly Bee likes the [Mountain Top Field](mountain-top-field.md), the [Pineapple Patch](pineapple-patch.md), and the [Stump Field](stump-field.md). It dislikes the [Pumpkin Patch](pumpkin-patch.md).
 

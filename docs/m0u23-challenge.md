@@ -44,7 +44,7 @@ After a round is finished or if the challenge ends, all mobs exclusive in the ch
 * **Upon reaching Round 10**, there is a guaranteed quest that requires the Player to defeat 10 Cogbeetles that are spread out throughout the mountain and collect 60,000,000 of a certain color of Pollen. This Round grants the Player a [Silver Gear Amulet](gear-amulet.md) upon completion.
 * **Upon reaching Round 15**, there is a guaranteed quest that requires the Player to defeat 10 Mega Buzzkills and collect 2,000,000,000 of a certain color of Pollen. This Round grants the Player a [Gold Gear Amulet](gear-amulet.md) upon completion.
 * **Upon reaching Round 20**, there is a guaranteed quest that requires the Player to defeat 20 Cogbeetles and collect 60,000,000,000 of a certain color of Pollen. This Round grants the Player a [Diamond Gear Amulet](gear-amulet.md) upon completion.
-* **Upon completing Round 25**, the Player is granted the Player a [Supreme Gear Amulet](gear-amulet.md) and the [Robo Bear Cub Buddy](cub-buddy.md) (If not already owned) upon completion.
+* **Upon completing Round 25**, the Player is granted the Player a [Supreme Gear Amulet](gear-amulet.md) and the [Robo Cub Skin](cub-buddy.md) (If not already owned) upon completion.
 
 ### Endless Rounds
 
@@ -791,7 +791,7 @@ Web Crawler
   * In addition, Bugapults only shoot their rolling gears forward, to the left, to the right or backwards, so tracking where the rolling gears will go and avoiding those spaces can be very helpful in dodging their gears.
 * If the Cogbeetle/Bugapult spam is becoming too great, **use Star Blade (if you have it).** Star Blade circles around you for 30 seconds after activation, and while it's difficult to hit Buzzkills and Mega Buzzkills (owing to their flying hitboxes), Cogbeetles and Bugapults can easily be hit with it, allowing you to quickly take down these threats if the Bees are preoccupied with Buzzkills and Mega Buzzkills.
 * **Finish the round quickly!** A fast and decisive completion is key to a good run. As the round drags on, waves of enemies will pile up on each other, making them harder to clear. This in turn leads to a more cluttered field and a higher chance of death, ending in a death spiral that's sure to end in defeat (especially in later rounds).
-* If you're a Blue Hive or a mid-game Blast Hive, make sure to use both Crimson and Azure Bee as the synchronize upgrade can save you. Also, in general there are a ton of upgrades that synergize around bombs and Crimson and Cobalt bee.
+* If you're a Blue Hive or a mid-game Blast Hive, make sure to use both Scarlet and Azure Bee as the synchronize upgrade can save you. Also, in general there are a ton of upgrades that synergize around bombs and Crimson and Cobalt bee.
 * If you have any boost items active, such as [Purple Jam](purple-jam.md) or [Mega Smoothie](mega-smoothie.md) when the round seems unbeatable, it is best to leave the challenge to give their buffs more time to be used in later sessions.
 
 ## Rewards
@@ -907,8 +907,8 @@ After the challenge ends, a message box displays the rewards. The number of rewa
 * While receiving a quest, the players movespeed is set to 0, meaning it's impossible for them to move.
 * If a bee isn't picked in the challenge, its blessed hive bonus, or any bonus on its beequip doesn't apply.
 * Despite being unable to harvest [planters](planter.md) during the 5 minutes timer of the challenge, your bees can still sip on it.
-* The final score is calculated with the following formula: *Score = (5000 \* Rounds\_Completed) + (1000 \* Last\_Round\_Progress%) + (Total\_Cogs\_Earned)*
-  * If the player manages to triumph the challenge, the score formula is instead: *125,000 + (Total\_Cogs\_Earned)*
+* The final score is calculated with the following formula: *Score = (5000 \* Rounds\_Completed) + (1000 \* Last\_Round\_Progress%) + (Total\_Gears\_Earned)*
+  * If the player manages to triumph the challenge, the score formula is instead: *125,000 + (Total\_Gears\_Earned)*
 * 
 
 

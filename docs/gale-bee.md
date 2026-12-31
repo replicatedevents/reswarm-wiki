@@ -34,7 +34,7 @@ tags: ["Bees", "Colorless", "Event"]
 
 **Gale Bee** is a Colorless [Event bee](bees-event.md) that hatches from a [Gale Bee Egg](egg.md#gale-bee-egg), which can be obtained from donating [Cloud Jars](cloud-jar.md) after having previously donated a [Spirit Petal](spirit-petal.md) to the [Wind Shrine](wind-shrine.md).
 
-Like all other Event bees, this bee does not have a favorite Sweet, and the only ways to make it blessed are by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite Sweet, and the only ways to make it blessed are by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Gale Bee likes the [Dandelion Field](dandelion-field.md) and the [Coconut Field](coconut-field.md). It dislikes the [Bamboo Field](bamboo-field.md) and the [Strawberry Field](strawberry-field.md).
 

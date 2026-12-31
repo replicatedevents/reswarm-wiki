@@ -218,7 +218,7 @@ In this section, there will be some tips to progress further in the Stick Bug Ch
     * Multiple bees have Keen Eye, which boosts Critical Chance.
     * Melody Bee's Crescendo boosts Critical Power.
     * Fury Bee and Inferno Bee have Fury, which boosts attack.
-    * Haste-producing bees are also helpful in traversing the map and dodging attacks.
+    * Swiftness-producing bees are also helpful in traversing the map and dodging attacks.
     * Flame Heat gives additional +5% to +25% Bee Attack
     * Cyber Bee's [Overload](ability-tokens.md) can stun the Nymphs and Stick Bug.
   * All [blessed bees](blessed-bee.md) have x1.5 attack over their non-gifted counterparts.

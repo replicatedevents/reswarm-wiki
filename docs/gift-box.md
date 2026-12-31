@@ -322,7 +322,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 </td>
 <td>Hmm...
 <p><i>-Present Given-</i>
-</p><p>Even though I'm on guard, I'm still open to gifts. ...(krumple krumple)... WHOA! It's a Monster-Slay Offline Voucher! Onett told me he would NEVER add one of these things. Said we'd probably never see any of you again! Guess it slipped through the cracks. Thanks. Now you take this: the [Boxing Glove Ornament]. With that on the tree, you'll receive the following boosts: +25% Convert Rate. +25% Capacity in the Bamboo Field, and +5% Bee Attack Power! Stay safe out there, and Merry Beesmas. 
+</p><p>Even though I'm on guard, I'm still open to gifts. ...(krumple krumple)... WHOA! It's a Monster-Slay Offline Voucher! Chicken told me he would NEVER add one of these things. Said we'd probably never see any of you again! Guess it slipped through the cracks. Thanks. Now you take this: the [Boxing Glove Ornament]. With that on the tree, you'll receive the following boosts: +25% Convert Rate. +25% Capacity in the Bamboo Field, and +5% Bee Attack Power! Stay safe out there, and Merry Beesmas. 
 </p>
 </td></tr>
 <tr>
@@ -487,7 +487,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <strong class="mw-selflink selflink">Gift Box</strong> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <strong class="mw-selflink selflink">Gift Box</strong> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

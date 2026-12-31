@@ -427,9 +427,9 @@ Can't afford {Item/Bundle}
 * This was the only non-robux shop to have bundles sold in it.
 * During Beesmas 2021, The Catalog's timer was extended with the release of Beesmas Part 2 to give the players more time to complete the new quests, since the Beesmas Part 2 update came late.
 * Items bought in the Santa Claws's Catalog can exceed the items cap.
-* [Gingerbread Cubs](gingerbread-cub.md) from last year's Beesmas turn into [Aged Gingerbread Bears](aged-gingerbread-bear.md) when the next Beesmas event starts.
-  * These [Aged Gingerbread Bears](aged-gingerbread-bear.md) can not be used to buy items from Santa Claws's Catalog — only [Gingerbread Cubs](gingerbread-cub.md) obtained in the same Beesmas event can.
-  * [Aged Gingerbread Bears](aged-gingerbread-bear.md) do not age further than they have, so there will be no difference between [Aged Gingerbread Bears](aged-gingerbread-bear.md) that came from 2020 versus those that came from 2022.
+* [Gingerbread Cubs](gingerbread-cub.md) from last year's Beesmas turn into [Aged Gingerbread Bears](aged-gingerbread-cub.md) when the next Beesmas event starts.
+  * These [Aged Gingerbread Bears](aged-gingerbread-cub.md) can not be used to buy items from Santa Claws's Catalog — only [Gingerbread Cubs](gingerbread-cub.md) obtained in the same Beesmas event can.
+  * [Aged Gingerbread Bears](aged-gingerbread-cub.md) do not age further than they have, so there will be no difference between [Aged Gingerbread Bears](aged-gingerbread-cub.md) that came from 2020 versus those that came from 2022.
 * This, the [Mondo Gift Box](gift-boxes.md), [Sticker-Seeker Quest Machine](sticker-seeker-quest-machine.md) and the [leaderboards](leaderboards.md) are the only non-robux ways to obtain a Blessed Mythic Egg.
 * Its description changed from "Winter" to "Beesmas" during Beesmas 2024, most likely due to it releasing in the summer.
 * During the summer of Beesmas 2024, the price on the Percussive Bundle of 808 [Snowflakes](snowflake.md) (and 8 [Gingerbread Cubs](gingerbread-cub.md)) is a reference to the Roland TR-808 drum machine, commonly referred to simply as an "808".

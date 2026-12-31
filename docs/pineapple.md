@@ -13,7 +13,7 @@ Pineapple
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="Pineapple" src="img/Pineapple.png" width="60"/><figcaption><p class="caption">A <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><strong class="mw-selflink selflink"><span class="color-template color-template-pineapple color-template-background-clip">Pineapple</span></strong> token.</p></figcaption></figure>
 
-A **Pineapple** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.md) to raise its bond by 25. However, when fed to a [Hasty](swift-bee.md), [Brave](valor-bee.md), [Honey](nectar-bee.md), [Exhausted](drowsy-bee.md), [Shocked](jolted-bee.md), [Fire](ember-bee.md), [Demon](fiend-bee.md), [Lion](lionel-bee.md), or [Fluffy](fluffy-bee.md) Bee, the amount of [bond](bond.md) they gain is doubled. These bees also have a small chance of becoming blessed when fed **Pineapples**. [Mythic bees](bees-mythic.md) have a 1/24,000 chance to be blessed; [Legendary Bees](bees-legendary.md), a 1/12,000 chance; [Epic bees](bees-epic.md), a 1/10,000 chance; and [Rare bees](bees-rare.md), a 1/8,000 chance. Feeding a radioactive bee a pineapple has a 0.004% (1 in 25,000) to [mutate](mutation.md) a bee.
+A **Pineapple** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.md) to raise its bond by 25. However, when fed to a [Swift](swift-bee.md), [Valor](valor-bee.md), [Nectar](nectar-bee.md), [Drowsy](drowsy-bee.md), [Jolted](jolted-bee.md), [Ember](ember-bee.md), [Fiend](fiend-bee.md), [Lionel](lionel-bee.md), or [Fluffy](fluffy-bee.md) Bee, the amount of [bond](bond.md) they gain is doubled. These bees also have a small chance of becoming blessed when fed **Pineapples**. [Mythic bees](bees-mythic.md) have a 1/24,000 chance to be blessed; [Legendary Bees](bees-legendary.md), a 1/12,000 chance; [Epic bees](bees-epic.md), a 1/10,000 chance; and [Rare bees](bees-rare.md), a 1/8,000 chance. Feeding a radioactive bee a pineapple has a 0.004% (1 in 25,000) to [mutate](mutation.md) a bee.
 
 ## Ways to Obtain
 
@@ -197,7 +197,7 @@ Total required for all single-purchase items: 305 **Pineapples**
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

@@ -97,7 +97,7 @@ Main article: [Mutation](mutation.md)
 
 Main article: Blessed Bees
 
-**Blessed** is a bonus granted through feeding a bee's favourite sweet, [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md), or [Aged Gingerbread Bears](aged-gingerbread-bear.md). This stat grants:
+**Blessed** is a bonus granted through feeding a bee's favourite sweet, [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md), or [Aged Gingerbread Bears](aged-gingerbread-cub.md). This stat grants:
 
 * Multiplier to gather amount, convert amount, and bee attack all together by 1.5x
 * Ability to spawn - [[Rally](ability-tokens.md)] tokens

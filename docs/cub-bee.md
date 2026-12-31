@@ -34,7 +34,7 @@ tags: ["Bees", "Event", "Colorless"]
 
 **Cub Bee** is a Colorless [Event bee](bees-event.md). You can get this bee by redeeming a [Cub Bee Voucher](sticker.md#sticker-index), which can be obtained by purchasing in the [Robux Shop](robux-shop.md) for 800 Robux, from trading, as an incredibly rare drop from [Tunnel Bear](tunnel-bear.md).
 
-Similar to all other Event bees, this bee does not have a favorite sweet, and can only become [blessed](blessed-bee.md) if the player bought it during its release, by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Similar to all other Event bees, this bee does not have a favorite sweet, and can only become [blessed](blessed-bee.md) if the player bought it during its release, by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Cub Bee likes the [Pumpkin Patch](pumpkin-patch.md) and the [Pine Tree Forest](pine-tree-forest.md). It dislikes the [Blue Flower Field](blue-flower-field.md).
 

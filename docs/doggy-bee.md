@@ -32,7 +32,7 @@ tags: ["Bees", "Event", "Colorless"]
 
 **Doggy Bee** is a Colorless [Event bee](bees-event.md). It hatches out of a [Doggy Bee Egg](egg.md#doggy-bee-egg), which is available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, and the only way to make it blessed is by feeding it a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Doggy Bee likes the [Clover Field](clover-field.md) and the [Pumpkin Patch](pumpkin-patch.md). It dislikes the [Rose Field](rose-field.md).
 

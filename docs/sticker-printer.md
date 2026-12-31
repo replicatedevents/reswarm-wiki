@@ -56,7 +56,7 @@ Different eggs reward different types of stickers when used in the Sticker Print
 
 <img alt="Silver Egg" src="img/Silver_Egg.png" width="180"/>
 
-* Flying Groovy Bee, Fork and Knife, Barcode, Bomber Bee Bear, Flying Valor Bee, Grey Diamond Logo (10.288%, or about 1/10)
+* Flying Groovy Bee, Fork and Knife, Barcode, Demolition Bee Bear, Flying Valor Bee, Grey Diamond Logo (10.288%, or about 1/10)
 * Basic Blue Hive Skin, Basic Red Hive Skin, Pink Chair, Green Circle (5.144%, or about 1/19)
 * Yellow Swirled Marble, Orange Swirled Marble, Blue and Green Marble (4.1152%, or about 1/24)
 * Blue Square (2.0576%, or about 1/49)
@@ -73,7 +73,7 @@ Different eggs reward different types of stickers when used in the Sticker Print
 * Orange Step Array, Orange Green Tri Deco (2.2766%, or about 1/44)
 * Blue Square (1.5177%, or about 1/66)
 * Basic Green Hive Skin, Basic Pink Hive Skin (1.5101%, or about 1/66)
-* Hourglass, Shy Brown Bear, Honey Bee Bear, Yellow Sticky Hand, Sitting Mother Bear (0.7588%, or about 1/132)
+* Hourglass, Shy Brown Bear, Nectar Bee Bear, Yellow Sticky Hand, Sitting Mother Bear (0.7588%, or about 1/132)
 * Basic White Hive Skin, Basic Black Hive Skin (0.7512%, or about 1/133)
 * Wavy Yellow Hive Skin (0.3794%, or about 1/264)
 * Left Gold Swirl Fleuron, Right Gold Swirl Fleuron (0.0843%, or about 1/1,186)
@@ -128,7 +128,7 @@ Different eggs reward different types of stickers when used in the Sticker Print
 
 <img alt="Blessed Gold Egg" src="img/Gifted_Gold_Egg.png" width="180"/>
 
-* Prehistoric Hand, Basic Black Hive Skin, Red Palm Hand, Prehistoric Boar, Honey Bee Bear (13.8768%, or about 1/7)
+* Prehistoric Hand, Basic Black Hive Skin, Red Palm Hand, Prehistoric Boar, Nectar Bee Bear (13.8768%, or about 1/7)
 * Shining Star, Cyan Star (6.9384%, or about 1/14)
 * Wavy Yellow Hive Skin (5.5507%, or about 1/18)
 * Cancer Star Sign, Taurus Star Sign, Aries Star Sign, Gemini Star Sign, Virgo Star Sign, Leo Star Sign, Calico From Behind (1.3876%, or about 1/72)

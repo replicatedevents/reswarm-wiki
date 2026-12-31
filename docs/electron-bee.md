@@ -32,7 +32,7 @@ tags: ["Bees", "Colorless", "Event"]
 
 **Electron Bee** is a Colorless [Event bee](bees-event.md) that hatches out of a [Electron Bee Egg](egg.md#electron-bee-egg), which is available in the [Ticket Tent](ticket-tent.md) for 500 [Tickets](ticket.md).
 
-Like all other Event bees, this bee does not have a favorite sweet, the only way to make Electron Bee blessed is either with a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Like all other Event bees, this bee does not have a favorite sweet, the only way to make Electron Bee blessed is either with a [Blessing Sweet](blessing-sweet.md), [Gingerbread Cubs](gingerbread-cub.md) or [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 Electron Bee likes the [Pineapple Patch](pineapple-patch.md) and the [Pumpkin Patch](pumpkin-patch.md). It dislikes the [Clover Field](clover-field.md).
 

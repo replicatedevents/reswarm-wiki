@@ -5951,7 +5951,7 @@ Beesmas Beeliever Badge
 1x Dusk Bell<br/>
 5x Moon Dusts<br/>
 5x Wonder Beans<br/>
-<a href="cub-buddy.html">Bee Bear Cub Buddy Skin</a>
+<a href="cub-buddy.html">Bee Cub Skin</a>
 </p>
 </td></tr></tbody></table>
 

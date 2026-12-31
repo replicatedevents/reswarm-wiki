@@ -2273,7 +2273,7 @@ All things in moderation, except for honey. You can't have too much honey! That'
 </p><p><i>-During-</i>
 </p><p>I like things spicy, but not SPICY spicy. That's why we'll need a little Dandelion Field pollen. It'll mellow things out. Collect 120,000,000 pollen from the Pepper Patch... Collect 50,000,000 pollen from the Spider Field... And collect 20,000,000 pollen from the Dandelion Field.
 </p><p><i>-Completion-</i>
-</p><p>Oh yeah, now that's hot! You know who else is hot? Inferno Bee. Spicy bee is a Mythic Bee that's all about Flames and fighting. It summons Flames and Ember Bees. Both of those help out a ton in combat! Maybe your [Mythic Egg] contains a Inferno Bee? Let's keep going to find out. Complete 4 more quests, and I'll give you a [Blessed Silver Egg]. Complete 9 more quests, and I'll give you a [Mythic Egg]!
+</p><p>Oh yeah, now that's hot! You know who else is hot? Inferno Bee. Inferno Bee is a Mythic Bee that's all about Flames and fighting. It summons Flames and Ember Bees. Both of those help out a ton in combat! Maybe your [Mythic Egg] contains a Inferno Bee? Let's keep going to find out. Complete 4 more quests, and I'll give you a [Blessed Silver Egg]. Complete 9 more quests, and I'll give you a [Mythic Egg]!
 </p>
 </td></tr>
 <tr>

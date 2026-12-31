@@ -177,7 +177,7 @@ It can be increased with the [Moon Amulet](moon-amulet.md), the [Wealth Clock](w
 
 ### Honey At Hive
 
-Increases the [Honey](honey.md) you convert when converting at hive. You can boost this stat with Satisfying Nectar and Balloon Boon. [Crystal Bee](crystal-bee.md)'s Shimmering [Honey](honey.md) directly multiplies this stat.
+Increases the [Honey](honey.md) you convert when converting at hive. You can boost this stat with Satisfying Nectar and Balloon Boon. [Crystal Bee](crystal-bee.md)'s Golden Glaze directly multiplies this stat.
 
 ### Movespeed
 

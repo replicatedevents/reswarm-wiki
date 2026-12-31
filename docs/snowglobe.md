@@ -66,7 +66,7 @@ tags: ["Inventory", "Items", "Beequips", "Beesmas"]
 </tr>
 </tbody></table>
 
-A **Snowglobe** is a [level](bond.md) 7 Beesmas [beequip](beequip.md). It has an equip limit of two. There is no color requirement. It can only be equipped to [Basic](starter-bee.md), [Bumble](buzzy-bee.md), [Cool](chill-bee.md), [Cobalt Captain](cobalt-captain-bee.md), [Frosty](glacier-bee.md), or [Gale](gale-bee.md) [Bees](bees.md).
+A **Snowglobe** is a [level](bond.md) 7 Beesmas [beequip](beequip.md). It has an equip limit of two. There is no color requirement. It can only be equipped to [Starter](starter-bee.md), [Buzzy](buzzy-bee.md), [Chill](chill-bee.md), [Cobalt Captain](cobalt-captain-bee.md), [Glacier](glacier-bee.md), or [Gale](gale-bee.md) [Bees](bees.md).
 
 ## Possible Stats
 
@@ -361,7 +361,7 @@ A **Snowglobe** is a [level](bond.md) 7 Beesmas [beequip](beequip.md). It has an
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed

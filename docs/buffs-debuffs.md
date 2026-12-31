@@ -70,7 +70,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Ability tokens from <a href="swift-bee.html">Hasty</a>, <a href="jolted-bee.html">Shocked</a>, <a href="shinobi-bee.html">Ninja</a>, and <a href="electron-bee.html">Electron Bees</a>, and bees with the <a href="toy-drum.html">Toy Drum</a> <a href="beequip.html">Beequip</a> equipped.
+<td>Ability tokens from <a href="swift-bee.html">Swift</a>, <a href="jolted-bee.html">Jolted</a>, <a href="shinobi-bee.html">Shinobi</a>, and <a href="electron-bee.html">Electron Bees</a>, and bees with the <a href="toy-drum.html">Toy Drum</a> <a href="beequip.html">Beequip</a> equipped.
 </td>
 <td>x1.1 <a href="system-page.html#movespeed">Player Movespeed</a>
 </td>
@@ -83,7 +83,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Ability tokens from <a href="observant-bee.html">Looker</a>, <a href="marshal-bee.html">Commander</a>, and <a href="melody-bee.html">Melody Bees</a>, and <a href="doggy-bee.html">Doggy Bee</a> with the <a href="reindeer-antlers.html">Reindeer Antlers</a> Beequip equipped.
+<td>Ability tokens from <a href="observant-bee.html">Observant</a>, <a href="marshal-bee.html">Marshal</a>, and <a href="melody-bee.html">Melody Bees</a>, and <a href="doggy-bee.html">Doggy Bee</a> with the <a href="reindeer-antlers.html">Reindeer Antlers</a> Beequip equipped.
 </td>
 <td>+3% <a href="system-page.html#critical-chance">Critical Chance</a>
 </td>
@@ -239,7 +239,7 @@ Buffs that can be obtained from collecting ability tokens.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Ability tokens from <a href="azure-bee.html">Cobalt</a> and <a href="scarlet-bee.html">Scarlet Bees</a>.
+<td>Ability tokens from <a href="azure-bee.html">Azure</a> and <a href="scarlet-bee.html">Scarlet Bees</a>.
 </td>
 <td>+10% red/blue pollen (depends on color)
 <p>+10% instant red/ blue conversion (depends on color)

@@ -13,13 +13,13 @@ Gingerbread Cub
 
 *This article is about the item. For the similarly named Gingerbread Cub skin, see [Cub Buddy](cub-buddy.md)*.
 
-*Not to be confused with an [Aged Gingerbread Bear](aged-gingerbread-bear.md).*
+*Not to be confused with an [Aged Gingerbread Cub](aged-gingerbread-cub.md).*
 
 A **Gingerbread Cub** is a unique type of [sweet](sweets.md) that was added in the 2020-12-25 update. It is obtainable by checking [Miss Buttercup's](miss-buttercup.md) [Gingerbread House](gingerbread-house.md), defeating certain [mobs](mobs.md) and bosses, opening [Gift Boxes](gift-boxes.md), completing [Santa Claws's](santa-claws.md) quests, giving [Gift Boxes](gift-box.md) to certain [NPCs](quest-givers.md) around the map, completing NPCs Beesmas quests, using [Chicken's Lid Art](chicken-s-lid-art.md), and buying certain [Robux Packs](robux-shop.md).
 
 ## Overview
 
-Gingerbread bears have 2 functions. The player could save them up and spend it on [Santa Claws's Catalog](santa-claws-s-catalog.md) during the Beesmas 2020, 2021, 2022, 2024 and 2025 events, or feed them to [bees](bees.md). In addition to granting [bond](bond.md), it has a 1% chance to make them [blessed](blessed-bee.md). They can also be saved up until the next Beesmas event, where they turn into [Aged Gingerbread Bears](aged-gingerbread-bear.md).
+Gingerbread bears have 2 functions. The player could save them up and spend it on [Santa Claws's Catalog](santa-claws-s-catalog.md) during the Beesmas 2020, 2021, 2022, 2024 and 2025 events, or feed them to [bees](bees.md). In addition to granting [bond](bond.md), it has a 1% chance to make them [blessed](blessed-bee.md). They can also be saved up until the next Beesmas event, where they turn into [Aged Gingerbread Bears](aged-gingerbread-cub.md).
 
 The formula of turning a bee blessed: \((1-0.99^{x})\times 100\%\) (𝑥 is the number of the **Gingerbread Cubs** fed to a bee)
 
@@ -46,7 +46,7 @@ The formula of turning a bee blessed: \((1-0.99^{x})\times 100\%\) (𝑥 is the 
 
 * **Gingerbread Cubs**, along with [Snowflakes](snowflake.md), are the only currencies that can be used in Santa Claws's Catalog.
   * However, unlike [Snowflakes](snowflake.md), **Gingerbread Cubs** are not removed from the player's inventory when Beesmas ends and are still obtainable and usable.
-* This, along with the [Blessing Sweet](blessing-sweet.md) and [Aged Gingerbread Bears](aged-gingerbread-bear.md), are the only items in the game that can turn [Event bees](bees-event.md) blessed.
+* This, along with the [Blessing Sweet](blessing-sweet.md) and [Aged Gingerbread Bears](aged-gingerbread-cub.md), are the only items in the game that can turn [Event bees](bees-event.md) blessed.
 * This and the [Jolly Bean](jolly-bean.md) are the only event items that are infinitely renewable outside of an event.
 * Feeding 100 **Gingerbread Cubs** to a bee does not guarantee to turn it blessed. The chance of it becoming blessed is around 63%.
 
@@ -117,7 +117,7 @@ The formula of turning a bee blessed: \((1-0.99^{x})\times 100\%\) (𝑥 is the 
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <strong class="mw-selflink selflink">Gingerbread Cub</strong> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <strong class="mw-selflink selflink">Gingerbread Cub</strong> • <img alt="Aged Gingerbread Cub" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-cub.html">Aged Gingerbread Cub</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed
