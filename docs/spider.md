@@ -88,7 +88,6 @@ Possible:
 * This, the [Mantis](mantis.md) and the [Werewolf](werewolf.md) are the only mobs that can attack players outside of their designated fields.
 * There is a [Ticket](ticket.md) token located within its residence (which is the Spider Cave).
 * The Spider is tied with the Werewolf as the regular mobs with the least amount of spawn locations, as they both only have one.
-* Unlike real-life spiders, who have eight legs and six/eight eyes, the spider only has six legs and four eyes. It also appears to have a head and thorax, despite spiders and other arachnids having a cephalothorax. This is joked about in the Forward Facing Spider [sticker](sticker.md)'s description, which reads: *"Not enough legs to technically be a spider."*
 * Two creatures similar to the spider in appearance called [Cave Monsters](cave-monster.md) are found inside the [Werewolf's Cave](werewolf-s-cave.md). However, they have vastly different stats.
 * Spiders have a faint red glow under their eyes, but it's mostly visible at night.
 
