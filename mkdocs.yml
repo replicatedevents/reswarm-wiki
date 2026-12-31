@@ -24,6 +24,8 @@ plugins:
   - redirects:
       redirect_maps:
         cave-monster.md: cave-crawler.md
+        electric-ant.md: flying-ant.md#electric-ant
+        big-headed-ant.md: army-ant.md#big-headed-ant
         aged-gingerbread-bear.md: aged-gingerbread-cub.md
         noob-shop.md: barnaby-s-shop.md
         ability-atomic-treat.md: ability-mutation-sweet.md
@@ -459,8 +461,6 @@ nav:
       - "Flying Ant": flying-ant.md
       - "Army Ant": army-ant.md
       - "Giant Ant": giant-ant.md
-      - "Electric Ant": electric-ant.md
-      - "Big Headed Ant": big-headed-ant.md
       - "Cogbeetle": cogbeetle.md
       - "Golden Cogbeetle": golden-cogbeetle.md
       - "Bugapult": bugapult.md

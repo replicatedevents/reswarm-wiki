@@ -25,6 +25,17 @@ Army Ants have army helmets on their heads and will pursue the player. They have
 
 An Army Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
 
+## Big Headed Ant
+
+<figure markdown="span">
+  ![Big Headed Ant](img/mobs/Big_Headed_Ant.png){ width="220" }
+  <figcaption>Big Headed Ant</figcaption>
+</figure>
+
+The **Big Headed Ant** is the new version of the Army Ant and will replace it. Until that change is in the game, the Ant Challenge still has the Army Ant, as described on this page.
+
+TBD
+
 ## Health per Level
 
 <table class="mw-collapsible mw-collapsed fandom-table">
