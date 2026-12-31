@@ -11,7 +11,7 @@ tags: ["Locations", "Beesmas"]
 
 
 
-The **Beesmas Tree** is a feature that appeared in every Beesmas between 2019 and 2025. The Beesmas Tree allows the player to view their collected [ornaments](ornaments.md), who they are from, and what boosts they give. In Re://:Swarm, viewing the tree also gives the Snowman, Honey Jar and Boxing Glove ornaments. The tree is located in front of the [Ant Gate](ant-gate.md), near the [Noob Shop](noob-shop.md), and next to the hives.
+The **Beesmas Tree** is a feature that appeared in every Beesmas between 2019 and 2025. The Beesmas Tree allows the player to view their collected [ornaments](ornaments.md), who they are from, and what boosts they give. In Re://:Swarm, viewing the tree also gives the Snowman, Honey Jar and Boxing Glove ornaments. The tree is located in front of the [Ant Gate](ant-gate.md), near the [Barnaby's Shop](barnaby-s-shop.md), and next to the hives.
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/Beesmas_Tree.png" width="480"/><figcaption>The Beesmas Tree.</figcaption></figure>
 
@@ -39,7 +39,7 @@ Hidden at the bottom of the tree, there is 1 [Pinwheel](pinwheel.md) along with 
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="barnaby-s-shop.html">Barnaby's Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates

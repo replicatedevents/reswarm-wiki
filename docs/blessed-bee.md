@@ -19,7 +19,7 @@ Every time the player uses a [Royal Serum](royal-serum.md) or hatches an [egg](e
 
 A blessed bee's UI upon obtaining will cycle through colors, with text saying, "⭐ Your [type] Bee Transformed Into A Blessed [type] Bee!⭐" and a sound plays.
 
-On top of the [Noob Shop](noob-shop.md), there is a chamber called the [Star Hall](star-hall.md). There, the player can generate [Star Amulets](star-amulet.md) and claim royal serums depending on the number of blessed bees they currently have, as well as giving them Swiftness+ for 1 minute.
+On top of the [Barnaby's Shop](barnaby-s-shop.md), there is a chamber called the [Star Hall](star-hall.md). There, the player can generate [Star Amulets](star-amulet.md) and claim royal serums depending on the number of blessed bees they currently have, as well as giving them Swiftness+ for 1 minute.
 
 You can tell what blessed bees you have by looking at the "⭐" icon in the bee menu. There is no star if the blessed variant hasn't been discovered yet, a faded star if it's been discovered but isn't in your hive, and a black star if you have it currently in your hive. This can help track what bees are needed for [Star Amulet](star-amulet.md) progress.
 

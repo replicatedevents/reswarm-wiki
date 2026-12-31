@@ -25,7 +25,7 @@ tags: ["NPC", "Bears"]
 <tr>
 <td style="padding-left:5px;">Location
 </td>
-<td>Noob Shop
+<td>Barnaby's Shop
 </td></tr>
 <tr>
 <td style="padding-left:5px;">Bee Prerequisites
@@ -78,7 +78,7 @@ tags: ["NPC", "Bears"]
 </tbody></table>
 </td></tr></tbody></table>
 
-**Barnaby** is the bear who runs the [Noob Shop](noob-shop.md). Like other Shop Bears, his presence is not required to purchase from the shop, and players cannot interact with him.
+**Barnaby** is the bear who runs the [Barnaby's Shop](barnaby-s-shop.md). Like other Shop Bears, his presence is not required to purchase from the shop, and players cannot interact with him.
 
 ## Trivia
 

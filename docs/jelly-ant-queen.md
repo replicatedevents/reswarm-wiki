@@ -25,7 +25,7 @@ tags: ["NPC", "Bears", "Traveling Bears", "Jelly Invasion", "Goo", "Quest Giver"
 <tr>
 <td style="padding-left:5px;">Location
 </td>
-<td><a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a><br/>Previously between <a href="honey-dispenser.html">Honey Dispenser</a>, <a href="noob-shop.html">Noob Shop</a>, and the <a href="hive.html">Hives</a>.
+<td><a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a><br/>Previously between <a href="honey-dispenser.html">Honey Dispenser</a>, <a href="barnaby-s-shop.html">Barnaby's Shop</a>, and the <a href="hive.html">Hives</a>.
 </td></tr>
 <tr>
 <td style="padding-left:5px;">Bee Prerequisites

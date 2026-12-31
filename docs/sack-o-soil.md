@@ -89,7 +89,7 @@ A full harvest gives 10 item tokens. Harvesting early gives fewer, in proportion
 * This is the cheapest and fastest-growing planter in the game.
 * It is one of the many planters to not be sold in [Madame Velvet's Shop](madame-velvet-s-shop.md), the others being the [Crimson Crackpot](crimson-crackpot.md), [Cobalt Cachepot](cobalt-cachepot.md), [Gingerbread Garden](gingerbread-garden.md), [Ticket Tumbler](ticket-tumbler.md), [Sticker Stash](sticker-stash.md), [Petal Pedestal](petal-pedestal.md), [Mother-O-Pearl](mother-o-pearl.md) and [Molten Melting Pot](molten-melting-pot.md).
 * This is the cheapest item in the [Pro Shop](pro-shop.md) in terms of honey, only costing 25,000 honey.
-* This is the only item in the Pro Shop that is cheaper than an item in the [Noob Shop](noob-shop.md), being the [Worker's Hardhat](worker-s-hardhat.md).
+* This is the only item in the Pro Shop that is cheaper than an item in the [Barnaby's Shop](barnaby-s-shop.md), being the [Worker's Hardhat](worker-s-hardhat.md).
 * This, the Ticket Tumbler and Sticker Stash the are the only one-time use planters that are renewable.
 * This is the only planter in the game that stores more pollen than the honey it costs.
 * It is one of the four planters that are one-time use. The remaining three are the [Sticker Stash](sticker-stash.md), [Ticket Tumbler](ticket-tumbler.md) and the [Gingerbread Garden](gingerbread-garden.md).

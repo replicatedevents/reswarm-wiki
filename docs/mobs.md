@@ -141,9 +141,8 @@ Mini-bosses don't necessarily fit the qualities of a regular boss, but exhibit a
 </td>
 <td><a href="stump-field.html">Stump Field</a>
 </td>
-<td>Enormous health (30,000,000)<br/>
-<p>Doesn't damage the player unless the player goes to Mossback Turtle's head.
-HP saves.
+<td>Boss fight in three phases with 150,000 health.<br/>
+<p>Stand in the gold ring to wake him. HP saves.
 </p>
 </td>
 <td>4 days
@@ -274,10 +273,7 @@ Loses health over time. (333 per second.)
 </td>
 <td><a href="coconut-field.html">Coconut Field</a>
 </td>
-<td>One projectile attack. (Coconut Attack.)<br/>
-<p>One physical attack. (Claw Attack.)<br/>
-Huge health. (250,000.) and defense
-</p>
+<td>Boss fight in three phases with 250,000 health. Bees deal more damage while you stay close.
 </td>
 <td>1 day and 12 hours
 </td></tr>

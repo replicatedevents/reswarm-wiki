@@ -1,13 +1,13 @@
 ---
-title: "Noob Shop"
+title: "Barnaby's Shop"
 tags: ["Shops", "Locations", "Starter Zone"]
 ---
 
-# Noob Shop
+# Barnaby's Shop
 
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-default" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title1">Noob Shop</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title1">Barnaby's Shop</h2>
 <figure class="pi-item pi-image pi-photo"><img alt="Noob Shop" src="img/places/Noob_Shop.png" width="640" height="385"/></figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="row1">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -15,13 +15,13 @@ tags: ["Shops", "Locations", "Starter Zone"]
 </div>
 </aside>
 
-The **Noob Shop** is a [shop](shops.md) run by [Barnaby](barnaby.md). This shop sells four [bags](bags.md), five [tools](tools.md), one hat, one pair of boots, and one belt. It is located right next to the [Dandelion Field](dandelion-field.md), and below the entrance of the [Star Hall](star-hall.md). It is the first shop, other than the [Ticket Tent](ticket-tent.md), players have access to.
+The **Barnaby's Shop** is a [shop](shops.md) run by [Barnaby](barnaby.md). This shop sells four [bags](bags.md), five [tools](tools.md), one hat, one pair of boots, and one belt. It is located right next to the [Dandelion Field](dandelion-field.md), and below the entrance of the [Star Hall](star-hall.md). It is the first shop, other than the [Ticket Tent](ticket-tent.md), players have access to.
 
-Chicken has not yet revealed the official name of this shop; it has been named "Noob Shop" by the players because the bear inside is labeled "Barnaby". However, when [Miss Buttercup](miss-buttercup.md) talks about [amulets](amulet.md) with the player, she calls the shop, "Barnaby's Shop."
+Chicken has not yet revealed the official name of this shop; it has been named "Barnaby's Shop" by the players because the bear inside is labeled "Barnaby". However, when [Miss Buttercup](miss-buttercup.md) talks about [amulets](amulet.md) with the player, she calls the shop, "Barnaby's Shop."
 
 Outside of the shop, there is a [Honey Dispenser](honey-dispenser.md), which can only be used by members of the [Bee Swarm Simulator Club](https://www.roblox.com/groups/3982592/Bee-Swarm-Simulator-Club#!/about).
 
-Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#Lava_Obby). There is a [Royal Serum](royal-serum.md) token at the end of it, located inside the Noob Shop. This obstacle course also has the [Battle Fiend Helm](battle-fiend-helm.md) shop. During the Egg Hunt 2019 event, a Plastic Egg token was added to this course as a part of [Ted's Egg Hunt 2019 Quest](ted.md#Egg_Hunt_Quest_2019); but this token was removed after the event and replaced with a token that gives 3 [Tickets](ticket.md).
+Behind the Honey Dispenser is a hidden [obstacle course](obstacle-courses.md#Lava_Obby). There is a [Royal Serum](royal-serum.md) token at the end of it, located inside the Barnaby's Shop. This obstacle course also has the [Battle Fiend Helm](battle-fiend-helm.md) shop. During the Egg Hunt 2019 event, a Plastic Egg token was added to this course as a part of [Ted's Egg Hunt 2019 Quest](ted.md#Egg_Hunt_Quest_2019); but this token was removed after the event and replaced with a token that gives 3 [Tickets](ticket.md).
 
 [Spotted Chicks](chicks.md#Spotted_Chick) could have spawned here during the 2020 Egg Hunt Event, however this was removed.
 
@@ -194,7 +194,7 @@ The [music](music.md) here is "Vendor", which also plays inside the [Pro Shop](p
 * After the 2018-05-12 update, a green gear appeared on top of this shop. This is a hint for the [code](codes.md) "gear".
   * On top of this gear, there is a [Robo Pass](robo-pass.md) token.
 * Out of the three shops that have a shop bear, this is the only one that doesn't sell a Gliding Tool.
-* The [Worker's Hardhat](worker-s-hardhat.md) is the most expensive item in the Noob Shop.
+* The [Worker's Hardhat](worker-s-hardhat.md) is the most expensive item in the Barnaby's Shop.
 * This is the only shop that has automatically equipped items, which are the [Starter Spade](starter-spade.md) and the [Pouch](pouch.md).
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -209,7 +209,7 @@ The [music](music.md) here is "Vendor", which also plays inside the [Pro Shop](p
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <strong class="mw-selflink selflink">Noob Shop</strong> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <strong class="mw-selflink selflink">Barnaby's Shop</strong> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates

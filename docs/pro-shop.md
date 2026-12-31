@@ -18,7 +18,7 @@ The **Pro Shop** is a [shop](shops.md) located past the [Valor Bee Gate](valor-b
 
 This shop sells four [Bags](bags.md), five [Tools](tools.md), four Guards, a Hat, a Belt, a pair of Boots, [Sack-O-Soils](sack-o-soil.md), and the [Leaf Parachute](leaf-parachute.md).
 
-As with the [Noob Shop](noob-shop.md), the game does not explicitly name the shop. However, the bear who runs the shop is named "[Rusty](rusty.md)". Therefore, the community has named the shop as such.
+As with the [Barnaby's Shop](barnaby-s-shop.md), the game does not explicitly name the shop. However, the bear who runs the shop is named "[Rusty](rusty.md)". Therefore, the community has named the shop as such.
 
 ### Tools
 
@@ -274,7 +274,7 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <strong class="mw-selflink selflink">Pro Shop</strong> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="barnaby-s-shop.html">Barnaby's Shop</a> • <strong class="mw-selflink selflink">Pro Shop</strong> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates

@@ -9,7 +9,7 @@ tags: ["Locations", "Starter Zone"]
 
 **King Beetle's Lair** is the location where [King Beetle](king-beetle.md) spawns. It can be accessed from the light green door between [Blue HQ](blue-hq.md) and under the [Clover Field](clover-field.md) and next to the far end of the [Blue Flower Field](blue-flower-field.md). Inside the lair, the exit can be accessed by climbing a ladder leaning adjacent to the entrance. The interior of the lair is completely empty, except for the ladder for leaving. Both doors are one-way. The player will be pushed through either door if they stand too close, even if they aren't moving. The entrance to the lair cycles in color, so it stands out from the rest of the environment.
 
-The King Beetle spawns on the back wall adjacent to the Noob Shop and [Lava Obby](obstacle-courses.md#Lava_Obby).
+The King Beetle spawns on the back wall adjacent to the Barnaby's Shop and [Lava Obby](obstacle-courses.md#Lava_Obby).
 
 Near the back right corner of the lair, there is some text on the floor, "Song Name". It refers to the song that plays inside the lair and is a hint to the [code](codes.md), "Crawlers".
 
@@ -20,13 +20,13 @@ The [music](music.md) here is "Crawlers", which also plays inside the [Commando 
 
 ## Trivia
 
-* In early game versions, if players went too close to the side of the lair that is closest to the Noob Shop, they could die due to a lava block clipping into the wall from the lava obby. This was later patched.
+* In early game versions, if players went too close to the side of the lair that is closest to the Barnaby's Shop, they could die due to a lava block clipping into the wall from the lava obby. This was later patched.
 * The bottom of the pole of the [Honeystorm Summoner](honeystorm.md) sign pokes into the top of the lair.
 * If there is a [sprout](sprout.md) in the Clover Field, the bottom of its light column and the remaining pollen number can be seen in the lair.
   * This is similar to when [Rogue Spiked Bee](rogue-spiked-bee.md)’s spikes and clouds spawn in the Clover Field.
 * There is a glitch where the King Beetle can fail to lunge and get stuck when in the 'Song Name' corner.
 * During the Beesmas 2018 Event, the red roof of the lair could be seen on the sides of the flower blocks in the Clover Field.
-  * However, the red roof's glow near the Noob Shop wall is still visible even when it was not snowy.
+  * However, the red roof's glow near the Barnaby's Shop wall is still visible even when it was not snowy.
 * Any [tool](tools.md) can collect [pollen](pollen.md) from the Clover Field inside the lair if the player continuously jumps and has enough [Jump Power](system-page.md#Jump_Power). However, the [Zip-Zap Staff](zip-zap-staff.md) doesn't require too much Jump Power.
 * If the player has enough Jump Power and jumps high enough, the [rhino beetle](rhino-beetle.md) and [ladybug](ladybug.md) in the Clover Field can be triggered. The player's bees may also think that they are in the Clover Field and start collecting pollen.
 * The entrance to the lair is lighter than the color of the surrounding ground and slightly changes in. During Beesmas, it is much more noticeable as the walls surrounding the entrance are white.
@@ -44,7 +44,7 @@ The [music](music.md) here is "Crawlers", which also plays inside the [Commando 
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="barnaby-s-shop.html">Barnaby's Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates

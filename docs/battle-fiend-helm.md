@@ -26,7 +26,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted", "Red"]
 </div>
 </aside>
 
-The **Battle Fiend Helm** is the red counterpart of the [Crystal Scuba Helm](crystal-scuba-helm.md). It can be reached by going to the [Lava Obby](obstacle-courses.md#Lava_Obby) (located behind the [Honey Dispenser](honey-dispenser.md) or by going to the passage in the top of the stall in the [Noob Shop](noob-shop.md)) and following the course to the far back wall.
+The **Battle Fiend Helm** is the red counterpart of the [Crystal Scuba Helm](crystal-scuba-helm.md). It can be reached by going to the [Lava Obby](obstacle-courses.md#Lava_Obby) (located behind the [Honey Dispenser](honey-dispenser.md) or by going to the passage in the top of the stall in the [Barnaby's Shop](barnaby-s-shop.md)) and following the course to the far back wall.
 
 <table class="article-table">
 <tbody><tr>

@@ -25,7 +25,7 @@ tags: ["Items", "Tools"]
 <tr>
 <td class="templateToolDefaultCell"><b><span style="border-bottom:1px dotted gray;cursor:help;" title="Location where tool can be purchased.">Shop</span></b>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td class="templateToolHeader" colspan="2">Pollen Collection

@@ -5961,7 +5961,7 @@ This was removed from the game.
 
 <figure class="thumb mw-halign-right" style="width: 180px" typeof="mw:File/Thumb">  <figcaption class="thumbcaption"> </figcaption> </figure>
 
-[Jelly Ant Queen](jelly-ant-queen.md) was a traveling bear who arrived on May 26, 2018 and now resides in the Jelly Ant Queen Lair. His quests largely consisted of goo collection from various fields and at the very end, he gave the player a [Jelly Bee Egg](jelly-bee.md). He stood in the gap between the hives and the [Noob Shop](noob-shop.md) along with the Jelly Cannon.
+[Jelly Ant Queen](jelly-ant-queen.md) was a traveling bear who arrived on May 26, 2018 and now resides in the Jelly Ant Queen Lair. His quests largely consisted of goo collection from various fields and at the very end, he gave the player a [Jelly Bee Egg](jelly-bee.md). He stood in the gap between the hives and the [Barnaby's Shop](barnaby-s-shop.md) along with the Jelly Cannon.
 
 ### Jelly Invasion Quests (15)
 

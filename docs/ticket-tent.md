@@ -141,7 +141,7 @@ The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-ca
   * Additionally, the wings of the Jolly Bee model aren't solid, while the wings of the Doggy Bee and Blessed Electron Bee models are.
   * The Electron Bee is also the only model that is in [blessed](blessed-bee.md) form.
 * When the Ticket Tent was implemented, the most expensive item was the star sweet, costing 1,000 tickets. However, after the Beesmas 2019 event ended, the most expensive item was the Cub Buddy, costing 2,000 tickets. After the 2024-05-23 update, Mythic Eggs now cost the most, at 2,500 tickets.
-* Like the [Noob Shop](noob-shop.md) or [Pro Shop](pro-shop.md), [Spotted chicks](chicks.md#Spotted_Chick) could spawn here during the Egg Hunt 2020 event.
+* Like the [Barnaby's Shop](barnaby-s-shop.md) or [Pro Shop](pro-shop.md), [Spotted chicks](chicks.md#Spotted_Chick) could spawn here during the Egg Hunt 2020 event.
 * [Cub Buddies](cub-buddy.md) used to be sold in this shop for 2,000 Tickets, but after the 2024-05-23 update, this is no longer the case.
 * It is possible to see the back of the Ticket Tent by going out of bounds behind the [Coconut Field](coconut-field.md).
 
@@ -157,7 +157,7 @@ The **Ticket Tent** is a [shop](shops.md) located behind the [Red Cannon](red-ca
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <strong class="mw-selflink selflink">Ticket Tent</strong> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="barnaby-s-shop.html">Barnaby's Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <strong class="mw-selflink selflink">Ticket Tent</strong> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates

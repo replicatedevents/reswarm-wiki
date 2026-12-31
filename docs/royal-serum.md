@@ -108,7 +108,7 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
 
 * No [bees](bees.md) are required:
   1. On the tallest mushroom in the [Mushroom Field](mushroom-field.md). (Parkour starting at the mushroom at the front left corner of the field. Alternatively, parachute down from a high spot.)
-  2. Above the awning inside the [Noob Shop](noob-shop.md) (Obby (parkour) starting behind the [Honey Dispenser](honey-dispenser.md).)
+  2. Above the awning inside the [Barnaby's Shop](barnaby-s-shop.md) (Obby (parkour) starting behind the [Honey Dispenser](honey-dispenser.md).)
   3. On top of the [Ticket Tent](ticket-tent.md).
 * 5 bees are required:
   1. On a bamboo shoot in the [Bamboo Field](bamboo-field.md) (Parkour starting between the Bamboo Field and the [Spider Field](spider-field.md). *Alternatively*, parachute/glide down from a suitable high spot).
@@ -121,7 +121,7 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
   1. In a [maze](mazes.md#Pro_Shop_Maze) behind [Rusty](rusty.md) in the [Pro Shop](pro-shop.md).
 * Leaf Parachute/Glider plus 12 bee types and 10 bees are required:
   1. On the tallest dandelion in the [Dandelion Field](dandelion-field.md) (Use the Yellow Cannon and then the parachute/glide. *Alternatively*, if the player has 15 bees but not 12 types, parachuting from the front of the [Lionel Bee Gate](lionel-bee-gate.md) can also work).
-  2. On top of the Noob Shop, near the wall next to the [Clover Field](clover-field.md) (Yellow cannon and parachute/glider).
+  2. On top of the Barnaby's Shop, near the wall next to the [Clover Field](clover-field.md) (Yellow cannon and parachute/glider).
 * 15 bees are required:
   1. On a small ledge above the [Rose Field](rose-field.md) (Go around the back of the [Badge Bearer's Guild](badge-bearer-s-guild.md) and jump down).
   2. Behind a pumpkin in the corner of the [Pumpkin Patch](pumpkin-patch.md).

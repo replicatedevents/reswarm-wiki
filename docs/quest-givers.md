@@ -168,7 +168,7 @@ Traveling NPCs are NPCs who have made appearances as quest givers in certain upd
 <tr>
 <td><a href="leon.html">Leon</a>
 </td>
-<td>Near the <a href="noob-shop.html">Noob Shop</a>, <a href="honey-dispenser.html">Honey Dispenser</a>, and <a href="ant-challenge.html">Ant Challenge</a>. (first four visits)
+<td>Near the <a href="barnaby-s-shop.html">Barnaby's Shop</a>, <a href="honey-dispenser.html">Honey Dispenser</a>, and <a href="ant-challenge.html">Ant Challenge</a>. (first four visits)
 <p>Near the <a href="starter-egg-shop.html">Starter Egg Shop</a> / In front of the Sunflower Field(fifth visit)
 </p>
 </td>
@@ -185,7 +185,7 @@ Traveling NPCs are NPCs who have made appearances as quest givers in certain upd
 <tr>
 <td><a href="jelly-ant-queen.html">Jelly Ant Queen</a>
 </td>
-<td>Near the Noob Shop, Honey Dispenser, and Jelly Cannon.(During Goo Event)
+<td>Near the Barnaby's Shop, Honey Dispenser, and Jelly Cannon.(During Goo Event)
 <p>Jelly Lair (Current Location for Beesmas quests)
 </p>
 </td>
@@ -198,7 +198,7 @@ Traveling NPCs are NPCs who have made appearances as quest givers in certain upd
 <tr>
 <td><a href="santa-claws.html">Santa Claws</a>
 </td>
-<td>Near the Noob Shop, Honey Dispenser, and Ant Challenge. (First visit).
+<td>Near the Barnaby's Shop, Honey Dispenser, and Ant Challenge. (First visit).
 <p>Next to the <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> leaderboard (Second visit onwards).
 </p>
 </td>
@@ -236,7 +236,7 @@ Traveling NPCs are NPCs who have made appearances as quest givers in certain upd
 <tr>
 <td><span class="new" data-uncrawlable-url="L3dpa2kvRWdnX0h1bnRfSW5mbz9hY3Rpb249ZWRpdCZyZWRsaW5rPTE=" title="Egg Hunt Info (page does not exist)">Egg Hunt Info</span>
 </td>
-<td>Near the Noob Shop, Honey Dispenser, and Ant Challenge.
+<td>Near the Barnaby's Shop, Honey Dispenser, and Ant Challenge.
 </td>
 <td>None
 </td>

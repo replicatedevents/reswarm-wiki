@@ -25,7 +25,7 @@ tags: ["Items", "Tools"]
 <tr>
 <td class="templateToolDefaultCell"><b><span style="border-bottom:1px dotted gray;cursor:help;" title="Location where tool can be purchased.">Shop</span></b>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td class="templateToolHeader" colspan="2">Pollen Collection
@@ -106,7 +106,7 @@ P
 </td></tr>
 </tbody></table>
 
-The **Prickly Pitchfork** is a [tool](tools.md) that can be purchased at the [Noob Shop](noob-shop.md).
+The **Prickly Pitchfork** is a [tool](tools.md) that can be purchased at the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>

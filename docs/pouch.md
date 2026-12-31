@@ -18,7 +18,7 @@ tags: ["Bags", "Items"]
 </div>
 </aside>
 
-The **Pouch** is the starter [bag](bags.md) that new players automatically receive at the beginning of the game, along with the [Starter Spade](starter-spade.md), the starter [tool](tools.md). You can equip it in the [Noob Shop](noob-shop.md).
+The **Pouch** is the starter [bag](bags.md) that new players automatically receive at the beginning of the game, along with the [Starter Spade](starter-spade.md), the starter [tool](tools.md). You can equip it in the [Barnaby's Shop](barnaby-s-shop.md).
 
 It doesn't have a price as it is the first bag given to the player for free.
 

@@ -26,7 +26,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>0 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>(Default tool)
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="prickly-pitchfork.html">Prickly Pitchfork</a>
@@ -35,7 +35,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>800 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="snip-snips.html">Snip-Snips</a>
@@ -44,7 +44,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,200 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="big-ol-spoon.html">Big Ol' Spoon</a>
@@ -53,7 +53,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,500 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="pollen-buster.html">Pollen Buster</a>
@@ -62,7 +62,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>14,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="super-spade.html">Super Spade</a>
@@ -251,7 +251,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>0 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>(Default bag)
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Honey Mug" data-image-key="Jar.png" data-image-name="Jar.png" data-relevant="1" height="70" src="img/Jar.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="honey-mug.html">Honey Mug</a>
@@ -260,7 +260,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>650 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Backpack" data-image-key="Backpack.png" data-image-name="Backpack.png" data-relevant="1" height="70" src="img/Backpack.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="backpack.html">Backpack</a>
@@ -269,7 +269,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,500 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Gas Can" data-image-key="Canister.png" data-image-name="Canister.png" data-relevant="1" height="70" src="img/Canister.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="gas-can.html">Gas Can</a>
@@ -279,7 +279,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>22,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Honey Barrel" data-image-key="Mega-Jug.png" data-image-name="Mega-Jug.png" data-relevant="1" height="70" src="img/Mega-Jug.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="honey-barrel.html">Honey Barrel</a>
@@ -419,7 +419,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>1 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cake</span></a>
 </p>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Bee Cap" data-image-key="Propeller_Hat.png" data-image-name="Propeller Hat.png" data-relevant="1" height="70" src="img/Propeller_Hat.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="bee-cap.html">Bee Cap</a>
@@ -882,7 +882,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a>
 </p>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Satchel" data-image-key="Belt_Bag.png" data-image-name="Belt Bag.png" data-relevant="1" height="70" src="img/Belt_Bag.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="satchel.html">Satchel</a>
@@ -1012,7 +1012,7 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>3 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a>
 </p>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:File"><img alt="Trailblazer Striders" data-image-key="Hiking_Boots.png" data-image-name="Hiking Boots.png" data-relevant="1" height="70" src="img/Hiking_Boots.png" width="70"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="trailblazer-striders.html">Trailblazer Striders</a>

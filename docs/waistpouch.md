@@ -26,7 +26,7 @@ tags: ["Items", "Accessories", "Belts", "Crafted"]
 </div>
 </aside>
 
-The **Waistpouch** is a belt accessory located in the [Noob Shop](noob-shop.md).
+The **Waistpouch** is a belt accessory located in the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -48,7 +48,7 @@ The **Waistpouch** is a belt accessory located in the [Noob Shop](noob-shop.md).
 
 * Unlike the [Satchel](satchel.md) and the [Grand Explorer's Pack](grand-explorer-s-pack.md), the Waistpouch was not given out by [Leon](leon.md). It was added later after Leon left.
 * This is the cheapest belt accessory in the game.
-* This is the only item in the Noob Shop that gives Loot Luck.
+* This is the only item in the Barnaby's Shop that gives Loot Luck.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>

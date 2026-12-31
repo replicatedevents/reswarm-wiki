@@ -4960,9 +4960,9 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <li>Inside <a href="ticket-tent.html">Ticket Tent</a>, left and right walls.</li>
 <li>Wall near <a href="clover-field.html">Clover Field</a>.</li>
 <li>Inside <a href="commando-chick-s-hideout.html">Commando Chick's Hideout</a>.</li>
-<li>Inside <a href="noob-shop.html">Noob Shop</a>, left, back and right walls.</li>
+<li>Inside <a href="barnaby-s-shop.html">Barnaby's Shop</a>, left, back and right walls.</li>
 <li>Inside <a href="blue-hq.html">Blue HQ</a>, roof wedge next to the <a href="blue-field-booster.html">Blue Field Booster</a>.</li>
-<li>In the <a href="obstacle-courses.html#Lava_Obby">Lava Obby</a>, on the path to <a href="shops.html">Noob Shop</a>.</li>
+<li>In the <a href="obstacle-courses.html#Lava_Obby">Lava Obby</a>, on the path to <a href="shops.html">Barnaby's Shop</a>.</li>
 <li>On the wall below <a href="blue-teleporter.html">Blue Teleporter</a>.</li>
 <li>To the bottom right from <a href="starter-bee-gate.html">Starter Bee Gate</a>.</li>
 <li>The wall near the <a href="strawberry-dispenser.html">Strawberry Dispenser</a>.</li>
@@ -4975,7 +4975,7 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <li>Next to the right wall of the <a href="ant-gate.html">Ant Gate</a> entrance.</li>
 <li>Outside the <a href="ticket-tent.html">Ticket Tent</a> enterance, on the left of the Red Cannon.</li>
 <li>Next to the <a href="blueberry-dispenser.html">Blueberry Dispenser</a> in the <a href="blue-hq.html">Blue HQ</a>.</li>
-<li>Behind the <a href="honey-dispenser.html">Honey Dispenser</a>, on the right wall of the <a href="noob-shop.html">Noob Shop</a>.</li>
+<li>Behind the <a href="honey-dispenser.html">Honey Dispenser</a>, on the right wall of the <a href="barnaby-s-shop.html">Barnaby's Shop</a>.</li>
 <li>On a rock right beside the <a href="ant-gate.html">Ant Gate</a>.</li>
 </ul>
 

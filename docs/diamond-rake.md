@@ -124,7 +124,7 @@ The Diamond Rake collects 7 [pollen](pollen.md) from 4 lines of 4 patches in 0.7
 
 * If the supercharged Diamond Rake is activated right when the player turns their body, the rake will collect sideways.
 * Like all the other tools with an ability, it still activates when the player is not in a field.
-* This is the superior version of the [Prickly Pitchfork](prickly-pitchfork.md), which can be bought in the [Noob Shop](noob-shop.md) for 800 [Honey](honey.md)
+* This is the superior version of the [Prickly Pitchfork](prickly-pitchfork.md), which can be bought in the [Barnaby's Shop](barnaby-s-shop.md) for 800 [Honey](honey.md)
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>

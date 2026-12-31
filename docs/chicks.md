@@ -130,9 +130,9 @@ This was removed from the game.
 </div>
 </aside>
 
-The **Spotted Chicks** were passive mobs that could appear inside of the [Noob Shop](noob-shop.md), [Pro Shop](pro-shop.md), [Ticket Tent](ticket-tent.md), and the [Blue Maze](mazes.md#Blue_Maze). Spotted chicks could spawn with a level range of 3–9.
+The **Spotted Chicks** were passive mobs that could appear inside of the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Ticket Tent](ticket-tent.md), and the [Blue Maze](mazes.md#Blue_Maze). Spotted chicks could spawn with a level range of 3–9.
 
-Capturing a spotted chick would cause another spotted chick to spawn in a different location. If a spotted chick was captured in the Noob Shop, another spotted chick would spawn in the Ticket Tent, and vice versa. Similarly, if a spotted chick was captured in the Pro Shop, another spotted chick will spawn in the Blue Maze, and vice versa.
+Capturing a spotted chick would cause another spotted chick to spawn in a different location. If a spotted chick was captured in the Barnaby's Shop, another spotted chick would spawn in the Ticket Tent, and vice versa. Similarly, if a spotted chick was captured in the Pro Shop, another spotted chick will spawn in the Blue Maze, and vice versa.
 
 ### Drops
 

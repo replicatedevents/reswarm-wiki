@@ -25,7 +25,7 @@ tags: ["Items", "Tools"]
 <tr>
 <td class="templateToolDefaultCell"><b><span style="border-bottom:1px dotted gray;cursor:help;" title="Location where tool can be purchased.">Shop</span></b>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td class="templateToolHeader" colspan="2">Pollen Collection
@@ -105,7 +105,7 @@ tags: ["Items", "Tools"]
 </td></tr>
 </tbody></table>
 
-The **Big Ol' Spoon** is a [tool](tools.md) that can be purchased at the [Noob Shop](noob-shop.md).
+The **Big Ol' Spoon** is a [tool](tools.md) that can be purchased at the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -115,7 +115,7 @@ The **Big Ol' Spoon** is a [tool](tools.md) that can be purchased at the [Noob S
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,500 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td></tr></tbody></table>
 
-It collects 2 [pollen](pollen.md) from 9 surrounding patches every 0.8 seconds. It has a base pollen collection rate of 22.5 pollen per second on average, making it the second best tool in the Noob Shop.
+It collects 2 [pollen](pollen.md) from 9 surrounding patches every 0.8 seconds. It has a base pollen collection rate of 22.5 pollen per second on average, making it the second best tool in the Barnaby's Shop.
 
 ## Trivia
 

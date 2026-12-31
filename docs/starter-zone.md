@@ -51,7 +51,7 @@ Clover Field
 
 <tabview>
 Starter Egg Shop
-Noob Shop
+Barnaby's Shop
 Ticket Tent
 Sweet Shop
 </tabview>

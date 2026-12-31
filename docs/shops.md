@@ -12,7 +12,7 @@ tags: ["Locations", "Shops"]
 There are currently 22 shops in the game, and 21 outside of Beesmas. They are listed below:
 
 <tabview>
-Noob Shop
+Barnaby's Shop
 Pro Shop
 Blue HQ
 Red HQ

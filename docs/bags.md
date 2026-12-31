@@ -33,7 +33,7 @@ This is a list of all 12 bags currently in the game:
 </td>
 <td>-
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td><figure class="thumb mw-halign-center" style="width: 50px" typeof="mw:File/Thumb"> <img alt="Honey Mug" data-image-key="Jar.png" data-image-name="Jar.png" data-relevant="1" height="50" src="img/Jar.png" width="50"/> <figcaption class="thumbcaption"> </figcaption> </figure>
@@ -44,7 +44,7 @@ This is a list of all 12 bags currently in the game:
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>650 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td>Noob Shop
+<td>Barnaby's Shop
 </td></tr>
 <tr>
 <td><figure class="thumb mw-halign-center" style="width: 50px" typeof="mw:File/Thumb"> <img alt="Backpack" data-image-key="Backpack.png" data-image-name="Backpack.png" data-relevant="1" height="50" src="img/Backpack.png" width="50"/> <figcaption class="thumbcaption"> </figcaption> </figure>
@@ -55,7 +55,7 @@ This is a list of all 12 bags currently in the game:
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,500 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td>Noob Shop
+<td>Barnaby's Shop
 </td></tr>
 <tr>
 <td><figure class="thumb mw-halign-center" style="width: 50px" typeof="mw:File/Thumb"> <img alt="Gas Can" data-image-key="Canister.png" data-image-name="Canister.png" data-relevant="1" height="50" src="img/Canister.png" width="50"/>  <figcaption class="thumbcaption"> </figcaption> </figure>
@@ -66,7 +66,7 @@ This is a list of all 12 bags currently in the game:
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>22,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td>Noob Shop
+<td>Barnaby's Shop
 </td></tr>
 <tr>
 <td><figure class="thumb mw-halign-center" style="width: 50px" typeof="mw:File/Thumb"> <img alt="Honey Barrel" data-image-key="Mega-Jug.png" data-image-name="Mega-Jug.png" data-relevant="1" height="50" src="img/Mega-Jug.png" width="50"/>  <figcaption class="thumbcaption"> </figcaption> </figure>

@@ -26,7 +26,7 @@ tags: ["Items", "Accessories", "Hats", "Crafted"]
 </div>
 </aside>
 
-The **Worker's Hardhat** is a hat accessory that can be bought from the [Noob Shop](noob-shop.md).
+The **Worker's Hardhat** is a hat accessory that can be bought from the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -52,7 +52,7 @@ The **Worker's Hardhat** is a hat accessory that can be bought from the [Noob Sh
 
 * It closely resembles an American football helmet, but it's completely yellow and it doesn't have a faceguard.
 * This, the [Bee Cap](bee-cap.md), the [Apiarist's Veil](apiarist-s-veil.md), and the Strange Goggles are the only masks not to be based on a bee.
-* This is the most expensive [item](items.md) in the [Noob Shop](noob-shop.md).
+* This is the most expensive [item](items.md) in the [Barnaby's Shop](barnaby-s-shop.md).
 * This is the cheapest obtainable mask in the game in terms of honey.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">

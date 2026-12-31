@@ -75,7 +75,7 @@ Each gift box unlocks once you have helped enough characters decorate, counted f
 </p>
 <div style="text-align: center;">Stellar Gift Box
 </div></td>
-<td>On top of the <a href="noob-shop.html">Noob Shop</a>, next to the <a href="star-hall.html">Star Hall</a>
+<td>On top of the <a href="barnaby-s-shop.html">Barnaby's Shop</a>, next to the <a href="star-hall.html">Star Hall</a>
 </td>
 <td>6
 </td>

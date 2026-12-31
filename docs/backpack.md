@@ -18,7 +18,7 @@ tags: ["Bags", "Items"]
 </div>
 </aside>
 
-The **Backpack** is a [bag](bags.md) that can be purchased in the [Noob Shop](noob-shop.md).
+The **Backpack** is a [bag](bags.md) that can be purchased in the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -34,7 +34,7 @@ The **Backpack** is a [bag](bags.md) that can be purchased in the [Noob Shop](no
 
 ## Trivia
 
-* This is the 2nd most expensive Bag in the Noob Shop, behind the [Gas Can](gas-can.md).
+* This is the 2nd most expensive Bag in the Barnaby's Shop, behind the [Gas Can](gas-can.md).
 * This and the [Pouch](pouch.md) are the only visually realistic bags, and the only bag that has a texture in the whole game.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">

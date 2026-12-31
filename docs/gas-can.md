@@ -22,7 +22,7 @@ tags: ["Bags", "Items"]
 </div>
 </aside>
 
-The **Gas Can** is a [Bag](bags.md) that can be purchased in the [Noob Shop](noob-shop.md).
+The **Gas Can** is a [Bag](bags.md) that can be purchased in the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -39,9 +39,9 @@ The **Gas Can** is a [Bag](bags.md) that can be purchased in the [Noob Shop](noo
 
 ## Trivia
 
-* This is the biggest and most expensive Bag in the Noob Shop.
-* This is the only Bag that gives a buff other than Capacity in the Noob Shop, and is the cheapest Bag that gives a buff other than Capacity.
-* This is the second most expensive thing you can find at the Noob Shop in terms of honey, only behind the [Worker's Hardhat](worker-s-hardhat.md) which costs 30,000 Honey.
+* This is the biggest and most expensive Bag in the Barnaby's Shop.
+* This is the only Bag that gives a buff other than Capacity in the Barnaby's Shop, and is the cheapest Bag that gives a buff other than Capacity.
+* This is the second most expensive thing you can find at the Barnaby's Shop in terms of honey, only behind the [Worker's Hardhat](worker-s-hardhat.md) which costs 30,000 Honey.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>

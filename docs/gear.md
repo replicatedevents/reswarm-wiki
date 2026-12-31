@@ -32,7 +32,7 @@ N/A
 
 * This is the first [item](items.md) to be added that is not only exclusively rewarded in a challenge, but also used as a temporary form of currency.
   * This is no longer the case, as you can now get a gear outside of the M0U23 Challenge from [Silly Bee](silly-bee.md).
-* The item slightly resembles the gear on top of the [Noob Shop](noob-shop.md).
+* The item slightly resembles the gear on top of the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="NavTable">
 <tbody><tr>

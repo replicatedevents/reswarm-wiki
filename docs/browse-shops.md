@@ -16,7 +16,7 @@ All 17 pages in Shops.
 <a class="wiki-card wiki-card--photo" href="fruit-drop-shop.html"><img src="img/places/Gumdrop_Shop.png" alt="" loading="lazy"><span>Fruit Drop Shop</span></a>
 <a class="wiki-card wiki-card--photo" href="wonder-bean-shop.html"><img src="img/places/Magic_Bean_Shop.png" alt="" loading="lazy"><span>Wonder Bean Shop</span></a>
 <a class="wiki-card wiki-card--photo" href="mountain-top-shop.html"><img src="img/places/Mountain_Top_Shop.png" alt="" loading="lazy"><span>Mountain Top Shop</span></a>
-<a class="wiki-card wiki-card--photo" href="noob-shop.html"><img src="img/places/Noob_Shop.png" alt="" loading="lazy"><span>Noob Shop</span></a>
+<a class="wiki-card wiki-card--photo" href="barnaby-s-shop.html"><img src="img/places/Noob_Shop.png" alt="" loading="lazy"><span>Barnaby's Shop</span></a>
 <a class="wiki-card wiki-card--photo" href="petal-shop.html"><img src="img/places/Petal_Shop.png" alt="" loading="lazy"><span>Petal Shop</span></a>
 <a class="wiki-card wiki-card--photo" href="pro-shop.html"><img src="img/places/Pro_Shop.png" alt="" loading="lazy"><span>Pro Shop</span></a>
 <a class="wiki-card wiki-card--photo" href="m0u23-s-shop.html"><img src="img/places/Robo_Bear's_Shop.png" alt="" loading="lazy"><span>M0U23&#x27;s Shop</span></a>

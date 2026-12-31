@@ -40,7 +40,7 @@ The **Honey Barrel** is a [bag](bags.md) that can be purchased in the [Pro Shop]
 ## Trivia
 
 * This is the cheapest [Bag](bags.md) in the Pro Shop. It is the second cheapest item in the Pro Shop overall, only behind the [Super Spade](super-spade.md), which costs 44,000 Honey.
-* There is a smaller version of the Honey Barrel that can be purchased in the [Noob Shop](noob-shop.md), called the [Honey Mug](honey-mug.md), which has a base Capacity of 7,500 Pollen for a price of 650 [Honey](honey.md).
+* There is a smaller version of the Honey Barrel that can be purchased in the [Barnaby's Shop](barnaby-s-shop.md), called the [Honey Mug](honey-mug.md), which has a base Capacity of 7,500 Pollen for a price of 650 [Honey](honey.md).
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>

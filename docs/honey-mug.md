@@ -18,7 +18,7 @@ tags: ["Bags", "Items"]
 </div>
 </aside>
 
-The **Honey Mug** is a [Bag](bags.md) that can be purchased in the [Noob Shop](noob-shop.md).
+The **Honey Mug** is a [Bag](bags.md) that can be purchased in the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -34,7 +34,7 @@ The **Honey Mug** is a [Bag](bags.md) that can be purchased in the [Noob Shop](n
 
 ## Trivia
 
-* This is the cheapest Bag that can be purchased in the Noob Shop and overall, in the game.
+* This is the cheapest Bag that can be purchased in the Barnaby's Shop and overall, in the game.
 * This is the third cheapest item in terms of Honey, only beaten by the [Pouch](pouch.md), [Starter Spade](starter-spade.md) and Strange Goggles.
 * Its description reads that it holds over twice as much as the Pouch, but it holds over three times as much.
 * There is a larger version of the Honey Mug that can be purchased in the [Pro Shop](pro-shop.md), called the [Honey Barrel](honey-barrel.md), which has a base Capacity of 250,000 Pollen for a price of 50,000 [Honey](honey.md).

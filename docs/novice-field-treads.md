@@ -26,7 +26,7 @@ tags: ["Items", "Accessories", "Boots", "Crafted"]
 </div>
 </aside>
 
-The **Novice Field Treads** are a pair of boots that were added in the 2018-09-10 update. They can be bought from the [Noob Shop](noob-shop.md).
+The **Novice Field Treads** are a pair of boots that were added in the 2018-09-10 update. They can be bought from the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>

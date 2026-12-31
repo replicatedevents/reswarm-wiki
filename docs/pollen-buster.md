@@ -25,7 +25,7 @@ tags: ["Items", "Tools"]
 <tr>
 <td class="templateToolDefaultCell"><b><span style="border-bottom:1px dotted gray;cursor:help;" title="Location where tool can be purchased.">Shop</span></b>
 </td>
-<td><a href="noob-shop.html">Noob Shop</a>
+<td><a href="barnaby-s-shop.html">Barnaby's Shop</a>
 </td></tr>
 <tr>
 <td class="templateToolHeader" colspan="2">Pollen Collection
@@ -107,7 +107,7 @@ tags: ["Items", "Tools"]
 </td></tr>
 </tbody></table>
 
-The **Pollen Buster** is a [tool](tools.md) that can be purchased in the [Noob Shop](noob-shop.md).
+The **Pollen Buster** is a [tool](tools.md) that can be purchased in the [Barnaby's Shop](barnaby-s-shop.md).
 
 <table class="article-table">
 <tbody><tr>
@@ -121,7 +121,7 @@ It collects 2 [pollen](pollen.md) from 13 surrounding [flower](flowers.md) patch
 
 ## Trivia
 
-* This is the third most expensive item that can be purchased in the Noob Shop, behind the [Gas Can](gas-can.md) and the [Worker's Hardhat](worker-s-hardhat.md).
+* This is the third most expensive item that can be purchased in the Barnaby's Shop, behind the [Gas Can](gas-can.md) and the [Worker's Hardhat](worker-s-hardhat.md).
 * This tool has a similar collection range as the [Honey Dipper](honey-dipper.md) and the [Grandmaster's Dipper](grandmaster-s-dipper.md), the only difference being that both of them have a bigger collection range, and the Grandmaster's Dipper summons a pillar of light every 10th swing that collects pollen.
 * This tool is based off the household appliance known as the *[vacuum cleaner](https://en.wikipedia.org/wiki/Vacuum_cleaner).*
 
