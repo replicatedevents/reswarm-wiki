@@ -5,7 +5,7 @@ tags: ["NPC", "Bears", "Traveling Bears", "Quest Giver", "Beesmas", "Events"]
 
 # Santa Claws
 
-![Santa Claws](img/bears/Bee_Bear.png){ align=right width=150 }
+![Santa Claws](img/bears/idle/Santa_Claws.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>

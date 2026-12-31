@@ -5,7 +5,7 @@ tags: ["NPC", "Bears", "Quest Giver"]
 
 # Chef Penny
 
-![Chef Penny](img/bears/Polar_Bear.png){ align=right width=150 }
+![Chef Penny](img/bears/idle/Chef_Penny.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>

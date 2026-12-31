@@ -5,7 +5,7 @@ tags: ["NPC", "Bears", "Quest Giver"]
 
 # Professor Buck
 
-![Professor Buck](img/bears/Science_Bear.png){ align=right width=150 }
+![Professor Buck](img/bears/idle/Professor_Buck.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>

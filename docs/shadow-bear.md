@@ -5,7 +5,7 @@ tags: ["Bears", "NPC"]
 
 # Shadow Bear
 
-![Shadow Bear, with the Crystal Egg token spot in front of it.](img/places/Shadow_Bear_with_the_Diamond_Egg_spot.png){ .wiki-photo }
+![Shadow Bear](img/bears/idle/Shadow_Bear.png){ align=right width=150 }
 
 
 

@@ -5,7 +5,7 @@ tags: ["NPC", "Bears"]
 
 # Hazel
 
-![Hazel](img/places/Top_Bear.png){ .wiki-photo }
+![Hazel](img/bears/idle/Hazel.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>
