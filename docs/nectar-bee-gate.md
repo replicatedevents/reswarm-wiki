@@ -10,7 +10,7 @@ tags: ["Locations", "Gates"]
 <figure class="pi-item pi-image pi-photo"><img alt="Nectar Bee Gate" src="img/places/Honey_Bee_Gate.png" width="640" height="385"/></figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="mobs">
 <h3 class="pi-data-label pi-secondary-font">Mobs</h3>
-<div class="pi-data-value pi-font"><ul><li><a href="werewolf.html">Werewolf</a>.</li><li><a href="cave-monster.html">Cave Monsters</a>.</li><li><a href="mantis.html">Mantises</a>.</li><li><a href="scorpion.html">Scorpions</a>.</li></ul></div>
+<div class="pi-data-value pi-font"><ul><li><a href="werewolf.html">Werewolf</a>.</li><li><a href="cave-crawler.html">Cave Crawlers</a>.</li><li><a href="mantis.html">Mantises</a>.</li><li><a href="scorpion.html">Scorpions</a>.</li></ul></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="bears">
 <h3 class="pi-data-label pi-secondary-font">Quest Givers</h3>

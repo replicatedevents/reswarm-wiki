@@ -119,7 +119,7 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 
 ## Trivia
 
-* The Coconut Crab has the highest base level of any mob in the game, even surpassing [Cave Monsters](cave-monster.md), which are level 11.
+* The Coconut Crab has the highest base level of any mob in the game, even surpassing [Cave Crawlers](cave-crawler.md), which are level 11.
 * The Coconut Crab has the third-highest base health out of all mobs, behind the [Web Crawler](web-crawler.md) at 455,000 health and the [Mondo Chick](mondo-chick.md) at 300,000 health.
 * The Coconut Crab is the only boss mob that spawns in a cave (not including the Mossback Turtle as it is considered a mini-boss).
 * The Coconut Crab is the only mob to deal enough damage instantly kill the player upon getting hit by its falling coconut or touching it. [Stick Bug](stick-bug.md) is the only one to rival this with its flailing sticks attack at higher levels.
@@ -132,7 +132,7 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 * The sound that plays when a coconut from the Coconut Crab's coconut attack can be found [here](https://www.roblox.com/library/3576239937/coconutthud).
 * Once the Coconut Crab has been defeated, standing on top of the Coconut Cave will not cause the player to teleport back to spawn. The teleportation is to prevent players from cheating by defeating the Crab on that platform, so it does not teleport the player if it has been defeated as that removes the purpose.
 * If looked closely, two tiny green spheres can be spotted right in front of the Coconut Crab. The purpose of those spheres is to collide with Coconut Crab's claws to stop them from extending.
-* This, cave monsters, [M0U23 Challenge](m0u23-challenge.md) mobs and [ants](ants.md) are the only mobs that don't drop [Honey](honey.md) upon defeat.
+* This, cave crawlers, [M0U23 Challenge](m0u23-challenge.md) mobs and [ants](ants.md) are the only mobs that don't drop [Honey](honey.md) upon defeat.
   * The Coconut Crab is the only one of these to drop item loot.
 * Around the Beesmas 2022 update, if the player had beaten their record of how fast they had defeated the crab, their record would not have been recorded and would revert to their former best time before the update. This was the same case as Mondo Chick's.
 * This, Mondo Chick and Puffshrooms are the only mobs that scatter their loot on the field when defeated instead of a ring, being in the form of rings if it is outside the field.
@@ -146,7 +146,7 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 <tr>
 <th class="NavCategory" rowspan="2">Normal
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-monster.html">Cave Monster</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-crawler.html">Cave Crawler</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>

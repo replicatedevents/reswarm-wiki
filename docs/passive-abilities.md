@@ -157,7 +157,7 @@ Goo Trail is granted by equipping the [Jelly Sneakers](jelly-sneakers.md).
 
 When it activates, it summons 5 [Coconuts](coconut.md) in the field the player is last in, gains 100% Defense, and increases Bee Attack by x1.25 for 10 seconds.
 
-This does not protect the player from kill bricks, [Tunnel Bear](tunnel-bear.md) or [Cave Monsters](cave-monster.md), as these all instantly kill the player upon contact; however, using the shield early can be used to prevent this.
+This does not protect the player from kill bricks, [Tunnel Bear](tunnel-bear.md) or [Cave Crawlers](cave-crawler.md), as these all instantly kill the player upon contact; however, using the shield early can be used to prevent this.
 
 Coconut Guard is granted by equipping the [Coconut Delight Canister](coconut-delight-canister.md).
 

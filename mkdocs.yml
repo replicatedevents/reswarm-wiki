@@ -23,6 +23,7 @@ plugins:
   - tags
   - redirects:
       redirect_maps:
+        cave-monster.md: cave-crawler.md
         aged-gingerbread-bear.md: aged-gingerbread-cub.md
         noob-shop.md: barnaby-s-shop.md
         ability-atomic-treat.md: ability-mutation-sweet.md
@@ -448,7 +449,7 @@ nav:
       - "King Beetle": king-beetle.md
       - "Mossback Turtle": mossback-turtle.md
       - "Tunnel Bear": tunnel-bear.md
-      - "Cave Monster": cave-monster.md
+      - "Cave Crawler": cave-crawler.md
       - "Commando Chick": commando-chick.md
       - "Mondo Chick": mondo-chick.md
       - "Coconut Crab": coconut-crab.md

@@ -20,7 +20,6 @@ tags: ["Mobs"]
 </div>
 </aside>
 
-*Not to be confused with [Cave Monster](cave-monster.md), a similar-looking mob.*
 
 The **Spider** is a level 4 [mob](mobs.md) that can only be found in the [Spider Field](spider-field.md).
 
@@ -88,7 +87,6 @@ Possible:
 * This, the [Mantis](mantis.md) and the [Werewolf](werewolf.md) are the only mobs that can attack players outside of their designated fields.
 * There is a [Ticket](ticket.md) token located within its residence (which is the Spider Cave).
 * The Spider is tied with the Werewolf as the regular mobs with the least amount of spawn locations, as they both only have one.
-* Two creatures similar to the spider in appearance called [Cave Monsters](cave-monster.md) are found inside the [Werewolf's Cave](werewolf-s-cave.md). However, they have vastly different stats.
 * Spiders have a faint red glow under their eyes, but it's mostly visible at night.
 
 <table class="mw-collapsible NavTable">
@@ -98,7 +96,7 @@ Possible:
 <tr>
 <th class="NavCategory" rowspan="2">Normal
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <strong class="mw-selflink selflink">Spider</strong> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-monster.html">Cave Monster</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <strong class="mw-selflink selflink">Spider</strong> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-crawler.html">Cave Crawler</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>

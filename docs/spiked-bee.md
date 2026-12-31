@@ -79,7 +79,7 @@ Spiked Bee likes the [Cactus Field](cactus-field.md) and the [Rose Field](rose-f
 <td>3:00
 </td></tr>
 <tr>
-<td>Spider/Cave Monster/Commando Chick
+<td>Spider/Cave Crawler/Commando Chick
 </td>
 <td>30:00
 </td>

@@ -7,15 +7,15 @@ tags: ["Locations"]
 
 ![Werewolf's Cave](img/places/Werewolf's_Cave.png){ .wiki-photo }
 
-*You might have been looking for [Cave Monster](cave-monster.md).*
+*You might have been looking for [Cave Crawler](cave-crawler.md).*
 
 
 
 
 
-The **Werewolf's Cave**, located beyond the [Nectar Bee Gate](nectar-bee-gate.md), sits between the [Cactus Field](cactus-field.md) and the [Pumpkin Patch](pumpkin-patch.md). It is home to the [werewolf](werewolf.md) and two spider-like creatures called [Cave Monsters](cave-monster.md) inside of it that will try to kill you. There is a [Gold Egg](egg.md#gold-egg) token at the end of the cave.
+The **Werewolf's Cave**, located beyond the [Nectar Bee Gate](nectar-bee-gate.md), sits between the [Cactus Field](cactus-field.md) and the [Pumpkin Patch](pumpkin-patch.md). It is home to the [werewolf](werewolf.md) and two scorpion-like creatures called [Cave Crawlers](cave-crawler.md) inside of it that will try to kill you. There is a [Gold Egg](egg.md#gold-egg) token at the end of the cave.
 
-To get the gold egg easily, prepare items or gear that give haste, such as boots, guards, [Sunflower Oil](sunflower-oil.md), [Bear Suit](ability-tokens.md#bear-suit), and stacks of [Swiftness](ability-tokens.md#swiftness) and/or Swiftness+. Afterwards, make a run for it, jumping the whole way to avoid getting killed. Extra boosts, however, are not required nor needed. If you are lucky, you may be able to get the golden egg through jumping. Sometimes, there is a glitch where the cave monsters don't spawn or they are lagging, and in that case, it is easy to get the gold egg without preparation. Getting Swiftness+ by using the [Royal Serum Dispenser](royal-serum-dispenser.md) in the [Star Hall](star-hall.md) or by using [codes](codes.md) can help, and another option is to defeat the cave monsters in the cave, and then get the gold egg, though that solution can be hard. If you have [pollen](pollen.md) in your [bag](bags.md) and wish to keep it, you can exit the cave using a [Pinwheel](pinwheel.md) to exit the Werewolf's Cave safely.
+To get the gold egg easily, prepare items or gear that give haste, such as boots, guards, [Sunflower Oil](sunflower-oil.md), [Bear Suit](ability-tokens.md#bear-suit), and stacks of [Swiftness](ability-tokens.md#swiftness) and/or Swiftness+. Afterwards, make a run for it, jumping the whole way to avoid getting killed. Extra boosts, however, are not required nor needed. If you are lucky, you may be able to get the golden egg through jumping. Sometimes, there is a glitch where the cave crawlers don't spawn or they are lagging, and in that case, it is easy to get the gold egg without preparation. Getting Swiftness+ by using the [Royal Serum Dispenser](royal-serum-dispenser.md) in the [Star Hall](star-hall.md) or by using [codes](codes.md) can help, and another option is to defeat the cave crawlers in the cave, and then get the gold egg, though that solution can be hard. If you have [pollen](pollen.md) in your [bag](bags.md) and wish to keep it, you can exit the cave using a [Pinwheel](pinwheel.md) to exit the Werewolf's Cave safely.
 
 
 

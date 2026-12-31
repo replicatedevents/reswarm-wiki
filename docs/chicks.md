@@ -287,7 +287,7 @@ When it runs out of time, it will jump out of the field towards the [Lionel Bee 
 * Although other player's Commando Chicks can't damage the player directly, their grenades can. A player's bees can also damage other players' Commando Chicks.
 * Interestingly, the Commando Chick is considered a mini-boss although every player has their “own” Commando Chick.
 * The Mondo Chick's noise can be heard throughout the entire map.
-  * This is also the case with the [Cave Monsters](cave-monster.md).
+  * This is also the case with the [Cave Crawlers](cave-crawler.md).
 * The Mondo Chick is the only mob that has a fixed spawn point in the Mountain Top Field.
 * The Spotted Chick is the only mob in the game that spawned in [shops](shops.md).
 * During the soft launch of the Egg Hunt 2020 update, the Mondo Chick only had 250,000 health. It was later changed to 300,000 the following day.
@@ -310,7 +310,7 @@ When it runs out of time, it will jump out of the field towards the [Lionel Bee 
 <tr>
 <th class="NavCategory" rowspan="2">Normal
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-monster.html">Cave Monster</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-crawler.html">Cave Crawler</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>
