@@ -160,7 +160,7 @@ Note: Players can possibly get more than one of a single type of drop (for examp
 * Tunnel Bear takes the second most amount of time to respawn with [Mossback Turtle](mossback-turtle.md) being the first.
 * Tunnel Bear, [Chicken](chicken.md), and Jelly Ant Queen acted "Naughty this year”, as stated by [Santa Claws](santa-claws.md) during Beesmas 2018.
 * Tunnel Bear looks exactly the same as Shadow Bear. However, Shadow Bear does not act hostile to other players and it is much larger than Tunnel Bear in terms of width and length.
-* Tunnel Bear, Shadow Bear, and Snowbear are the only faceless bears.
+* Tunnel Bear and Shadow Bear are the only faceless bears.
 * Tunnel Bear's location is revealed by [Bambo](bambo.md) in his quest "Ultimate Ant Annihilation 5".
   * Tunnel Bear and King Beetle are the only mobs that have a place that are only revealed by Bambo.
 * There is a chance that one of Tunnel Bear's arms can clip outside the tunnel walls, which significantly reduces its walk speed and/or renders it completely immobile, making it easier to kill.
