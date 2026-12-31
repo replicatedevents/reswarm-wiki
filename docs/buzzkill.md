@@ -164,7 +164,7 @@ A Buzzkill's level can increase depending on what round of M0U23's Challenge the
 
 ## Trivia
 
-* Buzzkill is a portmanteau of "Mechanical" and "Mosquito".
+* The Buzzkill is a robot drone shaped like a horsefly.
 * Buzzkills have a party variant called Party Buzzkill.
 * Buzzkills have a stronger variant called [Mega Buzzkill](mega-buzzkill.md).
 * Buzzkills are the only mob that can appear in every round of M0U23's Challenge.

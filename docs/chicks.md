@@ -43,6 +43,9 @@ This was removed from the game.
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Hostage Chick</h2>
+<figure class="pi-item pi-image">
+<img alt="Hostage Chick" src="img/mobs/Hostage_Chick.png"/>
+</figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
 <div class="pi-data-value pi-font"><a href="mobs.html">Mob drops</a></div>
@@ -120,6 +123,9 @@ This was removed from the game.
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Spotted Chick</h2>
+<figure class="pi-item pi-image">
+<img alt="Spotted Chick" src="img/mobs/Spotted_Chick.png"/>
+</figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
 <div class="pi-data-value pi-font"><a href="shops.html">Shops</a></div>

@@ -32,7 +32,7 @@ Aphids always appear as 1 of 4 different variants: Normal, Fury, Armored, and Di
 
 ![Normal Aphid](img/mobs/Aphid.png){ width=160 }
 
-This is the most common aphid that can be encountered. They possess the least amount of health and deal the least amount of damage out of all aphids. It has a green body with red eyes and neon yellow-green legs and antennae.
+This is the most common aphid that can be encountered. They possess the least amount of health and deal the least amount of damage out of all aphids. It has a striped green body with red eyes, green antennae and dark green legs.
 
 <table class="article-table">
 <tbody><tr>
@@ -57,7 +57,7 @@ This is the most common aphid that can be encountered. They possess the least am
 
 ![Fury Aphid](img/mobs/Rage_Aphid.png){ width=160 }
 
-The Fury Aphid is one of the 3 rare types of aphids, the others being Armored Aphid and Diamond Aphid. The Fury Aphid has a higher chance to spawn in fields with red flowers. The Fury Aphid has higher health and deals the most damage out of all the aphids. They are colored similar to a [Blessed](blessed-bee.md) [Fury Bee](fury-bee.md) or Blessed [Inferno Bee](inferno-bee.md), with red bodies and green eyes, legs, and antennae.
+The Fury Aphid is one of the 3 rare types of aphids, the others being Armored Aphid and Diamond Aphid. The Fury Aphid has a higher chance to spawn in fields with red flowers. The Fury Aphid has higher health and deals the most damage out of all the aphids. It has a striped red body with red eyes, red antennae and dark brown legs.
 
 <table class="article-table">
 <tbody><tr>
@@ -120,7 +120,7 @@ The Armored Aphid is one of the 3 rare types of aphids, the others being Fury Ap
 
 ![Diamond Aphid](img/mobs/Diamond_Aphid.png){ width=160 }
 
-The Diamond Aphid is one of the 3 rare types of aphids, the others being Fury Aphid and Armored Aphid. The Diamond Aphid has a higher chance to spawn in fields with blue flowers. The Diamond aphid possesses more health than the other aphids, which allows it to survive for a longer period of time. It looks similar to a [Crystal Bee](crystal-bee.md), with a sky-blue body and white eyes, legs, and antennae.
+The Diamond Aphid is one of the 3 rare types of aphids, the others being Fury Aphid and Armored Aphid. The Diamond Aphid has a higher chance to spawn in fields with blue flowers. The Diamond aphid possesses more health than the other aphids, which allows it to survive for a longer period of time. It has a see-through light blue body with red eyes and pale pink antennae and legs.
 
 <table class="article-table">
 <tbody><tr>

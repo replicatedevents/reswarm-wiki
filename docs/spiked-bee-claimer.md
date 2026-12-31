@@ -13,7 +13,7 @@ The **Spiked Bee Claimer** (called the Spiked Bee Egg Claim in Bee Swarm Simulat
 
 ## Claiming the Egg
 
-If a player doesn't have 250 stingers and attempts to claim a vicious bee, the platform prompts the player with "Turn in 250 Stingers to Claim a [Spiked Bee](spiked-bee.md)". If they have claimed the Spiked Bee egg but have more than 250 stingers and attempt to claim a vicious bee, the game will prompt them with "You've Already Claimed a Spiked Bee". Whenever a player purchases the Spiked Bee egg, the [Rogue Spiked Bee](rogue-spiked-bee.md) victory jingle is played and a server-wide announcement is made:
+If a player doesn't have 250 stingers and attempts to claim a Spiked Bee, the platform prompts the player with "Turn in 250 Stingers to Claim a [Spiked Bee](spiked-bee.md)". If they have claimed the Spiked Bee egg but have more than 250 stingers and attempt to claim a vicious bee, the game will prompt them with "You've Already Claimed a Spiked Bee". Whenever a player purchases the Spiked Bee egg, the [Rogue Spiked Bee](rogue-spiked-bee.md) victory jingle is played and a server-wide announcement is made:
 🎉 {Username} has tamed a Spiked Bee 🎉
 
 ## Trivia
