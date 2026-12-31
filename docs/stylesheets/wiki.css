@@ -439,11 +439,12 @@ figure img { max-width: 100%; height: auto; }
 .md-typeset .hive-builder .hb-combos-title { margin: 0 0 .4rem; font-size: .85rem; font-weight: 700; }
 .hive-builder .hb-combo-list { display: flex; flex-direction: column; gap: .4rem; }
 .hive-builder .hb-combo { display: flex; gap: .6rem; align-items: flex-start; padding: .45rem .55rem; border-radius: 6px;
-  border: 1px solid var(--md-default-fg-color--lightest); border-left: 3px solid var(--combo); outline: none; }
+  border: 1px solid var(--md-default-fg-color--lightest); outline: none; }
 .hive-builder .hb-combo[hidden] { display: none; }
 .hive-builder .hb-combo:focus-visible { border-color: var(--md-typeset-a-color); }
 .hive-builder .hb-combo-text { min-width: 0; font-size: .65rem; }
 .hive-builder .hb-combo-name { font-size: .72rem; font-weight: 700; }
+.hive-builder .hb-combo-name::before { content: ""; display: inline-block; width: .55rem; height: .55rem; margin-right: .3rem; border-radius: 2px; background: var(--combo); }
 .hive-builder .hb-combo-on .hb-combo-name::after { content: " (in your hive)"; font-weight: 400; color: var(--md-default-fg-color--light); }
 .md-typeset .hive-builder .hb-combo-bonus { margin: .15rem 0; padding-left: 1rem; }
 .md-typeset .hive-builder .hb-combo-bonus li { margin: 0; }
