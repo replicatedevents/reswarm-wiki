@@ -5,7 +5,7 @@ tags: ["NPC", "Quest Giver"]
 
 # Silly Bee
 
-![Silly Bee](img/Bubble_Bee_Man.png){ align=right width=150 }
+![Silly Bee](img/renders/Silly_Bee.png){ align=right width=150 }
 
 <table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
 <tbody><tr>

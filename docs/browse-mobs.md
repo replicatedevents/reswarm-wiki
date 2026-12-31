@@ -59,6 +59,13 @@ Big mobs with long respawn timers, in zone order.
 <a class="wiki-card" href="giant-ant.html"><img src="img/mobs/Giant_Ant.png" alt="" loading="lazy"><span>Giant Ant</span></a>
 </div>
 
+## Other ants
+
+<div class="wiki-cards">
+<a class="wiki-card" href="electric-ant.html"><img src="img/mobs/Electric_Ant.png" alt="" loading="lazy"><span>Electric Ant</span></a>
+<a class="wiki-card" href="big-headed-ant.html"><img src="img/mobs/Big_Headed_Ant.png" alt="" loading="lazy"><span>Big Headed Ant</span></a>
+</div>
+
 ## M0U23 Challenge
 
 <div class="wiki-cards">

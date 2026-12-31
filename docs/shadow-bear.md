@@ -26,5 +26,5 @@ It may be easier to use the Leaf Parachute as it is slower than the Hang Glider,
 * Shadow Bear is the largest of all the bears. It looks just like [Tunnel Bear](tunnel-bear.md), except for its greater size and it does not chase you.
 * It is the only bear who has no function: it doesn't give quests, it doesn't run a [shop](shops.md), and it doesn't protect an area. [Barnaby](barnaby.md), [Rusty](rusty.md), and [Hazel](hazel.md) have no function, but they run shops.
 * Shadow Bear, [Mrs. Petalita](mrs-petalita.md), all [Cub Buddies](cub-buddy.md), and [Stick Bug](stick-bug.md) are the only NPCs who use a dance emote (/e dance, /e dance2, and /e dance3 are types of Roblox dances, Shadow Bear is using /e dance3). Other bears can do /e wave, which is also an emote.
-* Shadow Bear, [Tunnel Bear](tunnel-bear.md), and [Snowbear](snowbear.md) are the only faceless bears.
+* Shadow Bear and [Tunnel Bear](tunnel-bear.md) are the only faceless bears.
 * Shadow Bear could possibly be the Giant Bear that [Honey Bear](honey-bear.md) alludes to in his "Solo On The Stump" quest.
