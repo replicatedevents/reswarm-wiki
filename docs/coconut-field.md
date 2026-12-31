@@ -37,15 +37,15 @@ DISLIKE
 
 None
 
-The **Coconut Field** is a [field](fields.md) added in the September 28, 2019 update, located past the [Gale Bee Gate](windy-bee-gate.md) and next to [Mrs. Petalita](spirit-bear.md). It is home to and protected by the [Coconut Crab](coconut-crab.md).
+The **Coconut Field** is a [field](fields.md) added in the September 28, 2019 update, located past the [Gale Bee Gate](gale-bee-gate.md) and next to [Mrs. Petalita](mrs-petalita.md). It is home to and protected by the [Coconut Crab](coconut-crab.md).
 
-The field can spawn [honey](honey.md), [sweets](treat.md), [coconuts](coconut.md), [piña coladas](tropical-drink.md), [ticket](ticket.md) and [wonder bean](magic-bean.md) tokens when collecting [pollen](pollen.md).
+The field can spawn [honey](honey.md), [sweets](sweet.md), [coconuts](coconut.md), [piña coladas](pina-colada.md), [ticket](ticket.md) and [wonder bean](wonder-bean.md) tokens when collecting [pollen](pollen.md).
 
-[Bees](bees.md) that like the Coconut Field are [Prism Bee](vector-bee.md), [Jester Bee](buoyant-bee.md), [Cyber Bee](digital-bee.md), and [Gale Bee](windy-bee.md). There are no bees that dislike the Coconut Field.
+[Bees](bees.md) that like the Coconut Field are [Prism Bee](prism-bee.md), [Jester Bee](jester-bee.md), [Cyber Bee](cyber-bee.md), and [Gale Bee](gale-bee.md). There are no bees that dislike the Coconut Field.
 
 This field grants Refreshing [Nectar](nectar.md) when a [planter](planter.md) is planted here.
 
-A level 1-20 [Wild Gale Bee](wild-windy-bee.md) has a chance to spawn in this field.
+A level 1-20 [Wild Gale Bee](wild-gale-bee.md) has a chance to spawn in this field.
 
 This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are white, red, and blue, and the only natural size is triple.
 
@@ -142,7 +142,7 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
 
 ## Obtaining Boosts
 
-* Using [moon dust](glitter.md) will add 100% Coconut Field [pollen](pollen.md) onto the current boost for 15 minutes if it isn't already maxed out.
+* Using [moon dust](moon-dust.md) will add 100% Coconut Field [pollen](pollen.md) onto the current boost for 15 minutes if it isn't already maxed out.
 * Using [field dice](field-dice.md), [smooth dice](smooth-dice.md), or [loaded dice](loaded-dice.md) may add +100% - 300% Coconut Field pollen for 15 minutes based on the type used if it isn't already maxed out.
 
   
@@ -151,12 +151,12 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
 
 * Coconut [Field Winds](field-wind.md) can be obtained through the [Wind Shrine](wind-shrine.md) or [codes](codes.md). They have a base of +20% Instant Coconut Field Conversion and give +5% Instant Coconut Field Conversion and +10% Coconut Field pollen for each stack. Coconut Field Winds can stack up to a total of 15 times.
 * Using the [Coconut Dispenser](coconut-dispenser.md) will always give Coconut [Field Boost](field-boost.md) x1 (if the player has [Coconut Badge](badges.md#Coconut_Badges) cadet or higher), along with coconuts depending on the player's badge.
-* Equipping the [Tropical Sneakers](coconut-clogs.md) grants x1.15 Coconut Field pollen.
-* Equipping the [Tropic Husk Girdle](coconut-belt.md) grants x1.1 Coconut Field pollen.
+* Equipping the [Tropical Sneakers](tropical-sneakers.md) grants x1.15 Coconut Field pollen.
+* Equipping the [Tropic Husk Girdle](tropic-husk-girdle.md) grants x1.1 Coconut Field pollen.
 
 ### The methods below are no longer possible.
 
-* Giving [Jelly Ant Queen](gummy-bear.md) a [present](present.md) gave Coconut Field Boost x3 + other stuff.
+* Giving [Jelly Ant Queen](jelly-ant-queen.md) a [present](gift-box.md) gave Coconut Field Boost x3 + other stuff.
 * Redeeming certain expired codes:
   * Gumaden10T (Gave Coconut Field Boost x1 and Coconut Field Winds x3 + other stuff)
   * DarzethDoodads (Coconut Field Code Buff + other stuff).
@@ -170,7 +170,7 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
 * It is also the only field to have a regular boss defending it.
 * This is one of four fields to solely have contain triple flowers without pollination, the others being the [Mountain Top Field](mountain-top-field.md), [Stump Field](stump-field.md), and the [Pepper Patch](pepper-patch.md).
   * Furthermore, this field is the only triple-flower field dominated by white flowers.
-* Under the coconut tree opposite of the cave and closest to [Mrs. Petalita](spirit-bear.md), there is a coconut token that can be collected to give 10 coconuts.
+* Under the coconut tree opposite of the cave and closest to [Mrs. Petalita](mrs-petalita.md), there is a coconut token that can be collected to give 10 coconuts.
 * This and the Pepper Patch are the only fields where sprouts cannot naturally appear or be planted with the [Special Sprout Summoner](special-sprout-summoner.md).
 * Like the [Pepper Badge](badges.md#Pepper_Badge), the [Coconut Badge](badges.md#Coconut_Badge) requires more pollen collected than the other field badges. For example, the cadet badge for the Coconut Field requires 50,000,000 (50 million) pollen, compared to the normal requirement of 250,000 (250 thousand) pollen.
 * It is possible to gather pollen from this field without 35 [bees](bees.md) from the ledge facing the [Ticket Tent](ticket-tent.md).
@@ -190,17 +190,17 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="starter-bee-gate.html">Starter Bee Gate</a> • <a href="valor-bee-gate.html">Valor Bee Gate</a> • <a href="nectar-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lionel-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="gale-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <a href="treat-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-serum-dispenser.html">Royal Serum Dispenser</a> • <a href="sweet-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-jam-dispenser.html">Blue Jam Dispenser</a> • <a href="red-jam-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="taffy-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -215,10 +215,10 @@ This is a 30x21 field, containing 630 [flowers](flowers.md). The flowers are whi
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="spiked-bee-claimer.html">Spiked Bee Claimer</a> • <a href="jelly-bee-claimer.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

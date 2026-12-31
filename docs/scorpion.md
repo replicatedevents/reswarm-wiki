@@ -22,7 +22,7 @@ tags: ["Mobs"]
 
 The **Scorpion** is a [mob](mobs.md) that spawns in the [Rose Field](rose-field.md).
 
-It takes 20 minutes for a scorpion to respawn after being defeated (17 minutes with [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md)). Defeating it guarantees 5 [Battle Points](battle-points.md) and 1000 [Honey](honey.md). Various other rewards are possible with their probability increasing with [Loot Luck](loot-luck.md). It deals 25 damage to the player (before accounting [Defense](system-page.md#Defense)).
+It takes 20 minutes for a scorpion to respawn after being defeated (17 minutes with [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)). Defeating it guarantees 5 [Battle Points](battle-points.md) and 1000 [Honey](honey.md). Various other rewards are possible with their probability increasing with [Loot Luck](loot-luck.md). It deals 25 damage to the player (before accounting [Defense](system-page.md#Defense)).
 
 ## Locations
 
@@ -54,18 +54,18 @@ Guaranteed:
 Possible:
 
 * [Tickets](ticket.md) (2/15 chance)
-* [Fruit Drops](gumdrops.md) (increments of 1, 5, 10, or 25)
-* [Royal Serums](royal-jelly.md)
-* [Sweets](treat.md) (Increments of 1, 5, 10, 25, or 50)
+* [Fruit Drops](fruit-drops.md) (increments of 1, 5, 10, or 25)
+* [Royal Serums](royal-serum.md)
+* [Sweets](sweet.md) (Increments of 1, 5, 10, 25, or 50)
 * [Strawberries](strawberry.md) (Loot Luck: + drop rate) (increments of 1, 3, 5, 10, 25, 50, or 100)
 * [Pineapples](pineapple.md) (increments of 1, 3, 5, 10, 25, 50, or 100)
 * [Stingers](stinger.md) (increments of 1, 3, or 5)
-* [Red Jams](red-extract.md) (Rare) (increments of 1, 3, 5, or 10)
+* [Red Jams](red-jam.md) (Rare) (increments of 1, 3, 5, or 10)
 * [Field Dice](field-dice.md) (Increments of 1 or 5)
-* [Sourberries](bitterberry.md) (Increments of 1 or 5)
-* [Moon Dust](glitter.md) (Rare)
-* [Catalyst](enzymes.md) (Rare)
-* [Gingerbread Cubs](gingerbread-bear.md) (Rare) (increments of 1 or 5) (Beesmas only)
+* [Sourberries](sourberry.md) (Increments of 1 or 5)
+* [Moon Dust](moon-dust.md) (Rare)
+* [Catalyst](catalyst.md) (Rare)
+* [Gingerbread Cubs](gingerbread-cub.md) (Rare) (increments of 1 or 5) (Beesmas only)
 * [Robo Pass](robo-pass.md) (Rare)
 * [Warm Scarf](warm-scarf.md) (Rare, Beesmas only)
 * [Gold Egg](egg.md#Gold_Egg) (Exceptionally Rare)
@@ -90,7 +90,7 @@ Possible:
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -110,14 +110,14 @@ Possible:
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

@@ -137,7 +137,7 @@ Daily Top Firefly Chasers
 * All leaderboards that reset on a daily basis reset at 12:00am GMT-5.
 * [The Highest Snowbear Level leaderboard](highest-snowbear-level.md) was added on Christmas Day 2020 with the Beesmas update. This was removed 1 week after Beesmas 2020 ended.
 * The Top Ted Helpers leaderboard is the only leaderboard that does not show the player's current amount of the stated objective.
-  * The player can still view their score either in the leaderboard menu in the System Page or by speaking to [Ted](brown-bear.md) when claiming or turning in a quest.
+  * The player can still view their score either in the leaderboard menu in the System Page or by speaking to [Ted](ted.md) when claiming or turning in a quest.
   * The Most Commando Captures Leaderboard also shared this property but has since been removed from the game entirely.
 * On 2022-03-17, Chicken abbreviated the amount of honey for the Daily Top Honeymakers and the All-Time Top Honeymakers leaderboard due to players having massive amounts of honey.
 * In Winter Beesmas 2024, [The Highest Snowbear Level leaderboard](highest-snowbear-level.md) and [Highest Robo Party Cake Rank](highest-robo-party-cake-rank.md) didn't receive a reset,

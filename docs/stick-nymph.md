@@ -162,15 +162,15 @@ Stick Nymphs will drop 5 random tokens in a pentagonal formation when defeated.
 Rewards can include:
 
 * [Honey](honey.md) calculated by the formula 200x, with x being the stick nymph's level.
-* [Fruit Drops](gumdrops.md).
+* [Fruit Drops](fruit-drops.md).
 * [Pineapples](pineapple.md).
 * [Sunflower Seeds](sunflower-seed.md).
-* [Sweets](treat.md).
-* [Royal Serum](royal-jelly.md).
-* [Sunflower Oil](oil.md) (Rare).
-* [Wonder Bean](magic-bean.md) (Rare).
-* [Catalyst](enzymes.md) (Rare).
-* [Blessed Serums](royal-jelly.md#Star_Jelly) (Very Rare).
+* [Sweets](sweet.md).
+* [Royal Serum](royal-serum.md).
+* [Sunflower Oil](sunflower-oil.md) (Rare).
+* [Wonder Bean](wonder-bean.md) (Rare).
+* [Catalyst](catalyst.md) (Rare).
+* [Blessed Serums](royal-serum.md#Star_Jelly) (Very Rare).
 * [Walking Stick Nymph Sticker](sticker.md) (Extremely Rare)
 
 ## Trivia
@@ -179,7 +179,7 @@ Rewards can include:
 * Stick Nymphs, just like [Mondo Chick](chicks.md#Mondo_Chick) and the [Festive Nymphs](festive-nymph.md), lose health every second, Mondo Chick always loses 333 health per second, but Stick Nymphs and Festive Nymph's health devours faster when their level is higher, and is possible to be defeated naturally unlike Mondo Chick who only has 300 health left when reaching 15 minutes. If their health drains to 0 without the players, they still will drop rewards.
 * Stick Nymphs can jump, but if you get on a platform higher enough where they couldn't reach you and away enough from them, they cannot jump into you.
 * Stick Nymphs and Festive Nymph are the only mobs that can be summoned by another mob.
-  * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Stick Bug, the five [M0U23 Challenge](robo-bear-challenge.md) Mobs, and the four Robo Party mobs.
+  * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Stick Bug, the five [M0U23 Challenge](m0u23-challenge.md) Mobs, and the four Robo Party mobs.
 * Stick Nymphs were the first mob to drop tokens upon defeat. Stick Bug doesn't count because Stick Bug is impossible to defeat, as knocking Stick Bug down to 0 health will only raise its level by 1 point and reset its health to full in the process.
 * Whenever Stick Nymphs spawn in the [Strawberry Field](strawberry-field.md), there is a glitch where they can go up the ramp.
 * Stick Nymphs may take away some health upon respawning after the player's death if there are large amounts of them on your body.
@@ -202,7 +202,7 @@ Rewards can include:
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -222,14 +222,14 @@ Rewards can include:
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <strong class="mw-selflink selflink">Stick Nymph</strong> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

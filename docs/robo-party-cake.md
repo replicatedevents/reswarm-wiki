@@ -9,7 +9,7 @@ tags: ["Beesmas", "Beesmas Decorations", "Locations", "Machines", "M0U23", "Robo
 
 
 
-The **Robo Party Cake** is a Beesmas-exclusive machine that was added in the second part of Beesmas 2022 and has returned in every Beesmas events since. It is accessible after completing [M0U23's Party Cake quest](robo-bear.md#Beesmas_Quest_-_Robo_Bear's_Party_Cake) and is able to initiate a special challenge every 10 minutes.
+The **Robo Party Cake** is a Beesmas-exclusive machine that was added in the second part of Beesmas 2022 and has returned in every Beesmas events since. It is accessible after completing [M0U23's Party Cake quest](m0u23.md#Beesmas_Quest_-_Robo_Bear's_Party_Cake) and is able to initiate a special challenge every 10 minutes.
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/Robo_Party_Cake_unbuilt_frame.png" width="480"/><figcaption>The Robo Party Cake frame and its leaderboard.</figcaption></figure>
 
@@ -27,7 +27,7 @@ If all the Party Robots are defeated, the player who used the Party Cake will ge
 
 ### Mobs
 
-The Robo Party summons party variants of [M0U23 Challenge](robo-bear-challenge.md) robots. Unlike the M0U23 Challenge, every enemy will spawn in a field and stay there for the duration of the party. The higher the rank, the higher the level, health and quantity of the robots summoned. There are four types of robots that are spawned during the event: [Party Mechsquitoes](party-mechsquito.md), [Party Cogmowers](party-cogmower.md), [Party Cogturrets](party-cogturret.md), and [Party Mega Mechsquitoes](party-mega-mechsquito.md). Party Cogturrets will spawn on Rank 5, while Party Mega Mechsquitoes will spawn on Rank 15.
+The Robo Party summons party variants of [M0U23 Challenge](m0u23-challenge.md) robots. Unlike the M0U23 Challenge, every enemy will spawn in a field and stay there for the duration of the party. The higher the rank, the higher the level, health and quantity of the robots summoned. There are four types of robots that are spawned during the event: [Party Mechsquitoes](party-buzzkill.md), [Party Cogmowers](party-cogbeetle.md), [Party Cogturrets](party-bugapult.md), and [Party Mega Mechsquitoes](party-mega-buzzkill.md). Party Cogturrets will spawn on Rank 5, while Party Mega Mechsquitoes will spawn on Rank 15.
 
 #### Models
 
@@ -36,7 +36,7 @@ The Robo Party summons party variants of [M0U23 Challenge](robo-bear-challenge.m
 ### First-Time Rewards
 
 First-time rewards are the rewards that are given after a player successfully completes a Robo Party rank for the first time. The rewards are always the same for every player.
-Each rank completed for the first time rewards the player with an amount of [Tickets](ticket.md) equal to the level of the rank completed, [Stingers](stinger.md), and at least one [Balloon](balloon.md). Starting at rank 19, at least one [Chip](drives.md) is also guaranteed.
+Each rank completed for the first time rewards the player with an amount of [Tickets](ticket.md) equal to the level of the rank completed, [Stingers](stinger.md), and at least one [Balloon](balloon.md). Starting at rank 19, at least one [Chip](chips.md) is also guaranteed.
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -51,7 +51,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>3 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>1 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberry</span></a></li>
+<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>1 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberry</span></a></li>
 <li><img alt="Field Dice" height="25" src="img/Field_Dice.png" width="25"/>5 <a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a></li></ul>
 </td></tr>
 <tr>
@@ -61,8 +61,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>2 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>3 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>10 <a href="whirligig.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
-<li><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>2 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a></li></ul>
+<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>10 <a href="pinwheel.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
+<li><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>2 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a></li></ul>
 </td></tr>
 <tr>
 <td>3
@@ -71,7 +71,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>3 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>3 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>1 <a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li>
+<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>1 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li>
 <li><img alt="Ant Pass" height="25" src="img/Ant_Pass.png" width="25"/>1 <a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Pass</span></a></li></ul>
 </td></tr>
 <tr>
@@ -82,7 +82,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>4 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
 <li><img alt="Honeysuckle" height="25" src="img/Honeysuckle.png" width="25"/>30 <a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a></li>
-<li><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>2 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a></li></ul>
+<li><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>2 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a></li></ul>
 </td></tr>
 <tr>
 <td><b>5</b>
@@ -91,8 +91,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>5 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>4 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>5 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a></li>
-<li><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a></li></ul>
+<li><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>5 <a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a></li>
+<li><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>1 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serum</span></a></li></ul>
 </td></tr>
 <tr>
 <td>6
@@ -101,7 +101,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>6 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>5 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="jelly-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a></li>
+<li><img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>10 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a></li>
 <li><img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>1 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Pass</span></a></li></ul>
 </td></tr>
 <tr>
@@ -112,7 +112,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>5 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
 <li><img alt="Smooth Dice" height="25" src="img/Smooth_Dice.png" width="25"/>3 <a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a></li>
-<li><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>3 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a></li></ul>
+<li><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>3 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a></li></ul>
 </td></tr>
 <tr>
 <td>8
@@ -121,8 +121,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>8 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>6 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>6 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a></li>
-<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>2 <a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li></ul>
+<li><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>6 <a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a></li>
+<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>2 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li></ul>
 </td></tr>
 <tr>
 <td>9
@@ -131,7 +131,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>9 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>6 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a></li>
+<li><img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="mutation-sweet.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a></li>
 <li><img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>1 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Pass</span></a></li></ul>
 </td></tr>
 <tr>
@@ -141,8 +141,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>7 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
-<li><img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>1 <a href="ticket-planter.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumbler</span></a></li>
-<li><img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>1 <a href="purple-potion.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jam</span></a></li></ul>
+<li><img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>1 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumbler</span></a></li>
+<li><img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>1 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jam</span></a></li></ul>
 </td></tr>
 <tr>
 <td>11
@@ -151,8 +151,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>11 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>7 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a></li>
-<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>3 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li></ul>
+<li><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a></li>
+<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>3 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li></ul>
 </td></tr>
 <tr>
 <td>12
@@ -161,8 +161,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>12 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>8 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
-<li><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>4 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a></li>
-<li><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a></li></ul>
+<li><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>4 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a></li>
+<li><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>5 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a></li></ul>
 </td></tr>
 <tr>
 <td>13
@@ -171,8 +171,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>13 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>8 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>1 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloon</span></a></li>
-<li><img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>20 <a href="jelly-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a></li>
-<li><img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>5 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a></li></ul>
+<li><img alt="Candy Beans" height="25" src="img/Jelly_Beans.png" width="25"/>20 <a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a></li>
+<li><img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>5 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a></li></ul>
 </td></tr>
 <tr>
 <td>14
@@ -181,7 +181,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>14 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>9 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
-<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>20 <a href="whirligig.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
+<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>20 <a href="pinwheel.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
 <li><img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>1 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Pass</span></a></li></ul>
 </td></tr>
 <tr>
@@ -192,7 +192,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>9 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
 <li><img alt="Loaded Dice" height="25" src="img/Loaded_Dice.png" width="25"/>1 <a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a></li>
-<li><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a></li></ul>
+<li><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a></li></ul>
 </td></tr>
 <tr>
 <td>16
@@ -202,7 +202,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>10 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
 <li><img alt="Honeysuckle" height="25" src="img/Honeysuckle.png" width="25"/>20 <a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a></li>
-<li><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a></li></ul>
+<li><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a></li></ul>
 </td></tr>
 <tr>
 <td>17
@@ -211,8 +211,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>17 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>10 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
-<li><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>5 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a></li>
-<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li></ul>
+<li><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>5 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a></li>
+<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li></ul>
 </td></tr>
 <tr>
 <td>18
@@ -221,8 +221,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>18 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>11 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
-<li><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a></li>
-<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li></ul>
+<li><img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a></li>
+<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>3 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li></ul>
 </td></tr>
 <tr>
 <td>19
@@ -231,8 +231,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>19 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>11 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
-<li><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>3 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a></li></ul>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
+<li><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>3 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a></li></ul>
 </td></tr>
 <tr>
 <td><b>20</b>
@@ -241,10 +241,10 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>20 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>12 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>1 <a href="ticket-planter.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumbler</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
-<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a></li>
-<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="drives.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li></ul>
+<li><img alt="Ticket Tumbler" height="25" src="img/Ticket_Planter.png" width="25"/>1 <a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Tumbler</span></a></li>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
+<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a></li>
+<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li></ul>
 </td></tr>
 <tr>
 <td>21
@@ -253,7 +253,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>21 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>12 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>3 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloons</span></a></li>
-<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="drives.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li>
+<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li>
 <li><img alt="Smooth Dice" height="25" src="img/Smooth_Dice.png" width="25"/>1 <a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a></li>
 <li><img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>300 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a></li></ul>
 </td></tr>
@@ -264,9 +264,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>22 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>13 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
 <li><img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>1 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Pass</span></a></li>
-<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>4 <a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li></ul>
+<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>4 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li></ul>
 </td></tr>
 <tr>
 <td>23
@@ -275,9 +275,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>23 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>13 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>2 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloons</span></a></li>
-<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="drives.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li>
-<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>25 <a href="whirligig.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
-<li><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a></li></ul>
+<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li>
+<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>25 <a href="pinwheel.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
+<li><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a></li></ul>
 </td></tr>
 <tr>
 <td>24
@@ -286,9 +286,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>24 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>14 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a></li>
+<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a></li>
 <li><img alt="Honeysuckle" height="25" src="img/Honeysuckle.png" width="25"/>40 <a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a></li>
-<li><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a></li></ul>
+<li><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a></li></ul>
 </td></tr>
 <tr>
 <td><b>25</b>
@@ -296,10 +296,10 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <td>
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>25 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>14 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
-<li><img alt="Gift Box" height="25" src="img/Present.png" width="25"/>1 <a href="present.html"><span class="color-template color-template-present color-template-background-clip">Gift Box</span></a></li>
+<li><img alt="Gift Box" height="25" src="img/Present.png" width="25"/>1 <a href="gift-box.html"><span class="color-template color-template-present color-template-background-clip">Gift Box</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
-<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li></ul>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li></ul>
 </td></tr>
 <tr>
 <td>26
@@ -308,9 +308,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>26 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>15 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>3 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloons</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
-<li><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>5 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a></li>
-<li><img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>1 <a href="purple-potion.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jam</span></a></li></ul>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
+<li><img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>5 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a></li>
+<li><img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>1 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jam</span></a></li></ul>
 </td></tr>
 <tr>
 <td>27
@@ -319,9 +319,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>27 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>15 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>1 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloon</span></a></li>
-<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="drives.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li>
-<li><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a></li>
-<li><img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>5 <a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a></li></ul>
+<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li>
+<li><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a></li>
+<li><img alt="Hard Resin" height="25" src="img/Hard_Wax.png" width="25"/>5 <a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a></li></ul>
 </td></tr>
 <tr>
 <td>28
@@ -330,9 +330,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>28 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>16 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a></li>
+<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a></li>
 <li><img alt="Honeysuckle" height="25" src="img/Honeysuckle.png" width="25"/>25 <a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a></li>
-<li><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a></li></ul>
+<li><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>3 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a></li></ul>
 </td></tr>
 <tr>
 <td>29
@@ -341,8 +341,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>29 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>16 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
-<li><img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>1 <a href="purple-potion.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jam</span></a></li>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
+<li><img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>1 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jam</span></a></li>
 <li><img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>2 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a></li></ul>
 </td></tr>
 <tr>
@@ -352,9 +352,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>30 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>17 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
-<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li>
-<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li>
+<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
 </td></tr>
 <tr>
 <td>31
@@ -363,9 +363,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>31 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>17 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>2 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloons</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>1 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chip</span></a></li>
 <li><img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>500 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a></li>
-<li><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a></li></ul>
+<li><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a></li></ul>
 </td></tr>
 <tr>
 <td>32
@@ -374,9 +374,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>32 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>18 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>4 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloons</span></a></li>
-<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="drives.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li>
+<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>1 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chip</span></a></li>
 <li><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>500 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a></li>
-<li><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a></li>
+<li><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a></li>
 <li><img alt="Sticker" height="25" src="img/Sticker.png" width="25"/>1 <a href="sticker.html#Sticker_Index"><span class="color-template color-template-party-robo-bear-sticker color-template-background-clip">Party Robo Bear Sticker</span></a></li></ul>
 </td></tr>
 <tr>
@@ -386,9 +386,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>33 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>18 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a></li>
-<li><img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>5 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a></li>
-<li><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>15 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a></li></ul>
+<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>1 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chip</span></a></li>
+<li><img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>5 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a></li>
+<li><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>15 <a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a></li></ul>
 </td></tr>
 <tr>
 <td>34
@@ -397,9 +397,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>34 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>19 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Red Balloon" height="25" src="img/Red_Balloon.png" width="25"/>2 <a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloons</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>2 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a></li>
-<li><img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>100 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a></li>
-<li><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a></li></ul>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>2 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a></li>
+<li><img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>100 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a></li>
+<li><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a></li></ul>
 </td></tr>
 <tr>
 <td><b>35</b>
@@ -408,9 +408,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>35 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>19 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>2 <a href="drives.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a></li>
-<li><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a></li>
-<li><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a></li></ul>
+<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>2 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a></li>
+<li><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a></li>
+<li><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a></li></ul>
 </td></tr>
 <tr>
 <td>36
@@ -419,9 +419,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>36 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>20 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Pink Balloon" height="25" src="img/Pink_Balloon.png" width="25"/>5 <a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloons</span></a></li>
-<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>2 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
-<li><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>5 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a></li>
-<li><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a></li></ul>
+<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>2 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
+<li><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>5 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a></li>
+<li><img alt="Blessed Serum" height="25" src="img/Star_Jelly.png" width="25"/>3 <a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a></li></ul>
 </td></tr>
 <tr>
 <td>37
@@ -430,9 +430,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>37 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>20 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>2 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a></li>
-<li><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a></li>
-<li><img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>1 <a href="purple-potion.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jam</span></a></li></ul>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>2 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a></li>
+<li><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a></li>
+<li><img alt="Purple Jam" height="25" src="img/Purple_Potion.png" width="25"/>1 <a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jam</span></a></li></ul>
 </td></tr>
 <tr>
 <td>38
@@ -441,7 +441,7 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>38 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>21 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>2 <a href="drives.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a></li>
+<li><img alt="Blue Chip" height="25" src="img/Blue_Drive.png" width="25"/>2 <a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a></li>
 <li><img alt="Smooth Dice" height="25" src="img/Smooth_Dice.png" width="25"/>3 <a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a></li>
 <li><img alt="Honeysuckle" height="25" src="img/Honeysuckle.png" width="25"/>200 <a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a></li></ul>
 </td></tr>
@@ -452,9 +452,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>39 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>21 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="White Balloon" height="25" src="img/White_Balloon.png" width="25"/>1 <a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloon</span></a></li>
-<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>2 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
-<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>25 <a href="whirligig.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
-<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
+<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>2 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
+<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>25 <a href="pinwheel.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
+<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
 </td></tr>
 <tr>
 <td><b>40</b>
@@ -463,9 +463,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>40 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>22 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
-<li><img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a></li>
-<li><img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>1 <a href="festive-planter.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Garden</span></a></li></ul>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Mutation Sweet" height="25" src="img/Atomic_Treat.png" width="25"/>1 <a href="mutation-sweet.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a></li>
+<li><img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>1 <a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Garden</span></a></li></ul>
 </td></tr>
 <tr>
 <td>41
@@ -474,9 +474,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>41 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>22 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>3 <a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a></li>
+<li><img alt="Red Chip" height="25" src="img/Red_Drive.png" width="25"/>3 <a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a></li>
 <li><img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>500 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a></li>
-<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li></ul>
+<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>5 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li></ul>
 </td></tr>
 <tr>
 <td>42
@@ -485,9 +485,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>42 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>23 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>3 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
-<li><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a></li>
-<li><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a></li></ul>
+<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>3 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
+<li><img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>1 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resin</span></a></li>
+<li><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>5 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a></li></ul>
 </td></tr>
 <tr>
 <td>43
@@ -496,8 +496,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>43 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>23 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>3 <a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
-<li><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a></li>
+<li><img alt="White Chip" height="25" src="img/White_Drive.png" width="25"/>3 <a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a></li>
+<li><img alt="Corrosive Resin" height="25" src="img/Caustic_Wax.png" width="25"/>1 <a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resin</span></a></li>
 <li><img alt="Robo Pass" height="25" src="img/Robo_Pass.png" width="25"/>3 <a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a></li></ul>
 </td></tr>
 <tr>
@@ -507,9 +507,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>44 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>24 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
-<li><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>4 <a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a></li>
-<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>4 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a></li>
+<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
 </td></tr>
 <tr>
 <td><b>45</b>
@@ -518,8 +518,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>45 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>24 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
-<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>10 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a></li>
 <li><img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>1 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentine</span></a></li></ul>
 </td></tr>
 <tr>
@@ -529,9 +529,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>46 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>25 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
-<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>25 <a href="whirligig.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
-<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Pinwheel" height="25" src="img/Whirligig.png" width="25"/>25 <a href="pinwheel.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a></li>
+<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
 </td></tr>
 <tr>
 <td>47
@@ -540,9 +540,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>47 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>25 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
 <li><img alt="Loaded Dice" height="25" src="img/Loaded_Dice.png" width="25"/>3 <a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a></li>
-<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
+<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
 </td></tr>
 <tr>
 <td>48
@@ -551,9 +551,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>48 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>26 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
 <li><img alt="Loaded Dice" height="25" src="img/Loaded_Dice.png" width="25"/>3 <a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a></li>
-<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
+<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
 </td></tr>
 <tr>
 <td>49
@@ -562,9 +562,9 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>49 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>26 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
-<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>10 <a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li>
-<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>10 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a></li>
+<li><img alt="Mega Smoothie" height="25" src="img/Super_Smoothie.png" width="25"/>1 <a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a></li></ul>
 </td></tr>
 <tr>
 <td><b>50</b>
@@ -573,8 +573,8 @@ Each rank completed for the first time rewards the player with an amount of [Tic
 <ul><li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>50 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
 <li><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>27 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a></li>
 <li><img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a></li>
-<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
-<li><img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>1 <a href="festive-planter.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Garden</span></a></li>
+<li><img alt="Glitched Chip" height="25" src="img/Glitched_Drive.png" width="25"/>1 <a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chip</span></a></li>
+<li><img alt="Gingerbread Garden" height="25" src="img/Festive_Planter.png" width="25"/>1 <a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Gingerbread Garden</span></a></li>
 <li><img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>1 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentine</span></a></li></ul>
 </td></tr></tbody></table>
 
@@ -598,21 +598,21 @@ One of the following:
 
 <table class="article-table">
 <tbody><tr>
-<td><img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/><a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/><img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/><img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/><a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/><img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/><a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a><br/><img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/><a href="jelly-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/><img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/><img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/><a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Passes</span></a><br/><img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a><br/><img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/><img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/><a href="drives.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a><br/><img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/><a href="drives.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a><br/><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/><a href="drives.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a><br/><img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/><img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-wax.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a> (Uncommon)<br/><img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a> (Uncommon)<br/><img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Rare)<br/><img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Rare)<br/><img alt="Stinger" height="35" src="img/Stinger.png" width="35"/><a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a> (Rare)<br/><img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a> (Rare)<br/><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Rare)<br/><img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a> (Very Rare)<br/><img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/><a href="drives.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chips</span></a> (Very Rare)<br/><img alt="Ticket Tumbler" height="35" src="img/Ticket_Planter.png" width="35"/><a href="ticket-planter.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planters</span></a> (Very Rare)<br/><img alt="Purple Jam" height="35" src="img/Purple_Potion.png" width="35"/><a href="purple-potion.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a> (Very Rare)<br/><img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/><a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a> (Extremely Rare)<br/><img alt="Corrosive Resin" height="35" src="img/Caustic_Wax.png" width="35"/><a href="caustic-wax.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a> (Extremely Rare)<br/><img alt="Mega Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/><a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a> (Extremely Rare)<br/><img alt="Mutation Sweet" height="35" src="img/Atomic_Treat.png" width="35"/><a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweets</span></a> (Extremely Rare)<br/><img alt="Gingerbread Garden" height="35" src="img/Festive_Planter.png" width="35"/><a href="festive-planter.html"><span class="color-template color-template-festive-planter color-template-background-clip">Festive Planters</span></a> (Exceptionally Rare)<br/><img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/><a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentine</span></a> (Exceptionally Rare)
+<td><img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/><a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/><img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/><a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/><img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/><a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a><br/><img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/><a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a><br/><img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/><a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/><img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/><img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/><a href="ant-pass.html"><span class="color-template color-template-ant-pass color-template-background-clip">Ant Passes</span></a><br/><img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a><br/><img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/><img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/><a href="chips.html#Red_Drive"><span class="color-template color-template-red-drive color-template-background-clip">Red Chips</span></a><br/><img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/><a href="chips.html#Blue_Drive"><span class="color-template color-template-blue-drive color-template-background-clip">Blue Chips</span></a><br/><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/><a href="chips.html#White_Drive"><span class="color-template color-template-white-drive color-template-background-clip">White Chips</span></a><br/><img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/><img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/><a href="hard-resin.html"><span class="color-template color-template-hard-wax">Hard Resins</span></a> (Uncommon)<br/><img alt="Field Dice" height="35" src="img/Field_Dice.png" width="35"/><a href="field-dice.html"><span class="color-template color-template-field-dice color-template-background-clip">Field Dice</span></a> (Uncommon)<br/><img alt="Smooth Dice" height="35" src="img/Smooth_Dice.png" width="35"/><a href="smooth-dice.html"><span class="color-template color-template-smooth-dice color-template-background-clip">Smooth Dice</span></a> (Rare)<br/><img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a> (Rare)<br/><img alt="Stinger" height="35" src="img/Stinger.png" width="35"/><a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a> (Rare)<br/><img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/><a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a> (Rare)<br/><img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a> (Rare)<br/><img alt="Loaded Dice" height="35" src="img/Loaded_Dice.png" width="35"/><a href="loaded-dice.html"><span class="color-template color-template-loaded-dice color-template-background-clip">Loaded Dice</span></a> (Very Rare)<br/><img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/><a href="chips.html#Glitched_Drive"><span class="color-template color-template-glitched-drive color-template-background-clip">Glitched Chips</span></a> (Very Rare)<br/><img alt="Ticket Tumbler" height="35" src="img/Ticket_Planter.png" width="35"/><a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planters</span></a> (Very Rare)<br/><img alt="Purple Jam" height="35" src="img/Purple_Potion.png" width="35"/><a href="purple-jam.html"><span class="color-template color-template-purple-potion color-template-background-clip">Purple Jams</span></a> (Very Rare)<br/><img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/><a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a> (Extremely Rare)<br/><img alt="Corrosive Resin" height="35" src="img/Caustic_Wax.png" width="35"/><a href="corrosive-resin.html"><span class="color-template color-template-caustic-wax">Corrosive Resins</span></a> (Extremely Rare)<br/><img alt="Mega Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/><a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothies</span></a> (Extremely Rare)<br/><img alt="Mutation Sweet" height="35" src="img/Atomic_Treat.png" width="35"/><a href="mutation-sweet.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweets</span></a> (Extremely Rare)<br/><img alt="Gingerbread Garden" height="35" src="img/Festive_Planter.png" width="35"/><a href="gingerbread-garden.html"><span class="color-template color-template-festive-planter color-template-background-clip">Festive Planters</span></a> (Exceptionally Rare)<br/><img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/><a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentine</span></a> (Exceptionally Rare)
 </td></tr></tbody></table>
 
 ### Mob Drops
 
 <table class="article-table">
 <tbody><tr>
-<td><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> (Guaranteed)<br/><img alt="Robo Party Blessing" height="35" src="img/Robo_Party_Blessing.png" width="35"/><a href="buffs-debuffs.html#From_Other"><span class="color-template color-template-robo-party-blessing color-template-background-clip">Robo Party Blessing</span></a><br/><img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/><img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/><a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a><br/><img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/><img alt="Pink Balloon" height="35" src="img/Pink_Balloon.png" width="35"/><a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloons</span></a> (Uncommon)<br/><img alt="Red Balloon" height="35" src="img/Red_Balloon.png" width="35"/><a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloons</span></a> (Very Rare)<br/><img alt="White Balloon" height="35" src="img/White_Balloon.png" width="35"/><a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloons</span></a> (Extremely Rare)<br/><img alt="Black Balloon" height="35" src="img/Black_Balloon.png" width="35"/><a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloons</span></a> (Exceptionally Rare)<br/><img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a><br/><img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/><a href="whirligig.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a><br/><img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/><a href="jelly-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/><img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/><a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/><img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/><img alt="Ticket Tumbler" height="35" src="img/Ticket_Planter.png" width="35"/><a href="ticket-planter.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planters</span></a><br/><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Eggs</span></a> (Extremely Rare)<br/><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Star Eggs</span></a> (Exceptionally Rare)
+<td><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> (Guaranteed)<br/><img alt="Robo Party Blessing" height="35" src="img/Robo_Party_Blessing.png" width="35"/><a href="buffs-debuffs.html#From_Other"><span class="color-template color-template-robo-party-blessing color-template-background-clip">Robo Party Blessing</span></a><br/><img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/><img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/><a href="honeysuckle.html"><span class="color-template color-template-honeysuckle color-template-background-clip">Honeysuckles</span></a><br/><img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/><a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/><img alt="Pink Balloon" height="35" src="img/Pink_Balloon.png" width="35"/><a href="pink-balloon.html"><span class="color-template color-template-pink-balloon color-template-background-clip">Pink Balloons</span></a> (Uncommon)<br/><img alt="Red Balloon" height="35" src="img/Red_Balloon.png" width="35"/><a href="red-balloon.html"><span class="color-template color-template-red-balloon color-template-background-clip">Red Balloons</span></a> (Very Rare)<br/><img alt="White Balloon" height="35" src="img/White_Balloon.png" width="35"/><a href="white-balloon.html"><span class="color-template color-template-white-balloon color-template-background-clip">White Balloons</span></a> (Extremely Rare)<br/><img alt="Black Balloon" height="35" src="img/Black_Balloon.png" width="35"/><a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloons</span></a> (Exceptionally Rare)<br/><img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Passes</span></a><br/><img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/><a href="pinwheel.html"><span class="color-template color-template-whirligig color-template-background-clip">Pinwheels</span></a><br/><img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/><a href="candy-beans.html"><span class="color-template color-template-jelly-beans color-template-background-clip">Candy Beans</span></a><br/><img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/><a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/><img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/><a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/><img alt="Ticket Tumbler" height="35" src="img/Ticket_Planter.png" width="35"/><a href="ticket-tumbler.html"><span class="color-template color-template-ticket-planter color-template-background-clip">Ticket Planters</span></a><br/><img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Eggs</span></a> (Extremely Rare)<br/><img alt="Blessed Egg" height="35" src="img/Star_Egg.png" width="35"/><a href="egg.html#Star_Egg"><span class="color-template color-template-star-egg color-template-background-clip">Star Eggs</span></a> (Exceptionally Rare)
 </td></tr></tbody></table>
 
 ## Strategies for Robo Parties
 
 * Using [Stingers](stinger.md) will give x1.5 attack to your bees for 30 seconds. This can be very useful when killing high-level mobs like Party Cogturrets or Party Mega Mechsquitoes.
 * If the amount of mobs are too overwhelming, use [Star Blade](passive-abilities.md#Star_Saw) (if you have it). Star Blade circles around you for 30 seconds after activation, and while it's difficult to hit Party Mechsquitoes and Party Mega Mechsquitoes (owing to their flying hitboxes), Party Cogmowers and Party Cogturrets can easily be hit with it, allowing you to quickly take down these threats if the Bees are preoccupied with Party Mechsquitoes and Party Mega Mechsquitoes.
-* [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control, especially since most mobs often come in pairs or packs (other than Party Mega Mechsquitos). Cyber Bee can also stun many mobs at once and allow them to take extra damage via Overload.
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since most mobs often come in pairs or packs (other than Party Mega Mechsquitos). Cyber Bee can also stun many mobs at once and allow them to take extra damage via Overload.
 * Party Cogturrets will always shoot straight at where they are facing so you can avoid their attacks simply by not being in front of them.
 * Party Cogmowers don't aim for the player, allowing players to easily sidestep them.
 * Stand near the Party Mobs, this will allow your bees to lock on to the Party Mobs and quickly deal damage.
@@ -631,9 +631,9 @@ Chicken is able to manipulate the function of the Robo Party event to activate i
 * The number on the Party Cake changes based on the game's nearest anniversary relative to its release.
 * The Party Bugapult is the only Party Robot without a party hat.
 * It is not possible to have 2 Robo Parties happening at the same time.
-* The Robo Party Blessing Icon is similar to Blessed [Jester Bee's](buoyant-bee.md) Balloon Bash ability token.
+* The Robo Party Blessing Icon is similar to Blessed [Jester Bee's](jester-bee.md) Balloon Bash ability token.
   * Coincidentally, the Party Hat spawned upon the ability being activated is similar to the one most of the Party Mobs wear.
-* Every Party Mob behaves similar to [Golden Cogmowers](golden-cogmower.md), spawning in random/specific fields, rather than either swarming the player or spawning in the field they're currently in.
+* Every Party Mob behaves similar to [Golden Cogmowers](golden-cogbeetle.md), spawning in random/specific fields, rather than either swarming the player or spawning in the field they're currently in.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -647,17 +647,17 @@ Chicken is able to manipulate the function of the Robo Party event to activate i
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="starter-bee-gate.html">Starter Bee Gate</a> • <a href="valor-bee-gate.html">Valor Bee Gate</a> • <a href="nectar-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lionel-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="gale-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <a href="treat-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-serum-dispenser.html">Royal Serum Dispenser</a> • <a href="sweet-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-jam-dispenser.html">Blue Jam Dispenser</a> • <a href="red-jam-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="taffy-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -672,10 +672,10 @@ Chicken is able to manipulate the function of the Robo Party event to activate i
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="spiked-bee-claimer.html">Spiked Bee Claimer</a> • <a href="jelly-bee-claimer.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <strong class="mw-selflink selflink">Robo Party Cake</strong> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <strong class="mw-selflink selflink">Robo Party Cake</strong> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

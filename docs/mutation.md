@@ -17,13 +17,13 @@ Datamined information: The probabilty of getting a certain mutation, and the pro
 
 **Mutations** are a [mechanic](mechanics.md) that buffs the [stats](stats.md) of certain [bees](bees.md) in the player's [hive](hive.md). Mutated bees have a different colored [level](bond.md) number in their [hive slot](hive-slot.md) and on their wings than the standard white, respective to what stat it's mutated with. A mutated bee can become temporarily [radioactive](radiation.md), and the radiation can spread to neighboring bees in the hive.
 
-Every time the player feeds a bee a [sourberry](bitterberry.md), it has a 0.1% chance to get a random mutation. [Royal Serums](royal-jelly.md) and [Blessed Serums](royal-jelly.md#Star_Jelly) has a 0.02% chance of turning a bee into a mutated bee. [Atomic sweets](atomic-treat.md) guarantee a mutation when fed to a bee, regardless of whether it is radioactive or not.
+Every time the player feeds a bee a [sourberry](sourberry.md), it has a 0.1% chance to get a random mutation. [Royal Serums](royal-serum.md) and [Blessed Serums](royal-serum.md#Star_Jelly) has a 0.02% chance of turning a bee into a mutated bee. [Atomic sweets](mutation-sweet.md) guarantee a mutation when fed to a bee, regardless of whether it is radioactive or not.
 
 If the bee is radioactive:
 
 * The chance of a mutation when using a sourberry is increased to 1%,
 * The chance of a mutation when using a royal serum or blessed serum is increased to 1%,
-* Using many special sweets ([sunflower seeds](sunflower-seed.md), [strawberries](strawberry.md), [blueberries](blueberry.md), [pineapples](pineapple.md), [moon cakes](moon-charm.md)) have a 0.004% chance to mutate the bee. This is regardless of whether the bee likes the sweet or not.
+* Using many special sweets ([sunflower seeds](sunflower-seed.md), [strawberries](strawberry.md), [blueberries](blueberry.md), [pineapples](pineapple.md), [moon cakes](moon-cake.md)) have a 0.004% chance to mutate the bee. This is regardless of whether the bee likes the sweet or not.
 
 Note that using a royal serum or an egg on a mutated bee will almost certainly make the bee lose its mutation, just like blessed bees losing their blessed status.
 
@@ -4699,10 +4699,10 @@ Show/hide tables
 ## Trivia
 
 * It is possible to obtain mutations that are almost entirely useless to certain bees. These include:
-  * An Attack Mutation on [Newborn Bee](baby-bee.md), since it is unable to attack.
+  * An Attack Mutation on [Newborn Bee](newborn-bee.md), since it is unable to attack.
     * While Attack mutations do not allow Newborn Bee to attack, it will still add to the player's total attack, which can buff [Star Blade](passive-abilities.md#Star_Saw).
-  * A Bee Ability Rate mutation on an ungifted [Starter Bee](basic-bee.md) or [Valor Bee](brave-bee.md) without a [Beequip](beequip.md) adding an ability, both of which lack abilities.
-  * An Energy mutation on a [Electron Bee](photon-bee.md) or [Drowsy Bee](exhausted-bee.md), as both bees have infinite energy.
+  * A Bee Ability Rate mutation on an ungifted [Starter Bee](starter-bee.md) or [Valor Bee](valor-bee.md) without a [Beequip](beequip.md) adding an ability, both of which lack abilities.
+  * An Energy mutation on a [Electron Bee](electron-bee.md) or [Drowsy Bee](drowsy-bee.md), as both bees have infinite energy.
     * However, this still increases the amount of nectar the two bees can sip from a Planter.
 * The [Beesmas Tree Hat](beesmas-tree-hat.md) Beequip requires a bee to have a mutation to be equipped, making any mutation potentially useful for any bee.
 * The [Bubble Light](bubble-light.md) Beequip requires a bee to have an Energy mutation to be equipped.

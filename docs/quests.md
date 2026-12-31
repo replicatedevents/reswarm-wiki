@@ -9,11 +9,11 @@ tags: ["Mechanics"]
 
 
 
-**Quests** are a major [mechanic](mechanics.md) in Re://:Swarm. It allows the player to do tasks in order to receive various rewards that allow them to progress further into the game. Quests are not necessary for progression, but are highly recommended. There are a few exceptions, such as [Professor Buck](science-bear.md)'s [Translator](science-bear.md#Translator_Quest_List_(15)) questline, and [Mrs. Petalita](spirit-bear.md)'s questline, which are required to complete to progress.
+**Quests** are a major [mechanic](mechanics.md) in Re://:Swarm. It allows the player to do tasks in order to receive various rewards that allow them to progress further into the game. Quests are not necessary for progression, but are highly recommended. There are a few exceptions, such as [Professor Buck](professor-buck.md)'s [Translator](professor-buck.md#Translator_Quest_List_(15)) questline, and [Mrs. Petalita](mrs-petalita.md)'s questline, which are required to complete to progress.
 
-Quests can be obtained and turned in through conversing with various [quest givers](quest-givers.md). As of now, 8 active quest bears, 3 quest bees, [Chicken](onett.md), and 1 [machine](sticker-seeker-quest-machine.md) can give out quests. Traveling bears and other various creatures also give quests but were only available for a limited time in the game.
+Quests can be obtained and turned in through conversing with various [quest givers](quest-givers.md). As of now, 8 active quest bears, 3 quest bees, [Chicken](chicken.md), and 1 [machine](sticker-seeker-quest-machine.md) can give out quests. Traveling bears and other various creatures also give quests but were only available for a limited time in the game.
 
-Quests have many different types of requirements, such as collecting various amounts of [pollen](pollen.md) from [fields](fields.md), [ability tokens](ability-tokens.md), [goo](goo.md), [sweet](treats.md) tokens, defeating [mobs](mobs.md), crafting [items](items.md), obtaining [badges](badges.md), finding [Stickers](sticker.md), and discovering [bee](bees.md) types.
+Quests have many different types of requirements, such as collecting various amounts of [pollen](pollen.md) from [fields](fields.md), [ability tokens](ability-tokens.md), [goo](goo.md), [sweet](sweets.md) tokens, defeating [mobs](mobs.md), crafting [items](items.md), obtaining [badges](badges.md), finding [Stickers](sticker.md), and discovering [bee](bees.md) types.
 
 
 ## Quest Bears
@@ -24,7 +24,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 
 <img align="right" alt="Honey Bear" src="img/Black_Bear.png" width="150"/>
 
-[Honey Bear](black-bear.md) is likely the first quest-giver the player will encounter when they start the game. His quests completely consist of collecting pollen. He is located to the right of the hives and in front of the [Red Cannon](red-cannon.md).
+[Honey Bear](honey-bear.md) is likely the first quest-giver the player will encounter when they start the game. His quests completely consist of collecting pollen. He is located to the right of the hives and in front of the [Red Cannon](red-cannon.md).
 
 ### Quests to Silver Egg (6)
 
@@ -219,7 +219,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 <ul><li>Collect 100,000 Pollen.</li></ul>
 </td>
 <td>50,000 Honey<br/>
-<p>1x <a href="royal-jelly.html">Royal Serum</a>
+<p>1x <a href="royal-serum.html">Royal Serum</a>
 </p>
 </td></tr>
 <tr>
@@ -402,7 +402,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 <td>5x <a href="ticket.html">Ticket</a><br/>
 <p>1x <a href="field-dice.html">Field Dice</a><br/>
 650,000 <a href="honey.html">Honey</a><br/>
-1x <a href="royal-jelly.html">Royal Serum</a>
+1x <a href="royal-serum.html">Royal Serum</a>
 </p>
 </td></tr>
 <tr>
@@ -457,7 +457,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 <ul><li>Collect 1,000,000 Pollen from the <a href="stump-field.html">Stump Field</a>.</li></ul>
 </td>
 <td>10x Ticket<br/>
-<p>30x <a href="gumdrops.html">Fruit Drops</a><br/>
+<p>30x <a href="fruit-drops.html">Fruit Drops</a><br/>
 825,000 Honey<br/>
 1x Royal Serum
 </p>
@@ -514,7 +514,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 <ul><li>Collect 6,000,000 Pollen.</li></ul>
 </td>
 <td>5x Ticket<br/>
-<p>5x <a href="micro-converter.html">Pocket Converter</a><br/>
+<p>5x <a href="pocket-converter.html">Pocket Converter</a><br/>
 1,150,000 Honey<br/>
 1x Royal Serum
 </p>
@@ -578,7 +578,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 <li>Collect 5,000,000 Pollen from the Bamboo Field.</li></ul>
 </td>
 <td>5x Ticket<br/>
-<p>1x <a href="blue-extract.html">Blue Jam</a><br/>
+<p>1x <a href="blue-jam.html">Blue Jam</a><br/>
 2,500,000 Honey<br/>
 1x Royal Serum
 </p>
@@ -592,8 +592,8 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 <li>Collect 1,500,000 Pollen from the Stump Field.</li></ul>
 </td>
 <td>5x Ticket<br/>
-<p>100x <a href="treat.html">Sweet</a><br/>
-1x <a href="red-extract.html">Red Jam</a><br/>
+<p>100x <a href="sweet.html">Sweet</a><br/>
+1x <a href="red-jam.html">Red Jam</a><br/>
 2,800,000 Honey<br/>
 2x Royal Serum
 </p>
@@ -634,7 +634,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 </td>
 <td>5x Ticket<br/>
 <p>400x Sweet<br/>
-1x <a href="glitter.html">Moon Dust</a><br/>
+1x <a href="moon-dust.html">Moon Dust</a><br/>
 4,000,000 Honey<br/>
 2x Royal Serum
 </p>
@@ -776,7 +776,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 <td>5x Ticket<br/>
 <p>4,000x Sweet<br/>
 25x Fruit Drops<br/>
-25x <a href="bitterberry.html">Sourberry</a><br/>
+25x <a href="sourberry.html">Sourberry</a><br/>
 30,000,000 Honey<br/>
 8x Royal Serum
 </p>
@@ -1036,7 +1036,7 @@ Quest Bears are quest givers that have an appearance of a bear. They are the mos
 
 ### Repeatable Quests (New)
 
-After completing his Mythic Egg questline, Honey Bear will randomly assign quests that can be completed indefinitely, similar to [Chef Penny](polar-bear.md) and [Ted](brown-bear.md). The rewards below are guaranteed, but sometimes, Honey Bear may give additional rewards. The player can only get 1 quest per hour.
+After completing his Mythic Egg questline, Honey Bear will randomly assign quests that can be completed indefinitely, similar to [Chef Penny](chef-penny.md) and [Ted](ted.md). The rewards below are guaranteed, but sometimes, Honey Bear may give additional rewards. The player can only get 1 quest per hour.
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -1278,7 +1278,7 @@ This was removed from the game.
 
 ### Repeatable Quests (Old)
 
-After completing his 20 blessed serum quests, Honey Bear would randomly assign quests that can be completed indefinitely, similar to [Chef Penny](polar-bear.md) and [Ted](brown-bear.md). The rewards below are guaranteed, but Honey Bear may also give other rewards. The player can only get 1 quest per hour.
+After completing his 20 blessed serum quests, Honey Bear would randomly assign quests that can be completed indefinitely, similar to [Chef Penny](chef-penny.md) and [Ted](ted.md). The rewards below are guaranteed, but Honey Bear may also give other rewards. The player can only get 1 quest per hour.
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -1480,7 +1480,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 
 <img align="right" alt="Miss Buttercup" src="img/bears/Mother_Bear.png" width="150"/>
 
-[Miss Buttercup](mother-bear.md) is the second quest-giver available in the game. Her quests consist of raising bees to levels and feeding [sweets](treats.md) to bees. She is located to the right of the [Sweet Shop](treat-shop.md).
+[Miss Buttercup](miss-buttercup.md) is the second quest-giver available in the game. Her quests consist of raising bees to levels and feeding [sweets](sweets.md) to bees. She is located to the right of the [Sweet Shop](sweet-shop.md).
 
 ### Quests (14)
 
@@ -1497,7 +1497,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 </td>
 <td>
 <ul><li>Raise a Bee to Level 2.</li>
-<li>Feed 1 <a href="treats.html">Sweet</a> to your Bees.</li></ul>
+<li>Feed 1 <a href="sweets.html">Sweet</a> to your Bees.</li></ul>
 </td>
 <td>1x Sweet (when quest accepted)<br/>
 <p>250 <a href="honey.html">Honey</a><br/>
@@ -1511,7 +1511,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 <td>
 <ul><li>Raise a Bee to Level 3.</li>
 <li>Raise 2 Bees to Level 2.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li></ul>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li></ul>
 </td>
 <td>1,000 Honey<br/>
 <p>3x Sweet<br/>
@@ -1523,7 +1523,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 </td>
 <td>
 <ul><li>Raise 3 Bees to Level 3.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>1 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seed</span></a> to your Bees.</li></ul>
 </td>
 <td>2,000 Honey<br/>
@@ -1536,10 +1536,10 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 </td>
 <td>
 <ul><li>Raise 3 Bees to Level 4.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>15 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>15 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Use 1 Royal Serum.</li></ul>
 </td>
-<td>1x <a href="royal-jelly.html">Royal Serum</a> (when quest accepted)<br/>
+<td>1x <a href="royal-serum.html">Royal Serum</a> (when quest accepted)<br/>
 <p>5,000 Honey<br/>
 5x Sweet<br/>
 2x Ticket
@@ -1551,7 +1551,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 <td>
 <ul><li>Raise a Bee to Level 5.</li>
 <li>Raise 5 Bees to Level 4.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>20 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>20 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Feed <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>5 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to your Bees.</li></ul>
 </td>
 <td>10,000 Honey<br/>
@@ -1564,7 +1564,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 </td>
 <td>
 <ul><li>Raise 3 Bees to Level 5.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>30 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>30 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>10 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees.</li></ul>
 </td>
 <td>20,000 Honey<br/>
@@ -1578,7 +1578,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 <td>
 <ul><li>Raise a Bee to Level 6.</li>
 <li>Raise 5 Bees to Level 5.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>50 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>50 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Use 3 Royal Serums.</li></ul>
 </td>
 <td>50,000 Honey<br/>
@@ -1591,7 +1591,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 </td>
 <td>
 <ul><li>Raise 6 Bees to Level 6.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>25 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees.</li></ul>
 </td>
 <td>100,000 Honey<br/>
@@ -1607,7 +1607,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 <ul><li>Raise a Bee to Level 7.</li>
 <li>Raise 8 Bees to Level 6.</li>
 <li>Raise 12 Bees to Level 5.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>250 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>250 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>25 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li></ul>
 </td>
 <td>250,000 Honey<br/>
@@ -1621,7 +1621,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 </td>
 <td>
 <ul><li>Raise 7 Bees to Level 7.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>500 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>500 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>25 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees.</li>
 <li>Feed <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>25 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to your Bees.</li></ul>
 </td>
@@ -1639,7 +1639,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 <ul><li>Raise 3 Bees to Level 8.</li>
 <li>Raise 9 Bees to Level 7.</li>
 <li>Raise 15 Bees to Level 6.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>1,000 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>1,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>30 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees.</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>30 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li>
 <li>Feed <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>30 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to your Bees.</li>
@@ -1656,9 +1656,9 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 </td>
 <td>
 <ul><li>Raise 8 Bees to Level 8</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>2,500 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>2,500 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees</li>
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>100 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees</li>
-<li>Use <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>8 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a></li></ul>
+<li>Use <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>8 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a></li></ul>
 </td>
 <td>2,500,000 Honey<br/>
 <p>250x Sweet<br/>
@@ -1671,7 +1671,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 </td>
 <td>
 <ul><li>Raise 3 Bees to Level 9</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees</li>
 <li>Feed <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>200 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to your Bees</li></ul>
 </td>
 <td>5,000,000 Honey<br/>
@@ -1687,13 +1687,13 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 <ul><li>Raise a Bee to Level 10.</li>
 <li>Raise 5 Bees to Level 9.</li>
 <li>Raise 15 Bees to Level 8.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10,000 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>250 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees.</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>250 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li>
 <li>Feed <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>250 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to your Bees.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>250 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees.</li></ul>
 </td>
-<td>1x <a href="star-treat.html">Blessing Sweet</a><br/>
+<td>1x <a href="blessing-sweet.html">Blessing Sweet</a><br/>
 <p>10,000,000 Honey<br/>
 2,500x Sweet<br/>
 10x Ticket<br/>
@@ -1707,7 +1707,7 @@ After completing his 20 blessed serum quests, Honey Bear would randomly assign q
 
 ## Quests
 
-Ted is an infinite quest giver. His quests scale up in difficulty the more you complete, with the reward also getting bigger the more difficult it gets. Each quest always rewards a [ticket](ticket.md), [royal serum](royal-jelly.md), and increasing amounts of honey, depending on the current difficulty of the current quest. Certain thresholds may reward other items as well.
+Ted is an infinite quest giver. His quests scale up in difficulty the more you complete, with the reward also getting bigger the more difficult it gets. Each quest always rewards a [ticket](ticket.md), [royal serum](royal-serum.md), and increasing amounts of honey, depending on the current difficulty of the current quest. Certain thresholds may reward other items as well.
 
 ### Scaling (<1000 quests)
 
@@ -2028,7 +2028,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 
 <img align="right" alt="Bambo" src="img/Panda_Bear.png" width="150"/>
 
-[Bambo](panda-bear.md) is the third quest-giver available in the game. His quests consist largely of defeating mobs and obtaining scores in the Ant Challenge. He is located behind the [Bamboo Field](bamboo-field.md) and to the left of the Global Top Battlers Leaderboard.
+[Bambo](bambo.md) is the third quest-giver available in the game. His quests consist largely of defeating mobs and obtaining scores in the Ant Challenge. He is located behind the [Bamboo Field](bamboo-field.md) and to the left of the Global Top Battlers Leaderboard.
 
 ### Silver Egg Quests (8)
 
@@ -2072,7 +2072,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 <ul><li>Defeat 1 <a href="spider.html">Spider</a>.</li></ul>
 </td>
 <td>1,000 Honey<br/>
-<p>1x <a href="royal-jelly.html">Royal Serum</a>
+<p>1x <a href="royal-serum.html">Royal Serum</a>
 </p>
 </td></tr>
 <tr>
@@ -2388,7 +2388,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 </td>
 <td>50,000,000 Honey<br/>
 <p>25x Ticket<br/>
-1x <a href="treats.html">Blessing Sweet</a>
+1x <a href="sweets.html">Blessing Sweet</a>
 </p>
 </td></tr></tbody></table>
 
@@ -2396,7 +2396,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 
 <img align="right" alt="Professor Buck" src="img/bears/Science_Bear.png" width="150"/>
 
-[Professor Buck](science-bear.md) is the fourth quest-giver in the game. His quests largely consist of pollen collection, defeating mobs, crafting materials, and collecting ability tokens. He is located behind the [Yellow Cannon](yellow-cannon.md).
+[Professor Buck](professor-buck.md) is the fourth quest-giver in the game. His quests largely consist of pollen collection, defeating mobs, crafting materials, and collecting ability tokens. He is located behind the [Yellow Cannon](yellow-cannon.md).
 
 ### Initial Quest List (16)
 
@@ -2752,7 +2752,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 <ul><li>Discover 26 Bee Types.</li>
 <li>Collect 77 <a href="sparkles.html">Sparkles</a> Tokens.</li>
 <li>Collect 7,777,777 Pollen from the Clover Field.</li>
-<li>Defeat 7 <a href="rogue-vicious-bee.html">Spiked Bees</a>.</li>
+<li>Defeat 7 <a href="rogue-spiked-bee.html">Spiked Bees</a>.</li>
 <li>Craft 7 Ingredients with the Blender.</li>
 <li>Use 7 Royal Serums.</li></ul>
 </td>
@@ -2867,9 +2867,9 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 <li>Collect 44,444,444 Pollen from the Cactus Field.</li>
 <li>Collect 44,444,444 Pollen from the Spider Field.</li>
 <li>Collect 444,444 Pollen from the Ant Field.</li>
-<li>Feed <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>44 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> to your Bees.</li>
+<li>Feed <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>44 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> to your Bees.</li>
 <li>Use 4 <a href="stinger.html">Stingers</a>.</li>
-<li>Use 1 <a href="enzymes.html">Catalyst</a>.</li>
+<li>Use 1 <a href="catalyst.html">Catalyst</a>.</li>
 <li>Use 1 Sunflower Oil.</li>
 <li>Collect 44 Rally Tokens.</li>
 <li>Defeat 44 Fire Ants.</li>
@@ -2950,7 +2950,7 @@ x3 Magic bean
 <li>Collect 4,096 Keen Eye Tokens.</li>
 <li>Collect 512 Crescendo Tokens.</li>
 <li>Collect 512 Fury Tokens.</li>
-<li>Feed <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>101 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> to your Bees.</li>
+<li>Feed <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>101 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> to your Bees.</li>
 <li>Use 10 Taffy.</li>
 <li>Use 10 Blue Jams.</li>
 <li>Use 10 Red Jams.</li>
@@ -2983,7 +2983,7 @@ x4 Taffy
 <li>Collect 10,101 Keen Eye Tokens.</li>
 <li>Collect 1,010 Crescendo Tokens.</li>
 <li>Collect 1,010 Fury Tokens.</li>
-<li>Feed <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>101 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> to your Bees.</li>
+<li>Feed <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>101 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> to your Bees.</li>
 <li>Use 10 Taffy.</li>
 <li>Use 10 Blue Jams.</li>
 <li>Use 10 Red Jams.</li>
@@ -3290,9 +3290,9 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <li>Collect <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>100 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> Tokens.</li></ul>
 </td>
 <td>25,000,000 Honey<br/>
-<p>1x <a href="glitter.html">Moon Dust</a><br/>
-1x <a href="micro-converter.html">Pocket Converter</a><br/>
-10x <a href="royal-jelly.html">Royal Serum</a>
+<p>1x <a href="moon-dust.html">Moon Dust</a><br/>
+1x <a href="pocket-converter.html">Pocket Converter</a><br/>
+10x <a href="royal-serum.html">Royal Serum</a>
 </p>
 </td></tr>
 <tr>
@@ -3305,10 +3305,10 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <li>Collect 2,000,000 Goo from Blue Flowers.</li>
 <li>Collect <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>100 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> Tokens.</li>
 <li>Collect 25 Rally Tokens.</li>
-<li>Donate 1 <a href="cloud-vial.html">Cloud Jar</a> to the <a href="wind-shrine.html">Wind Shrine</a>.</li></ul>
+<li>Donate 1 <a href="cloud-jar.html">Cloud Jar</a> to the <a href="wind-shrine.html">Wind Shrine</a>.</li></ul>
 </td>
 <td>35,000,000 Honey<br/>
-<p>5x <a href="moon-charm.html">Moon Cake</a><br/>
+<p>5x <a href="moon-cake.html">Moon Cake</a><br/>
 3x <a href="field-dice.html">Field Dice</a><br/>
 20x Royal Serum<br/>
 1x Moon Dust
@@ -3341,14 +3341,14 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <li>Collect 50,000,000 Pollen from the Bamboo Field.</li>
 <li>Collect 30,000,000 Pollen from the Spider Field.</li>
 <li>Collect 6,000,000 Goo.</li>
-<li>Collect <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>5 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a> Tokens.</li>
+<li>Collect <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>5 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a> Tokens.</li>
 <li>Collect 25 Tokens from <a href="sparkles.html">Sparkles</a>.</li>
 <li>Donate <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>150 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>45,000,000 Honey<br/>
 <p>1x Moon Dust<br/>
 15x Moon Cake<br/>
-5x <a href="jelly-beans.html">Candy Beans</a><br/>
+5x <a href="candy-beans.html">Candy Beans</a><br/>
 40x Royal Serum
 </p>
 </td></tr>
@@ -3369,7 +3369,7 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <p><br/>
 50,000,000 Honey<br/>
 1x Moon Dust<br/>
-1x <a href="royal-jelly.html#Royal_Jelly_Variants">Blessed Serum</a>
+1x <a href="royal-serum.html#Royal_Jelly_Variants">Blessed Serum</a>
 </p>
 </td></tr>
 <tr>
@@ -3383,7 +3383,7 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <li>Collect 10,000,000 Goo from Blue Flowers.</li>
 <li>Use 1 Wonder Beans.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>250 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees.</li>
-<li>Collect <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>25 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> Tokens.</li>
+<li>Collect <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>25 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> Tokens.</li>
 <li>Donate <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>250 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>1x Moon Dust<br/>
@@ -3405,8 +3405,8 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <li>Collect 3,000,000 Goo from the Dandelion Field.</li>
 <li>Collect 50 Rally Tokens.</li>
 <li>Collect 100 Tokens from Festive Gifts.</li>
-<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>300 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
-<li>Collect <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>10 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> Tokens.</li>
+<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>300 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
+<li>Collect <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>10 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> Tokens.</li>
 <li>Donate <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>300 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>1x Blessed Serum (Upon receiving quest)----
@@ -3430,7 +3430,7 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <li>Collect 25,000,000 Goo.</li>
 <li>Collect <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>200 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> Tokens.</li>
 <li>Collect 80 Tokens from Sparkles.</li>
-<li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>5 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>5 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
 <li>Match 10 Pairs in Memory Match Games.</li></ul>
 </td>
 <td>Play Memory Match (Upon receiving quest)
@@ -3463,11 +3463,11 @@ Mrs. Petalita is the seventh quest bear in the game. Her quests consist of polle
 <li>Collect 20,000,000 Pollen from the Stump Field.</li>
 <li>Collect 15,000,000 Goo from Red Flowers.</li>
 <li>Use 10 Field Dice.</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>500 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
-<li>Complete 1 <a href="polar-bear.html">Chef Penny</a> Quest.</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>500 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees.</li>
+<li>Complete 1 <a href="chef-penny.html">Chef Penny</a> Quest.</li>
 <li>Collect 200 Tokens from Sprouts.</li>
-<li>Donate <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>3 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>3 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>3 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>3 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>90,000,000 Honey<br/>
 <p>1x Moon Dust<br/>
@@ -3487,10 +3487,10 @@ x25 Moon Cakes<br/>
 <li>Collect 50,000,000 Pollen from the Clover Field.</li>
 <li>Collect 50,000,000 Pollen from the Sunflower Field.</li>
 <li>Collect 20,000,000 Goo from White Flowers.</li>
-<li>Collect 250 Tokens from <a href="wild-windy-bee.html">Wild Gale Bee</a>.</li>
+<li>Collect 250 Tokens from <a href="wild-gale-bee.html">Wild Gale Bee</a>.</li>
 <li>Share 100 Candy Bean Tokens.</li>
-<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>5 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>5 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>100,000,000 Honey<br/>
 <p>1x <a href="spirit-petal.html">Spirit Petal</a>
@@ -3541,7 +3541,7 @@ x25 Moon Cakes<br/>
 <li>Use 1 Wonder Beans.</li>
 <li>Collect 400 Tokens from Sprout.</li>
 <li>Share 50 Candy Bean Tokens.</li>
-<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>1x Wonder Bean (Upon receiving quest)----
 <p><br/>
@@ -3567,7 +3567,7 @@ x25 Moon Cakes<br/>
 <li>Use the <a href="moon-amulet-generator.html">Moon Amulet Generator</a> 1 Time.</li>
 <li>Use the Sprout Summoner 1 Time.</li>
 <li>Use the <a href="honeystorm.html">Honeystorm</a> 1 Time.</li>
-<li>Donate <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>10 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>10 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>Summon nighttime (upon receiving quest)----
 <p><br/>
@@ -3611,8 +3611,8 @@ x25 Moon Cakes<br/>
 <li>Collect 150,000,000 Pollen from the Rose Field.</li>
 <li>Collect 100,000,000 Pollen from the Dandelion Field.</li>
 <li>Collect 15,000,000 Goo from the Dandelion Field.</li>
-<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>500 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
-<li>Collect <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>25 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> Tokens.</li>
+<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>500 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
+<li>Collect <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>25 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> Tokens.</li>
 <li>Collect 250 Tokens from Leaves.</li>
 <li>Share 150 Candy Bean Tokens.</li></ul>
 </td>
@@ -3635,7 +3635,7 @@ x25 Moon Cakes<br/>
 <li>Collect 150 Rally Tokens.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,500 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
 <li>Donate <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>500 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>Summon Honeystorm (Upon receiving quest)----
 <p><br/>
@@ -3662,7 +3662,7 @@ x25 Moon Cakes<br/>
 <li>Collect <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>300 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> Tokens.</li>
 <li>Use the Wealth Clock 3 Times.</li>
 <li>Match 10 Pairs in Memory Match Games.</li>
-<li>Donate 5 <a href="tropical-drink.html">Piña Coladas</a> to the Wind Shrine.</li></ul>
+<li>Donate 5 <a href="pina-colada.html">Piña Coladas</a> to the Wind Shrine.</li></ul>
 </td>
 <td>Play Memory Match (Upon receiving quest)
 <p><br/>
@@ -3694,7 +3694,7 @@ x25 Moon Cakes<br/>
 <li>Use 10 Field Dice.</li>
 <li>Collect 600 Tokens from Sprouts.</li>
 <li>Donate <img alt="Starter Egg" height="25" src="img/Basic_Egg.png" width="25"/>1 <a href="egg.html#Basic_Egg"><span class="color-template color-template-basic-egg color-template-background-clip">Starter Egg</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>2x Moon Dust (Upon receiving quest)----
 <p><br/>
@@ -3716,9 +3716,9 @@ x25 Moon Cakes<br/>
 <li>Collect 150,000,000 Goo.</li>
 <li>Collect 50,000,000 Goo from White Flowers.</li>
 <li>Collect <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>300 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> Tokens.</li>
-<li>Collect <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>30 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a> Tokens.</li>
+<li>Collect <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>30 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a> Tokens.</li>
 <li>Collect 200 Tokens from Sparkles.</li>
-<li>Donate <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>3 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>3 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> to the Wind Shrine.</li>
 <li>Donate <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>300 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>150,000,000 Honey<br/>
@@ -3757,11 +3757,11 @@ x25 Moon Cakes<br/>
 <li>Collect 500,000,000 Pollen from the Pineapple Patch.</li>
 <li>Collect 400,000,000 Pollen from the Clover Field.</li>
 <li>Collect 60,000,000 Goo from Blue Flowers.</li>
-<li>Collect <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a> Token.</li>
+<li>Collect <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a> Token.</li>
 <li>Collect 800 Tokens from Sprouts.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>250 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees.</li>
 <li>Donate <img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>1 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Egg</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>10 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>10 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
 <li>Match 15 Pairs in Memory Match Games.</li></ul>
 </td>
 <td>400,000,000 Honey<br/>
@@ -3781,13 +3781,13 @@ x25 Moon Cakes<br/>
 <li>Collect 800,000,000 Pollen from the Strawberry Field.</li>
 <li>Collect 700,000,000 Pollen from the Cactus Field.</li>
 <li>Collect 100,000,000 Goo from Red Flowers.</li>
-<li>Collect <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>1 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jam</span></a> Token.</li>
+<li>Collect <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>1 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jam</span></a> Token.</li>
 <li>Collect 300 Tokens from Leaves.</li>
 <li>Use 10 Field Dice.</li>
 <li>Use the Moon Amulet Generator 1 Time.</li>
 <li>Use the Wealth Clock 5 Times.</li>
-<li>Donate <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>50 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>50 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>500,000,000 Honey<br/>
 <p>3x Moon Dust<br/>
@@ -3807,10 +3807,10 @@ x25 Moon Cakes<br/>
 <li>Collect 700,000,000 Pollen from the Stump Field.</li>
 <li>Collect 200,000,000 Goo from White Flowers.</li>
 <li>Collect 50 Fruit Drop Tokens.</li>
-<li>Collect <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a> Token.</li>
+<li>Collect <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a> Token.</li>
 <li>Use 3 Cloud Jars.</li>
-<li>Donate <img alt="Cloud Jar" height="25" src="img/Cloud_Vial.png" width="25"/>3 <a href="cloud-vial.html"><span class="color-template color-template-cloud-vial color-template-background-clip">Cloud Jars</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>10 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Cloud Jar" height="25" src="img/Cloud_Vial.png" width="25"/>3 <a href="cloud-jar.html"><span class="color-template color-template-cloud-vial color-template-background-clip">Cloud Jars</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>10 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>700,000,000 Honey<br/>
 <p>3x Moon Dust<br/>
@@ -3829,11 +3829,11 @@ x25 Moon Cakes<br/>
 <li>Collect 800,000,000 Pollen from the Pumpkin Patch.</li>
 <li>Collect 700,000,000 Pollen from the Blue Flower Field.</li>
 <li>Collect 100,000,000 Goo from the Mountain Top Field.</li>
-<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>1,000 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
+<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>1,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
 <li>Collect 250 Tokens from Sparkles.</li>
 <li>Collect 250 Rally Tokens.</li>
 <li>Donate <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>1,000 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>10 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>1,000,000,000 Honey<br/>
 <p>3x Moon Dust<br/>
@@ -3881,7 +3881,7 @@ Summons Wild Gale Bee
 <li>Collect 2,000 Tokens from Stick Nymphs.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>3,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens .</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>1,000 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li>
-<li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
 <li>Match 25 Pairs in Memory Match Games.</li></ul>
 </td>
 <td>Play Memory Match
@@ -3919,12 +3919,12 @@ Summons Wild Gale Bee
 <li>Collect 1,000,000,000 Pollen from the Stump Field.</li>
 <li>Collect 400,000,000 Goo from Red Flowers.</li>
 <li>Feed <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>1,000 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to your Bees.</li>
-<li>Collect <img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>5 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a> Tokens.</li>
-<li>Collect <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a> Tokens.</li>
+<li>Collect <img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>5 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a> Tokens.</li>
+<li>Collect <img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>100 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a> Tokens.</li>
 <li>Collect 1,000 Tokens from Sprouts.</li>
 <li>Use the Moon Amulet Generator 1 Time.</li>
 <li>Use the Wealth Clock 5 Times.</li>
-<li>Donate <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>25 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>25 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>3,000,000,000 Honey<br/>
 <p>5x Moon Dust<br/>
@@ -3947,7 +3947,7 @@ Summons Wild Gale Bee
 <li>Collect 2,000,000,000 Pollen from the Rose Field.</li>
 <li>Collect 300,000,000 Goo from the Pumpkin Patch.</li>
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>1,000 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees.</li>
-<li>Collect <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>5 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> Tokens.</li>
+<li>Collect <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>5 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> Tokens.</li>
 <li>Catch 100 Falling Coconuts.</li>
 <li>Collect 500 Rally Tokens.</li>
 <li>Donate <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>1,500 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to the Wind Shrine.</li>
@@ -3975,11 +3975,11 @@ Summons Wild Gale Bee
 <li>Collect 1,000,000,000 Goo.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>1,000 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your bees.</li>
 <li>Use 20 Field Dice.</li>
-<li>Collect <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>5 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> Tokens.</li>
-<li>Collect <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> Tokens.</li>
+<li>Collect <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>5 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> Tokens.</li>
+<li>Collect <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> Tokens.</li>
 <li>Collect 500 Tokens from Leaves.</li>
-<li>Donate <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>25 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>25 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>25 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>25 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a> to the Wind Shrine.</li>
 <li>Match 25 Pairs in Memory Match Games.</li></ul>
 </td>
 <td>25x Coconut (Upon receiving quest)<br/>
@@ -4017,11 +4017,11 @@ Play Memory Match (Upon receiving quest)
 <li>Collect 1,000,000,000 Goo.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>1,000 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your bees.</li>
 <li>Use 20 Field Dice.</li>
-<li>Collect <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>5 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> Tokens.</li>
-<li>Collect <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> Tokens.</li>
+<li>Collect <img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>5 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a> Tokens.</li>
+<li>Collect <img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>5 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a> Tokens.</li>
 <li>Collect 1,000 Tokens from Leaves.</li>
-<li>Donate <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>25 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> to the Wind Shrine.</li>
-<li>Donate <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>25 <a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Taffy" height="25" src="img/Glue.png" width="25"/>25 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a> to the Wind Shrine.</li>
+<li>Donate <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>25 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a> to the Wind Shrine.</li>
 <li>Match 25 Pairs in Memory Match Games.</li></ul>
 </td>
 <td>25x Coconut (Upon receiving quest)<br/>
@@ -4059,9 +4059,9 @@ Play Memory Match (Upon receiving quest)
 <li>Collect 3,000,000,000 Pollen from the Dandelion Field.</li>
 <li>Collect 1,000,000,000 Goo from White Flowers.</li>
 <li>Share 500 Candy Bean Tokens.</li>
-<li>Collect <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>100 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> Tokens.</li>
+<li>Collect <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>100 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> Tokens.</li>
 <li>Collect 1000 Tokens from Wild Gale Bee.</li>
-<li>Donate <img alt="Cloud Jar" height="25" src="img/Cloud_Vial.png" width="25"/>50 <a href="cloud-vial.html"><span class="color-template color-template-cloud-vial color-template-background-clip">Cloud Jars</span></a> to the Wind Shrine.</li></ul>
+<li>Donate <img alt="Cloud Jar" height="25" src="img/Cloud_Vial.png" width="25"/>50 <a href="cloud-jar.html"><span class="color-template color-template-cloud-vial color-template-background-clip">Cloud Jars</span></a> to the Wind Shrine.</li></ul>
 </td>
 <td>10,000,000,000 Honey<br/>
 <p>5x Moon Dust<br/>
@@ -4074,7 +4074,7 @@ Play Memory Match (Upon receiving quest)
 
 <img align="right" alt="Madame Velvet" src="img/Dapper_Bear.png" width="150"/>
 
-[Madame Velvet](dapper-bear.md) is the eighth quest-giver available in the game. His quests mainly focus on collecting nectar, collecting tokens from planters, and popping Puffshrooms.
+[Madame Velvet](madame-velvet.md) is the eighth quest-giver available in the game. His quests mainly focus on collecting nectar, collecting tokens from planters, and popping Puffshrooms.
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -4093,10 +4093,10 @@ Play Memory Match (Upon receiving quest)
 <li>Collect 25 Tokens from <a href="planter.html">Planters</a>.</li></ul>
 </td>
 <td>x1,000,000 <a href="honey.html">Honey</a><br/>
-<p>x1 <a href="ticket-planter.html">Ticket Tumbler</a><br/>
+<p>x1 <a href="ticket-tumbler.html">Ticket Tumbler</a><br/>
 x10 <a href="honeysuckle.html">Honeysuckles</a><br/>
-x5 <a href="whirligig.html">Pinwheels</a><br/>
-x1 <a href="royal-jelly.html">Royal Serum</a>
+x5 <a href="pinwheel.html">Pinwheels</a><br/>
+x1 <a href="royal-serum.html">Royal Serum</a>
 </p>
 </td></tr>
 <tr>
@@ -4107,13 +4107,13 @@ x1 <a href="royal-jelly.html">Royal Serum</a>
 <li>Collect 4,000,000 <a href="pollen.html">Pollen</a> from the <a href="spider-field.html">Spider Field</a>.</li>
 <li>Collect 25 Tokens from <a href="planter.html">Planters</a> in the <a href="mushroom-field.html">Mushroom Field</a>.</li>
 <li>Collect 25 Tokens from <a href="planter.html">Planters</a> in the <a href="spider-field.html">Spider Field</a>.</li>
-<li>Collect 10 <a href="bitterberry.html">Sourberry Tokens</a>.</li></ul>
+<li>Collect 10 <a href="sourberry.html">Sourberry Tokens</a>.</li></ul>
 </td>
 <td>x3,000,000 <a href="honey.html">Honey</a><br/>
-<p>1x Beequip Case Slot (or x1 <a href="ticket-planter.html">Ticket Tumbler</a> if player already had atleast 6 slots)<br/>
-x3 <a href="soft-wax.html">Soft Resins</a><br/>
-x5 <a href="jelly-beans.html">Candy Beans</a><br/>
-x1 <a href="royal-jelly.html">Royal Serum</a>
+<p>1x Beequip Case Slot (or x1 <a href="ticket-tumbler.html">Ticket Tumbler</a> if player already had atleast 6 slots)<br/>
+x3 <a href="soft-resin.html">Soft Resins</a><br/>
+x5 <a href="candy-beans.html">Candy Beans</a><br/>
+x1 <a href="royal-serum.html">Royal Serum</a>
 </p>
 </td></tr>
 <tr>
@@ -4122,15 +4122,15 @@ x1 <a href="royal-jelly.html">Royal Serum</a>
 <td>
 <ul><li>Collect 4 Hours of <a href="nectar.html">Invigorating Nectar</a>.</li>
 <li>Collect 8,000,000 <a href="pollen.html">Red Pollen</a>.</li>
-<li>Collect 10 <a href="soft-wax.html">Soft Resins</a>.</li>
+<li>Collect 10 <a href="soft-resin.html">Soft Resins</a>.</li>
 <li>Pop 100 Bubbles.</li>
 <li>Pop 25 <a href="puffshroom.html">Puffshrooms</a>.</li></ul>
 </td>
 <td>x5,000,000 <a href="honey.html">Honey</a><br/>
 <p>x1 Ticket Tumbler<br/>
-x100 <a href="treat.html">Sweets</a><br/>
+x100 <a href="sweet.html">Sweets</a><br/>
 x10 <a href="honeysuckle.html">Honeysuckles</a><br/>
-x10 <a href="neonberry.html">Glowberries</a> <br/>
+x10 <a href="glowberry.html">Glowberries</a> <br/>
 x3 <a href="field-dice.html">Field Dice</a>
 </p>
 </td></tr>
@@ -4141,17 +4141,17 @@ x3 <a href="field-dice.html">Field Dice</a>
 <ul><li>Collect 6 Hours of <a href="nectar.html">Satisfying Nectar</a>.</li>
 <li>Collect 13,000,000 <a href="pollen.html">Pollen</a> from the <a href="cactus-field.html">Cactus Field</a>.</li>
 <li>Collect 25 <a href="strawberry.html">Strawberries</a> from <a href="planter.html">Planters</a>.</li>
-<li>Use 5 <a href="soft-wax.html">Soft Resins</a>.</li>
-<li>Use 1 <a href="hard-wax.html">Hard Resin</a>.</li>
-<li>Purchase 1 <a href="beequip.html">Beequip</a> from <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>Use 5 <a href="soft-resin.html">Soft Resins</a>.</li>
+<li>Use 1 <a href="hard-resin.html">Hard Resin</a>.</li>
+<li>Purchase 1 <a href="beequip.html">Beequip</a> from <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>Equip 5 <a href="beequip.html">Beequips</a> to <a href="bees.html">Bees</a> in your <a href="hive.html">Hive</a>.</li></ul>
 </td>
 <td>x10,000,000 <a href="honey.html">Honey</a><br/>
-<p>1x Beequip Case Slot (or x1 <a href="ticket-planter.html">Ticket Tumbler</a> if player already had atleast 7 slots)<br/>
-x3 <a href="hard-wax.html">Hard Resins</a><br/>
-x10 <a href="whirligig.html">Pinwheels</a><br/>
-x3 <a href="micro-converter.html">Pocket Converters</a><br/>
-x3 <a href="royal-jelly.html">Royal Serums</a>
+<p>1x Beequip Case Slot (or x1 <a href="ticket-tumbler.html">Ticket Tumbler</a> if player already had atleast 7 slots)<br/>
+x3 <a href="hard-resin.html">Hard Resins</a><br/>
+x10 <a href="pinwheel.html">Pinwheels</a><br/>
+x3 <a href="pocket-converter.html">Pocket Converters</a><br/>
+x3 <a href="royal-serum.html">Royal Serums</a>
 </p>
 </td></tr>
 <tr>
@@ -4163,18 +4163,18 @@ x3 <a href="royal-jelly.html">Royal Serums</a>
 <li>Collect 2 Hours of <a href="nectar.html">Refreshing Nectar</a>.</li>
 <li>Collect 2 Hours of <a href="nectar.html">Invigorating Nectar</a>.</li>
 <li>Collect 2 Hours of <a href="nectar.html">Motivating Nectar</a>.</li>
-<li>Collect 10 <a href="neonberry.html">Glowberries</a>.</li>
+<li>Collect 10 <a href="glowberry.html">Glowberries</a>.</li>
 <li>Give a Bee a <a href="mutation.html">Mutation</a> 1 Time.</li>
 <li>Pop 5 <a href="puffshroom.html">Rare Puffshrooms</a>.</li>
 <li>Pop 1 Level 8+ <a href="puffshroom.html">Puffshroom</a>.</li></ul>
 </td>
 <td>x25,000,000 <a href="honey.html">Honey</a><br/>
-<p>x3 <a href="ticket-planter.html">Ticket Planters</a><br/>
-x1 <a href="satisfying-vial.html">Rich Syrup</a><br/>
+<p>x3 <a href="ticket-tumbler.html">Ticket Planters</a><br/>
+x1 <a href="rich-syrup.html">Rich Syrup</a><br/>
 x25 <a href="honeysuckle.html">Honeysuckles</a><br/>
 x3 <a href="smooth-dice.html">Smooth Dice</a><br/>
 x3 <a href="pink-balloon.html">Pink Balloons</a><br/>
-x1 <a href="swirled-wax.html">Marbled Resin</a><br/>
+x1 <a href="marbled-resin.html">Marbled Resin</a><br/>
 x1 Blessed Serum
 </p>
 </td></tr>
@@ -4184,21 +4184,21 @@ x1 Blessed Serum
 <td>
 <ul><li>Collect 10 Hours of <a href="nectar.html">Comforting Nectar</a>.</li>
 <li>Collect 10,000,000 <a href="goo.html">Goo</a>.</li>
-<li>Collect 25 <a href="gumdrops.html">Fruit Drops</a> from <a href="planter.html">Planters</a>.</li>
-<li>Collect 250 <a href="gumdrops.html">Fruit Drops</a>.</li>
+<li>Collect 25 <a href="fruit-drops.html">Fruit Drops</a> from <a href="planter.html">Planters</a>.</li>
+<li>Collect 250 <a href="fruit-drops.html">Fruit Drops</a>.</li>
 <li>Use 10 <a href="field-dice.html">Field Dice</a>.</li>
-<li>Use 1 <a href="tropical-drink.html">Piña Colada</a>.</li>
+<li>Use 1 <a href="pina-colada.html">Piña Colada</a>.</li>
 <li>Complete <img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Conversion Links.</li>
 <li>Pop 30 <a href="puffshroom.html">Puffshrooms</a> in the <a href="clover-field.html">Clover Field</a>.</li></ul>
 </td>
 <td>x30,000,000 <a href="honey.html">Honey</a><br/>
-<p>1x Beequip Case Slot (or x1 <a href="ticket-planter.html">Ticket Tumbler</a> if player already had atleast 8 slots)<br/>
-x1 <a href="comforting-vial.html">Soothing Syrup</a><br/>
-x500 <a href="treats.html">Sweets</a><br/>
-x10 <a href="treats.html">Glowberries</a><br/>
+<p>1x Beequip Case Slot (or x1 <a href="ticket-tumbler.html">Ticket Tumbler</a> if player already had atleast 8 slots)<br/>
+x1 <a href="soothing-syrup.html">Soothing Syrup</a><br/>
+x500 <a href="sweets.html">Sweets</a><br/>
+x10 <a href="sweets.html">Glowberries</a><br/>
 x1 <a href="red-balloon.html">Red Balloon</a><br/>
-x3 <a href="hard-wax.html">Hard Resins</a><br/>
-x1 <a href="purple-potion.html">Purple Jam</a>
+x3 <a href="hard-resin.html">Hard Resins</a><br/>
+x1 <a href="purple-jam.html">Purple Jam</a>
 </p>
 </td></tr>
 <tr>
@@ -4212,18 +4212,18 @@ x1 <a href="purple-potion.html">Purple Jam</a>
 <li>Collect 100 <a href="strawberry.html">Strawberries</a> from <a href="planter.html">Planters</a>.</li>
 <li>Feed 500 <a href="blueberry.html">Blueberries</a> to your <a href="bees.html">Bees</a>.</li>
 <li>Feed 500 <a href="strawberry.html">Strawberries</a> to your <a href="bees.html">Bees</a>.</li>
-<li>Purchase 3 <a href="beequip.html">Beequips</a> from <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>Purchase 3 <a href="beequip.html">Beequips</a> from <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>Pop 1 <a href="puffshroom.html">Rare Puffshroom</a> from the <a href="strawberry-field.html">Strawberry Field</a>.</li>
 <li>Pop 1 <a href="puffshroom.html">Rare Puffshroom</a> from the <a href="bamboo-field.html">Bamboo Field</a>.</li></ul>
 </td>
 <td>x50,000,000 <a href="honey.html">Honey</a>
-<p>x1 <a href="ticket-planter.html">Ticket Tumbler</a>
-</p><p>x1 <a href="refreshing-vial.html">Restorative Syrup</a>
-</p><p>x15 <a href="royal-jelly.html">Royal Serums</a>
-</p><p>x15 <a href="jelly-beans.html">Candy Beans</a>
-</p><p>x1 <a href="magic-bean.html">Wonder Bean</a>
+<p>x1 <a href="ticket-tumbler.html">Ticket Tumbler</a>
+</p><p>x1 <a href="restorative-syrup.html">Restorative Syrup</a>
+</p><p>x15 <a href="royal-serum.html">Royal Serums</a>
+</p><p>x15 <a href="candy-beans.html">Candy Beans</a>
+</p><p>x1 <a href="wonder-bean.html">Wonder Bean</a>
 </p><p>x3 <a href="smooth-dice.html">Smooth Dice</a>
-</p><p>x3 <a href="purple-potion.html">Purple Jam</a>
+</p><p>x3 <a href="purple-jam.html">Purple Jam</a>
 </p>
 </td></tr>
 <tr>
@@ -4237,19 +4237,19 @@ x1 <a href="purple-potion.html">Purple Jam</a>
 <li>Collect 5,000 <a href="ability-tokens.html#Boost">Boost Tokens</a>.</li>
 <li>Collect 100 <a href="ability-tokens.html#Inspire">Rally Tokens</a>.</li>
 <li>Use 25 <a href="field-dice.html">Field Dice</a>.</li>
-<li>Collect 20 <a href="treats.html">Glowberries</a>.</li>
+<li>Collect 20 <a href="sweets.html">Glowberries</a>.</li>
 <li>Grant a Bee a <a href="mutation.html">Mutation</a> 2 times.</li>
 <li>Pop 500 <a href="puffshroom.html">Puffshrooms</a>.</li>
 <li>Pop 1 Level 9+ <a href="puffshroom.html">Puffshroom</a>.</li></ul>
 </td>
 <td>x90,000,000 <a href="honey.html">Honey</a>
-<p>1x Beequip Case Slot (or x1 <a href="ticket-planter.html">Ticket Tumbler</a> if player already had atleast 9 slots)
-</p><p>x1 <a href="motivating-vial.html">Energizing Syrup</a>
-</p><p>x25 <a href="royal-jelly.html">Royal Serum</a>
-</p><p>x3 <a href="glue.html">Taffy</a>
-</p><p>x3 <a href="enzymes.html">Catalyst</a>
+<p>1x Beequip Case Slot (or x1 <a href="ticket-tumbler.html">Ticket Tumbler</a> if player already had atleast 9 slots)
+</p><p>x1 <a href="energizing-syrup.html">Energizing Syrup</a>
+</p><p>x25 <a href="royal-serum.html">Royal Serum</a>
+</p><p>x3 <a href="taffy.html">Taffy</a>
+</p><p>x3 <a href="catalyst.html">Catalyst</a>
 </p><p>x1 <a href="white-balloon.html">White Balloon</a>
-</p><p>x1 <a href="hard-wax.html">Hard Resin</a>
+</p><p>x1 <a href="hard-resin.html">Hard Resin</a>
 </p><p>x25 <a href="honeysuckle.html">Honeysuckle</a>
 </p>
 </td></tr>
@@ -4260,21 +4260,21 @@ x1 <a href="purple-potion.html">Purple Jam</a>
 <ul><li>Collect 1 Day of <a href="nectar.html">Nectar</a></li>
 <li>Collect 50,000,000 <a href="pollen.html">Pollen</a> from the <a href="pine-tree-forest.html">Pine Tree Forest</a></li>
 <li>Collect 50,000,000 <a href="pollen.html">Pollen</a> from the <a href="pumpkin-patch.html">Pumpkin Patch</a></li>
-<li>Collect 25 <a href="soft-wax.html">Soft Resins</a></li>
-<li>Collect 10 <a href="whirligig.html">Pinwheels</a></li>
+<li>Collect 25 <a href="soft-resin.html">Soft Resins</a></li>
+<li>Collect 10 <a href="pinwheel.html">Pinwheels</a></li>
 <li>Spawn 1,000 Flames</li>
 <li>Use 5 <a href="smooth-dice.html">Smooth Dice</a></li>
-<li>Defeat 10 <a href="rogue-vicious-bee.html">Spiked Bees</a></li>
+<li>Defeat 10 <a href="rogue-spiked-bee.html">Spiked Bees</a></li>
 <li>Pop 5 <a href="puffshroom.html">Rare Puffshrooms</a> in the <a href="cactus-field.html">Cactus Field</a></li></ul>
 </td>
 <td>x120,000,000 <a href="honey.html">Honey</a>
-<p>x1 <a href="ticket-planter.html">Ticket Tumbler</a>
-</p><p>x1 <a href="invigorating-vial.html">Fierce Syrup</a>
-</p><p>x2,500 <a href="treats.html">Sweets</a>
-</p><p>x10 <a href="micro-converter.html">Micro Converters</a>
-</p><p>x3 <a href="hard-wax.html">Hard Resins</a>
-</p><p>x2 <a href="glitter.html">Glitters</a>
-</p><p>x1 <a href="purple-potion.html">Purple Jam</a>
+<p>x1 <a href="ticket-tumbler.html">Ticket Tumbler</a>
+</p><p>x1 <a href="fierce-syrup.html">Fierce Syrup</a>
+</p><p>x2,500 <a href="sweets.html">Sweets</a>
+</p><p>x10 <a href="pocket-converter.html">Micro Converters</a>
+</p><p>x3 <a href="hard-resin.html">Hard Resins</a>
+</p><p>x2 <a href="moon-dust.html">Glitters</a>
+</p><p>x1 <a href="purple-jam.html">Purple Jam</a>
 </p>
 </td></tr>
 <tr>
@@ -4286,21 +4286,21 @@ x1 <a href="purple-potion.html">Purple Jam</a>
 <li>Collect 8 Hours of <a href="nectar.html">Refreshing Nectar</a></li>
 <li>Collect 8 Hours of <a href="nectar.html">Invigorating Nectar</a></li>
 <li>Collect 8 Hours of <a href="nectar.html">Motivating Nectar</a></li>
-<li>Collect 3 <a href="red-extract.html">Red Jams</a> from <a href="planter.html">Planters</a></li>
-<li>Collect 3 <a href="blue-extract.html">Blue Jams</a> from <a href="planter.html">Planters</a></li>
-<li>Collect 3 <a href="oil.html">Sunflower Oils</a> from <a href="planter.html">Planters</a></li>
-<li>Collect 3 <a href="enzymes.html">Catalyst</a> from <a href="planter.html">Planters</a></li>
-<li>Use 10 <a href="hard-wax.html">Hard Resins</a></li>
+<li>Collect 3 <a href="red-jam.html">Red Jams</a> from <a href="planter.html">Planters</a></li>
+<li>Collect 3 <a href="blue-jam.html">Blue Jams</a> from <a href="planter.html">Planters</a></li>
+<li>Collect 3 <a href="sunflower-oil.html">Sunflower Oils</a> from <a href="planter.html">Planters</a></li>
+<li>Collect 3 <a href="catalyst.html">Catalyst</a> from <a href="planter.html">Planters</a></li>
+<li>Use 10 <a href="hard-resin.html">Hard Resins</a></li>
 <li>Give a Bee a <a href="mutation.html">Mutation</a> 3 times</li>
 <li>Pop 1 <a href="puffshroom.html">Epic Puffshroom</a></li></ul>
 </td>
 <td>x200,000,000 <a href="honey.html">Honey</a>
-<p>1x Beequip Case Slot (or x1 <a href="ticket-planter.html">Ticket Tumbler</a> if player already had atleast 10 slots)
-</p><p>x1 <a href="comforting-vial.html">Soothing Syrup</a>
+<p>1x Beequip Case Slot (or x1 <a href="ticket-tumbler.html">Ticket Tumbler</a> if player already had atleast 10 slots)
+</p><p>x1 <a href="soothing-syrup.html">Soothing Syrup</a>
 </p><p>x1 <a href="loaded-dice.html">Loaded Dice</a>
-</p><p>x1 <a href="royal-jelly.html#Star_Jelly">Blessed Serum</a>
-</p><p>x1 <a href="swirled-wax.html">Marbled Resin</a>
-</p><p>x1 <a href="caustic-wax.html">Corrosive Resin</a>
+</p><p>x1 <a href="royal-serum.html#Star_Jelly">Blessed Serum</a>
+</p><p>x1 <a href="marbled-resin.html">Marbled Resin</a>
+</p><p>x1 <a href="corrosive-resin.html">Corrosive Resin</a>
 </p><p>x1 <a href="white-balloon.html">White Balloon</a>
 </p><p>x1 <a href="egg.html">Crystal Egg</a>
 </p>
@@ -4387,7 +4387,7 @@ Below is a list of all possible requirements:
 <li>Collect a Sticker from <a href="fireflies.html">Fireflies</a>.</li>
 <li>Collect a Sticker from <a href="leaves.html">Leaves</a>.</li>
 <li>Collect a Sticker from the <a href="public-sticker-board.html">Public Sticker Board</a>.</li>
-<li>Collect a Sticker from <a href="wild-windy-bee.html">Wild Gale Bee</a>.</li>
+<li>Collect a Sticker from <a href="wild-gale-bee.html">Wild Gale Bee</a>.</li>
 <li>Discard 5 or 25 Stickers.</li>
 <li>Donate 1 or 7 Stickers to the Public Sticker Board.</li>
 <li>Find 7 or 8 Hidden Stickers on Surfaces around the Map.</li>
@@ -4398,7 +4398,7 @@ Below is a list of all possible requirements:
 
 <img align="right" alt="Blessed Cobalt Captain Bee" src="img/Gifted_Bucko_Bee.png" width="150"/>
 
-[Blessed Cobalt Captain Bee](gifted-bucko-bee.md) is one of the three permanent quest bees. Its quests consist largely of pollen collection from blue fields, defeating blue themed mobs, and collecting/feeding blueberries. Like the other quest bees, it only gives repeatable quests that scale in difficulty. It is located in the [Blue HQ](blue-hq.md).
+[Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md) is one of the three permanent quest bees. Its quests consist largely of pollen collection from blue fields, defeating blue themed mobs, and collecting/feeding blueberries. Like the other quest bees, it only gives repeatable quests that scale in difficulty. It is located in the [Blue HQ](blue-hq.md).
 
 ### Potential Quests
 
@@ -4532,7 +4532,7 @@ Below is a list of all possible requirements:
 
 <img align="right" alt="Blessed Crimson Captain Bee" src="img/Gifted_Riley_Bee.png" width="150"/>
 
-[Blessed Crimson Captain Bee](gifted-riley-bee.md) is one of the three permanent quest bees. Its quests consist largely of pollen collection from red fields, defeating red themed mobs, and collecting/feeding strawberries. Like the other quest bees, it only gives repeatable quests that scale in difficulty. It is located in the [Red HQ](red-hq.md).
+[Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) is one of the three permanent quest bees. Its quests consist largely of pollen collection from red fields, defeating red themed mobs, and collecting/feeding strawberries. Like the other quest bees, it only gives repeatable quests that scale in difficulty. It is located in the [Red HQ](red-hq.md).
 
 ### Potential Quests
 
@@ -4664,7 +4664,7 @@ Below is a list of all possible requirements:
 
 <img align="right" alt="Nectar Bee" src="img/Honey_Bee_(NPC).png" width="150"/>
 
-[Nectar Bee](honey-bee-npc.md) is one of the three permanent quest bees. It has repeatable quests which consist of collecting honey tokens, with the difficulty increasing by 500 tokens every quest. It is located on the rock near the [Pine Tree Forest](pine-tree-forest.md).
+[Nectar Bee](nectar-bee-npc.md) is one of the three permanent quest bees. It has repeatable quests which consist of collecting honey tokens, with the difficulty increasing by 500 tokens every quest. It is located on the rock near the [Pine Tree Forest](pine-tree-forest.md).
 
 ### Quest Formula
 
@@ -4690,7 +4690,7 @@ Below is a list of all possible requirements:
 
 <figure class="thumb mw-halign-right" style="width: 180px" typeof="mw:File/Thumb">  <figcaption class="thumbcaption"> </figcaption> </figure>
 
-[Chicken](onett.md) is one of the last quest givers and can be found past the [Bear Gate](bear-gate.md). He hands out 5 quests to the player, which largely consist of collecting pollen in certain fields, collecting goo, collecting a variety of tokens, defeating mobs, and more.
+[Chicken](chicken.md) is one of the last quest givers and can be found past the [Bear Gate](bear-gate.md). He hands out 5 quests to the player, which largely consist of collecting pollen in certain fields, collecting goo, collecting a variety of tokens, defeating mobs, and more.
 
 ### Blessing Sweet Quests
 
@@ -4717,8 +4717,8 @@ Below is a list of all possible requirements:
 <li>Defeat 5 <a href="werewolf.html">Werewolves</a>.</li></ul>
 </td>
 <td>5,000,000 <a href="honey.html">Honey</a><br/>
-<p>25x <a href="royal-jelly.html">Royal Serum</a><br/>
-1,000x <a href="treats.html">Sweet</a><br/>
+<p>25x <a href="royal-serum.html">Royal Serum</a><br/>
+1,000x <a href="sweets.html">Sweet</a><br/>
 10x <a href="ticket.html">Ticket</a><br/>
 25x <a href="pineapple.html">Pineapple</a>
 </p>
@@ -4816,7 +4816,7 @@ Below is a list of all possible requirements:
 <td>100,000,000 Honey<br/>
 <p>10,000x Sweet<br/>
 50x Ticket<br/>
-<a href="star-treat.html">Blessing Sweet</a>
+<a href="blessing-sweet.html">Blessing Sweet</a>
 </p>
 </td></tr></tbody></table>
 
@@ -4828,7 +4828,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 
 <img align="right" alt="Leon" src="img/bears/Sun_Bear.png" width="150"/>
 
-[Leon](sun-bear.md) is one of the three traveling bears to appear in the game. He has appeared four times, with his first visit starting on April 27, 2018, to May 13, 2018, where he gave 12 quests and 2 satchels. His second visit started on September 10, 2018, to October 8, 2018, where he gave 14 quests and 3 boots. His third visit was from September 28, 2019, to October 28, 2019. During that period, he handed out quests that were mainly themed around [bean bugs](bean-bug.md) with a final reward of 250 tickets. His fourth and last visit started on April 6, 2020, where he participated in the Egg Hunt 2020 event and required the player to help three bears with their Egg Hunt quests. Once finished, he would hand out a small variety of rewards and the Swarming Egg of the Hive.
+[Leon](leon.md) is one of the three traveling bears to appear in the game. He has appeared four times, with his first visit starting on April 27, 2018, to May 13, 2018, where he gave 12 quests and 2 satchels. His second visit started on September 10, 2018, to October 8, 2018, where he gave 14 quests and 3 boots. His third visit was from September 28, 2019, to October 28, 2019. During that period, he handed out quests that were mainly themed around [bean bugs](bean-bug.md) with a final reward of 250 tickets. His fourth and last visit started on April 6, 2020, where he participated in the Egg Hunt 2020 event and required the player to help three bears with their Egg Hunt quests. Once finished, he would hand out a small variety of rewards and the Swarming Egg of the Hive.
 
 ### Satchel Quests (12)
 
@@ -4905,7 +4905,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <li>Defeat 4 <a href="mantis.html">Mantises</a>.</li></ul>
 </td>
 <td>
-<ul><li><a href="belt-bag.html">Satchel</a></li></ul>
+<ul><li><a href="satchel.html">Satchel</a></li></ul>
 </td></tr>
 <tr>
 <td>Keen Eye Feature
@@ -4964,7 +4964,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 </td>
 <td>
 <ul><li><img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a></li>
-<li>1x <a href="royal-jelly.html">Royal Serum</a></li></ul>
+<li>1x <a href="royal-serum.html">Royal Serum</a></li></ul>
 </td></tr>
 <tr>
 <td>The Mondo Mission
@@ -4974,7 +4974,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <li>Defeat 1 <a href="king-beetle.html">King Beetle</a>.</li></ul>
 </td>
 <td>
-<ul><li><a href="mondo-belt-bag.html">Grand Explorer's Pack</a></li></ul>
+<ul><li><a href="grand-explorer-s-pack.html">Grand Explorer's Pack</a></li></ul>
 </td></tr></tbody></table>
 
 ### Boot Quests (14)
@@ -5007,7 +5007,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 </td>
 <td>
 <ul><li>3x Ticket</li>
-<li>1x <a href="royal-jelly.html">Royal Serum</a></li>
+<li>1x <a href="royal-serum.html">Royal Serum</a></li>
 <li><img alt="Honey" height="25" src="img/Honey.png" width="25"/>6,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a></li></ul>
 </td></tr>
 <tr>
@@ -5016,12 +5016,12 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <td>
 <ul><li>Collect 100 Ability Tokens.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>25 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
-<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li></ul>
+<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>5 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li></ul>
 </td>
 <td>
 <ul><li>3x Ticket</li>
 <li>1x Royal Serum</li>
-<li>25x <a href="treats.html">Sweet</a></li>
+<li>25x <a href="sweets.html">Sweet</a></li>
 <li><img alt="Honey" height="25" src="img/Honey.png" width="25"/>10,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a></li></ul>
 </td></tr>
 <tr>
@@ -5044,10 +5044,10 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <ul><li>Collect 250 Ability Tokens.</li>
 <li>Collect <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>10 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> Tokens.</li>
 <li>Collect <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>10 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> Tokens.</li>
-<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li></ul>
+<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li></ul>
 </td>
 <td>
-<ul><li><a href="basic-boots.html">Novice Field Treads</a></li>
+<ul><li><a href="novice-field-treads.html">Novice Field Treads</a></li>
 <li>3x Ticket</li>
 <li><img alt="Honey" height="25" src="img/Honey.png" width="25"/>50,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a></li></ul>
 </td></tr>
@@ -5080,7 +5080,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 </td>
 <td>
 <ul><li>Collect 250 Blast Tokens.</li>
-<li>Collect 10 <a href="moon-charm.html">Moon Cake</a> Tokens.</li></ul>
+<li>Collect 10 <a href="moon-cake.html">Moon Cake</a> Tokens.</li></ul>
 </td>
 <td>
 <ul><li>3x Ticket</li>
@@ -5111,7 +5111,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <td>
 <ul><li>3x Ticket</li>
 <li><img alt="Honey" height="25" src="img/Honey.png" width="25"/>250,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a></li>
-<li><a href="hiking-boots.html">Trailblazer Striders</a></li></ul>
+<li><a href="trailblazer-striders.html">Trailblazer Striders</a></li></ul>
 </td></tr>
 <tr>
 <td>Leon's Scavenger Hunt
@@ -5121,7 +5121,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <li>Collect <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>50 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> Tokens.</li>
 <li>Collect <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>50 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> Tokens.</li>
 <li>Collect <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>50 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> Tokens.</li>
-<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>150 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
+<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>150 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
 <li>Collect 250 Swiftness Tokens.</li>
 <li>Collect 100 Sprout Tokens.</li></ul>
 </td>
@@ -5150,7 +5150,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <td>Spiked Bee Begone
 </td>
 <td>
-<ul><li>Defeat 10 <a href="rogue-vicious-bee.html">Spiked Bees</a>.</li></ul>
+<ul><li>Defeat 10 <a href="rogue-spiked-bee.html">Spiked Bees</a>.</li></ul>
 </td>
 <td>
 <ul><li>3x Ticket</li>
@@ -5162,13 +5162,13 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 </td>
 <td>
 <ul><li>Collect 25,000 Ability Tokens.</li>
-<li>Collect <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>25 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> Tokens.</li>
+<li>Collect <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>25 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> Tokens.</li>
 <li>Collect 100 Sprout Tokens.</li>
 <li>Defeat 10 Giant Ants.</li>
 <li>Defeat 10 Spiders.</li></ul>
 </td>
 <td>
-<ul><li><a href="beekeeper-s-boots.html">Grand Explorer's Striders</a></li>
+<ul><li><a href="grand-explorer-s-striders.html">Grand Explorer's Striders</a></li>
 <li>3x Ticket</li>
 <li><img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a></li></ul>
 </td></tr></tbody></table>
@@ -5191,7 +5191,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <li>Collect 10 Tokens from Bean Bugs</li></ul>
 </td>
 <td>5,000 <a href="honey.html">Honey</a><br/>
-<p>3x <a href="jelly-beans.html">Candy Beans</a>
+<p>3x <a href="candy-beans.html">Candy Beans</a>
 </p>
 </td></tr>
 <tr>
@@ -5204,7 +5204,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 </td>
 <td>25,000 <a href="honey.html">Honey</a><br/>
 <p>3x <a href="ticket.html">Tickets</a><br/>
-1x <a href="jelly-beans.html">Candy Beans</a>
+1x <a href="candy-beans.html">Candy Beans</a>
 </p>
 </td></tr>
 <tr>
@@ -5215,7 +5215,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <li>Collect 50 Boost Token</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>100 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens</li></ul>
 </td>
-<td>25 <a href="gumdrops.html">Fruit Drops</a><br/>
+<td>25 <a href="fruit-drops.html">Fruit Drops</a><br/>
 <p>50,000 Honey
 </p>
 </td></tr>
@@ -5243,7 +5243,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <li>Collect 250,000 Pollen from the <a href="pineapple-patch.html">Pineapple Patch</a></li></ul>
 </td>
 <td>150,000 Honey<br/>
-<p>5x <a href="micro-converter.html">Pocket Converters</a><br/>
+<p>5x <a href="pocket-converter.html">Pocket Converters</a><br/>
 3x Candy Beans
 </p>
 </td></tr>
@@ -5256,8 +5256,8 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 <li>Collect 30 Tokens from <a href="ladybug.html">Ladybugs</a></li>
 <li>Collect 500,000 Red Pollen</li></ul>
 </td>
-<td>1x <a href="royal-jelly.html">Royal Serum</a><br/>
-<p>1x <a href="cloud-vial.html">Cloud Jar</a><br/>
+<td>1x <a href="royal-serum.html">Royal Serum</a><br/>
+<p>1x <a href="cloud-jar.html">Cloud Jar</a><br/>
 3x Field Dice<br/>
 50x Fruit Drops<br/>
 250,000 Honey
@@ -5324,7 +5324,7 @@ Temporary Quest Givers are quest givers that appear exclusively during an event.
 
 <img align="right" alt="Santa Claws" src="img/bears/Bee_Bear.png" width="150"/>
 
-[Santa Claws](bee-bear.md) is one of the three traveling bears who appears every Beesmas. During his 2018 visit, which started from December 19, 2018, and ended on January 31, 2019, his quests focused on creating presents and, at the very end, a [Jolly Bee](festive-bee.md) (or 500 tickets if the player has purchased the [Jolly Bee Pack](robux-shop.md)). During his 2019 visit from December 22, 2019, to February 10, 2020, he gave a [Cub Buddy](cub-buddy.md) after 10 quests and the Bee Cub skin after another 5 quests. During his 2020 visit from December 25, 2020 to March 1, 2021, He rewarded players with a Jolly Bee (500 tickets if Jolly Bee was already owned by the player) when his first 15 quests were completed, and rewarded a [Festive Wreath](festive-wreath.md) beequip for the Jolly Bee when all his quests were completed. During his 2021 visit on December 26, 2021, He rewarded players with a special type of his own (Festive Planters), and a [Cub Buddy](cub-buddy.md) (Tickets if Cub Buddy was already owned by the player) when his first 15 quests were completed.
+[Santa Claws](santa-claws.md) is one of the three traveling bears who appears every Beesmas. During his 2018 visit, which started from December 19, 2018, and ended on January 31, 2019, his quests focused on creating presents and, at the very end, a [Jolly Bee](jolly-bee.md) (or 500 tickets if the player has purchased the [Jolly Bee Pack](robux-shop.md)). During his 2019 visit from December 22, 2019, to February 10, 2020, he gave a [Cub Buddy](cub-buddy.md) after 10 quests and the Bee Cub skin after another 5 quests. During his 2020 visit from December 25, 2020 to March 1, 2021, He rewarded players with a Jolly Bee (500 tickets if Jolly Bee was already owned by the player) when his first 15 quests were completed, and rewarded a [Festive Wreath](festive-wreath.md) beequip for the Jolly Bee when all his quests were completed. During his 2021 visit on December 26, 2021, He rewarded players with a special type of his own (Festive Planters), and a [Cub Buddy](cub-buddy.md) (Tickets if Cub Buddy was already owned by the player) when his first 15 quests were completed.
 
 For both of his visits, his quests generally have a huge variety of requirements, including collecting tokens, pollen, and goo, defeating mobs, completing quests from Chef Penny, and more.
 
@@ -5349,7 +5349,7 @@ During his 2018 Beesmas visit, he stood by the [Ant Gate](ant-gate.md), while in
 </td>
 <td>
 <p>1x <a href="ticket.html">Ticket</a><br/>
-3x <a href="treats.html">Sweets</a><br/>
+3x <a href="sweets.html">Sweets</a><br/>
 500 <a href="honey.html">Honey</a>
 </p>
 </td></tr>
@@ -5372,9 +5372,9 @@ During his 2018 Beesmas visit, he stood by the [Ant Gate](ant-gate.md), while in
 <ul><li>Collect 2,500 Blue Pollen.</li>
 <li>Collect 25 <a href="ability-tokens.html">Ability Tokens</a>.</li>
 <li>Defeat 1 <a href="spider.html">Spider</a>.</li>
-<li>Believe in <a href="bubble-bee-man.html">Silly Bee</a>.</li></ul>
+<li>Believe in <a href="silly-bee.html">Silly Bee</a>.</li></ul>
 </td>
-<td>1x <a href="present.html">Gift Box</a><br/>
+<td>1x <a href="gift-box.html">Gift Box</a><br/>
 <p>1x Ticket<br/>
 3,000 Honey<br/>
 Beesmas Beeliever Badge
@@ -5401,7 +5401,7 @@ Beesmas Beeliever Badge
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>10 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees.</li></ul>
 </td>
 <td>1x Ticket<br/>
-<p>1x <a href="royal-jelly.html">Royal Serum</a><br/>
+<p>1x <a href="royal-serum.html">Royal Serum</a><br/>
 6,500 Honey
 </p>
 </td></tr>
@@ -5425,7 +5425,7 @@ Beesmas Beeliever Badge
 <ul><li>Deliver 2 Gift Boxes.</li>
 <li>Collect 25,000 Pollen from the <a href="bamboo-field.html">Bamboo Field</a>.</li>
 <li>Collect 10,000 Pollen from the <a href="blue-flower-field.html">Blue Flower Field</a>.</li>
-<li>Collect <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> Tokens.</li></ul>
+<li>Collect <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> Tokens.</li></ul>
 </td>
 <td>1x Ticket<br/>
 <p>5x Moon Cake<br/>
@@ -5454,7 +5454,7 @@ Beesmas Beeliever Badge
 <ul><li>Collect 100,000 Pollen from the <a href="pine-tree-forest.html">Pine Tree Forest</a>.</li>
 <li>Defeat 2 <a href="werewolf.html">Werewolves</a>.</li></ul>
 </td>
-<td>1x <a href="present.html">Gift Box</a><br/>
+<td>1x <a href="gift-box.html">Gift Box</a><br/>
 <p>1x Ticket<br/>
 40,000 Honey
 </p>
@@ -5489,7 +5489,7 @@ Beesmas Beeliever Badge
 <td>Quality Time With Chef Penny
 </td>
 <td>
-<ul><li>Complete 5 <a href="polar-bear.html">Chef Penny</a> Quests</li></ul>
+<ul><li>Complete 5 <a href="chef-penny.html">Chef Penny</a> Quests</li></ul>
 </td>
 <td>1x Gift Box<br/>
 <p>1x Ticket<br/>
@@ -5537,7 +5537,7 @@ Beesmas Beeliever Badge
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>100 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li>
 <li>Defeat 5 Spiders.</li></ul>
 </td>
-<td>1x <a href="present.html">Gift Box</a><br/>
+<td>1x <a href="gift-box.html">Gift Box</a><br/>
 <p>1x Ticket<br/>
 600,000 honey
 </p>
@@ -5546,10 +5546,10 @@ Beesmas Beeliever Badge
 <td>The Night Before Beesmas
 </td>
 <td>
-<ul><li>Deliver <img alt="Gift Box" height="25" src="img/Present.png" width="25"/>5 <a href="present.html"><span class="color-template color-template-present color-template-background-clip">Gift Boxes</span></a></li>
+<ul><li>Deliver <img alt="Gift Box" height="25" src="img/Present.png" width="25"/>5 <a href="gift-box.html"><span class="color-template color-template-present color-template-background-clip">Gift Boxes</span></a></li>
 <li>Collect 4,000,000 Pollen from the <a href="mountain-top-field.html">Mountain Top Field</a>.</li>
 <li>Collect 2,000,000 White Pollen.</li>
-<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
+<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens.</li>
 <li>Defeat 3 Werewolfs.</li></ul>
 </td>
 <td>1x Ticket<br/>
@@ -5563,7 +5563,7 @@ Beesmas Beeliever Badge
 <td>
 <ul><li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
 <li>Collect 200 <a href="sparkles.html">Sparkles</a> Tokens.</li>
-<li>Use 1 <a href="glitter.html">Moon Dust</a>.</li></ul>
+<li>Use 1 <a href="moon-dust.html">Moon Dust</a>.</li></ul>
 </td>
 <td>1x Ticket<br/>
 <p>1x Moon Dust<br/>
@@ -5610,8 +5610,8 @@ Beesmas Beeliever Badge
 <li>Collect 20,000,000 Pollen from the Strawberry Field.</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>200 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>200 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees.</li>
-<li>Complete 10 <a href="polar-bear.html">Chef Penny</a> Quests.</li>
-<li>Complete 3 <a href="brown-bear.html">Ted</a> Quests.</li></ul>
+<li>Complete 10 <a href="chef-penny.html">Chef Penny</a> Quests.</li>
+<li>Complete 3 <a href="ted.html">Ted</a> Quests.</li></ul>
 </td>
 <td>1x Ticket<br/>
 <p>1x Wonder Bean<br/>
@@ -5631,7 +5631,7 @@ Beesmas Beeliever Badge
 <li>Collect <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>500 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> Tokens.</li>
 <li>Collect 500 Sparkles Tokens.</li>
 <li>Defeat 10 Spiders.</li>
-<li>Complete 20 <a href="polar-bear.html">Chef Penny</a> Quests.</li>
+<li>Complete 20 <a href="chef-penny.html">Chef Penny</a> Quests.</li>
 <li>Craft 100 Ingredients with the Blender.</li></ul>
 </td>
 <td><span style="border-bottom:1px dotted gray;cursor:help;" title="500x Ticket instead if you bought the">1x Jolly Bee Egg</span><br/>
@@ -5658,7 +5658,7 @@ Beesmas Beeliever Badge
 </td>
 <td>2,000 <a href="honey.html">Honey</a><br/>
 <p>1x <a href="ticket.html">Ticket</a><br/>
-1x <a href="royal-jelly.html">Royal Serum</a><br/>
+1x <a href="royal-serum.html">Royal Serum</a><br/>
 1x <a href="field-dice.html">Field Dice</a>
 </p>
 </td></tr>
@@ -5673,7 +5673,7 @@ Beesmas Beeliever Badge
 <td>20,000 Honey<br/>
 <p>1x Ticket<br/>
 1x Royal Serum<br/>
-3x <a href="jelly-beans.html">Candy Beans</a>
+3x <a href="candy-beans.html">Candy Beans</a>
 </p>
 </td></tr>
 <tr>
@@ -5689,7 +5689,7 @@ Beesmas Beeliever Badge
 <td>50,000 Honey<br/>
 <p>1x Ticket<br/>
 1x Royal Serum<br/>
-1x <a href="blue-extract.html">Blue Jam</a>
+1x <a href="blue-jam.html">Blue Jam</a>
 </p>
 </td></tr>
 <tr>
@@ -5705,7 +5705,7 @@ Beesmas Beeliever Badge
 100,000 Honey<br/>
 1x Ticket<br/>
 1x Royal Serum<br/>
-1x <a href="oil.html">Sunflower Oil</a>
+1x <a href="sunflower-oil.html">Sunflower Oil</a>
 </p>
 </td></tr>
 <tr>
@@ -5723,7 +5723,7 @@ Beesmas Beeliever Badge
 250,000 Honey<br/>
 1x Ticket<br/>
 1x Royal Serum<br/>
-10x <a href="bitterberry.html">Sourberry</a>
+10x <a href="sourberry.html">Sourberry</a>
 </p>
 </td></tr>
 <tr>
@@ -5733,16 +5733,16 @@ Beesmas Beeliever Badge
 <ul><li>Collect 400,000 Pollen from the <a href="clover-field.html">Clover Field</a></li>
 <li>Collect 400,000 Pollen from the <a href="pineapple-patch.html">Pineapple Patch</a></li>
 <li>Defeat 1 <a href="werewolf.html">Werewolf</a></li>
-<li>Defeat 1 <a href="wild-windy-bee.html">Gale Bee</a></li>
-<li>Defeat 1 <a href="rogue-vicious-bee.html">Spiked Bee</a></li>
+<li>Defeat 1 <a href="wild-gale-bee.html">Gale Bee</a></li>
+<li>Defeat 1 <a href="rogue-spiked-bee.html">Spiked Bee</a></li>
 <li>Collect 100 Tokens from Sprouts</li></ul>
 </td>
-<td>2x <a href="magic-bean.html">Wonder Bean</a> (Upon receiving quest)----
+<td>2x <a href="wonder-bean.html">Wonder Bean</a> (Upon receiving quest)----
 <p><br/>
 500,000 Honey<br/>
 1x Ticket<br/>
 2x Royal Serum<br/>
-5x <a href="micro-converter.html">Pocket Converter</a>
+5x <a href="pocket-converter.html">Pocket Converter</a>
 </p>
 </td></tr>
 <tr>
@@ -5752,7 +5752,7 @@ Beesmas Beeliever Badge
 <ul><li>Collect 1,000,000 White Pollen</li>
 <li>Collect 250 Blast Tokens</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens</li>
-<li>Collect 25 <a href="moon-charm.html">Moon Cake</a> Tokens</li>
+<li>Collect 25 <a href="moon-cake.html">Moon Cake</a> Tokens</li>
 <li>Use the <a href="moon-amulet-generator.html">Moon Amulet Generator</a> 1 Time</li>
 <li>Defeat 2 Werewolves</li>
 <li>Put 6 Ornaments on the Beesmas Tree</li></ul>
@@ -5760,7 +5760,7 @@ Beesmas Beeliever Badge
 <td>750,000 Honey<br/>
 <p>1x Ticket<br/>
 2x Royal Serum<br/>
-3x <a href="neonberry.html">Glowberry</a>
+3x <a href="glowberry.html">Glowberry</a>
 </p>
 </td></tr>
 <tr>
@@ -5769,7 +5769,7 @@ Beesmas Beeliever Badge
 <td>
 <ul><li>Collect 1,000,000 Pollen from the <a href="cactus-field.html">Cactus Field</a></li>
 <li>Collect 1,000,000 Pollen from the <a href="rose-field.html">Rose Field</a></li>
-<li>Complete 5 <a href="polar-bear.html">Chef Penny</a> Quests</li></ul>
+<li>Complete 5 <a href="chef-penny.html">Chef Penny</a> Quests</li></ul>
 </td>
 <td>2,500,000 Honey<br/>
 <p>1x Ticket<br/>
@@ -5782,7 +5782,7 @@ Beesmas Beeliever Badge
 <td>All I Want For Beesmas Is Goo
 </td>
 <td>
-<ul><li>Collect 10 <a href="gumdrops.html">Fruit Drops</a> Tokens</li>
+<ul><li>Collect 10 <a href="fruit-drops.html">Fruit Drops</a> Tokens</li>
 <li>Defeat 3 Spiders</li>
 <li>Craft 20 ingredients with the <a href="blender.html">Blender</a></li>
 <li>Collect 50,000 <a href="goo.html">Goo</a> from the <a href="sunflower-field.html">Sunflower Field</a></li>
@@ -5804,7 +5804,7 @@ Beesmas Beeliever Badge
 3,500,000 Honey<br/>
 1x Ticket<br/>
 3x Royal Serum<br/>
-3x <a href="glue.html">Taffy</a><br/>
+3x <a href="taffy.html">Taffy</a><br/>
 3x Candy Beans<br/>
 3x Glowberry
 </p>
@@ -5816,7 +5816,7 @@ Beesmas Beeliever Badge
 <ul><li>Collect 5,000,000 Red Pollen</li>
 <li>Collect 5,000,000 White Pollen</li>
 <li>Collect 250 Tokens from Sprouts</li>
-<li>Collect <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> Tokens</li>
+<li>Collect <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>50 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> Tokens</li>
 <li>Collect 500 Boost Tokens</li>
 <li>Collect 50 Tokens from Wild Gale Bee</li>
 <li>Share 50 Candy Bean Tokens</li>
@@ -5827,7 +5827,7 @@ Beesmas Beeliever Badge
 <td>10x Fruit Drops (Upon receiving quest)----
 <p><br/>
 10,000,000 Honey<br/>
-1x <a href="treat.html">Mutation Sweet</a><br/>
+1x <a href="sweet.html">Mutation Sweet</a><br/>
 3x Wonder Bean<br/>
 3x Field Dice<br/>
 3x Micro-converter<br/>
@@ -5845,8 +5845,8 @@ Beesmas Beeliever Badge
 <ul><li>Collect 10,000,000 Blue Pollen</li>
 <li>Collect 5,000,000 Pollen from the Clover Field</li>
 <li>Collect 5,000,000 Pollen from the Pumpkin Patch</li>
-<li>Collect <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>10 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> Tokens</li>
-<li>Feed <img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>10 <a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a> to your Bees</li>
+<li>Collect <img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>10 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a> Tokens</li>
+<li>Feed <img alt="Sourberry" height="25" src="img/Bitterberry.png" width="25"/>10 <a href="sourberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a> to your Bees</li>
 <li>Defeat 8 Scorpions</li>
 <li>Collect 100 Tokens from Cub Buddy</li></ul>
 </td>
@@ -5863,7 +5863,7 @@ Beesmas Beeliever Badge
 <ul><li>Collect 25,000,000 Red Pollen</li>
 <li>Collect 10,000,000 Pollen from the Mountain Top Field</li>
 <li>Collect 10,000,000 Pollen from the Pineapple Patch</li>
-<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens</li>
+<li>Collect <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>100 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> Tokens</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>100 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees</li>
 <li>Defeat 10 Rhino Beetles</li>
 <li>Defeat 4 Spiked Bees</li>
@@ -5906,12 +5906,12 @@ Beesmas Beeliever Badge
 <li>Collect <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>250 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> Tokens</li>
 <li>Collect <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>250 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> Tokens</li>
 <li>Collect <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>250 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> Tokens</li>
-<li>Feed <img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>1 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberry</span></a> to your Bees</li>
-<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>1,000 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees</li>
+<li>Feed <img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>1 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberry</span></a> to your Bees</li>
+<li>Feed <img alt="Sweet" height="25" src="img/Treat.png" width="25"/>1,000 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> to your Bees</li>
 <li>Feed <img alt="Strawberry" height="25" src="img/Strawberry.png" width="25"/>250 <a href="strawberry.html"><span class="color-template color-template-strawberry color-template-background-clip">Strawberries</span></a> to your Bees</li>
 <li>Feed <img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>250 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a> to your Bees</li>
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>250 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees</li>
-<li>Feed <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> to your Bees</li>
+<li>Feed <img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a> to your Bees</li>
 <li>Complete 10 Chef Penny Quests</li>
 <li>Share 100 Candy Bean Tokens</li>
 <li>Craft 30 Ingredients with the Blender</li>
@@ -5961,7 +5961,7 @@ This was removed from the game.
 
 <figure class="thumb mw-halign-right" style="width: 180px" typeof="mw:File/Thumb">  <figcaption class="thumbcaption"> </figcaption> </figure>
 
-[Jelly Ant Queen](gummy-bear.md) was a traveling bear who arrived on May 26, 2018 and now resides in the Jelly Ant Queen Lair. His quests largely consisted of goo collection from various fields and at the very end, he gave the player a [Jelly Bee Egg](gummy-bee.md). He stood in the gap between the hives and the [Noob Shop](noob-shop.md) along with the Jelly Cannon.
+[Jelly Ant Queen](jelly-ant-queen.md) was a traveling bear who arrived on May 26, 2018 and now resides in the Jelly Ant Queen Lair. His quests largely consisted of goo collection from various fields and at the very end, he gave the player a [Jelly Bee Egg](jelly-bee.md). He stood in the gap between the hives and the [Noob Shop](noob-shop.md) along with the Jelly Cannon.
 
 ### Jelly Invasion Quests (15)
 
@@ -6030,7 +6030,7 @@ This was removed from the game.
 </td>
 <td>
 <ul><li>26,000 <a href="honey.html">Honey</a></li>
-<li>1x <a href="royal-jelly.html">Royal Serum</a></li>
+<li>1x <a href="royal-serum.html">Royal Serum</a></li>
 <li>1x Fruit Drop</li>
 <li>1x <a href="ticket.html">Ticket</a></li></ul>
 </td></tr>
@@ -6099,7 +6099,7 @@ This was removed from the game.
 </td>
 <td>
 <ul><li>170,000 <a href="honey.html">Honey</a></li>
-<li>2x <a href="royal-jelly.html">Royal Serum</a></li>
+<li>2x <a href="royal-serum.html">Royal Serum</a></li>
 <li>1x Fruit Drop</li>
 <li>2x <a href="ticket.html">Tickets</a></li></ul>
 </td></tr>
@@ -6176,7 +6176,7 @@ This was removed from the game.
 <li>Use the <a href="blue-cannon.html">Blue Cannon</a> 30 Times.</li></ul>
 </td>
 <td>
-<ul><li><a href="gummy-bee.html">Jelly Bee Egg</a></li>
+<ul><li><a href="jelly-bee.html">Jelly Bee Egg</a></li>
 <li>1,000,000 <a href="honey.html">Honey</a></li></ul>
 </td></tr></tbody></table>
 
@@ -6186,9 +6186,9 @@ This was removed from the game.
 
 <figure class="thumb mw-halign-right" style="width: 180px" typeof="mw:File/Thumb">  <figcaption class="thumbcaption"> </figcaption> </figure>
 
-[Silly Bee](bubble-bee-man.md) is a quest giver currently in the game. Although he doesn't leave like other traveling quest givers, he has quests that are only available during Beesmas.
+[Silly Bee](silly-bee.md) is a quest giver currently in the game. Although he doesn't leave like other traveling quest givers, he has quests that are only available during Beesmas.
 
-### Quest (Near [Bambo](panda-bear.md))
+### Quest (Near [Bambo](bambo.md))
 
 <table class="article-table mw-collapsible mw-collapsed">
 <tbody><tr>
@@ -6202,7 +6202,7 @@ This was removed from the game.
 <td>Helping B.B.M.
 </td>
 <td>
-<ul><li>Deliver 5 <a href="present.html">Gift Boxes</a>.</li>
+<ul><li>Deliver 5 <a href="gift-box.html">Gift Boxes</a>.</li>
 <li>Defeat 1 <a href="mantis.html">Mantis</a>.</li>
 <li>Defeat 5<a href="ladybug.html">Ladybugs</a>.</li>
 <li>Defeat 5 <a href="rhino-beetle.html">Rhino Beetles</a>.</li>
@@ -6217,7 +6217,7 @@ This was removed from the game.
 </td>
 <td>
 <ul><li>Silly Bee Mask</li>
-<li>100x <a href="treats.html">Sweet</a></li>
+<li>100x <a href="sweets.html">Sweet</a></li>
 <li>100,000 <a href="honey.html">Honey</a></li>
 <li>Beesmas Overachiever Badge</li></ul>
 </td></tr></tbody></table>
@@ -6236,29 +6236,29 @@ This was removed from the game.
 <td>B.B.M. Mission
 </td>
 <td>
-<ul><li>Deliver <a href="present.html">10 Gift Boxes.</a></li>
-<li>Complete 5 <a href="gifted-riley-bee.html">Crimson Captain Bee</a> Quests.</li>
-<li>Complete 5 <a href="gifted-bucko-bee.html">Cobalt Captain Bee</a> Quests.</li>
+<ul><li>Deliver <a href="gift-box.html">10 Gift Boxes.</a></li>
+<li>Complete 5 <a href="blessed-crimson-captain-bee.html">Crimson Captain Bee</a> Quests.</li>
+<li>Complete 5 <a href="blessed-cobalt-captain-bee.html">Cobalt Captain Bee</a> Quests.</li>
 <li>Collect 250 Tokens from <a href="stick-bug.html">Stick Bug</a>.</li>
-<li>Defeat 1 <a href="stump-snail.html">Mossback Turtle</a>.</li></ul>
+<li>Defeat 1 <a href="mossback-turtle.html">Mossback Turtle</a>.</li></ul>
 </td>
 <td>
-<ul><li>1x <a href="festive-bean.html">Jolly Bean</a></li>
-<li>122471x <a href="treats.html">Sweet</a></li>
+<ul><li>1x <a href="jolly-bean.html">Jolly Bean</a></li>
+<li>122471x <a href="sweets.html">Sweet</a></li>
 <li>21x <a href="sunflower-seed.html">Sunflower Seed</a></li>
-<li>1x <a href="oil.html">Sunflower Oil</a></li>
+<li>1x <a href="sunflower-oil.html">Sunflower Oil</a></li>
 <li>39x <a href="blueberry.html">Blueberry</a></li>
 <li>1x <a href="ant-pass.html">Ant Pass</a></li>
-<li>1x <a href="enzymes.html">Catalyst</a></li>
-<li>1x <a href="red-extract.html">Red Jam</a></li>
-<li>2x <a href="royal-jelly.html">Royal Serum</a></li>
+<li>1x <a href="catalyst.html">Catalyst</a></li>
+<li>1x <a href="red-jam.html">Red Jam</a></li>
+<li>2x <a href="royal-serum.html">Royal Serum</a></li>
 <li>41x <a href="strawberry.html">Strawberry</a></li>
-<li>1x <a href="blue-extract.html">Blue Jam</a></li>
+<li>1x <a href="blue-jam.html">Blue Jam</a></li>
 <li>84x <a href="pineapple.html">Pineapple</a></li>
 <li>13x <a href="ticket.html">Ticket</a></li>
 <li>800x <a href="eviction.html">Eviction</a></li>
-<li>1x <a href="bumble-bee.html">Buzzy Bee</a> Jelly</li>
-<li>3x <a href="bubble-bee.html">Suds Bee</a> Jelly</li>
+<li>1x <a href="buzzy-bee.html">Buzzy Bee</a> Jelly</li>
+<li>3x <a href="suds-bee.html">Suds Bee</a> Jelly</li>
 <li>14 <a href="honey.html">Honey</a></li>
 <li>Beesmas Overachiever Badge (if not awarded yet)</li></ul>
 </td></tr></tbody></table>
@@ -6286,7 +6286,7 @@ This was removed from the game.
 <li>Defeat 5 <a href="king-beetle.html">King Beetles</a>.</li>
 <li>Defeat 4 <a href="tunnel-bear.html">Tunnel Bears</a>.</li>
 <li>Defeat 3 <a href="coconut-crab.html">Coconut Crabs</a>.</li>
-<li>Defeat 2 <a href="stump-snail.html">Stump Snails</a>.</li></ul>
+<li>Defeat 2 <a href="mossback-turtle.html">Stump Snails</a>.</li></ul>
 </td>
 <td>
 <ul><li>349 Honey</li>

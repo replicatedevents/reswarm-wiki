@@ -13,11 +13,11 @@ tags: ["Gameplay", "Mechanics", "Re://:Swarm"]
 
 Most of these badges are based on collecting a certain amount of [pollen](pollen.md) from a certain [field](fields.md). Obtaining a non-event badge awards [Tickets](ticket.md) and a permanent boost. Boosts in the same category do not stack - earning a higher-ranked badge overwrites the old boost with the new one. The number of [Tickets](ticket.md) earned depends on the rank of the badge earned.
 
-The player needs the Goo Hotshot badge to enter [Jelly Ant Queen's Lair](gummy-bear-s-lair.md), 15 badges of any tier to enter the [Badge Bearer's Guild](badge-bearer-s-guild.md), and one ace badge to access the special room in the Badge Bearer's Guild.
+The player needs the Goo Hotshot badge to enter [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md), 15 badges of any tier to enter the [Badge Bearer's Guild](badge-bearer-s-guild.md), and one ace badge to access the special room in the Badge Bearer's Guild.
 
 Certain badges also unlock the chance to obtain special one-time badge rewards from the [Wind Shrine](wind-shrine.md) called Badge Shivers, which can be obtained by donating specific items. The more items you donate, the higher chance you have of a Badge Shiver.
 
-To get more [Coconuts](coconut.md) from the [Coconut Dispenser](coconut-dispenser.md), the player must get better Coconut Badges, and to get more [Taffy](glue.md) from the [Taffy Dispenser](glue-dispenser.md), better Goo Badges are needed.
+To get more [Coconuts](coconut.md) from the [Coconut Dispenser](coconut-dispenser.md), the player must get better Coconut Badges, and to get more [Taffy](taffy.md) from the [Taffy Dispenser](taffy-dispenser.md), better Goo Badges are needed.
 
 Event badges are the only badges that don't give any tickets, permanent buffs, or even show up in the badge menu, and the Egg Hunt 2019, Egg Hunt 2020, and the Ready Player Two badges each gave an item for the player's Roblox avatar. The only exception to this were the fifteen badges from The Classic, the eight badges from The Games, and the 2 badges from the Winter Spotlight. which didn't give any avatar items, but counted as currency in the event hubs.
 
@@ -280,7 +280,7 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 <td>
 <ul><li>+4% <a href="system-page.html#Honey_Per_Pollen">Honey Per Pollen</a></li>
 <li><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>10 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a></li>
-<li>Access to <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a></li></ul>
+<li>Access to <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a></li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> Ace
@@ -1449,22 +1449,22 @@ There are currently no obtainable event badges.
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> Beesmas Beeliever
 </td>
-<td>Complete the 3rd <a href="bee-bear.html">Santa Claws</a> 2018 quest.
+<td>Complete the 3rd <a href="santa-claws.html">Santa Claws</a> 2018 quest.
 </td>
 <td>
-<ul><li>Unlocks the <a href="bubble-bee-man.html#Quest_.28Near_Panda_Bear.29">"Helping B.B.M." Quest</a></li></ul>
+<ul><li>Unlocks the <a href="silly-bee.html#Quest_.28Near_Panda_Bear.29">"Helping B.B.M." Quest</a></li></ul>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> Beesmas Overachiever
 </td>
-<td>Complete either of <a href="bubble-bee-man.html">Silly Bee's</a> 2018 quests.
+<td>Complete either of <a href="silly-bee.html">Silly Bee's</a> 2018 quests.
 </td>
 <td>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> Egg Hunt 2019
 </td>
-<td>Trade in 3 <a href="marshmallow-bee.html">Pudding Bees</a> to the <span class="new" data-uncrawlable-url="L3dpa2kvRWdnX0h1bnRfSW5mbz9hY3Rpb249ZWRpdCZyZWRsaW5rPTE=" title="Egg Hunt Info (page does not exist)">Egg Hunt Info</span>.
+<td>Trade in 3 <a href="pudding-bee.html">Pudding Bees</a> to the <span class="new" data-uncrawlable-url="L3dpa2kvRWdnX0h1bnRfSW5mbz9hY3Rpb249ZWRpdCZyZWRsaW5rPTE=" title="Egg Hunt Info (page does not exist)">Egg Hunt Info</span>.
 </td>
 <td>
 <ul><li>Flight of the Buzzy Bee Egg</li></ul>
@@ -1472,7 +1472,7 @@ There are currently no obtainable event badges.
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> Swarming Egg Of The Hive
 </td>
-<td>Help 3 Bears with their Egg Hunt 2020 quests and turn in <a href="sun-bear.html">Leon's</a> Egg Hunt 2020 quest.
+<td>Help 3 Bears with their Egg Hunt 2020 quests and turn in <a href="leon.html">Leon's</a> Egg Hunt 2020 quest.
 </td>
 <td>
 <ul><li><span class="new" data-uncrawlable-url="L3dpa2kvU3dhcm1pbmdfRWdnX29mX3RoZV9IaXZlP2FjdGlvbj1lZGl0JnJlZGxpbms9MQ==" title="Swarming Egg of the Hive (page does not exist)">Swarming Egg of the Hive</span></li></ul>
@@ -1504,7 +1504,7 @@ There are currently no obtainable event badges.
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> The Games: Silver (<i>X</i>/3) (3x)
 </td>
-<td>Complete <a href="sun-bear.html">Leon's</a> first three quests to earn Silver (one Silver per quest).
+<td>Complete <a href="leon.html">Leon's</a> first three quests to earn Silver (one Silver per quest).
 </td>
 <td>
 <ul><li>+1 Silver currency to spend in the <a href="https://www.roblox.com/games/18320910606/The-Games">The Games</a> hub (depending how many badges were obtained).</li></ul>
@@ -1512,7 +1512,7 @@ There are currently no obtainable event badges.
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> Winter Spotlight: Standard Token
 </td>
-<td>Complete the 3rd <a href="bee-bear.html">Santa Claws</a> Winter 2024 quest.
+<td>Complete the 3rd <a href="santa-claws.html">Santa Claws</a> Winter 2024 quest.
 </td>
 <td>
 <ul><li>+1 Token currency to spend in the <a href="https://www.roblox.com/games/102348430542932/Winter-Spotlight">Winter Spotlight</a> hub.</li></ul>

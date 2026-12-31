@@ -14,7 +14,7 @@ tags: ["Bees", "Common"]
 <th style="width:40%">Description
 </th></tr>
 <tr>
-<td><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a>
+<td><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="starter-bee.html">Starter Bee</a>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
@@ -74,7 +74,7 @@ tags: ["Bees", "Common"]
 </td>
 </tr>
 <tr>
-<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a>
+<td style="text-align:left; padding:5px 0 5px 25px;"><img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a>
 </td>
 <td>0%
 </td>
@@ -85,9 +85,9 @@ tags: ["Bees", "Common"]
 
 ## Trivia
 
-* The Common rarity and the [Event](bees-event.md) rarity are the only rarities of bees that can't be obtained by using a normal [Royal Serum](royal-jelly.md) or [Blessed Serum](royal-jelly.md#Star_Jelly).
-* Excluding [blessed](gifted-bee.md) forms, this and [Rare bees](bees-rare.md) are the only rarity of bees that has a bee that can't spawn [ability tokens](ability-tokens.md). The rare bee that can't spawn ability tokens is [Valor Bee](brave-bee.md).
+* The Common rarity and the [Event](bees-event.md) rarity are the only rarities of bees that can't be obtained by using a normal [Royal Serum](royal-serum.md) or [Blessed Serum](royal-serum.md#Star_Jelly).
+* Excluding [blessed](blessed-bee.md) forms, this and [Rare bees](bees-rare.md) are the only rarity of bees that has a bee that can't spawn [ability tokens](ability-tokens.md). The rare bee that can't spawn ability tokens is [Valor Bee](valor-bee.md).
 * The [Hive Slot](hive-slot.md) color for a **Common Bee** is brown, which may represent bronze.
 * The Common rarity is the rarity with the least amount of bee types, having only 1 bee type.
-* This rarity has only three ways of getting a bee of this rarity which are [Basic Eggs](egg.md#Basic_Egg), [Star Eggs](egg.md#Star_Egg), and the [Starter Bee Serum](royal-jelly.md#Specific_Bee_Jelly_Variants).
+* This rarity has only three ways of getting a bee of this rarity which are [Basic Eggs](egg.md#Basic_Egg), [Star Eggs](egg.md#Star_Egg), and the [Starter Bee Serum](royal-serum.md#Specific_Bee_Jelly_Variants).
 

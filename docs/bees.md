@@ -12,15 +12,15 @@ tags: ["Bees", "Gameplay", "Re://:Swarm"]
 **Bees** are one of the main features of Re://:Swarm. They follow the player around, collect [pollen](pollen.md) from [fields](fields.md), and defend their beekeeper from [mobs](mobs.md) and bosses. Bees are one of the primary sources for collecting pollen, as they do it automatically, and most bees produce [Ability Tokens](ability-tokens.md). Upon returning to the [hive](hive.md), they will convert pollen into [Honey](honey.md), the main currency used in [shops](shops.md) to buy [items](items.md). The hive is also where bees sleep when they run out of [energy](energy.md), or where they rest if their beekeeper dies or resets, doing so for about 15 seconds before returning to work. When a bee runs out of energy, a message in the player's notifications or chat will pop out:
  [Bee's name] is out of energy! It's going to sleep.
 
-Bees gather pollen, fight Mobs, and consume [sweets](treats.md) and other items. The bees' [bond](bond.md) with their Beekeeper grows, increasing their level after reaching a certain threshold. Higher-level bees are capable of collecting and converting more pollen into honey and having more energy to work longer (except for [Electron Bee](photon-bee.md) and [Drowsy Bee](exhausted-bee.md), who both have unlimited energy), and being able to attack higher-level mobs.
+Bees gather pollen, fight Mobs, and consume [sweets](sweets.md) and other items. The bees' [bond](bond.md) with their Beekeeper grows, increasing their level after reaching a certain threshold. Higher-level bees are capable of collecting and converting more pollen into honey and having more energy to work longer (except for [Electron Bee](electron-bee.md) and [Drowsy Bee](drowsy-bee.md), who both have unlimited energy), and being able to attack higher-level mobs.
 
-Bees are hatched from [eggs](egg.md), with the probability of hatching a bee of a particular rarity or type depending on the rarity of the egg (i.e., a [Gold Egg](egg.md#Gold_Egg) can hatch into an [Epic](bees-epic.md), [Legendary](bees-legendary.md), or [Mythic](bees-mythic.md)). The player can change the type of an already-hatched bee by applying a [Royal Serum](royal-jelly.md) or another egg. Once the 25 default [Hive Slots](hive-slot.md) are filled up with bees, the player can expand their hive by buying extra hive slots from the [Mountain Top Shop](mountain-top-shop.md). While hive slots increase in price exponentially, this allows the player to have 25 different hive slots for a maximum of 50 bees. However, it is now possible to exceed the limit of 50 bees using mechanics that allow the player to have temporary bees, such as [Chicken's Lid Art](onett-s-lid-art.md), [Honeyday Candles](honeyday-candles.md), and Jelly Siege. It is also possible through [Inferno Bee's](spicy-bee.md) [Blaze Ring](ability-tokens.md#Inferno).
+Bees are hatched from [eggs](egg.md), with the probability of hatching a bee of a particular rarity or type depending on the rarity of the egg (i.e., a [Gold Egg](egg.md#Gold_Egg) can hatch into an [Epic](bees-epic.md), [Legendary](bees-legendary.md), or [Mythic](bees-mythic.md)). The player can change the type of an already-hatched bee by applying a [Royal Serum](royal-serum.md) or another egg. Once the 25 default [Hive Slots](hive-slot.md) are filled up with bees, the player can expand their hive by buying extra hive slots from the [Mountain Top Shop](mountain-top-shop.md). While hive slots increase in price exponentially, this allows the player to have 25 different hive slots for a maximum of 50 bees. However, it is now possible to exceed the limit of 50 bees using mechanics that allow the player to have temporary bees, such as [Chicken's Lid Art](chicken-s-lid-art.md), [Honeyday Candles](honeyday-candles.md), and Jelly Siege. It is also possible through [Inferno Bee's](inferno-bee.md) [Blaze Ring](ability-tokens.md#Inferno).
 
 The eight types of eggs are [Basic Eggs](egg.md#Basic_Egg), [Silver Eggs](egg.md#Silver_Egg), [Gold Eggs](egg.md#Gold_Egg), [Diamond Eggs](egg.md#Diamond_Egg), [Star Eggs](egg.md#Star_Egg), [Mythic Eggs](egg.md#Mythic_Egg), specific bee eggs, and event bee [eggs](egg.md), along with blessed variants of silver/gold/diamond/mythic eggs and the [Mythic Pick Egg](egg.md#Choose-A-Mythic_Egg).
 
-Re://:Swarm's game data has 50 bee types. Four of them are not in Bee Swarm Simulator: [Crimbolt Bee](crimbolt-bee.md), [Mortar Bee](mortar-bee.md), [Painter Bee](painter-bee.md) and Hell Bee (Hell Bee still has placeholder text). [Cub Bee](bear-bee.md) used to only be obtainable by spending Robux, but ever since the July 2024 update, you can now obtain a [voucher](sticker.md) for the [Cub Bee Egg](egg.md#Bear_Bee_Egg) by killing the [Tunnel Bear](tunnel-bear.md), or by trading for it.
+Re://:Swarm's game data has 50 bee types. Four of them are not in Bee Swarm Simulator: [Crimbolt Bee](crimbolt-bee.md), [Mortar Bee](mortar-bee.md), [Painter Bee](painter-bee.md) and Hell Bee (Hell Bee still has placeholder text). [Cub Bee](cub-bee.md) used to only be obtainable by spending Robux, but ever since the July 2024 update, you can now obtain a [voucher](sticker.md) for the [Cub Bee Egg](egg.md#Bear_Bee_Egg) by killing the [Tunnel Bear](tunnel-bear.md), or by trading for it.
 
-A [blessed bee](gifted-bee.md) is a type of bee that has improved stats and gives the entire hive or the player a bonus which varies from bee to bee and cannot stack. Some blessed bees have their blessed abilities, and most Blessed Event bees have enhanced abilities, such as Electron Bee's [beamstorm](ability-tokens.md#Beamstorm). There is a 1/8000 (0.0125%) chance that feeding a [Rare bee](bees-rare.md) its favorite sweet will make it blessed, a 1/10000 (0.01%) chance for [Epic bees](bees-epic.md), a 1/12000 (0.0083%) chance for both [Legendary bees](bees-legendary.md) and [Common bees](bees-common.md), and a 1/24000 (0.004%) chance for [Mythic bees](bees-mythic.md). In addition, there is a 1/287 chance of getting a blessed bee by using royal serum or by hatching it from a [Starter Egg](egg.md#Basic_Egg). There is also a guaranteed chance of getting a blessed bee from a [Blessed Serum](royal-jelly.md#Star_Jelly), feeding them a [Blessing Sweet](star-treat.md), or hatching one from a blessed egg. There is also a 1% chance of getting a blessed bee from [Gingerbread Cubs](gingerbread-bear.md), which is available in the Beesmas 2020+ event for a limited time. and a 1.1% chance from [Aged Gingerbread Bears](aged-gingerbread-bear.md) is also available when they have not used the gingerbread cubs in previous Beesmas events.
+A [blessed bee](blessed-bee.md) is a type of bee that has improved stats and gives the entire hive or the player a bonus which varies from bee to bee and cannot stack. Some blessed bees have their blessed abilities, and most Blessed Event bees have enhanced abilities, such as Electron Bee's [beamstorm](ability-tokens.md#Beamstorm). There is a 1/8000 (0.0125%) chance that feeding a [Rare bee](bees-rare.md) its favorite sweet will make it blessed, a 1/10000 (0.01%) chance for [Epic bees](bees-epic.md), a 1/12000 (0.0083%) chance for both [Legendary bees](bees-legendary.md) and [Common bees](bees-common.md), and a 1/24000 (0.004%) chance for [Mythic bees](bees-mythic.md). In addition, there is a 1/287 chance of getting a blessed bee by using royal serum or by hatching it from a [Starter Egg](egg.md#Basic_Egg). There is also a guaranteed chance of getting a blessed bee from a [Blessed Serum](royal-serum.md#Star_Jelly), feeding them a [Blessing Sweet](blessing-sweet.md), or hatching one from a blessed egg. There is also a 1% chance of getting a blessed bee from [Gingerbread Cubs](gingerbread-cub.md), which is available in the Beesmas 2020+ event for a limited time. and a 1.1% chance from [Aged Gingerbread Bears](aged-gingerbread-bear.md) is also available when they have not used the gingerbread cubs in previous Beesmas events.
 
 ## Bee Rarities and Types
 
@@ -71,7 +71,7 @@ Bees/Event|Event||
 <th>Dislikes
 </th></tr>
 <tr>
-<td data-sort-value="1"><span typeof="mw:Error mw:File"></span><br/><a href="basic-bee.html">Starter Bee</a></td>
+<td data-sort-value="1"><span typeof="mw:Error mw:File"></span><br/><a href="starter-bee.html">Starter Bee</a></td>
 <td>Common
 </td>
 <td>Colorless</td>
@@ -95,7 +95,7 @@ Bees/Event|Event||
 <td><li>Spider Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.01"><span typeof="mw:Error mw:File"></span><br/><a href="bomber-bee.html">Demolition Bee</a></td>
+<td data-sort-value="2.01"><span typeof="mw:Error mw:File"></span><br/><a href="demolition-bee.html">Demolition Bee</a></td>
 <td>Rare
 </td>
 <td>Colorless</td>
@@ -119,7 +119,7 @@ Bees/Event|Event||
 <td><li>Pumpkin Patch</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.02"><span typeof="mw:Error mw:File"></span><br/><a href="brave-bee.html">Valor Bee</a></td>
+<td data-sort-value="2.02"><span typeof="mw:Error mw:File"></span><br/><a href="valor-bee.html">Valor Bee</a></td>
 <td>Rare
 </td>
 <td>Colorless</td>
@@ -143,7 +143,7 @@ Bees/Event|Event||
 <td><li>Dandelion Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.03"><span typeof="mw:Error mw:File"></span><br/><a href="bumble-bee.html">Buzzy Bee</a></td>
+<td data-sort-value="2.03"><span typeof="mw:Error mw:File"></span><br/><a href="buzzy-bee.html">Buzzy Bee</a></td>
 <td>Rare
 </td>
 <td>Blue</td>
@@ -167,7 +167,7 @@ Bees/Event|Event||
 <td><li>Mushroom Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.04"><span typeof="mw:Error mw:File"></span><br/><a href="cool-bee.html">Chill Bee</a></td>
+<td data-sort-value="2.04"><span typeof="mw:Error mw:File"></span><br/><a href="chill-bee.html">Chill Bee</a></td>
 <td>Rare
 </td>
 <td>Blue</td>
@@ -191,7 +191,7 @@ Bees/Event|Event||
 <td><li>Strawberry Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.05"><span typeof="mw:Error mw:File"></span><br/><a href="hasty-bee.html">Swift Bee</a></td>
+<td data-sort-value="2.05"><span typeof="mw:Error mw:File"></span><br/><a href="swift-bee.html">Swift Bee</a></td>
 <td>Rare
 </td>
 <td>Colorless</td>
@@ -215,7 +215,7 @@ Bees/Event|Event||
 <td><li>Pumpkin Patch</li> <li>Stump Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.06"><span typeof="mw:Error mw:File"></span><br/><a href="looker-bee.html">Observant Bee</a></td>
+<td data-sort-value="2.06"><span typeof="mw:Error mw:File"></span><br/><a href="observant-bee.html">Observant Bee</a></td>
 <td>Rare
 </td>
 <td>Colorless</td>
@@ -239,7 +239,7 @@ Bees/Event|Event||
 <td><li>Sunflower Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.07"><span typeof="mw:Error mw:File"></span><br/><a href="rad-bee.html">Groovy Bee</a></td>
+<td data-sort-value="2.07"><span typeof="mw:Error mw:File"></span><br/><a href="groovy-bee.html">Groovy Bee</a></td>
 <td>Rare
 </td>
 <td>Red</td>
@@ -263,7 +263,7 @@ Bees/Event|Event||
 <td><li>Pine Tree Forest</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.08"><span typeof="mw:Error mw:File"></span><br/><a href="rascal-bee.html">Scamp Bee</a></td>
+<td data-sort-value="2.08"><span typeof="mw:Error mw:File"></span><br/><a href="scamp-bee.html">Scamp Bee</a></td>
 <td>Rare
 </td>
 <td>Red</td>
@@ -287,7 +287,7 @@ Bees/Event|Event||
 <td><li>Pine Tree Forest</li>
 </td></tr>
 <tr>
-<td data-sort-value="2.09"><span typeof="mw:Error mw:File"></span><br/><a href="stubborn-bee.html">Grumpy Bee</a></td>
+<td data-sort-value="2.09"><span typeof="mw:Error mw:File"></span><br/><a href="grumpy-bee.html">Grumpy Bee</a></td>
 <td>Rare
 </td>
 <td>Colorless</td>
@@ -311,7 +311,7 @@ Bees/Event|Event||
 <td><li>Rose Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.01"><span typeof="mw:Error mw:File"></span><br/><a href="bubble-bee.html">Suds Bee</a></td>
+<td data-sort-value="3.01"><span typeof="mw:Error mw:File"></span><br/><a href="suds-bee.html">Suds Bee</a></td>
 <td>Epic
 </td>
 <td>Blue</td>
@@ -336,7 +336,7 @@ Bees/Event|Event||
 <td><li>Strawberry Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.02"><span typeof="mw:Error mw:File"></span><br/><a href="bucko-bee.html">Cobalt Captain Bee</a></td>
+<td data-sort-value="3.02"><span typeof="mw:Error mw:File"></span><br/><a href="cobalt-captain-bee.html">Cobalt Captain Bee</a></td>
 <td>Epic
 </td>
 <td>Blue</td>
@@ -361,7 +361,7 @@ Bees/Event|Event||
 <td><li>Rose Field</li> <li>Strawberry Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.03"><span typeof="mw:Error mw:File"></span><br/><a href="commander-bee.html">Marshal Bee</a></td>
+<td data-sort-value="3.03"><span typeof="mw:Error mw:File"></span><br/><a href="marshal-bee.html">Marshal Bee</a></td>
 <td>Epic
 </td>
 <td>Colorless</td>
@@ -386,7 +386,7 @@ Bees/Event|Event||
 <td><li>Dandelion Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.04"><span typeof="mw:Error mw:File"></span><br/><a href="demo-bee.html">Sapper Bee</a></td>
+<td data-sort-value="3.04"><span typeof="mw:Error mw:File"></span><br/><a href="sapper-bee.html">Sapper Bee</a></td>
 <td>Epic
 </td>
 <td>Colorless</td>
@@ -411,7 +411,7 @@ Bees/Event|Event||
 <td><li>Rose Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.05"><span typeof="mw:Error mw:File"></span><br/><a href="exhausted-bee.html">Drowsy Bee</a></td>
+<td data-sort-value="3.05"><span typeof="mw:Error mw:File"></span><br/><a href="drowsy-bee.html">Drowsy Bee</a></td>
 <td>Epic
 </td>
 <td>Colorless</td>
@@ -436,7 +436,7 @@ Bees/Event|Event||
 <td><li>Cactus Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.06"><span typeof="mw:Error mw:File"></span><br/><a href="fire-bee.html">Ember Bee</a></td>
+<td data-sort-value="3.06"><span typeof="mw:Error mw:File"></span><br/><a href="ember-bee.html">Ember Bee</a></td>
 <td>Epic
 </td>
 <td>Red</td>
@@ -461,7 +461,7 @@ Bees/Event|Event||
 <td><li>Pine Tree Forest</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.07"><span typeof="mw:Error mw:File"></span><br/><a href="frosty-bee.html">Glacier Bee</a></td>
+<td data-sort-value="3.07"><span typeof="mw:Error mw:File"></span><br/><a href="glacier-bee.html">Glacier Bee</a></td>
 <td>Epic
 </td>
 <td>Blue</td>
@@ -486,7 +486,7 @@ Bees/Event|Event||
 <td><li>Mushroom Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.08"><span typeof="mw:Error mw:File"></span><br/><a href="honey-bee.html">Nectar Bee</a></td>
+<td data-sort-value="3.08"><span typeof="mw:Error mw:File"></span><br/><a href="nectar-bee.html">Nectar Bee</a></td>
 <td>Epic
 </td>
 <td>Colorless</td>
@@ -511,7 +511,7 @@ Bees/Event|Event||
 <td><li>Spider Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.09"><span typeof="mw:Error mw:File"></span><br/><a href="rage-bee.html">Fury Bee</a></td>
+<td data-sort-value="3.09"><span typeof="mw:Error mw:File"></span><br/><a href="fury-bee.html">Fury Bee</a></td>
 <td>Epic
 </td>
 <td>Red</td>
@@ -536,7 +536,7 @@ Bees/Event|Event||
 <td><li>Blue Flower Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.10"><span typeof="mw:Error mw:File"></span><br/><a href="riley-bee.html">Crimson Captain Bee</a></td>
+<td data-sort-value="3.10"><span typeof="mw:Error mw:File"></span><br/><a href="crimson-captain-bee.html">Crimson Captain Bee</a></td>
 <td>Epic
 </td>
 <td>Red</td>
@@ -561,7 +561,7 @@ Bees/Event|Event||
 <td><li>Pine Tree Forest</li> <li>Bamboo Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="3.11"><span typeof="mw:Error mw:File"></span><br/><a href="shocked-bee.html">Jolted Bee</a></td>
+<td data-sort-value="3.11"><span typeof="mw:Error mw:File"></span><br/><a href="jolted-bee.html">Jolted Bee</a></td>
 <td>Epic
 </td>
 <td>Colorless</td>
@@ -586,7 +586,7 @@ Bees/Event|Event||
 <td><li>Mushroom Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="4.01"><span typeof="mw:Error mw:File"></span><br/><a href="baby-bee.html">Newborn Bee</a></td>
+<td data-sort-value="4.01"><span typeof="mw:Error mw:File"></span><br/><a href="newborn-bee.html">Newborn Bee</a></td>
 <td>Legendary
 </td>
 <td>Colorless</td>
@@ -611,7 +611,7 @@ Bees/Event|Event||
 <td><li>Spider Field</li> <li>Cactus Field</li> <li>Pine Tree Forest</li> <li>Rose Field</li> <li>Stump Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="4.02"><span typeof="mw:Error mw:File"></span><br/><a href="carpenter-bee.html">Timber Bee</a></td>
+<td data-sort-value="4.02"><span typeof="mw:Error mw:File"></span><br/><a href="timber-bee.html">Timber Bee</a></td>
 <td>Legendary
 </td>
 <td>Colorless</td>
@@ -636,7 +636,7 @@ Bees/Event|Event||
 <td><li>Mountain Top Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="4.03"><span typeof="mw:Error mw:File"></span><br/><a href="demon-bee.html">Fiend Bee</a></td>
+<td data-sort-value="4.03"><span typeof="mw:Error mw:File"></span><br/><a href="fiend-bee.html">Fiend Bee</a></td>
 <td>Legendary
 </td>
 <td>Red</td>
@@ -661,7 +661,7 @@ Bees/Event|Event||
 <td><li>Mountain Top Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="4.04"><span typeof="mw:Error mw:File"></span><br/><a href="diamond-bee.html">Crystal Bee</a></td>
+<td data-sort-value="4.04"><span typeof="mw:Error mw:File"></span><br/><a href="crystal-bee.html">Crystal Bee</a></td>
 <td>Legendary
 </td>
 <td>Blue</td>
@@ -686,7 +686,7 @@ Bees/Event|Event||
 <td><li>Rose Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="4.05"><span typeof="mw:Error mw:File"></span><br/><a href="lion-bee.html">Lionel Bee</a></td>
+<td data-sort-value="4.05"><span typeof="mw:Error mw:File"></span><br/><a href="lionel-bee.html">Lionel Bee</a></td>
 <td>Legendary
 </td>
 <td>Colorless</td>
@@ -711,7 +711,7 @@ Bees/Event|Event||
 <td><li>Clover Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="4.06"><span typeof="mw:Error mw:File"></span><br/><a href="music-bee.html">Melody Bee</a></td>
+<td data-sort-value="4.06"><span typeof="mw:Error mw:File"></span><br/><a href="melody-bee.html">Melody Bee</a></td>
 <td>Legendary
 </td>
 <td>Colorless</td>
@@ -736,7 +736,7 @@ Bees/Event|Event||
 <td><li>Cactus Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="4.07"><span typeof="mw:Error mw:File"></span><br/><a href="ninja-bee.html">Shinobi Bee</a></td>
+<td data-sort-value="4.07"><span typeof="mw:Error mw:File"></span><br/><a href="shinobi-bee.html">Shinobi Bee</a></td>
 <td>Legendary
 </td>
 <td>Blue</td>
@@ -761,7 +761,7 @@ Bees/Event|Event||
 <td><li>Mushroom Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="4.08"><span typeof="mw:Error mw:File"></span><br/><a href="shy-bee.html">Timid Bee</a></td>
+<td data-sort-value="4.08"><span typeof="mw:Error mw:File"></span><br/><a href="timid-bee.html">Timid Bee</a></td>
 <td>Legendary
 </td>
 <td>Red</td>
@@ -786,7 +786,7 @@ Bees/Event|Event||
 <td><li>Pine Tree Forest</li>
 </td></tr>
 <tr>
-<td data-sort-value="5.01"><span typeof="mw:Error mw:File"></span><br/><a href="buoyant-bee.html">Jester Bee</a></td>
+<td data-sort-value="5.01"><span typeof="mw:Error mw:File"></span><br/><a href="jester-bee.html">Jester Bee</a></td>
 <td>Mythic
 </td>
 <td>Blue</td>
@@ -811,7 +811,7 @@ Bees/Event|Event||
 <td>-
 </td></tr>
 <tr>
-<td data-sort-value="5.02"><span typeof="mw:Error mw:File"></span><br/><a href="fuzzy-bee.html">Fluffy Bee</a></td>
+<td data-sort-value="5.02"><span typeof="mw:Error mw:File"></span><br/><a href="fluffy-bee.html">Fluffy Bee</a></td>
 <td>Mythic
 </td>
 <td>Colorless</td>
@@ -836,7 +836,7 @@ Bees/Event|Event||
 <td><li>Pepper Patch</li>
 </td></tr>
 <tr>
-<td data-sort-value="5.03"><span typeof="mw:Error mw:File"></span><br/><a href="precise-bee.html">Sniper Bee</a></td>
+<td data-sort-value="5.03"><span typeof="mw:Error mw:File"></span><br/><a href="sniper-bee.html">Sniper Bee</a></td>
 <td>Mythic
 </td>
 <td>Red</td>
@@ -861,7 +861,7 @@ Bees/Event|Event||
 <td><li>Pine Tree Forest</li> <li>Bamboo Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="5.04"><span typeof="mw:Error mw:File"></span><br/><a href="spicy-bee.html">Inferno Bee</a></td>
+<td data-sort-value="5.04"><span typeof="mw:Error mw:File"></span><br/><a href="inferno-bee.html">Inferno Bee</a></td>
 <td>Mythic
 </td>
 <td>Red</td>
@@ -886,7 +886,7 @@ Bees/Event|Event||
 <td><li>Stump Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="5.05"><span typeof="mw:Error mw:File"></span><br/><a href="tadpole-bee.html">Polliwog Bee</a></td>
+<td data-sort-value="5.05"><span typeof="mw:Error mw:File"></span><br/><a href="polliwog-bee.html">Polliwog Bee</a></td>
 <td>Mythic
 </td>
 <td>Blue</td>
@@ -911,7 +911,7 @@ Bees/Event|Event||
 <td><li>Cactus Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="5.06"><span typeof="mw:Error mw:File"></span><br/><a href="vector-bee.html">Prism Bee</a></td>
+<td data-sort-value="5.06"><span typeof="mw:Error mw:File"></span><br/><a href="prism-bee.html">Prism Bee</a></td>
 <td>Mythic
 </td>
 <td>Colorless</td>
@@ -936,7 +936,7 @@ Bees/Event|Event||
 <td><li>Pineapple Patch</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.01"><span typeof="mw:Error mw:File"></span><br/><a href="bear-bee.html">Cub Bee</a></td>
+<td data-sort-value="6.01"><span typeof="mw:Error mw:File"></span><br/><a href="cub-bee.html">Cub Bee</a></td>
 <td>Event
 </td>
 <td>Colorless</td>
@@ -961,7 +961,7 @@ Bees/Event|Event||
 <td><li>Blue Flower Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.02"><span typeof="mw:Error mw:File"></span><br/><a href="cobalt-bee.html">Azure Bee</a></td>
+<td data-sort-value="6.02"><span typeof="mw:Error mw:File"></span><br/><a href="azure-bee.html">Azure Bee</a></td>
 <td>Event
 </td>
 <td>Blue</td>
@@ -986,7 +986,7 @@ Bees/Event|Event||
 <td><li>Pineapple Patch</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.03"><span typeof="mw:Error mw:File"></span><br/><a href="crimson-bee.html">Scarlet Bee</a></td>
+<td data-sort-value="6.03"><span typeof="mw:Error mw:File"></span><br/><a href="scarlet-bee.html">Scarlet Bee</a></td>
 <td>Event
 </td>
 <td>Red</td>
@@ -1011,7 +1011,7 @@ Bees/Event|Event||
 <td><li>Pineapple Patch</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.04"><span typeof="mw:Error mw:File"></span><br/><a href="digital-bee.html">Cyber Bee</a></td>
+<td data-sort-value="6.04"><span typeof="mw:Error mw:File"></span><br/><a href="cyber-bee.html">Cyber Bee</a></td>
 <td>Event
 </td>
 <td>Colorless</td>
@@ -1036,7 +1036,7 @@ Bees/Event|Event||
 <td><li>Pine Tree Forest</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.05"><span typeof="mw:Error mw:File"></span><br/><a href="festive-bee.html">Jolly Bee</a></td>
+<td data-sort-value="6.05"><span typeof="mw:Error mw:File"></span><br/><a href="jolly-bee.html">Jolly Bee</a></td>
 <td>Event
 </td>
 <td>Red</td>
@@ -1061,7 +1061,7 @@ Bees/Event|Event||
 <td><li>Blue Flower Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.06"><span typeof="mw:Error mw:File"></span><br/><a href="gummy-bee.html">Jelly Bee</a></td>
+<td data-sort-value="6.06"><span typeof="mw:Error mw:File"></span><br/><a href="jelly-bee.html">Jelly Bee</a></td>
 <td>Event
 </td>
 <td>Colorless</td>
@@ -1086,7 +1086,7 @@ Bees/Event|Event||
 <td><li>Pumpkin Patch</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.07"><span typeof="mw:Error mw:File"></span><br/><a href="photon-bee.html">Electron Bee</a></td>
+<td data-sort-value="6.07"><span typeof="mw:Error mw:File"></span><br/><a href="electron-bee.html">Electron Bee</a></td>
 <td>Event
 </td>
 <td>Colorless</td>
@@ -1111,7 +1111,7 @@ Bees/Event|Event||
 <td><li>Clover Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.08"><span typeof="mw:Error mw:File"></span><br/><a href="puppy-bee.html">Doggy Bee</a></td>
+<td data-sort-value="6.08"><span typeof="mw:Error mw:File"></span><br/><a href="doggy-bee.html">Doggy Bee</a></td>
 <td>Event
 </td>
 <td>Colorless</td>
@@ -1136,7 +1136,7 @@ Bees/Event|Event||
 <td><li>Rose Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.09"><span typeof="mw:Error mw:File"></span><br/><a href="tabby-bee.html">Calico Bee</a></td>
+<td data-sort-value="6.09"><span typeof="mw:Error mw:File"></span><br/><a href="calico-bee.html">Calico Bee</a></td>
 <td>Event
 </td>
 <td>Colorless</td>
@@ -1161,7 +1161,7 @@ Bees/Event|Event||
 <td><li>Cactus Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.10"><span typeof="mw:Error mw:File"></span><br/><a href="vicious-bee.html">Spiked Bee</a></td>
+<td data-sort-value="6.10"><span typeof="mw:Error mw:File"></span><br/><a href="spiked-bee.html">Spiked Bee</a></td>
 <td>Event
 </td>
 <td>Blue</td>
@@ -1186,7 +1186,7 @@ Bees/Event|Event||
 <td><li>Dandelion Field</li>
 </td></tr>
 <tr>
-<td data-sort-value="6.11"><span typeof="mw:Error mw:File"></span><br/><a href="windy-bee.html">Gale Bee</a></td>
+<td data-sort-value="6.11"><span typeof="mw:Error mw:File"></span><br/><a href="gale-bee.html">Gale Bee</a></td>
 <td>Event
 </td>
 <td>Colorless</td>
@@ -1213,7 +1213,7 @@ Bees/Event|Event||
 
 ## Summoned Bees
 
-Summoned bees are temporary bees that play the role of a regular bee until despawning. They collect pollen and perform the regular functions of bees, and use a random hive slot to convert pollen into honey. Additionally, they have unlimited energy until they despawn, and they do not return to the hive if the player dies. They can be leveled up with [Doggy Bee](puppy-bee.md)'s Belly Rub ability or by using the [Beesmas Feast](beesmas-feast.md). Blessed summoned bees do not grant a hive bonus, nor do they contribute towards average hive level where calculated. They can contribute to activating passives but are not affected by such passives.
+Summoned bees are temporary bees that play the role of a regular bee until despawning. They collect pollen and perform the regular functions of bees, and use a random hive slot to convert pollen into honey. Additionally, they have unlimited energy until they despawn, and they do not return to the hive if the player dies. They can be leveled up with [Doggy Bee](doggy-bee.md)'s Belly Rub ability or by using the [Beesmas Feast](beesmas-feast.md). Blessed summoned bees do not grant a hive bonus, nor do they contribute towards average hive level where calculated. They can contribute to activating passives but are not affected by such passives.
 
 The following table contains all the ways to obtain summoned bees.
 
@@ -1226,26 +1226,26 @@ The following table contains all the ways to obtain summoned bees.
 <th>Duration
 </th></tr>
 <tr>
-<td><a href="spicy-bee.html">Inferno Bee</a>'s Blaze Ring ability
+<td><a href="inferno-bee.html">Inferno Bee</a>'s Blaze Ring ability
 </td>
 <td>
-<ul><li>2 <a href="fire-bee.html">Ember Bees</a> (2 levels less than the summoner Inferno Bee's level; 10% + 1% per level chance to be blessed if the Inferno Bee is blessed)</li></ul>
+<ul><li>2 <a href="ember-bee.html">Ember Bees</a> (2 levels less than the summoner Inferno Bee's level; 10% + 1% per level chance to be blessed if the Inferno Bee is blessed)</li></ul>
 </td>
 <td>15s (+1s per level)
 </td></tr>
 <tr>
-<td><a href="onett-s-lid-art.html">Chicken's Lid Art</a>
+<td><a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
 </td>
 <td>
-<ul><li><a href="bumble-bee.html">Buzzy Bee</a> (Level 20)</li>
-<li><a href="baby-bee.html">Newborn Bee</a> (Level 1)</li>
+<ul><li><a href="buzzy-bee.html">Buzzy Bee</a> (Level 20)</li>
+<li><a href="newborn-bee.html">Newborn Bee</a> (Level 1)</li>
 <li>One of the following (Level 8; random):
-<ul><li><a href="lion-bee.html">Lionel Bee</a></li>
-<li><a href="music-bee.html">Melody Bee</a></li>
-<li><a href="cobalt-bee.html">Azure Bee</a></li>
-<li><a href="crimson-bee.html">Scarlet Bee</a></li>
-<li><a href="festive-bee.html">Jolly Bee</a></li>
-<li><a href="tabby-bee.html">Calico Bee</a></li></ul></li></ul>
+<ul><li><a href="lionel-bee.html">Lionel Bee</a></li>
+<li><a href="melody-bee.html">Melody Bee</a></li>
+<li><a href="azure-bee.html">Azure Bee</a></li>
+<li><a href="scarlet-bee.html">Scarlet Bee</a></li>
+<li><a href="jolly-bee.html">Jolly Bee</a></li>
+<li><a href="calico-bee.html">Calico Bee</a></li></ul></li></ul>
 </td>
 <td>30 minutes
 </td></tr>
@@ -1254,25 +1254,25 @@ The following table contains all the ways to obtain summoned bees.
 </td>
 <td>
 <ul><li>Three bees of the following pool (Level 10; chances below):
-<ul><li><a href="fire-bee.html">Ember Bee</a> (~70.59%)</li>
-<li><a href="demon-bee.html">Fiend Bee</a> (~23.53%)</li>
-<li><a href="spicy-bee.html">Inferno Bee</a> (~5.88%)</li></ul></li></ul>
+<ul><li><a href="ember-bee.html">Ember Bee</a> (~70.59%)</li>
+<li><a href="fiend-bee.html">Fiend Bee</a> (~23.53%)</li>
+<li><a href="inferno-bee.html">Inferno Bee</a> (~5.88%)</li></ul></li></ul>
 </td>
 <td>30 minutes
 </td></tr>
 <tr>
-<td><a href="gummy-beacon.html">Jelly Beacon</a>
+<td><a href="jelly-beacon.html">Jelly Beacon</a>
 </td>
 <td>
-<ul><li>3 <a href="gummy-bee.html">Jelly Bees</a> (Level 8-20)</li></ul>
+<ul><li>3 <a href="jelly-bee.html">Jelly Bees</a> (Level 8-20)</li></ul>
 </td>
 <td>5 minutes
 </td></tr>
 <tr>
-<td><a href="honey-wreath.html">Honey Wreath</a> (after the completion of <a href="honey-bee-npc.html">Nectar Bee's</a> Beesmas quest)
+<td><a href="honey-wreath.html">Honey Wreath</a> (after the completion of <a href="nectar-bee-npc.html">Nectar Bee's</a> Beesmas quest)
 </td>
 <td>
-<ul><li><a href="honey-bee.html">Nectar Bee</a> (Level 20)</li></ul>
+<ul><li><a href="nectar-bee.html">Nectar Bee</a> (Level 20)</li></ul>
 </td>
 <td>30 minutes
 </td></tr></tbody></table>
@@ -1284,7 +1284,7 @@ The following table contains all the ways to obtain summoned bees.
 ## Trivia
 
 * The [Mythic](bees-mythic.md) bee type is the first and only bee rarity type to be added in an update.
-* [Jester Bee](buoyant-bee.md) is the only bee to dislike no fields.
+* [Jester Bee](jester-bee.md) is the only bee to dislike no fields.
 * If the player's internet is lagging (slow internet), the bees have a high chance of being slower at fighting mobs, making honey, and collecting pollen.
 * If the player moves off the pad in front of their hive while converting honey, the bees will stop converting. However, they will not stop if the player only barely leaves the hive.
 * Moving closer to the hive will cause bees to convert [honey](honey.md) faster as they will not need to fly as far to get to the player and back.
@@ -1293,20 +1293,20 @@ The following table contains all the ways to obtain summoned bees.
 * If the player jumps with over 20 [jump power](system-page.md#Jump_Power) while their bees are making honey, they will stop converting.
 * The higher the player's bees' level, the more effective they are at attacking, converting, and collecting.
 * The average attack of a bee is approximately 3.
-* All event bees have only one disliked field (except for [Gale Bee](windy-bee.md), which dislikes two).
+* All event bees have only one disliked field (except for [Gale Bee](gale-bee.md), which dislikes two).
 * A bee spins and emits white sparkles before a bee produces a token. However, if a bee gives off green sparkles, that means the bee is about to collect critical pollen or do critical damage.
-* The [Pudding Bee](marshmallow-bee.md) is the only "item bee."
-* All bees of the [legendary](bees-legendary.md) rarity or higher (legendary, [mythic](bees-mythic.md) and [event](bees-event.md)) have a "special" physical feature (e.g., [Inferno Bee's](spicy-bee.md) exhaust pipes, [Jolly Bee's](festive-bee.md) "lid," [Polliwog Bee](tadpole-bee.md)'s size and trail, [Jelly Bee](gummy-bee.md)'s translucent body, etc.). Some Epic bees also have at least one feature (e.g., Marshal Bee's helmet).
+* The [Pudding Bee](pudding-bee.md) is the only "item bee."
+* All bees of the [legendary](bees-legendary.md) rarity or higher (legendary, [mythic](bees-mythic.md) and [event](bees-event.md)) have a "special" physical feature (e.g., [Inferno Bee's](inferno-bee.md) exhaust pipes, [Jolly Bee's](jolly-bee.md) "lid," [Polliwog Bee](polliwog-bee.md)'s size and trail, [Jelly Bee](jelly-bee.md)'s translucent body, etc.). Some Epic bees also have at least one feature (e.g., Marshal Bee's helmet).
 * Legendary and Mythic are the only rarities of bee that can be used to activate the special pads found around the map; Legendary for the [Honeystorm](honeystorm.md) and [Special Sprout Summoner](special-sprout-summoner.md), and Mythic for the [Mythic Meteor Shower Summoner](mythic-meteor-shower.md).
 * The Common rarity is the rarity that contains the least number of bees, with only 1.
   * The Epic bee's rarity is tied with the Event bee's rarity for having the most bees, being 11.
-* [Drowsy Bee](exhausted-bee.md) and [Electron Bee](photon-bee.md) still return to the hive and rest when a player dies/resets, despite their unlimited energy.
-* The maximum number of bees the player can have is 150. This can be achieved if the player has 50 Inferno Bees that all simultaneously produced inferno and 2 Ember Bees. This number can be further increased to 250 if the player is in a corrupted field while 50 Inferno Bees that all simultaneously produced inferno and each token was duplicated. During Beesmas 2020 and Beesmas 2021, the maximum number of bees the player can have at one time is 266. From the previous total of 250, 3 Jelly Bees can be summoned from the Jelly Siege, three bees from [Chicken's Lid Art](onett-s-lid-art.md) (including a level 20 Buzzy Bee and a level 1 Newborn Bee), a level 20 Nectar Bee from [Nectar Bee's Honey Wreath](honey-wreath.md), and a maximum of 9 bees from the [Honeyday Candles](honeyday-candles.md).
+* [Drowsy Bee](drowsy-bee.md) and [Electron Bee](electron-bee.md) still return to the hive and rest when a player dies/resets, despite their unlimited energy.
+* The maximum number of bees the player can have is 150. This can be achieved if the player has 50 Inferno Bees that all simultaneously produced inferno and 2 Ember Bees. This number can be further increased to 250 if the player is in a corrupted field while 50 Inferno Bees that all simultaneously produced inferno and each token was duplicated. During Beesmas 2020 and Beesmas 2021, the maximum number of bees the player can have at one time is 266. From the previous total of 250, 3 Jelly Bees can be summoned from the Jelly Siege, three bees from [Chicken's Lid Art](chicken-s-lid-art.md) (including a level 20 Buzzy Bee and a level 1 Newborn Bee), a level 20 Nectar Bee from [Nectar Bee's Honey Wreath](honey-wreath.md), and a maximum of 9 bees from the [Honeyday Candles](honeyday-candles.md).
 * All summoned bees can convert pollen at the hive in a random slot.
 * All blessed bees have a star on the model.
 * Mythic bees are the only rarity not to have a gate representing them.
-* [Lionel Bee](lion-bee.md) is the only bee to like the [Ant Field](ant-field.md).
-* [Leon](sun-bear.md) mentions that bees only have [abilities](ability-tokens.md) on the Mountain.
+* [Lionel Bee](lionel-bee.md) is the only bee to like the [Ant Field](ant-field.md).
+* [Leon](leon.md) mentions that bees only have [abilities](ability-tokens.md) on the Mountain.
 * In order, the color of the hive slots according to rarity are:
   * Bronze (Common).
   * White (Rare).
@@ -1318,27 +1318,27 @@ The following table contains all the ways to obtain summoned bees.
 
 The bee(s) with the most:
 
-* Base Attack: [Lionel Bee](lion-bee.md) (10).
-* Attack: [Sniper Bee](precise-bee.md) and [Cyber Bee](digital-bee.md) [Max [Red Chips](drives.md#Red_Drive)] (16)
-* Base Speed: [Shinobi Bee](ninja-bee.md) and Electron Bee (21).
-* Speed: [Cyber Bee](digital-bee.md) [Max [Chips](drives.md)] (21.9).
-* Base Conversion: [Crystal Bee](diamond-bee.md) (250/sec).
-* Base Energy: [Electron Bee](photon-bee.md) and [Drowsy Bee](exhausted-bee.md) (Unlimited).
-* Base Energy Excluding Unlimited: Lionel Bee and [Jester Bee](buoyant-bee.md) (60)
-* Base Gather Amount: [Fluffy Bee](fuzzy-bee.md) (16.7/sec).
-* Conversion: [Calico Bee](tabby-bee.md) [1000x Calico Pride] (533/sec).
-* Gather Amount: [Cyber Bee](digital-bee.md) [Max [White Chips](drives.md#White_Drive)] (33.75/sec).
-* Abilities: Fluffy Bee, [Inferno Bee](spicy-bee.md), Polliwog Bee, [Jester Bee](buoyant-bee.md) (4).
+* Base Attack: [Lionel Bee](lionel-bee.md) (10).
+* Attack: [Sniper Bee](sniper-bee.md) and [Cyber Bee](cyber-bee.md) [Max [Red Chips](chips.md#Red_Drive)] (16)
+* Base Speed: [Shinobi Bee](shinobi-bee.md) and Electron Bee (21).
+* Speed: [Cyber Bee](cyber-bee.md) [Max [Chips](chips.md)] (21.9).
+* Base Conversion: [Crystal Bee](crystal-bee.md) (250/sec).
+* Base Energy: [Electron Bee](electron-bee.md) and [Drowsy Bee](drowsy-bee.md) (Unlimited).
+* Base Energy Excluding Unlimited: Lionel Bee and [Jester Bee](jester-bee.md) (60)
+* Base Gather Amount: [Fluffy Bee](fluffy-bee.md) (16.7/sec).
+* Conversion: [Calico Bee](calico-bee.md) [1000x Calico Pride] (533/sec).
+* Gather Amount: [Cyber Bee](cyber-bee.md) [Max [White Chips](chips.md#White_Drive)] (33.75/sec).
+* Abilities: Fluffy Bee, [Inferno Bee](inferno-bee.md), Polliwog Bee, [Jester Bee](jester-bee.md) (4).
 
 The bee(s) with the least:
 
-* Base Attack: [Newborn Bee](baby-bee.md) (0).
-* Base Attack (Higher than 0): [Starter Bee](basic-bee.md), [Buzzy Bee](bumble-bee.md), [Swift Bee](hasty-bee.md), [Observant Bee](looker-bee.md), [Groovy Bee](rad-bee.md), [Crystal Bee](diamond-bee.md), [Melody Bee](music-bee.md), [Polliwog Bee](tadpole-bee.md), [Cyber Bee](digital-bee.md) (No [Red Chips](drives.md)) and [Jolly Bee](festive-bee.md) (1)
-* Base Speed: [Newborn Bee](baby-bee.md), [Buzzy Bee](bumble-bee.md), [Drowsy Bee](exhausted-bee.md), and [Fiend Bee](demon-bee.md) (10.5).
-* Base Conversion: [Fluffy Bee](fuzzy-bee.md) (6.7/sec).
-* Base Energy: [Polliwog Bee](tadpole-bee.md) (10).
-* Base Gather Amount: [Polliwog Bee](tadpole-bee.md) (1.7/sec).
-* Abilities: [Starter Bee](basic-bee.md) and [Valor Bee](brave-bee.md) (0).
+* Base Attack: [Newborn Bee](newborn-bee.md) (0).
+* Base Attack (Higher than 0): [Starter Bee](starter-bee.md), [Buzzy Bee](buzzy-bee.md), [Swift Bee](swift-bee.md), [Observant Bee](observant-bee.md), [Groovy Bee](groovy-bee.md), [Crystal Bee](crystal-bee.md), [Melody Bee](melody-bee.md), [Polliwog Bee](polliwog-bee.md), [Cyber Bee](cyber-bee.md) (No [Red Chips](chips.md)) and [Jolly Bee](jolly-bee.md) (1)
+* Base Speed: [Newborn Bee](newborn-bee.md), [Buzzy Bee](buzzy-bee.md), [Drowsy Bee](drowsy-bee.md), and [Fiend Bee](fiend-bee.md) (10.5).
+* Base Conversion: [Fluffy Bee](fluffy-bee.md) (6.7/sec).
+* Base Energy: [Polliwog Bee](polliwog-bee.md) (10).
+* Base Gather Amount: [Polliwog Bee](polliwog-bee.md) (1.7/sec).
+* Abilities: [Starter Bee](starter-bee.md) and [Valor Bee](valor-bee.md) (0).
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -1347,25 +1347,25 @@ The bee(s) with the least:
 <tr>
 <th class="NavCategory">Common &amp; Rare
 </th>
-<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="basic-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="bomber-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="brave-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="bumble-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="cool-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="hasty-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="looker-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="rad-bee.html">Groovy Bee</a> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="rascal-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="stubborn-bee.html">Grumpy Bee</a></b>
+<td class="NavLinks NavLinksRare"><b><img alt="Starter Bee" height="35" src="img/Basic_Bee.png" width="35"/> <a href="starter-bee.html">Starter Bee</a> • <img alt="Demolition Bee" height="35" src="img/Bomber_Bee.png" width="35"/> <a href="demolition-bee.html">Demolition Bee</a>  • <img alt="Valor Bee" height="35" src="img/Brave_Bee.png" width="35"/> <a href="valor-bee.html">Valor Bee</a> • <img alt="Buzzy Bee" height="35" src="img/Bumble_Bee.png" width="35"/> <a href="buzzy-bee.html">Buzzy Bee</a> • <img alt="Chill Bee" height="35" src="img/Cool_Bee.png" width="35"/> <a href="chill-bee.html">Chill Bee</a> • <img alt="Swift Bee" height="35" src="img/Hasty_Bee.png" width="35"/> <a href="swift-bee.html">Swift Bee</a> • <img alt="Observant Bee" height="35" src="img/Looker_Bee.png" width="35"/> <a href="observant-bee.html">Observant Bee</a> • <img alt="Groovy Bee" height="35" src="img/Rad_Bee.png" width="35"/> <a href="groovy-bee.html">Groovy Bee</a> • <img alt="Scamp Bee" height="35" src="img/Rascal_Bee.png" width="35"/> <a href="scamp-bee.html">Scamp Bee</a> • <img alt="Grumpy Bee" height="35" src="img/Stubborn_Bee.png" width="35"/> <a href="grumpy-bee.html">Grumpy Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Epic
 </th>
-<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="bubble-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="bucko-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="commander-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="demo-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="exhausted-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="fire-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="frosty-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="honey-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="rage-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="riley-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="shocked-bee.html">Jolted Bee</a></b>
+<td class="NavLinks NavLinksEpic"><b><img alt="Suds Bee" height="35" src="img/Bubble_Bee.png" width="35"/> <a href="suds-bee.html">Suds Bee</a> • <img alt="Cobalt Captain Bee" height="35" src="img/Bucko_Bee.png" width="35"/> <a href="cobalt-captain-bee.html">Cobalt Captain Bee</a> • <img alt="Marshal Bee" height="35" src="img/Commander_Bee.png" width="35"/> <a href="marshal-bee.html">Marshal Bee</a> • <img alt="Sapper Bee" height="35" src="img/Demo_Bee.png" width="35"/> <a href="sapper-bee.html">Sapper Bee</a> • <img alt="Drowsy Bee" height="35" src="img/Exhausted_Bee.png" width="35"/> <a href="drowsy-bee.html">Drowsy Bee</a> • <img alt="Ember Bee" height="35" src="img/Fire_Bee.png" width="35"/> <a href="ember-bee.html">Ember Bee</a> • <img alt="Glacier Bee" height="35" src="img/Frosty_Bee.png" width="35"/> <a href="glacier-bee.html">Glacier Bee</a> • <img alt="Nectar Bee" height="35" src="img/Honey_Bee.png" width="35"/> <a href="nectar-bee.html">Nectar Bee</a> • <img alt="Fury Bee" height="35" src="img/Rage_Bee.png" width="35"/> <a href="fury-bee.html">Fury Bee</a> • <img alt="Crimson Captain Bee" height="35" src="img/Riley_Bee.png" width="35"/> <a href="crimson-captain-bee.html">Crimson Captain Bee</a> • <img alt="Jolted Bee" height="35" src="img/Shocked_Bee.png" width="35"/> <a href="jolted-bee.html">Jolted Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Legendary
 </th>
-<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="baby-bee.html">Newborn Bee</a> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="carpenter-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="demon-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="diamond-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lion-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="music-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="ninja-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="shy-bee.html">Timid Bee</a></b>
+<td class="NavLinks NavLinksLegend"><b><img alt="Newborn Bee" height="35" src="img/Baby_Bee.png" width="35"/> <a href="newborn-bee.html">Newborn Bee</a> • <img alt="Timber Bee" height="35" src="img/Carpenter_Bee.png" width="35"/> <a href="timber-bee.html">Timber Bee</a> • <img alt="Fiend Bee" height="35" src="img/Demon_Bee.png" width="35"/> <a href="fiend-bee.html">Fiend Bee</a> • <img alt="Crystal Bee" height="35" src="img/Diamond_Bee.png" width="35"/> <a href="crystal-bee.html">Crystal Bee</a> • <img alt="Lionel Bee" height="35" src="img/Lion_Bee.png" width="35"/> <a href="lionel-bee.html">Lionel Bee</a> • <img alt="Melody Bee" height="35" src="img/Music_Bee.png" width="35"/> <a href="melody-bee.html">Melody Bee</a> • <img alt="Shinobi Bee" height="35" src="img/Ninja_Bee.png" width="35"/> <a href="shinobi-bee.html">Shinobi Bee</a> • <img alt="Timid Bee" height="35" src="img/Shy_Bee.png" width="35"/> <a href="timid-bee.html">Timid Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Mythic
 </th>
-<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="buoyant-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fuzzy-bee.html">Fluffy Bee</a> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="precise-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="spicy-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="tadpole-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="vector-bee.html">Prism Bee</a></b>
+<td class="NavLinks NavLinksMythic"><b><img alt="Jester Bee" height="35" src="img/Buoyant_Bee.png" width="35"/> <a href="jester-bee.html">Jester Bee</a> • <img alt="Fluffy Bee" height="35" src="img/Fuzzy_Bee.png" width="35"/> <a href="fluffy-bee.html">Fluffy Bee</a> • <img alt="Sniper Bee" height="35" src="img/Precise_Bee.png" width="35"/> <a href="sniper-bee.html">Sniper Bee</a> • <img alt="Inferno Bee" height="35" src="img/Spicy_Bee.png" width="35"/> <a href="inferno-bee.html">Inferno Bee</a> • <img alt="Polliwog Bee" height="35" src="img/Tadpole_Bee.png" width="35"/> <a href="polliwog-bee.html">Polliwog Bee</a> • <img alt="Prism Bee" height="35" src="img/Vector_Bee.png" width="35"/> <a href="prism-bee.html">Prism Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event
 </th>
-<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="bear-bee.html">Cub Bee</a> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="cobalt-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="crimson-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="digital-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="festive-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="gummy-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="photon-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="puppy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="tabby-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="vicious-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="windy-bee.html">Gale Bee</a></b>
+<td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <a href="cub-bee.html">Cub Bee</a> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="azure-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="scarlet-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="cyber-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="jolly-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="jelly-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="electron-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="doggy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="calico-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="spiked-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="gale-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>

@@ -14,7 +14,7 @@ The **Painter Bee event** is a Re://:Swarm update built around the new [Painter 
 * **[Artisan Bear](artisan-bear.md)**, a new quest giver with 15 painting quests that end in a Painter Bee Voucher.
 * **[Painter Bee](painter-bee.md)** and its Blessed variant, an Event bee that paints and pollinates flowers.
 * **[Painter Stickers](painter-stickers.md)**: new stickers that stack into Painter Bee's Artistic Hive Skin.
-* **[Flux Resin](fluxite-wax.md)**: a wax that rerolls a [Beequip](beequip.md)'s potential.
+* **[Flux Resin](flux-resin.md)**: a wax that rerolls a [Beequip](beequip.md)'s potential.
 * **[Supreme Puffshroom](puffshroom.md#supreme-puffshroom)**: a new [Puffshroom](puffshroom.md) rarity above Mythic.
 
 ## Getting Painter Bee
@@ -40,7 +40,7 @@ The Supreme Puffshroom sticker is not in the pack.
 
 ### Flux Resin
 
-[Flux Resin](fluxite-wax.md) is also sold in the Robux Shop.
+[Flux Resin](flux-resin.md) is also sold in the Robux Shop.
 
 ## Codes
 

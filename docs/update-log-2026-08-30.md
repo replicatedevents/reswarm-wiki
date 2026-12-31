@@ -11,7 +11,7 @@ tags: ["Update Logs", "Re://:Swarm"]
 
 ## What's new
 
-* [Polar Bear](polar-bear.md) now awards a [Bloom Shaker](bloom-shaker.md) in his loot pool (1/5).
+* [Polar Bear](chef-penny.md) now awards a [Bloom Shaker](bloom-shaker.md) in his loot pool (1/5).
 
 ## Fixes
 

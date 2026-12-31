@@ -23,7 +23,7 @@ A Mythic Meteor Shower has been summoned!
 
 Sometimes, usually before Beesmas ends, Chicken will summon Mythic Meteor Showers under an alias.
 
-A light purple fog will appear, and meteors will start raining down on 3 random [fields](fields.md), those of which will show white boxes falling from the sky onto them (similar to the [pollen mist](ability-tokens.md#Pollen_Haze) box). These boxes will appear vibrant from a distance but will dim when the player enters the field, and they indicate that meteors are falling onto those fields. The prizes scale with size, for the smaller the meteor, the higher the chance to get more valuable rewards. If the Meteor Shower was activated by a player, the meteors will collect and instantly convert pollen for them, and the amounts collected are based on the number of Mythic and [Blessed](gifted-bee.md) Mythic bees in their hive. If a player catches a meteor from a player-summoned mythic meteor shower, it will collect two times as much pollen from the field and give it to the player who summoned it. The event lasts for 3 minutes, and the chosen fields will swap a total of 3 times during that time period with the swap occurring approximately once every minute.
+A light purple fog will appear, and meteors will start raining down on 3 random [fields](fields.md), those of which will show white boxes falling from the sky onto them (similar to the [pollen mist](ability-tokens.md#Pollen_Haze) box). These boxes will appear vibrant from a distance but will dim when the player enters the field, and they indicate that meteors are falling onto those fields. The prizes scale with size, for the smaller the meteor, the higher the chance to get more valuable rewards. If the Meteor Shower was activated by a player, the meteors will collect and instantly convert pollen for them, and the amounts collected are based on the number of Mythic and [Blessed](blessed-bee.md) Mythic bees in their hive. If a player catches a meteor from a player-summoned mythic meteor shower, it will collect two times as much pollen from the field and give it to the player who summoned it. The event lasts for 3 minutes, and the chosen fields will swap a total of 3 times during that time period with the swap occurring approximately once every minute.
 
 If the player is on cooldown, the pad will prompt, "Summon a Mythic Meteor Shower ([time remaining])." If there is a Meteor Shower currently active and the player steps on the pad, whether or not the player is on or off cooldown, it will prompt, "A Meteor Shower is in progress".
 
@@ -32,21 +32,21 @@ If the player is on cooldown, the pad will prompt, "Summon a Mythic Meteor Showe
 When a player stands on the drop zone of a meteor (which is indicated by a purple circle), the reward tokens will be distributed in a line across the field, usually leading to the drop zone of another meteor. The number of tokens per meteor is determined by the number of Mythic bees in the summoner's hive, while the rarity of reward tokens changes with the size of the meteor drop zone (with rarer items tending to be more common the smaller the meteor). Tokens produced by the Meteors can be collected with [token magnets](ability-tokens.md#Token_Link) and other means of token collection. The drops are not affected by a player's [loot luck](loot-luck.md).
 
 * [Honey](honey.md)
-* [Fruit Drops](gumdrops.md)
-* [Moon Cake](moon-charm.md)
-* [Sourberry](bitterberry.md)
-* [Glowberry](neonberry.md)
-* [Royal Serum](royal-jelly.md)
+* [Fruit Drops](fruit-drops.md)
+* [Moon Cake](moon-cake.md)
+* [Sourberry](sourberry.md)
+* [Glowberry](glowberry.md)
+* [Royal Serum](royal-serum.md)
 * [Ticket](ticket.md)
-* [Moon Dust](glitter.md) (Common).
-* [Blessed Serum](royal-jelly.md#Star_Jelly) (Rare).
-* [Purple Jam](purple-potion.md) (Very Rare).
-* [Mutation Sweet](atomic-treat.md) (Extremely Rare)
+* [Moon Dust](moon-dust.md) (Common).
+* [Blessed Serum](royal-serum.md#Star_Jelly) (Rare).
+* [Purple Jam](purple-jam.md) (Very Rare).
+* [Mutation Sweet](mutation-sweet.md) (Extremely Rare)
 * [Crystal Egg](egg.md#Diamond_Egg) (Exceptionally Rare).
 * [Blessed Crystal Egg](egg.md#Gifted_Diamond_Egg) (Unfathomably Rare).
 * [Mythic Egg](egg.md#Mythic_Egg) (Exceptionally Rare).
-* [Mega Smoothie](super-smoothie.md) (Unfathomably Rare).
-* [Blessing Sweet](star-treat.md) (Nearly Impossible).
+* [Mega Smoothie](mega-smoothie.md) (Unfathomably Rare).
+* [Blessing Sweet](blessing-sweet.md) (Nearly Impossible).
 * [Blessed Egg](egg.md#Star_Egg) (Nearly Impossible).
 * [Cool Backpack Sticker](sticker.md#Sticker_Index) (Extremely Rare).
 * [Squashed Head Bear Sticker](sticker.md#Sticker_Index) (Extremely Rare).
@@ -75,8 +75,8 @@ Chicken is able to manipulate the function of the Mythic Meteor Shower event to 
 
 * Similar to a [Honeystorm](honeystorm.md) and a [Snowstorm](snow-storm.md), if it changes from day to [night](day-night-cycle.md) or from night to daytime, the fog will disappear.
   * If you summon a Honeystorm during a meteor shower, the Honeystorm's yellow fog will replace the purple fog, then the fog vanishes when the Honeystorm ends.
-* Meteors summoned by players are boosted by consumables that affect fields such as [Moon Dust](glitter.md), [Field Dice](field-dice.md) and field boosters meaning that the player who summons the meteors is capable of getting lots of [Honey](honey.md) through these methods.
-* Similar to [Wild Gale Bee](wild-windy-bee.md), the quality of the rewards is affected by the law of diminishing marginal utility, meaning that the more times the player has experienced Mythic Meteor Showers in one day, the worse the rewards gradually get as they participate.
+* Meteors summoned by players are boosted by consumables that affect fields such as [Moon Dust](moon-dust.md), [Field Dice](field-dice.md) and field boosters meaning that the player who summons the meteors is capable of getting lots of [Honey](honey.md) through these methods.
+* Similar to [Wild Gale Bee](wild-gale-bee.md), the quality of the rewards is affected by the law of diminishing marginal utility, meaning that the more times the player has experienced Mythic Meteor Showers in one day, the worse the rewards gradually get as they participate.
 * This is the third summoner that requires bees, including the [Sprout Summoner](special-sprout-summoner.md), and the [Honeystorm Summoner](honeystorm.md).
   * This is the only machine that requires the player to discover Mythic bee types to be used.
 * Both this and the Honeystorm, when summoned by a player, plays the distorted voice of IcedTeaLatte saying the event's name.
@@ -93,17 +93,17 @@ Chicken is able to manipulate the function of the Mythic Meteor Shower event to 
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="starter-bee-gate.html">Starter Bee Gate</a> • <a href="valor-bee-gate.html">Valor Bee Gate</a> • <a href="nectar-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lionel-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="gale-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <a href="treat-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <strong class="mw-selflink selflink">Mythic Meteor Shower</strong> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-serum-dispenser.html">Royal Serum Dispenser</a> • <a href="sweet-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-jam-dispenser.html">Blue Jam Dispenser</a> • <a href="red-jam-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="taffy-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <strong class="mw-selflink selflink">Mythic Meteor Shower</strong> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -118,10 +118,10 @@ Chicken is able to manipulate the function of the Mythic Meteor Shower event to 
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="spiked-bee-claimer.html">Spiked Bee Claimer</a> • <a href="jelly-bee-claimer.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

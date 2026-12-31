@@ -20,7 +20,7 @@ tags: ["Items", "Tools", "Crafted"]
 <tr>
 <td class="templateToolDefaultCell"><b>Price</b>
 </td>
-<td>1 <a href="glue.html">Taffy</a>, 1 <a href="oil.html">Sunflower Oil</a>, 5 <a href="soft-wax.html">Soft Resin</a>, 5 <a href="neonberry.html">Glowberries</a>, 10 <a href="micro-converter.html">Pocket Converters</a>, 7,000,000 Honey
+<td>1 <a href="taffy.html">Taffy</a>, 1 <a href="sunflower-oil.html">Sunflower Oil</a>, 5 <a href="soft-resin.html">Soft Resin</a>, 5 <a href="glowberry.html">Glowberries</a>, 10 <a href="pocket-converter.html">Pocket Converters</a>, 7,000,000 Honey
 </td></tr>
 <tr>
 <td class="templateToolDefaultCell"><b><span style="border-bottom:1px dotted gray;cursor:help;" title="Location where tool can be purchased.">Shop</span></b>
@@ -115,11 +115,11 @@ The **Sticker-Seeker** is a [tool](tools.md) that was released on the 2024-01-12
 </th></tr>
 <tr>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>7,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a><br/>
-<img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a><br/>
-<img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>5 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/>
-<img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>5 <a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/>
-<img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
+<p><img alt="Taffy" height="25" src="img/Glue.png" width="25"/>1 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffy</span></a><br/>
+<img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>1 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a><br/>
+<img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>5 <a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resins</span></a><br/>
+<img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>5 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a><br/>
+<img alt="Pocket Converter" height="25" src="img/Micro-Converter.png" width="25"/>10 <a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a>
 </p>
 </td></tr></tbody></table>
 
@@ -375,17 +375,17 @@ The sticker appears as a rainbow token on a random flower on the field you're in
 * The Sticker-Seeker is the only tool you can use to spot and obtain Seeker-Stickers as a quest requirement in the [Sticker-Seeker Quest Machine](sticker-seeker-quest-machine.md).
 * Not counting the Seeker-Stickers that appear when equipping this tool, the Sticker-Seeker is the only tool in the game with no associated tool sticker. This is ironic considering that the secondary function of this tool revolves around locating stickers.
 * This tool bears a striking resemblance to a [magnifying glass](https://en.wikipedia.org/wiki/Magnifying_glass).
-* This is tied with the [Lick-O-Pop](pulsar.md) and the [Jelly Impactor](gummyballer.md) for the slowest tool in the game (in terms of how long the cooldown lasts).
+* This is tied with the [Lick-O-Pop](lick-o-pop.md) and the [Jelly Impactor](jelly-impactor.md) for the slowest tool in the game (in terms of how long the cooldown lasts).
 * The Sticker-Seeker's raw ingredients cost:
   * 7,000,000 [Honey](honey.md)
   * 150 [Strawberries](strawberry.md)
   * 300 [Sunflower Seeds](sunflower-seed.md)
   * 25 [Honeysuckles](honeysuckle.md)
   * 400 [Pineapples](pineapple.md)
-  * 170 [Royal Serums](royal-jelly.md)
-  * 5 [Glowberries](neonberry.md)
+  * 170 [Royal Serums](royal-serum.md)
+  * 5 [Glowberries](glowberry.md)
   * 150 [Blueberries](blueberry.md)
-  * 10 [Pocket Converters](micro-converter.md)
+  * 10 [Pocket Converters](pocket-converter.md)
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -394,7 +394,7 @@ The sticker appears as a rainbow token on a random flower on the field you're in
 <tr>
 <th class="NavCategory">Pollen<br/>Collectors
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Starter Spade" height="35" src="img/Scooper.png" width="35"/> <a href="scooper.html">Starter Spade</a> • <img alt="Prickly Pitchfork" height="35" src="img/Rake.png" width="35"/> <a href="rake.html">Prickly Pitchfork</a> • <img alt="Snip-Snips" height="35" src="img/Clippers.png" width="35"/> <a href="clippers.html">Snip-Snips</a> • <img alt="Big Ol' Spoon" height="35" src="img/Magnet.png" width="35"/> <a href="magnet.html">Big Ol' Spoon</a> • <img alt="Pollen Buster" height="35" src="img/Vacuum.png" width="35"/> <a href="vacuum.html">Pollen Buster</a> • <img alt="Super Spade" height="35" src="img/Super-Scooper.png" width="35"/> <a href="super-scooper.html">Super Spade</a> • <img alt="Lick-O-Pop" height="35" src="img/Pulsar.png" width="35"/> <a href="pulsar.html">Lick-O-Pop</a> • <img alt="Whirly Whacker" height="35" src="img/Electro-Magnet.png" width="35"/> <a href="electro-magnet.html">Whirly Whacker</a> • <img alt="Super Snip-Snips" height="35" src="img/Scissors.png" width="35"/> <a href="scissors.html">Super Snip-Snips</a> • <img alt="Honey Dipper" height="35" src="img/Honey_Dipper.png" width="35"/> <a href="honey-dipper.html">Honey Dipper</a> • <img alt="Triple Bubble Blower" height="35" src="img/Bubble_Wand.png" width="35"/> <a href="bubble-wand.html">Triple Bubble Blower</a> • <img alt="Crimson Cutter" height="35" src="img/Scythe.png" width="35"/> <a href="scythe.html">Crimson Cutter</a> • <img alt="Sticker-Seeker" height="35" src="img/Sticker-Seeker.png" width="35"/> <strong class="mw-selflink selflink">Sticker-Seeker</strong> • <img alt="Diamond Rake" height="35" src="img/Golden_Rake.png" width="35"/> <a href="golden-rake.html">Diamond Rake</a> • <img alt="Zip-Zap Staff" height="35" src="img/Spark_Staff.png" width="35"/> <a href="spark-staff.html">Zip-Zap Staff</a> • <img alt="Grandmaster's Dipper" height="35" src="img/Porcelain_Dipper.png" width="35"/> <a href="porcelain-dipper.html">Grandmaster's Dipper</a> • <img alt="Petal Parasol" height="35" src="img/Petal_Wand.png" width="35"/> <a href="petal-wand.html">Petal Parasol</a> • <img alt="Scorching Hot Scythe" height="35" src="img/Dark_Scythe.png" width="35"/> <a href="dark-scythe.html">Scorching Hot Scythe</a> • <img alt="Bubble Breaker" height="35" src="img/Tide_Popper.png" width="35"/> <a href="tide-popper.html">Bubble Breaker</a> • <img alt="Jelly Impactor" height="35" src="img/Gummyballer.png" width="35"/> <a href="gummyballer.html">Jelly Impactor</a> • <img alt="Nectar Hammer" height="35" src="img/Honey_Hammer.png" width="35"/> <a href="honey-hammer.html">Nectar Hammer</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Starter Spade" height="35" src="img/Scooper.png" width="35"/> <a href="starter-spade.html">Starter Spade</a> • <img alt="Prickly Pitchfork" height="35" src="img/Rake.png" width="35"/> <a href="prickly-pitchfork.html">Prickly Pitchfork</a> • <img alt="Snip-Snips" height="35" src="img/Clippers.png" width="35"/> <a href="snip-snips.html">Snip-Snips</a> • <img alt="Big Ol' Spoon" height="35" src="img/Magnet.png" width="35"/> <a href="big-ol-spoon.html">Big Ol' Spoon</a> • <img alt="Pollen Buster" height="35" src="img/Vacuum.png" width="35"/> <a href="pollen-buster.html">Pollen Buster</a> • <img alt="Super Spade" height="35" src="img/Super-Scooper.png" width="35"/> <a href="super-spade.html">Super Spade</a> • <img alt="Lick-O-Pop" height="35" src="img/Pulsar.png" width="35"/> <a href="lick-o-pop.html">Lick-O-Pop</a> • <img alt="Whirly Whacker" height="35" src="img/Electro-Magnet.png" width="35"/> <a href="whirly-whacker.html">Whirly Whacker</a> • <img alt="Super Snip-Snips" height="35" src="img/Scissors.png" width="35"/> <a href="super-snip-snips.html">Super Snip-Snips</a> • <img alt="Honey Dipper" height="35" src="img/Honey_Dipper.png" width="35"/> <a href="honey-dipper.html">Honey Dipper</a> • <img alt="Triple Bubble Blower" height="35" src="img/Bubble_Wand.png" width="35"/> <a href="triple-bubble-blower.html">Triple Bubble Blower</a> • <img alt="Crimson Cutter" height="35" src="img/Scythe.png" width="35"/> <a href="crimson-cutter.html">Crimson Cutter</a> • <img alt="Sticker-Seeker" height="35" src="img/Sticker-Seeker.png" width="35"/> <strong class="mw-selflink selflink">Sticker-Seeker</strong> • <img alt="Diamond Rake" height="35" src="img/Golden_Rake.png" width="35"/> <a href="diamond-rake.html">Diamond Rake</a> • <img alt="Zip-Zap Staff" height="35" src="img/Spark_Staff.png" width="35"/> <a href="zip-zap-staff.html">Zip-Zap Staff</a> • <img alt="Grandmaster's Dipper" height="35" src="img/Porcelain_Dipper.png" width="35"/> <a href="grandmaster-s-dipper.html">Grandmaster's Dipper</a> • <img alt="Petal Parasol" height="35" src="img/Petal_Wand.png" width="35"/> <a href="petal-parasol.html">Petal Parasol</a> • <img alt="Scorching Hot Scythe" height="35" src="img/Dark_Scythe.png" width="35"/> <a href="scorching-hot-scythe.html">Scorching Hot Scythe</a> • <img alt="Bubble Breaker" height="35" src="img/Tide_Popper.png" width="35"/> <a href="bubble-breaker.html">Bubble Breaker</a> • <img alt="Jelly Impactor" height="35" src="img/Gummyballer.png" width="35"/> <a href="jelly-impactor.html">Jelly Impactor</a> • <img alt="Nectar Hammer" height="35" src="img/Honey_Hammer.png" width="35"/> <a href="nectar-hammer.html">Nectar Hammer</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Sprinklers
@@ -404,5 +404,5 @@ The sticker appears as a rainbow token on a random flower on the field you're in
 <tr>
 <th class="NavCategory">Gliding<br/>Tools
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Leaf Parachute" height="35" src="img/Parachute.png" width="42"/> <a href="parachute.html">Leaf Parachute</a> • <img alt="Hang Glider" height="35" src="img/Glider.png" width="44"/> <a href="glider.html">Hang Glider</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Leaf Parachute" height="35" src="img/Parachute.png" width="42"/> <a href="leaf-parachute.html">Leaf Parachute</a> • <img alt="Hang Glider" height="35" src="img/Glider.png" width="44"/> <a href="hang-glider.html">Hang Glider</a></b>
 </td></tr></tbody></table>

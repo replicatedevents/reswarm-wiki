@@ -13,7 +13,7 @@ Sunflower Seed
 
 <figure class="mw-halign-center" style="text-align:center"><img alt="Sunflower Seed" src="img/Sunflower_Seed.png" width="60"/><figcaption><p class="caption">A Sunflower Seed token.</p></figcaption></figure>
 
-A **Sunflower Seed** is a type of [sweet](treats.md) that can be fed to a [Bee](bees.md) to raise its bond by 25. However, when fed to [Basic](basic-bee.md), [Bomber](bomber-bee.md), [Looker](looker-bee.md), [Demo](demo-bee.md), [Commander](commander-bee.md), [Carpenter](carpenter-bee.md), [Ninja](ninja-bee.md), [Prism](vector-bee.md), or [Sniper](precise-bee.md) Bees, the amount of [bond](bond.md) they gain is doubled, raising their bond by 50. These bees also have a small chance of becoming [blessed](gifted-bee.md) when fed Sunflower Seeds, though this only happens with a 0.0125% (1 in 8,000) chance for [Rare bees](bees-rare.md), 0.01% (1 in 10,000) chance for [Epic bees](bees-epic.md), 0.0083% (1 in 12,000) chance for [Common](bees-common.md) and [Legendary bees](bees-legendary.md), and 0.00417% (1 in 24,000) chance for [Mythic bees](bees-mythic.md) per Sunflower Seed. Feeding a radioactive bee a sunflower seed has a 0.004% (1 in 25,000) to [mutate](mutation.md) a bee. Sunflower Seeds can also be used to craft [Sunflower Oils](oil.md), [Paper Planters](paper-planter.md), [Waistpouch](belt-pocket.md), [Grand Explorer's Pack](mondo-belt-bag.md), [Demolition Pauldron](bomber-guard.md), [Observant Pauldron](looker-guard.md) and [Novice Field Treads](basic-boots.md).
+A **Sunflower Seed** is a type of [sweet](sweets.md) that can be fed to a [Bee](bees.md) to raise its bond by 25. However, when fed to [Basic](starter-bee.md), [Bomber](demolition-bee.md), [Looker](observant-bee.md), [Demo](sapper-bee.md), [Commander](marshal-bee.md), [Carpenter](timber-bee.md), [Ninja](shinobi-bee.md), [Prism](prism-bee.md), or [Sniper](sniper-bee.md) Bees, the amount of [bond](bond.md) they gain is doubled, raising their bond by 50. These bees also have a small chance of becoming [blessed](blessed-bee.md) when fed Sunflower Seeds, though this only happens with a 0.0125% (1 in 8,000) chance for [Rare bees](bees-rare.md), 0.01% (1 in 10,000) chance for [Epic bees](bees-epic.md), 0.0083% (1 in 12,000) chance for [Common](bees-common.md) and [Legendary bees](bees-legendary.md), and 0.00417% (1 in 24,000) chance for [Mythic bees](bees-mythic.md) per Sunflower Seed. Feeding a radioactive bee a sunflower seed has a 0.004% (1 in 25,000) to [mutate](mutation.md) a bee. Sunflower Seeds can also be used to craft [Sunflower Oils](sunflower-oil.md), [Paper Planters](sack-o-soil.md), [Waistpouch](waistpouch.md), [Grand Explorer's Pack](grand-explorer-s-pack.md), [Demolition Pauldron](demolition-pauldron.md), [Observant Pauldron](observant-pauldron.md) and [Novice Field Treads](novice-field-treads.md).
 
 ## Ways to obtain
 
@@ -21,7 +21,7 @@ A **Sunflower Seed** is a type of [sweet](treats.md) that can be fed to a [Bee](
 * As a reward from the [Ant Challenge](ant-challenge.md).
 * Redeeming certain valid [codes](codes.md):
   * 15MMembers (Gives 15 **Sunflower Seeds** + other stuff).
-* [Mrs. Petalita](spirit-bear.md) gives **Sunflower Seed** on the following quest:
+* [Mrs. Petalita](mrs-petalita.md) gives **Sunflower Seed** on the following quest:
   * Echoing Call gives 500 **Sunflower Seeds** upon receiving quest.
 * As a reward from Memory Matches.
 * Adding the [Tiny House Sticker](sticker.md#Sticker_Index) to the [Sticker Stack](sticker-stack.md) rewards 50 **Sunflower Seeds**.
@@ -33,24 +33,24 @@ A **Sunflower Seed** is a type of [sweet](treats.md) that can be fed to a [Bee](
   * [Spider](spider.md)
   * [Stick Bug](stick-bug.md)
   * [Stick Nymph](stick-nymph.md)
-  * [Wild Gale Bee](wild-windy-bee.md)
+  * [Wild Gale Bee](wild-gale-bee.md)
   * [King Beetle](king-beetle.md)
   * [Commando Chick](commando-chick.md)
   * [Tunnel Bear](tunnel-bear.md)
   * [Puffshroom](puffshroom.md)
 * As a drop from the following [planters](planter.md):
-  * [Sack-O-Soil](paper-planter.md) (1,3,5, or 10)
-  * [Ticket Tumbler](ticket-planter.md).
-  * [Sticker Stash](sticker-planter.md).
-  * [Gingerbread Garden](festive-planter.md).
-  * [Basic Bucket](plastic-planter.md).
-  * [Bonbon Bowl](candy-planter.md).
-  * [Cobalt Cachepot](blue-clay-planter.md)
-  * [Crimson Crackpot](red-clay-planter.md).
-  * [Toadstool Trunk](tacky-planter.md).
-  * [Venom Vat](pesticide-planter.md).
-  * [Molten Melting Pot](heat-treated-planter.md).
-  * [Petal Pedestal](petal-planter.md).
+  * [Sack-O-Soil](sack-o-soil.md) (1,3,5, or 10)
+  * [Ticket Tumbler](ticket-tumbler.md).
+  * [Sticker Stash](sticker-stash.md).
+  * [Gingerbread Garden](gingerbread-garden.md).
+  * [Basic Bucket](basic-bucket.md).
+  * [Bonbon Bowl](bonbon-bowl.md).
+  * [Cobalt Cachepot](cobalt-cachepot.md)
+  * [Crimson Crackpot](crimson-crackpot.md).
+  * [Toadstool Trunk](toadstool-trunk.md).
+  * [Venom Vat](venom-vat.md).
+  * [Molten Melting Pot](molten-melting-pot.md).
+  * [Petal Pedestal](petal-pedestal.md).
 * As a gift from [Cub Buddy](cub-buddy.md).
 * As a drop in the [Sunflower Field](sunflower-field.md).
   * Harvesting [Leaves](leaves.md) in [Sunflower Field](sunflower-field.md).
@@ -78,7 +78,7 @@ Total required for all single-purchase items: 263 **Sunflower Seeds**
 </div></td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="paper-planter.html"><span class="color-template color-template-paper-planter color-template-background-clip">Sack-O-Soil</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="sack-o-soil.html"><span class="color-template color-template-paper-planter color-template-background-clip">Sack-O-Soil</span></a>
 </div></td></tr>
 <tr>
 <td><div style="text-align: center;">3
@@ -87,35 +87,35 @@ Total required for all single-purchase items: 263 **Sunflower Seeds**
 <p><img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>3 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a>
 </p>
 </td>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Novice Field Treads" data-image-key="Basic_Boots.png" data-image-name="Basic Boots.png" data-relevant="1" height="80" src="img/Basic_Boots.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="basic-boots.html">Novice Field Treads</a>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Novice Field Treads" data-image-key="Basic_Boots.png" data-image-name="Basic Boots.png" data-relevant="1" height="80" src="img/Basic_Boots.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="novice-field-treads.html">Novice Field Treads</a>
 </div></td></tr>
 <tr>
 <td><div style="text-align: center;">10
 </div></td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>14,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Waistpouch" data-image-key="Belt_Pocket.png" data-image-name="Belt Pocket.png" data-relevant="1" height="80" src="img/Belt_Pocket.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="belt-pocket.html">Waistpouch</a>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Waistpouch" data-image-key="Belt_Pocket.png" data-image-name="Belt Pocket.png" data-relevant="1" height="80" src="img/Belt_Pocket.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="waistpouch.html">Waistpouch</a>
 </div></td></tr>
 <tr>
 <td><div style="text-align: center;">25
 </div></td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Observant Pauldron" data-image-key="Looker_Guard.png" data-image-name="Looker Guard.png" data-relevant="1" height="80" src="img/Looker_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="looker-guard.html">Observant Pauldron</a>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Observant Pauldron" data-image-key="Looker_Guard.png" data-image-name="Looker Guard.png" data-relevant="1" height="80" src="img/Looker_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="observant-pauldron.html">Observant Pauldron</a>
 </div></td></tr>
 <tr>
 <td><div style="text-align: center;">25
 </div></td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Demolition Pauldron" data-image-key="Bomber_Guard.png" data-image-name="Bomber Guard.png" data-relevant="1" height="80" src="img/Bomber_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="bomber-guard.html">Demolition Pauldron</a>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Demolition Pauldron" data-image-key="Bomber_Guard.png" data-image-name="Bomber Guard.png" data-relevant="1" height="80" src="img/Bomber_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="demolition-pauldron.html">Demolition Pauldron</a>
 </div></td></tr>
 <tr>
 <td><div style="text-align: center;">50
 </div></td>
-<td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>10 <a href="royal-jelly.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a>
+<td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>10 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a>
 </td>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oil</span></a>
 </div></td></tr>
 <tr>
 <td><div style="text-align: center;">50
@@ -125,18 +125,18 @@ Total required for all single-purchase items: 263 **Sunflower Seeds**
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>3 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a>
 </p>
 </td>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Satchel" data-image-key="Belt_Bag.png" data-image-name="Belt Bag.png" data-relevant="1" height="80" src="img/Belt_Bag.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="belt-bag.html">Satchel</a>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Satchel" data-image-key="Belt_Bag.png" data-image-name="Belt Bag.png" data-relevant="1" height="80" src="img/Belt_Bag.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="satchel.html">Satchel</a>
 </div></td></tr>
 <tr>
 <td><div style="text-align: center;">150
 </div></td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>12,400,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>1 <a href="soft-wax.html"><span class="color-template color-template-soft-wax">Soft Resin</span></a><br/>
+<p><img alt="Soft Resin" height="25" src="img/Soft_Wax.png" width="25"/>1 <a href="soft-resin.html"><span class="color-template color-template-soft-wax">Soft Resin</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>150 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>10 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a>
 </p>
 </td>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Grand Explorer's Pack" data-image-key="Mondo_Belt_Bag.png" data-image-name="Mondo Belt Bag.png" data-relevant="1" height="80" src="img/Mondo_Belt_Bag.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="mondo-belt-bag.html">Grand Explorer's Pack</a>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Grand Explorer's Pack" data-image-key="Mondo_Belt_Bag.png" data-image-name="Mondo Belt Bag.png" data-relevant="1" height="80" src="img/Mondo_Belt_Bag.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="grand-explorer-s-pack.html">Grand Explorer's Pack</a>
 </div></td></tr></tbody></table>
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -151,12 +151,12 @@ Total required for all single-purchase items: 263 **Sunflower Seeds**
 <tr>
 <th class="NavCategory" rowspan="8">Regular
 </th>
-<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="gumdrops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="micro-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="whirligig.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="jelly-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="magic-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-vial.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="night-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-jelly.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-jelly.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
+<td class="NavLinks NavLinksBasicEven" colspan="2"><b><img alt="Sprinkler Builder" height="35" src="img/Sprinkler_Builder.png" width="35"/> <a href="sprinklers.html">Sprinkler Builder</a> • <img alt="Fruit Drops" height="35" src="img/Gumdrops.png" width="35"/> <a href="fruit-drops.html">Fruit Drops</a> • <img alt="Coconut" height="35" src="img/Coconut.png" width="35"/> <a href="coconut.html">Coconut</a> • <img alt="Stinger" height="35" src="img/Stinger.png" width="35"/> <a href="stinger.html">Stinger</a> • <img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/> <a href="pocket-converter.html">Pocket Converter</a> • <img alt="Honeysuckle" height="35" src="img/Honeysuckle.png" width="35"/> <a href="honeysuckle.html">Honeysuckle</a> • <img alt="Pinwheel" height="35" src="img/Whirligig.png" width="35"/> <a href="pinwheel.html">Pinwheel</a> • <img alt="Candy Beans" height="35" src="img/Jelly_Beans.png" width="35"/> <a href="candy-beans.html">Candy Beans</a> • <img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/> <a href="wonder-bean.html">Wonder Bean</a> • <img alt="Cloud Jar" height="35" src="img/Cloud_Vial.png" width="35"/> <a href="cloud-jar.html">Cloud Jar</a> • <img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/> <a href="dusk-bell.html">Dusk Bell</a> • <img alt="Ant Pass" height="35" src="img/Ant_Pass.png" width="35"/> <a href="ant-pass.html">Ant Pass</a> • <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/> <a href="robo-pass.html">Robo Pass</a> • <img alt="Box-O-Frogs" height="35" src="img/Box-O-Frogs.png" width="35"/> <a href="box-o-frogs.html">Box-O-Frogs</a> •  <img alt="Turpentine" height="35" src="img/Turpentine.png" width="35"/> <a href="turpentine.html">Turpentine</a> • <img alt="Starter Egg" height="35" src="img/Basic_Egg.png" width="35"/> <a href="egg.html">Eggs</a> • <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/> <a href="royal-serum.html">Royal Serum</a> • <img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/> <a href="royal-serum.html#Star_Jelly">Blessed Serum</a></b> • <img alt="Bloom Shaker" height="35" src="img/Bloom_Shaker.png" width="35"/> <a href="bloom-shaker.html">Bloom Shaker</a><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Crafting Materials
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Red Jam" height="35" src="img/Red_Extract.png" width="35"/> <a href="red-extract.html">Red Jam</a> • <img alt="Blue Jam" height="35" src="img/Blue_Extract.png" width="35"/> <a href="blue-extract.html">Blue Jam</a> • <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/> <a href="glitter.html">Moon Dust</a> • <img alt="Taffy" height="35" src="img/Glue.png" width="35"/> <a href="glue.html">Taffy</a> • <img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/> <a href="oil.html">Sunflower Oil</a> • <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/> <a href="enzymes.html">Catalyst</a> • <img alt="Piña Colada" height="35" src="img/Tropical_Drink.png" width="35"/> <a href="tropical-drink.html">Piña Colada</a> • <img alt="Purple Jam" height="35" src="img/Purple_Potion.png" width="35"/> <a href="purple-potion.html">Purple Jam</a> • <img alt="Mega Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/> <a href="super-smoothie.html">Mega Smoothie</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Red Jam" height="35" src="img/Red_Extract.png" width="35"/> <a href="red-jam.html">Red Jam</a> • <img alt="Blue Jam" height="35" src="img/Blue_Extract.png" width="35"/> <a href="blue-jam.html">Blue Jam</a> • <img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/> <a href="moon-dust.html">Moon Dust</a> • <img alt="Taffy" height="35" src="img/Glue.png" width="35"/> <a href="taffy.html">Taffy</a> • <img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/> <a href="sunflower-oil.html">Sunflower Oil</a> • <img alt="Catalyst" height="35" src="img/Enzymes.png" width="35"/> <a href="catalyst.html">Catalyst</a> • <img alt="Piña Colada" height="35" src="img/Tropical_Drink.png" width="35"/> <a href="pina-colada.html">Piña Colada</a> • <img alt="Purple Jam" height="35" src="img/Purple_Potion.png" width="35"/> <a href="purple-jam.html">Purple Jam</a> • <img alt="Mega Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/> <a href="mega-smoothie.html">Mega Smoothie</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Dice
@@ -166,17 +166,17 @@ Total required for all single-purchase items: 263 **Sunflower Seeds**
 <tr>
 <th class="NavCategory">Sweets
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Sweet" height="35" src="img/Treat.png" width="35"/> <a href="treat.html">Sweet</a> • <img alt="Blessing Sweet" height="35" src="img/Star_Treat.png" width="35"/> <a href="star-treat.html">Blessing Sweet</a> • <img alt="Mutation Sweet" height="35" src="img/Atomic_Treat.png" width="35"/> <a href="atomic-treat.html">Mutation Sweet</a> • <img alt="Sunflower Seed" height="35" src="img/Sunflower_Seed.png" width="35"/> <strong class="mw-selflink selflink">Sunflower Seed</strong> • <img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/> <a href="strawberry.html">Strawberry</a> • <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/> <a href="pineapple.html">Pineapple</a> • <img alt="Blueberry" height="35" src="img/Blueberry.png" width="35"/> <a href="blueberry.html">Blueberry</a> • <img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/> <a href="bitterberry.html">Sourberry</a> • <img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/> <a href="neonberry.html">Glowberry</a> • <img alt="Moon Cake" height="35" src="img/Moon_Charm.png" width="35"/> <a href="moon-charm.html">Moon Cake</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Sweet" height="35" src="img/Treat.png" width="35"/> <a href="sweet.html">Sweet</a> • <img alt="Blessing Sweet" height="35" src="img/Star_Treat.png" width="35"/> <a href="blessing-sweet.html">Blessing Sweet</a> • <img alt="Mutation Sweet" height="35" src="img/Atomic_Treat.png" width="35"/> <a href="mutation-sweet.html">Mutation Sweet</a> • <img alt="Sunflower Seed" height="35" src="img/Sunflower_Seed.png" width="35"/> <strong class="mw-selflink selflink">Sunflower Seed</strong> • <img alt="Strawberry" height="35" src="img/Strawberry.png" width="35"/> <a href="strawberry.html">Strawberry</a> • <img alt="Pineapple" height="35" src="img/Pineapple.png" width="35"/> <a href="pineapple.html">Pineapple</a> • <img alt="Blueberry" height="35" src="img/Blueberry.png" width="35"/> <a href="blueberry.html">Blueberry</a> • <img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/> <a href="sourberry.html">Sourberry</a> • <img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/> <a href="glowberry.html">Glowberry</a> • <img alt="Moon Cake" height="35" src="img/Moon_Charm.png" width="35"/> <a href="moon-cake.html">Moon Cake</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Chips
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="drives.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="drives.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="drives.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="drives.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="broken-drive.html">Corrupted Chip</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="White Chip" height="35" src="img/White_Drive.png" width="35"/> <a href="chips.html#White_Drive">White Chip</a> • <img alt="Red Chip" height="35" src="img/Red_Drive.png" width="35"/> <a href="chips.html#Red_Drive">Red Chip</a> • <img alt="Blue Chip" height="35" src="img/Blue_Drive.png" width="35"/> <a href="chips.html#Blue_Drive">Blue Chip</a> • <img alt="Glitched Chip" height="35" src="img/Glitched_Drive.png" width="35"/> <a href="chips.html#Glitched_Drive">Glitched Chip</a> • <img alt="Corrupted Chip" height="35" src="img/Broken_Drive.png" width="35"/> <a href="corrupted-chip.html">Corrupted Chip</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Nectar Vials
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Soothing Syrup" height="35" src="img/Comforting_Vial.png" width="35"/> <a href="comforting-vial.html">Soothing Syrup</a> • <img alt="Fierce Syrup" height="35" src="img/Invigorating_Vial.png" width="35"/> <a href="invigorating-vial.html">Fierce Syrup</a> • <img alt="Energizing Syrup" height="35" src="img/Motivating_Vial.png" width="35"/> <a href="motivating-vial.html">Energizing Syrup</a> • <img alt="Restorative Syrup" height="35" src="img/Refreshing_Vial.png" width="35"/> <a href="refreshing-vial.html">Restorative Syrup</a> • <img alt="Rich Syrup" height="35" src="img/Satisfying_Vial.png" width="35"/> <a href="satisfying-vial.html">Rich Syrup</a> • <img alt="Syrup Shower" height="35" src="img/Nectar_Shower_Vial.png" width="35"/> <a href="nectar-shower-vial.html">Syrup Shower</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Soothing Syrup" height="35" src="img/Comforting_Vial.png" width="35"/> <a href="soothing-syrup.html">Soothing Syrup</a> • <img alt="Fierce Syrup" height="35" src="img/Invigorating_Vial.png" width="35"/> <a href="fierce-syrup.html">Fierce Syrup</a> • <img alt="Energizing Syrup" height="35" src="img/Motivating_Vial.png" width="35"/> <a href="energizing-syrup.html">Energizing Syrup</a> • <img alt="Restorative Syrup" height="35" src="img/Refreshing_Vial.png" width="35"/> <a href="restorative-syrup.html">Restorative Syrup</a> • <img alt="Rich Syrup" height="35" src="img/Satisfying_Vial.png" width="35"/> <a href="rich-syrup.html">Rich Syrup</a> • <img alt="Syrup Shower" height="35" src="img/Nectar_Shower_Vial.png" width="35"/> <a href="syrup-shower.html">Syrup Shower</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Balloons
@@ -186,19 +186,19 @@ Total required for all single-purchase items: 263 **Sunflower Seeds**
 <tr>
 <th class="NavCategory">Resins
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/> <a href="soft-wax.html">Soft Resin</a> • <img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/> <a href="hard-wax.html">Hard Resin</a> • <img alt="Corrosive Resin" height="35" src="img/Caustic_Wax.png" width="35"/> <a href="caustic-wax.html">Corrosive Resin</a> • <img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/> <a href="swirled-wax.html">Marbled Resin</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Soft Resin" height="35" src="img/Soft_Wax.png" width="35"/> <a href="soft-resin.html">Soft Resin</a> • <img alt="Hard Resin" height="35" src="img/Hard_Wax.png" width="35"/> <a href="hard-resin.html">Hard Resin</a> • <img alt="Corrosive Resin" height="35" src="img/Caustic_Wax.png" width="35"/> <a href="corrosive-resin.html">Corrosive Resin</a> • <img alt="Marbled Resin" height="35" src="img/Swirled_Wax.png" width="35"/> <a href="marbled-resin.html">Marbled Resin</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory" rowspan="5">Limited<br/>or Event
 </th>
 <th class="NavCategory">Quest Exclusive
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="Translator" height="35" src="img/Translator.png" width="35"/> <a href="translator.html">Translator</a> • <img alt="Spirit Petal" height="35" src="img/Spirit_Petal.png" width="35"/> <a href="spirit-petal.html">Spirit Petal</a> • <img alt="Debug Resin" height="35" src="img/Debug_Wax.png" width="35"/> <a href="debug-wax.html">Debug Resin</a> • <img alt="Supreme Syrup Sampler" height="35" src="img/Nectar_Tester.png" width="35"/> <a href="nectar-tester.html">Supreme Syrup Sampler</a></b><b></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="Translator" height="35" src="img/Translator.png" width="35"/> <a href="translator.html">Translator</a> • <img alt="Spirit Petal" height="35" src="img/Spirit_Petal.png" width="35"/> <a href="spirit-petal.html">Spirit Petal</a> • <img alt="Debug Resin" height="35" src="img/Debug_Wax.png" width="35"/> <a href="debug-resin.html">Debug Resin</a> • <img alt="Supreme Syrup Sampler" height="35" src="img/Nectar_Tester.png" width="35"/> <a href="supreme-syrup-sampler.html">Supreme Syrup Sampler</a></b><b></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Beesmas
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="present.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="festive-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-bear.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><img alt="Gift Box" height="35" src="img/Present.png" width="35"/> <a href="gift-box.html">Gift Box</a> • <img alt="Jolly Bean" height="35" src="img/Festive_Bean.png" width="35"/> <a href="jolly-bean.html">Jolly Bean</a> • <img alt="Snowflake" height="35" src="img/Snowflake.png" width="35"/> <a href="snowflake.html">Snowflake</a> • <img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/> <a href="gingerbread-cub.html">Gingerbread Cub</a> • <img alt="Aged Gingerbread Bear" height="35" src="img/Aged_Gingerbread_Bear.png" width="35"/> <a href="aged-gingerbread-bear.html">Aged Gingerbread Bear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Removed
@@ -213,11 +213,11 @@ Total required for all single-purchase items: 263 **Sunflower Seeds**
 <tr>
 <th class="NavCategory">Other
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="Pudding Bee" height="35" src="img/Marshmallow_Bee.png" width="35"/> <a href="marshmallow-bee.html">Pudding Bee</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="Pudding Bee" height="35" src="img/Marshmallow_Bee.png" width="35"/> <a href="pudding-bee.html">Pudding Bee</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Currencies
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><img alt="Gear" height="35" src="img/Cog.png" width="35"/> <a href="cog.html">Gear</a> • <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/> <a href="ticket.html">Ticket</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><img alt="Gear" height="35" src="img/Cog.png" width="35"/> <a href="gear.html">Gear</a> • <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/> <a href="ticket.html">Ticket</a></b>
 </td></tr></tbody></table>
 

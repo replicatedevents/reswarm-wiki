@@ -21,16 +21,16 @@ Loot Luck can be increased through belts, [buffs](buffs-debuffs.md), and other w
 
 Each belt gives an amount of Loot Luck.
 
-* The [Waistpouch](belt-pocket.md) gives +25% Loot Luck.
-* The [Satchel](belt-bag.md) gives +50% Loot Luck.
-* The [Grand Explorer's Pack](mondo-belt-bag.md) gives +75% Loot Luck.
-* The [HexCell Bandolier](honeycomb-belt.md) gives +100% Loot Luck.
-* The [Blossom Weaver's Sash](petal-belt.md) gives +101% Loot Luck.
-* The [Tropic Husk Girdle](coconut-belt.md) gives +102% Loot Luck.
+* The [Waistpouch](waistpouch.md) gives +25% Loot Luck.
+* The [Satchel](satchel.md) gives +50% Loot Luck.
+* The [Grand Explorer's Pack](grand-explorer-s-pack.md) gives +75% Loot Luck.
+* The [HexCell Bandolier](hexcell-bandolier.md) gives +100% Loot Luck.
+* The [Blossom Weaver's Sash](blossom-weaver-s-sash.md) gives +101% Loot Luck.
+* The [Tropic Husk Girdle](tropic-husk-girdle.md) gives +102% Loot Luck.
 
-### [Blessed Hive Bonuses](gifted-bee.md)
+### [Blessed Hive Bonuses](blessed-bee.md)
 
-* Blessed [Newborn Bee](baby-bee.md) gives +25% Loot Luck.
+* Blessed [Newborn Bee](newborn-bee.md) gives +25% Loot Luck.
 
 ### Buffs
 

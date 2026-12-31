@@ -30,7 +30,7 @@ tags: ["Bees", "Event", "Colorless", "Painter Bee Event", "Re://:Swarm"]
 </div>
 </div>
 
-**Painter Bee** is a Colorless [Event bee](bees-event.md) added in the [Painter Bee event](painter-bee-event.md). Its body is grey, and the [Blessed](gifted-bee.md) version is light blue.
+**Painter Bee** is a Colorless [Event bee](bees-event.md) added in the [Painter Bee event](painter-bee-event.md). Its body is grey, and the [Blessed](blessed-bee.md) version is light blue.
 
 Painter Bee paints flowers in your **Paint colour** and pollinates them. You pick your Paint colour (Red, Blue or White) in the Painter panel.
 

@@ -14,11 +14,11 @@ tags: ["Shops", "Locations"]
 </div>
 </aside>
 
-The **Pro Shop** is a [shop](shops.md) located past the [Valor Bee Gate](brave-bee-gate.md), next to the [Pineapple Patch](pineapple-patch.md). The [Mythic Meteor Shower Summoner](mythic-meteor-shower.md) used to be on top of the shop before being moved in the Trading Update to the [Badge Bearer's Guild](badge-bearer-s-guild.md).
+The **Pro Shop** is a [shop](shops.md) located past the [Valor Bee Gate](valor-bee-gate.md), next to the [Pineapple Patch](pineapple-patch.md). The [Mythic Meteor Shower Summoner](mythic-meteor-shower.md) used to be on top of the shop before being moved in the Trading Update to the [Badge Bearer's Guild](badge-bearer-s-guild.md).
 
-This shop sells four [Bags](bags.md), five [Tools](tools.md), four Guards, a Hat, a Belt, a pair of Boots, [Paper Planters](paper-planter.md), and the [Leaf Parachute](parachute.md).
+This shop sells four [Bags](bags.md), five [Tools](tools.md), four Guards, a Hat, a Belt, a pair of Boots, [Paper Planters](sack-o-soil.md), and the [Leaf Parachute](leaf-parachute.md).
 
-As with the [Noob Shop](noob-shop.md), the game does not explicitly name the shop. However, the bear who runs the shop is named "[Rusty](pro-bear.md)". Therefore, the community has named the shop as such.
+As with the [Noob Shop](noob-shop.md), the game does not explicitly name the shop. However, the bear who runs the shop is named "[Rusty](rusty.md)". Therefore, the community has named the shop as such.
 
 ### Tools
 
@@ -31,28 +31,28 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Super Spade" src="img/Super-Scooper.png" width="60"/></figure><div style="text-align: center;"><a href="super-scooper.html">Super Spade</a></div>
+<td><figure class="mw-halign-center"><img alt="Super Spade" src="img/Super-Scooper.png" width="60"/></figure><div style="text-align: center;"><a href="super-spade.html">Super Spade</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>40,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
 <td>Collects 4 pollen from the 5 patches in front of you in 0.5 seconds.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Lick-O-Pop" src="img/Pulsar.png" width="60"/></figure><div style="text-align: center;"><a href="pulsar.html">Lick-O-Pop</a></div>
+<td><figure class="mw-halign-center"><img alt="Lick-O-Pop" src="img/Pulsar.png" width="60"/></figure><div style="text-align: center;"><a href="lick-o-pop.html">Lick-O-Pop</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>125,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
 <td>Collects 2 pollen from 29 surrounding patches in 1 second.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Whirly Whacker" src="img/Electro-Magnet.png" width="60"/></figure><div style="text-align: center;"><a href="electro-magnet.html">Whirly Whacker</a></div>
+<td><figure class="mw-halign-center"><img alt="Whirly Whacker" src="img/Electro-Magnet.png" width="60"/></figure><div style="text-align: center;"><a href="whirly-whacker.html">Whirly Whacker</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
 <td>Collects 4 pollen from 9 surrounding patches in 0.5 seconds.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Super Snip-Snips" src="img/Scissors.png" width="60"/></figure><div style="text-align: center;"><a href="scissors.html">Super Snip-Snips</a></div>
+<td><figure class="mw-halign-center"><img alt="Super Snip-Snips" src="img/Scissors.png" width="60"/></figure><div style="text-align: center;"><a href="super-snip-snips.html">Super Snip-Snips</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>850,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
@@ -77,7 +77,7 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="mega-jug.html"><img alt="Honey Barrel" data-image-key="Mega-Jug.png" data-image-name="Mega-Jug.png" data-relevant="1" height="80" src="img/Mega-Jug.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="mega-jug.html">Honey Barrel</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="honey-barrel.html"><img alt="Honey Barrel" data-image-key="Mega-Jug.png" data-image-name="Mega-Jug.png" data-relevant="1" height="80" src="img/Mega-Jug.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="honey-barrel.html">Honey Barrel</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>50,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
@@ -104,7 +104,7 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <li>+70% Convert Rate.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="port-o-hive.html"><img alt="Port-O-Jar" data-image-key="Port-O-Hive.png" data-image-name="Port-O-Hive.png" data-relevant="1" height="80" src="img/Port-O-Hive.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="port-o-hive.html">Port-O-Jar</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="port-o-jar.html"><img alt="Port-O-Jar" data-image-key="Port-O-Hive.png" data-image-name="Port-O-Hive.png" data-relevant="1" height="80" src="img/Port-O-Hive.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="port-o-jar.html">Port-O-Jar</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,250,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
@@ -125,12 +125,12 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="propeller-hat.html"><img alt="Bee Cap" data-image-key="Propeller_Hat.png" data-image-name="Propeller Hat.png" data-relevant="1" height="80" src="img/Propeller_Hat.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="propeller-hat.html">Bee Cap</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="bee-cap.html"><img alt="Bee Cap" data-image-key="Propeller_Hat.png" data-image-name="Propeller Hat.png" data-relevant="1" height="80" src="img/Propeller_Hat.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="bee-cap.html">Bee Cap</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>25 <a href="gumdrops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
+<p><img alt="Fruit Drops" height="25" src="img/Gumdrops.png" width="25"/>25 <a href="fruit-drops.html"><span class="color-template color-template-gumdrops color-template-background-clip">Fruit Drops</span></a><br/>
 <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>100 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
-<img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
+<img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
 </p>
 </td>
 <td>A playful hat that keeps the sun out of your eyes.
@@ -140,59 +140,59 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <li>+10 <a href="system-page.html#Jump_Power">Jump Power</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="brave-guard.html"><img alt="Valor Pauldron" data-image-key="Brave_Guard.png" data-image-name="Brave Guard.png" data-relevant="1" height="80" src="img/Brave_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="brave-guard.html">Valor Pauldron</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="valor-pauldron.html"><img alt="Valor Pauldron" data-image-key="Brave_Guard.png" data-image-name="Brave Guard.png" data-relevant="1" height="80" src="img/Brave_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="valor-pauldron.html">Valor Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>3 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a>
 </p>
 </td>
-<td>A right shoulder pad crafted by a <a href="brave-bee.html">Valor Bee</a>.
+<td>A right shoulder pad crafted by a <a href="valor-bee.html">Valor Bee</a>.
 <ul><li>[Right Shoulder]</li>
 <li>+15,000 Capacity.</li>
 <li>+5% <a href="system-page.html#White_Pollen">White Pollen</a>.</li>
 <li>+1 <a href="system-page.html#Colorless_Attack">Colorless Attack</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="hasty-guard.html"><img alt="Swifty Pauldron" data-image-key="Hasty_Guard.png" data-image-name="Hasty Guard.png" data-relevant="1" height="80" src="img/Hasty_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="hasty-guard.html">Swifty Pauldron</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="swifty-pauldron.html"><img alt="Swifty Pauldron" data-image-key="Hasty_Guard.png" data-image-name="Hasty Guard.png" data-relevant="1" height="80" src="img/Hasty_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="swifty-pauldron.html">Swifty Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-charm.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
+<p><img alt="Moon Cake" height="25" src="img/Moon_Charm.png" width="25"/>5 <a href="moon-cake.html"><span class="color-template color-template-moon-charm color-template-background-clip">Moon Cakes</span></a>
 </p>
 </td>
-<td>A right shoulder pad crafted by a <a href="hasty-bee.html">Swift Bee</a>.
+<td>A right shoulder pad crafted by a <a href="swift-bee.html">Swift Bee</a>.
 <ul><li>[Right Shoulder]</li>
 <li>+15,000 Capacity.</li>
 <li>+1% <a href="stats.html#Speed">Bee Movespeed</a>.</li>
 <li>x1.1 <a href="system-page.html#Movespeed">Player Movespeed</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="bomber-guard.html"><img alt="Demolition Pauldron" data-image-key="Bomber_Guard.png" data-image-name="Bomber Guard.png" data-relevant="1" height="80" src="img/Bomber_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="bomber-guard.html">Demolition Pauldron</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="demolition-pauldron.html"><img alt="Demolition Pauldron" data-image-key="Bomber_Guard.png" data-image-name="Bomber Guard.png" data-relevant="1" height="80" src="img/Bomber_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="demolition-pauldron.html">Demolition Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>25 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a>
 </p>
 </td>
-<td>A left shoulder pad crafted by a <a href="bomber-bee.html">Demolition Bee</a>.
+<td>A left shoulder pad crafted by a <a href="demolition-bee.html">Demolition Bee</a>.
 <ul><li>[Left Shoulder]</li>
 <li>+15,000 Capacity.</li>
 <li>+5% White Pollen.</li>
 <li>+15% <a href="system-page.html#Bomb_Pollen">Blast Pollen</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="looker-guard.html"><img alt="Observant Pauldron" data-image-key="Looker_Guard.png" data-image-name="Looker Guard.png" data-relevant="1" height="80" src="img/Looker_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="looker-guard.html">Observant Pauldron</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="observant-pauldron.html"><img alt="Observant Pauldron" data-image-key="Looker_Guard.png" data-image-name="Looker Guard.png" data-relevant="1" height="80" src="img/Looker_Guard.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="observant-pauldron.html">Observant Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>300,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>25 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a>
 </p>
 </td>
-<td>A left shoulder pad crafted by a <a href="looker-bee.html">Observant Bee</a>.
+<td>A left shoulder pad crafted by a <a href="observant-bee.html">Observant Bee</a>.
 <ul><li>[Left Shoulder]</li>
 <li>+15,000 Capacity.</li>
 <li>+1% <a href="system-page.html#Critical_Chance">Critical Chance</a>.</li>
 <li>+25% <a href="system-page.html#Critical_Power">Critical Power</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="belt-bag.html"><img alt="Satchel" data-image-key="Belt_Bag.png" data-image-name="Belt Bag.png" data-relevant="1" height="80" src="img/Belt_Bag.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="belt-bag.html">Satchel</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="satchel.html"><img alt="Satchel" data-image-key="Belt_Bag.png" data-image-name="Belt Bag.png" data-relevant="1" height="80" src="img/Belt_Bag.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="satchel.html">Satchel</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>440,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>50 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a><br/>
@@ -207,7 +207,7 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <li>+50% <a href="system-page.html#Loot_Luck">Loot Luck</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><a href="hiking-boots.html"><img alt="Trailblazer Striders" data-image-key="Hiking_Boots.png" data-image-name="Hiking Boots.png" data-relevant="1" height="80" src="img/Hiking_Boots.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="hiking-boots.html">Trailblazer Striders</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><a href="trailblazer-striders.html"><img alt="Trailblazer Striders" data-image-key="Hiking_Boots.png" data-image-name="Hiking Boots.png" data-relevant="1" height="80" src="img/Hiking_Boots.png" width="80"/></a><figcaption></figcaption></figure><div style="text-align: center;"><a href="trailblazer-striders.html">Trailblazer Striders</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,200,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Blueberry" height="25" src="img/Blueberry.png" width="25"/>50 <a href="blueberry.html"><span class="color-template color-template-blueberry color-template-background-clip">Blueberries</span></a><br/>
@@ -232,14 +232,14 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Leaf Parachute" src="img/Parachute.png" width="60"/></figure><div style="text-align: center;"><a href="parachute.html">Leaf Parachute</a></div>
+<td><figure class="mw-halign-center"><img alt="Leaf Parachute" src="img/Parachute.png" width="60"/></figure><div style="text-align: center;"><a href="leaf-parachute.html">Leaf Parachute</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>500,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
 </td>
 <td>A parachute you can use to glide down the mountain and reach new places! Press jump while in the air to open.
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center"><img alt="Sack-O-Soil" src="img/Paper_Planter.png" width="60"/></figure><div style="text-align: center;"><a href="paper-planter.html">Sack-O-Soil</a></div>
+<td><figure class="mw-halign-center"><img alt="Sack-O-Soil" src="img/Paper_Planter.png" width="60"/></figure><div style="text-align: center;"><a href="sack-o-soil.html">Sack-O-Soil</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>25,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>1 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seed</span></a>
@@ -252,10 +252,10 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 
 ## Trivia
 
-* The [Slingshot](slingshot.md) will sometimes undershoot the player near [Bambo](panda-bear.md) or in the middle of the [Bamboo Field](bamboo-field.md). If the Slingshot does not undershoot, it will regularly shoot the player in front of the shop's door.
-* There are two [Royal Serum](royal-jelly.md) tokens, one of them on top of the shop at the end of a dark passage and one within inside the shop, the latter being hidden in the [Maze](mazes.md#Pro_Shop_Maze) behind Rusty. The player can obtain it by going all the way to the end, turning right, going to the end, turning right, and going to the first corridor on the right and follow through it to find the token.
-* Since the 2018-07-11 update, there is a [Sunflower Seed](sunflower-seed.md) token inside the maze that gives 10 [Sunflower Seeds](sunflower-seed.md). The player can obtain it by going right two times, just like the [Royal Serum](royal-jelly.md), but on the second right, go to the end of the hall and follow through the last corridor to the right.
-* There is a giant pineapple near the Pro Shop, where there are 3 [Tickets](ticket.md) on top that can be collected by using the [Red Cannon](red-cannon.md) and the [Leaf Parachute](parachute.md) or [Hang Glider](glider.md) to glide down onto the top.
+* The [Slingshot](slingshot.md) will sometimes undershoot the player near [Bambo](bambo.md) or in the middle of the [Bamboo Field](bamboo-field.md). If the Slingshot does not undershoot, it will regularly shoot the player in front of the shop's door.
+* There are two [Royal Serum](royal-serum.md) tokens, one of them on top of the shop at the end of a dark passage and one within inside the shop, the latter being hidden in the [Maze](mazes.md#Pro_Shop_Maze) behind Rusty. The player can obtain it by going all the way to the end, turning right, going to the end, turning right, and going to the first corridor on the right and follow through it to find the token.
+* Since the 2018-07-11 update, there is a [Sunflower Seed](sunflower-seed.md) token inside the maze that gives 10 [Sunflower Seeds](sunflower-seed.md). The player can obtain it by going right two times, just like the [Royal Serum](royal-serum.md), but on the second right, go to the end of the hall and follow through the last corridor to the right.
+* There is a giant pineapple near the Pro Shop, where there are 3 [Tickets](ticket.md) on top that can be collected by using the [Red Cannon](red-cannon.md) and the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) to glide down onto the top.
 * If the player stands on the piece of blue wall behind the backpack models and jumps high enough, they can go into the space between the roof and the ceiling.
 * [Spotted chicks](chicks.md#Spotted_Chick) were able to spawn here before they were removed.
   * Spotted chicks were also able to spawn in the space between the roof and the ceiling. When they spawned there, the feet of the chick would be visible.
@@ -274,17 +274,17 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <strong class="mw-selflink selflink">Pro Shop</strong> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <strong class="mw-selflink selflink">Pro Shop</strong> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="starter-bee-gate.html">Starter Bee Gate</a> • <a href="valor-bee-gate.html">Valor Bee Gate</a> • <a href="nectar-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lionel-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="gale-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <a href="treat-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-serum-dispenser.html">Royal Serum Dispenser</a> • <a href="sweet-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-jam-dispenser.html">Blue Jam Dispenser</a> • <a href="red-jam-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="taffy-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -299,10 +299,10 @@ As with the [Noob Shop](noob-shop.md), the game does not explicitly name the sho
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="spiked-bee-claimer.html">Spiked Bee Claimer</a> • <a href="jelly-bee-claimer.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>

@@ -4864,23 +4864,23 @@ Stickers, hive skins and cub skins added in Re://:Swarm. The Painter Bee set is 
 
 | | Name | Description | Stack boost | Stack reward | Where it's from |
 |---|---|---|---|---|---|
-| ![Eureka!](img/Eureka!.png){ width=40 } | Eureka! | *"Such a shocking discovery!"* | +2.5% Instant Conversion | 5 [Moon Cakes](moon-charm.md) | Reaching Rank 21 in Melittology Research (once per account). |
-| ![Joyous Gubbee](img/Joyous_Gubbee.png){ width=40 } | Joyous Gubbee | *"You ask and you won't receive."* | +2.5% Bond From Sweets | 2 [Jolly Beans](festive-bean.md) | Chef Penny's [Beesmas Feast](beesmas-feast.md): 1 in 20 per serving. |
-| ![Flying Mortar Bee](img/Flying_Mortar_Bee.png){ width=40 } | Flying Mortar Bee | *"Raining from the Sky."* | +5% Attack | 2 [Invigorating Vials](invigorating-vial.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 750. |
-| ![Menacing Crimbolt Bee](img/Menacing_Crimbolt_Bee.png){ width=40 } | Menacing Crimbolt Bee | *"Three Colors, One Hive."* | +1.5% Red, Blue and White Pollen | 5 [Purple Jams](purple-potion.md) | [Crimbolt Bee](crimbolt-bee.md) rockets landing in a field: 1 in 1,750. |
-| ![Red Pointing Arrow](img/Red_Pointing_Arrow.png){ width=40 } | Red Pointing Arrow | *"Bro look over here."* | +0.5% Red Pollen | 1 [Red Jam](red-extract.md) | [Hidden sticker](#hidden-stickers) (Rare). |
-| ![Nectar Hammer](img/Honey_Hammer.png){ width=40 } | Nectar Hammer | *"The ultimate collector, earned through total mastery."* | +2% Tool Pollen | 3 [Tickets](ticket.md) | Using the [Nectar Hammer](honey-hammer.md) in any field (Unfathomably Rare). Better chances in the [Mountain Top Field](mountain-top-field.md) and [Hub Field](hub-field.md). |
+| ![Eureka!](img/Eureka!.png){ width=40 } | Eureka! | *"Such a shocking discovery!"* | +2.5% Instant Conversion | 5 [Moon Cakes](moon-cake.md) | Reaching Rank 21 in Melittology Research (once per account). |
+| ![Joyous Gubbee](img/Joyous_Gubbee.png){ width=40 } | Joyous Gubbee | *"You ask and you won't receive."* | +2.5% Bond From Sweets | 2 [Jolly Beans](jolly-bean.md) | Chef Penny's [Beesmas Feast](beesmas-feast.md): 1 in 20 per serving. |
+| ![Flying Mortar Bee](img/Flying_Mortar_Bee.png){ width=40 } | Flying Mortar Bee | *"Raining from the Sky."* | +5% Attack | 2 [Invigorating Vials](fierce-syrup.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 750. |
+| ![Menacing Crimbolt Bee](img/Menacing_Crimbolt_Bee.png){ width=40 } | Menacing Crimbolt Bee | *"Three Colors, One Hive."* | +1.5% Red, Blue and White Pollen | 5 [Purple Jams](purple-jam.md) | [Crimbolt Bee](crimbolt-bee.md) rockets landing in a field: 1 in 1,750. |
+| ![Red Pointing Arrow](img/Red_Pointing_Arrow.png){ width=40 } | Red Pointing Arrow | *"Bro look over here."* | +0.5% Red Pollen | 1 [Red Jam](red-jam.md) | [Hidden sticker](#hidden-stickers) (Rare). |
+| ![Nectar Hammer](img/Honey_Hammer.png){ width=40 } | Nectar Hammer | *"The ultimate collector, earned through total mastery."* | +2% Tool Pollen | 3 [Tickets](ticket.md) | Using the [Nectar Hammer](nectar-hammer.md) in any field (Unfathomably Rare). Better chances in the [Mountain Top Field](mountain-top-field.md) and [Hub Field](hub-field.md). |
 | ![Chicken Bee](img/Chicken_Bee.png){ width=40 } | Chicken Bee | *"Hatched with a blessing."* | +1% Honey At Hive | 25 [Sunflower Seeds](sunflower-seed.md) | The code **chickenbee**, which also gives x1.5 Capacity and x1.5 Honey At Hive for 15 minutes. |
-| ![Happy Mortar Bee](img/Happy_Mortar_Bee.png){ width=40 } | Happy Mortar Bee | *"Never happier than when the shells are falling."* | +5% Attack | 2 [Invigorating Vials](invigorating-vial.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 3,000. |
-| ![Explosion](img/Explosion.png){ width=40 } | Explosion | *"Everything worth doing ends with a bang."* | +2.5% Blast Pollen | 2 [Moon Dust](glitter.md) | Collecting any Blast token: 1 in 100,000. Mortar Bee or [Crimbolt Bee](crimbolt-bee.md) shells landing in a field: 1 in 10,000. |
+| ![Happy Mortar Bee](img/Happy_Mortar_Bee.png){ width=40 } | Happy Mortar Bee | *"Never happier than when the shells are falling."* | +5% Attack | 2 [Invigorating Vials](fierce-syrup.md) | [Mortar Bee](mortar-bee.md) shells landing in a field: 1 in 3,000. |
+| ![Explosion](img/Explosion.png){ width=40 } | Explosion | *"Everything worth doing ends with a bang."* | +2.5% Blast Pollen | 2 [Moon Dust](moon-dust.md) | Collecting any Blast token: 1 in 100,000. Mortar Bee or [Crimbolt Bee](crimbolt-bee.md) shells landing in a field: 1 in 10,000. |
 
 ### New hive skins
 
 | | Name | Description | Stack boost | Stack reward | Where it's from |
 |---|---|---|---|---|---|
 | ![Basic Hive Skin](img/Basic_Hive_Skin.png){ width=40 } | Basic Hive Skin |  | +1% Honey At Hive | 5 [Tickets](ticket.md) | The default hive skin. Everyone has it. |
-|  | Veridian Crowned Hive Skin | *"A Crowned hive with a Veridian sheen"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Beating Round 25 of [M0U23's Challenge](robo-bear-challenge.md): 1 in 10 every time. |
-| ![Robo Comb Hive Skin](img/Robo_Comb_Hive_Skin.png){ width=40 } | Robo Comb Hive Skin | *"A Hive with petruding cogs"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Dropped by [Cogturrets](cogturret.md) in M0U23's Challenge: 1 in 2,000. |
+|  | Veridian Crowned Hive Skin | *"A Crowned hive with a Veridian sheen"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Beating Round 25 of [M0U23's Challenge](m0u23-challenge.md): 1 in 10 every time. |
+| ![Robo Comb Hive Skin](img/Robo_Comb_Hive_Skin.png){ width=40 } | Robo Comb Hive Skin | *"A Hive with petruding cogs"* | +1% Honey At Hive | 10 [Tickets](ticket.md) | Dropped by [Cogturrets](bugapult.md) in M0U23's Challenge: 1 in 2,000. |
 
 ### New cub skins
 
@@ -4954,7 +4954,7 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 ### Starter Zone
 
 <ul>
-<li>To the right of <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a>.</li>
+<li>To the right of <a href="royal-serum-dispenser.html">Royal Serum Dispenser</a>.</li>
 <li>Wall to the left below <a href="ant-gate.html">Ant Gate</a> entrance.</li>
 <li>Over <a href="ticket-tent.html">Ticket Tent</a>.</li>
 <li>Inside <a href="ticket-tent.html">Ticket Tent</a>, left and right walls.</li>
@@ -4964,10 +4964,10 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <li>Inside <a href="blue-hq.html">Blue HQ</a>, roof wedge next to the <a href="blue-field-booster.html">Blue Field Booster</a>.</li>
 <li>In the <a href="obstacle-courses.html#Lava_Obby">Lava Obby</a>, on the path to <a href="shops.html">Noob Shop</a>.</li>
 <li>On the wall below <a href="blue-teleporter.html">Blue Teleporter</a>.</li>
-<li>To the bottom right from <a href="basic-bee-gate.html">Starter Bee Gate</a>.</li>
+<li>To the bottom right from <a href="starter-bee-gate.html">Starter Bee Gate</a>.</li>
 <li>The wall near the <a href="strawberry-dispenser.html">Strawberry Dispenser</a>.</li>
 <li>Inside <a href="blue-hq.html">Blue HQ</a>, on the way up to the second floor.</li>
-<li>To the left of the <a href="treat-shop.html">Sweet Shop</a>.</li>
+<li>To the left of the <a href="sweet-shop.html">Sweet Shop</a>.</li>
 <li>On the left or right wall of the <a href="blue-flower-field.html">Blue Flower Field</a>.</li>
 <li>On the right outer wall of the <a href="blue-hq.html">Blue HQ</a>, near the <a href="wealth-clock.html">Wealth Clock</a>.</li>
 <li>On the ramp leading into the 5 bee gate.</li>
@@ -4984,27 +4984,27 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <ul>
 <li>Blue wall near <a href="bamboo-field.html">Bamboo Field</a>.</li>
 <li>Blue slope near <a href="strawberry-field.html">Strawberry Field</a>.</li>
-<li>On the left side of the <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> platform.</li>
-<li>At the start of the secret passageway to <a href="royal-jelly.html">Royal Serum</a> inside the blue slope near <a href="bamboo-field.html">Bamboo Field</a>.</li>
+<li>On the left side of the <a href="spiked-bee-claimer.html">Spiked Bee Claimer</a> platform.</li>
+<li>At the start of the secret passageway to <a href="royal-serum.html">Royal Serum</a> inside the blue slope near <a href="bamboo-field.html">Bamboo Field</a>.</li>
 <li>Behind bamboo in the <a href="bamboo-field.html">Bamboo Field</a>.</li>
-<li>On the <a href="panda-bear.html">Bambo</a>'s platform.</li>
-<li>Wall above the red-and-white-striped awning at the far end of <a href="sunflower-field.html">Sunflower Field</a>, under the <a href="royal-jelly-shop.html">Royal Serum Shop</a>.</li>
+<li>On the <a href="bambo.html">Bambo</a>'s platform.</li>
+<li>Wall above the red-and-white-striped awning at the far end of <a href="sunflower-field.html">Sunflower Field</a>, under the <a href="royal-serum-shop.html">Royal Serum Shop</a>.</li>
 </ul>
 
 ### 10 Bee Zone
 
 <ul>
-<li>Right wall of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> building.</li>
+<li>Right wall of <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> building.</li>
 <li>Left wall of <a href="pineapple-patch.html">Pineapple Patch</a>.</li>
-<li>Left wall at the start of stairs to <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
-<li>To the left from <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>Left wall at the start of stairs to <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>To the left from <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>Behind <a href="instant-converter.html">Instant Converter</a>.</li>
-<li>On top of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
-<li>On the left wall inside of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>On top of <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>On the left wall inside of <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>Inside <a href="mazes.html#Pro_Shop_Maze">Pro Shop Maze</a>.</li>
 <li>At the entrance of the <a href="white-tunnel.html">White Tunnel</a>.</li>
-<li>On the left wall to the entrance of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</li>
-<li>Undeneath the <a href="magic-bean-shop.html">Wonder Bean Shop</a>, front and left walls.</li>
+<li>On the left wall to the entrance of <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
+<li>Undeneath the <a href="wonder-bean-shop.html">Wonder Bean Shop</a>, front and left walls.</li>
 <li>Right wall of the <a href="pro-shop.html">Pro Shop</a>.</li>
 <li>At the front of <a href="blue-hq.html">Blue HQ</a>, left inside the tunnel and then jump to the right.</li>
 </ul>
@@ -5017,19 +5017,19 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <li>Inside <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a> behind <a href="memory-match.html">Mega Memory Match</a>.</li>
 <li>Inside <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a>, left wall in accessories room.</li>
 <li>Near <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> summon.</li>
-<li>To the left from <a href="robo-bear.html">M0U23</a>.</li>
-<li>Wall in front of <a href="honey-bee.html">Nectar Bee</a>.</li>
+<li>To the left from <a href="m0u23.html">M0U23</a>.</li>
+<li>Wall in front of <a href="nectar-bee.html">Nectar Bee</a>.</li>
 <li>Inside <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a>, wall between <a href="blender.html">Blender</a> and <a href="sprinklers.html">Sprinklers</a>.</li>
-<li>On the side of snow platform behind <a href="polar-bear.html">Chef Penny</a>.</li>
-<li>To the right from <a href="robo-bear.html">M0U23</a>.</li>
+<li>On the side of snow platform behind <a href="chef-penny.html">Chef Penny</a>.</li>
+<li>To the right from <a href="m0u23.html">M0U23</a>.</li>
 <li>Side of the brown slope near <a href="rose-field.html">Rose Field</a>.</li>
 <li>On the back side of the Nectar Bee Gate, by the cactus.</li>
 <li>In <a href="red-hq.html">Red HQ</a>, behind ladder.</li>
 <li>Entrance of the Crystal Scuba Helm parkour.</li>
 <li>Inside the <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a>, behind the Ace Badge Honeycomb shop.</li>
-<li>Next to <a href="honey-bee.html">Nectar Bee</a>, hidden behind a pine tree.</li>
+<li>Next to <a href="nectar-bee.html">Nectar Bee</a>, hidden behind a pine tree.</li>
 <li>Hidden behind or next to the <a href="red-teleporter.html">Red Teleporter</a> inside <a href="red-hq.html">Red HQ</a>.</li>
-<li>Hidden between the <a href="honey-bee-gate.html">Nectar Bee Gate</a> and the small pine tree besides it.</li>
+<li>Hidden between the <a href="nectar-bee-gate.html">Nectar Bee Gate</a> and the small pine tree besides it.</li>
 <li>On the left side of <a href="red-hq.html">Red HQ</a>'s roof.</li>
 </ul>
 
@@ -5059,8 +5059,8 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 <ul>
 <li>In front of <a href="nectar-pot.html">Nectar Pot</a></li>
 <li>In front of <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a>.</li>
-<li>Wall next to <a href="bubble-bee-man.html">Silly Bee</a>.</li>
-<li>Behind <a href="onett.html">Chicken</a>.</li>
+<li>Wall next to <a href="silly-bee.html">Silly Bee</a>.</li>
+<li>Behind <a href="chicken.html">Chicken</a>.</li>
 <li>On the side of the floor, near the <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a>.</li>
 <li>On the wall, near the edge of Chicken's platform.</li>
 </ul>
@@ -5068,7 +5068,7 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 ### 35 Bee Zone
 
 <ul>
-<li>Left wall right behind <a href="windy-bee-gate.html">Gale Bee Gate</a>.</li>
+<li>Left wall right behind <a href="gale-bee-gate.html">Gale Bee Gate</a>.</li>
 <li>On the side of <a href="pepper-patch.html">Pepper Patch</a> platform.</li>
 <li>On the left side of <a href="wind-shrine.html">Wind Shrine</a> platform.</li>
 <li>On the right wall inside of the coconut cave.</li>

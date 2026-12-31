@@ -28,12 +28,12 @@ You can get to this by:
 
 ## Onett Statue
 
-The statue is one of the easiest easter eggs to find and can be found on the top of the rightmost [hive](hive.md) (6th hive). Behind him, there is a [Royal Serum](royal-jelly.md). On his backpack you can see the number 38217, which is actually a code that will give you 5 tickets. You can get to him using a few methods.
+The statue is one of the easiest easter eggs to find and can be found on the top of the rightmost [hive](hive.md) (6th hive). Behind him, there is a [Royal Serum](royal-serum.md). On his backpack you can see the number 38217, which is actually a code that will give you 5 tickets. You can get to him using a few methods.
 
-1. Using the [Yellow Cannon](yellow-cannon.md), [Red Cannon](red-cannon.md), or [Blue Cannon](blue-cannon.md) (only glider) in combination with the [parachute](parachute.md)/[glider](glider.md) to glide to the top of the hive.
+1. Using the [Yellow Cannon](yellow-cannon.md), [Red Cannon](red-cannon.md), or [Blue Cannon](blue-cannon.md) (only glider) in combination with the [parachute](leaf-parachute.md)/[glider](hang-glider.md) to glide to the top of the hive.
 2. On very rare occasions the statue will fall to the ground, and actually could be found inside the honeycombs within the rightmost hive. Rarely, he can be found behind the 5-Bee Gate.
 3. You can jump on the Doggy Bee's tail on the [Ticket Tent](ticket-tent.md) or the Blessed Electron Bee on the ticket tent and jump on top of the hive if you have enough jump power or speed.
-4. You can jump in the Jelly Bee in [Jelly Bee Claimer](gummy-bee-egg-claim.md), and use the Hang Glider to get on the hives.
+4. You can jump in the Jelly Bee in [Jelly Bee Claimer](jelly-bee-claimer.md), and use the Hang Glider to get on the hives.
 5. Jump and use glider from the coconut field to get on top of the hives.
 
 Unlike the Chicken NPC found in the [Bear Gate](bear-gate.md), he cannot be interacted with.
@@ -44,7 +44,7 @@ Unlike the Chicken NPC found in the [Bear Gate](bear-gate.md), he cannot be inte
 
 Main article: [Shadow Bear](shadow-bear.md)
 
-[Shadow Bear](shadow-bear.md) can be found under the platform [Chicken](onett.md) (NPC) is located on. He looks the same as [Tunnel Bear](tunnel-bear.md), but he will not kill upon contact and is much bigger. In front of him is a [Crystal Egg](egg.md#Diamond_Egg) token you can collect, however, if the player touches the ground for long enough, the player will die. If you have enough speed, you can run across the floor without dying. This makes getting the Crystal Egg a challenge.
+[Shadow Bear](shadow-bear.md) can be found under the platform [Chicken](chicken.md) (NPC) is located on. He looks the same as [Tunnel Bear](tunnel-bear.md), but he will not kill upon contact and is much bigger. In front of him is a [Crystal Egg](egg.md#Diamond_Egg) token you can collect, however, if the player touches the ground for long enough, the player will die. If you have enough speed, you can run across the floor without dying. This makes getting the Crystal Egg a challenge.
 
 If you have enough ping, you can hold jump as the floor only kills you after a set amount of time, which is increased by ping.
 
@@ -70,7 +70,7 @@ Something interesting is that bees also appear to freeze or go under hibernation
 
 <figure class="mw-halign-right" typeof="mw:Error mw:File"><figcaption></figcaption></figure>
 
-Inside the Honey Void, there is a drawing of the game. It sits roughly in the middle of this area. It is completely two dimensional; therefore, it can only be viewed from the front. It depicts a Bear, [Gale Bee](windy-bee.md), [Spiked Bee](vicious-bee.md), [Coconut Crab](coconut-crab.md), [Chicken](onett.md) with a [Petal Parasol](petal-wand.md) and [Blossom Weaver's Sash](petal-belt.md) and [Apiarist's Veil](beekeeper-s-mask.md), [Starter Bee](basic-bee.md), [King Beetle](king-beetle.md) and [Stick Bug](stick-bug.md).
+Inside the Honey Void, there is a drawing of the game. It sits roughly in the middle of this area. It is completely two dimensional; therefore, it can only be viewed from the front. It depicts a Bear, [Gale Bee](gale-bee.md), [Spiked Bee](spiked-bee.md), [Coconut Crab](coconut-crab.md), [Chicken](chicken.md) with a [Petal Parasol](petal-parasol.md) and [Blossom Weaver's Sash](blossom-weaver-s-sash.md) and [Apiarist's Veil](apiarist-s-veil.md), [Starter Bee](starter-bee.md), [King Beetle](king-beetle.md) and [Stick Bug](stick-bug.md).
 
 ### Prism Bee and Polliwog Bee Statues (Level 2)
 

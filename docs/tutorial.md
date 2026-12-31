@@ -5,14 +5,14 @@ tags: ["Re://:Swarm"]
 
 # Tutorial
 
-The **Tutorial** in Re://:Swarm is a guided **walkthrough** led by [Honey Bear](black-bear.md). Instead of flipping through picture pages, new players get one objective at a time in Honey Bear's dialogue panel, and each step moves on as soon as they actually do it. Movement is never frozen.
+The **Tutorial** in Re://:Swarm is a guided **walkthrough** led by [Honey Bear](honey-bear.md). Instead of flipping through picture pages, new players get one objective at a time in Honey Bear's dialogue panel, and each step moves on as soon as they actually do it. Movement is never frozen.
 
 ## Who gets it
 
 The walkthrough is offered to players who have made less than 1,000 honey in total and have no bees in their hive yet.
 
 1. Claim a [hive](hive.md).
-2. [Chicken](onett.md) welcomes you with the Honeyday welcome.
+2. [Chicken](chicken.md) welcomes you with the Honeyday welcome.
 3. Shortly after Chicken's welcome closes, the game asks *"You look new here! Want to do the tutorial?"*
 
 Answer **Yes** to start the walkthrough or **No** to skip it. There is no skip button once it has started, and it cannot be replayed later.
@@ -43,7 +43,7 @@ Steps 9 and 10 are skipped if you have already completed Sunflower Start.
 
 | Reward | How |
 |---|---|
-| 5 [Royal Serum](royal-jelly.md) | The first time you ever convert pollen into honey at your hive. You get this once per account, even if you skipped the walkthrough. |
+| 5 [Royal Serum](royal-serum.md) | The first time you ever convert pollen into honey at your hive. You get this once per account, even if you skipped the walkthrough. |
 | 200 [Honey](honey.md) | Turning in Honey Bear's **Sunflower Start** quest (collect 100 pollen from the [Sunflower Field](sunflower-field.md)). |
 
 Honey Bear mentions a Wonder Bean in step 10, but the quest only gives honey.

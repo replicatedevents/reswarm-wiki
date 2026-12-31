@@ -20,9 +20,9 @@ tags: ["Mobs"]
 </div>
 </aside>
 
-The **Werewolf** is a level 7 mob found only behind the [Nectar Bee Gate](honey-bee-gate.md). Unlike other mobs, it defends three fields instead of one: the [Cactus Field](cactus-field.md), [Pine Tree Forest](pine-tree-forest.md), and the [Pumpkin Patch](pumpkin-patch.md). It spawns at the entrance of the [Werewolf's Cave](werewolf-s-cave.md), in between the Cactus Field and the Pumpkin Patch.
+The **Werewolf** is a level 7 mob found only behind the [Nectar Bee Gate](nectar-bee-gate.md). Unlike other mobs, it defends three fields instead of one: the [Cactus Field](cactus-field.md), [Pine Tree Forest](pine-tree-forest.md), and the [Pumpkin Patch](pumpkin-patch.md). It spawns at the entrance of the [Werewolf's Cave](werewolf-s-cave.md), in between the Cactus Field and the Pumpkin Patch.
 
-It takes 1 hour for the werewolf to respawn after being defeated (51 minutes with [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md)).
+It takes 1 hour for the werewolf to respawn after being defeated (51 minutes with [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)).
 
 ## Locations
 
@@ -53,20 +53,20 @@ Guaranteed:
 Possible:
 
 * [Tickets](ticket.md) (increments of 1, 3, 5, 10, 15, 20 or 25) (50% chance) ([Loot Luck](loot-luck.md): +drop rate).
-* [Fruit Drops](gumdrops.md) (increments of 1, 3, 5, 10 or 15) (Loot Luck: +drop rate).
-* [Sweets](treat.md) (increments of 5, 10, or 50).
+* [Fruit Drops](fruit-drops.md) (increments of 1, 3, 5, 10 or 15) (Loot Luck: +drop rate).
+* [Sweets](sweet.md) (increments of 5, 10, or 50).
 * [Sunflower Seeds](sunflower-seed.md) (increments of 5, 10, 50, or 250).
 * [Pineapples](pineapple.md) (increments of 1 or 20).
-* [Royal Serums](royal-jelly.md) (increments of 1, 5, 10, and 25).
-* [Pocket Converters](micro-converter.md) (Increments of 1 and 5).
-* [Taffies](glue.md) (Common) (increments of 1, 3, 5, 10, and 25).
-* [Sunflower Oils](oil.md) (Common).
-* [Gingerbread Cub](gingerbread-bear.md) (increments of 1, 5) (Beesmas only).
+* [Royal Serums](royal-serum.md) (increments of 1, 5, 10, and 25).
+* [Pocket Converters](pocket-converter.md) (Increments of 1 and 5).
+* [Taffies](taffy.md) (Common) (increments of 1, 3, 5, 10, and 25).
+* [Sunflower Oils](sunflower-oil.md) (Common).
+* [Gingerbread Cub](gingerbread-cub.md) (increments of 1, 5) (Beesmas only).
 * [Robo Passes](robo-pass.md) (Rare).
 * [Pinecone](pinecone.md) (Rare) (Beesmas only).
-* [Blessed Serums](royal-jelly.md#Star_Jelly) (Very Rare).
+* [Blessed Serums](royal-serum.md#Star_Jelly) (Very Rare).
 * [Loaded Dice](loaded-dice.md) (Very Rare).
-* [Dusk Bell](night-bell.md) (Exceptionally Rare).
+* [Dusk Bell](dusk-bell.md) (Exceptionally Rare).
 * [Crystal Egg](egg.md#Diamond_Egg) (Extremely Rare).
 * [Blessed Silver Egg](egg.md#Gifted_Silver_Egg) (Unfathomably Rare).
 
@@ -78,7 +78,7 @@ The run-and-jump method also works: like most Mobs, the werewolf gets confused w
 
 The Frozen Field Defenders Copy Paste works well against the werewolf.
 
-Players can also just go through the [Nectar Bee Gate](honey-bee-gate.md), then quickly run behind the Pine Tree nearest to the [Badge Bearer's Guild](badge-bearer-s-guild.md). Then, if he goes back to the cave, just walk beside him and then run back behind the tree. The player should keep doing this until they defeat him.
+Players can also just go through the [Nectar Bee Gate](nectar-bee-gate.md), then quickly run behind the Pine Tree nearest to the [Badge Bearer's Guild](badge-bearer-s-guild.md). Then, if he goes back to the cave, just walk beside him and then run back behind the tree. The player should keep doing this until they defeat him.
 
 ## Trivia
 
@@ -88,7 +88,7 @@ Players can also just go through the [Nectar Bee Gate](honey-bee-gate.md), then 
 * This was the first non-bug/arachnid mob added into the game.
 * The player can earn more than one egg after defeating the werewolf; for example, he can drop 5 [Silver Eggs](egg.md) at once.
 * This is the second strongest normal mob in the game, only beaten by the estimated health of the [cave monsters](cave-monster.md).
-* This is the first mob in which the respawn timer is 1 hour or more, the other 7 being [Mossback Turtle](stump-snail.md), [Snowbear](snowbear.md) and all other bosses.
+* This is the first mob in which the respawn timer is 1 hour or more, the other 7 being [Mossback Turtle](mossback-turtle.md), [Snowbear](snowbear.md) and all other bosses.
 * If you run inside the [Werewolf's Cave](werewolf-s-cave.md), you would be faced with a tunnel, which, if you cross, rewards you with a [Gold Egg](egg.md). However, the cave is guarded by [Cave Monsters](cave-monster.md) that you will have to rush past to reach the egg.
 
 <table class="mw-collapsible NavTable">
@@ -108,7 +108,7 @@ Players can also just go through the [Nectar Bee Gate](honey-bee-gate.md), then 
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -128,14 +128,14 @@ Players can also just go through the [Nectar Bee Gate](honey-bee-gate.md), then 
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

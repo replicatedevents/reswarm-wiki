@@ -22,7 +22,7 @@ tags: ["Mobs", "Bosses", "Multiplayer Bosses", "NPC", "Quest Giver", "Stick Bug 
 
 *This page is for the Stick Bug NPC. For attack behaviour and the actual challenge, please see [Stick Bug Challenge](stick-bug-challenge.md)*
 
-**Stick Bug** is a NPC found on the tallest mushroom in the [Mushroom Field](mushroom-field.md), next to the Top Stick Bug Fighters Leaderboard. It is accessible by using the [Red Cannon](red-cannon.md)/[Yellow Cannon](yellow-cannon.md)/[Blue Cannon](blue-cannon.md) with the [Leaf Parachute](parachute.md)/[Hang Glider](glider.md), or using the [Grand Explorer's Striders](beekeeper-s-boots.md) and jumping from the second mushroom to the one with the [Royal Serum](royal-jelly.md). Players will need a [Translator](translator.md) to talk to Stick Bug, where they can then ask it to start the [Stick Bug Challenge](stick-bug-challenge.md). Stick Bug then appears as a boss mob and always spawns in the [Sunflower Field](sunflower-field.md) first. Upon defeat, it flees to a random [Field](fields.md) from this list:
+**Stick Bug** is a NPC found on the tallest mushroom in the [Mushroom Field](mushroom-field.md), next to the Top Stick Bug Fighters Leaderboard. It is accessible by using the [Red Cannon](red-cannon.md)/[Yellow Cannon](yellow-cannon.md)/[Blue Cannon](blue-cannon.md) with the [Leaf Parachute](leaf-parachute.md)/[Hang Glider](hang-glider.md), or using the [Grand Explorer's Striders](grand-explorer-s-striders.md) and jumping from the second mushroom to the one with the [Royal Serum](royal-serum.md). Players will need a [Translator](translator.md) to talk to Stick Bug, where they can then ask it to start the [Stick Bug Challenge](stick-bug-challenge.md). Stick Bug then appears as a boss mob and always spawns in the [Sunflower Field](sunflower-field.md) first. Upon defeat, it flees to a random [Field](fields.md) from this list:
 
 * [Sunflower Field](sunflower-field.md)
 * [Clover Field](clover-field.md)
@@ -33,7 +33,7 @@ tags: ["Mobs", "Bosses", "Multiplayer Bosses", "NPC", "Quest Giver", "Stick Bug 
 * [Pumpkin Patch](pumpkin-patch.md)
 * [Mountain Top Field](mountain-top-field.md)
 
-The player can start the [Stick Bug Challenge](stick-bug-challenge.md) for free every 1 and a half days (1d, 12hr), by initiating it anytime for 50 [Tickets](ticket.md), or by giving Stick Bug a [Gift Box](present.md) during Beesmas.
+The player can start the [Stick Bug Challenge](stick-bug-challenge.md) for free every 1 and a half days (1d, 12hr), by initiating it anytime for 50 [Tickets](ticket.md), or by giving Stick Bug a [Gift Box](gift-box.md) during Beesmas.
 
 When the challenge ends, the player will be awarded an [amulet](stick-bug-amulet.md) depending on their score (*More information in the [Stick Bug Amulet](stick-bug-amulet.md) page*).
 
@@ -119,8 +119,8 @@ Now let's give it a whirl.<br/>
 <li>Collect 6,000 Tokens from Stick Bug.</li>
 <li>Collect 5,000 Tokens from Stick Bug Defense Totems.</li>
 <li>Discard 20 <a href="beequip.html">Beequips</a>.</li>
-<li>Use 20 <a href="red-extract.html">Red Jams</a>.</li>
-<li>Defeat 100 <a href="mechsquito.html">Mechsquitoes</a>.</li>
+<li>Use 20 <a href="red-jam.html">Red Jams</a>.</li>
+<li>Defeat 100 <a href="buzzkill.html">Mechsquitoes</a>.</li>
 <li>Defeat 10 <a href="werewolf.html">Werewolves</a>.</li>
 <li>Defeat 4 <a href="aphid.html">Aphids</a>.</li>
 <li>Defeat 4 <a href="coconut-crab.html">Coconut Crabs</a>.</li>
@@ -131,8 +131,8 @@ Now let's give it a whirl.<br/>
 <img alt="Turpentine" height="25" src="img/Turpentine.png" width="25"/>1 <a href="turpentine.html"><span class="color-template color-template-turpentine color-template-background-clip">Turpentine</span></a><br/>
 <img alt="Pinecone" height="25" src="img/Pinecone.png" width="25"/>1 <a href="pinecone.html"><span class="color-template color-template-pinecone color-template-background-clip">Pinecone</span></a><br/>
 <img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a><br/>
-<img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>5 <a href="swirled-wax.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
-<img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>10 <a href="gingerbread-bear.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
+<img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>5 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
+<img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>10 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
 Starts the <a href="stick-bug-challenge.html">Stick Bug Challenge</a><br/>
 Allows <a href="festive-nymph.html">Festive Nymphs</a> to spawn during the Stick Bug Challenge
 </p>
@@ -156,20 +156,20 @@ Allows <a href="festive-nymph.html">Festive Nymphs</a> to spawn during the Stick
 
 ## Trivia
 
-* If the player gave Stick Bug a [Gift Box](present.md), started its Egg Hunt quest, started its 2019 Beesmas Quest, or finished any of its Beesmas quests (except for 2019), the [Stick Bug Challenge](stick-bug-challenge.md) would automatically start.
-* Stick Bug, [Shadow Bear](shadow-bear.md), the [Cub Buddies](cub-buddy.md), [Santa Claws](bee-bear.md) and [Mrs. Petalita](spirit-bear.md) are the only NPCs that dance.
+* If the player gave Stick Bug a [Gift Box](gift-box.md), started its Egg Hunt quest, started its 2019 Beesmas Quest, or finished any of its Beesmas quests (except for 2019), the [Stick Bug Challenge](stick-bug-challenge.md) would automatically start.
+* Stick Bug, [Shadow Bear](shadow-bear.md), the [Cub Buddies](cub-buddy.md), [Santa Claws](santa-claws.md) and [Mrs. Petalita](mrs-petalita.md) are the only NPCs that dance.
 * There is a glitch where Stick Bug may fall over from its regular location on top of the tallest mushroom. If this occurs, it will either be in the [Dandelion Field](dandelion-field.md), the [Mushroom Field](mushroom-field.md), or somewhere in between.
-  * Another glitch is on the [Valor Bee Gate](brave-bee-gate.md) ramp, where walking to the bottom of the ramp and on the corner of the [Bamboo Field](bamboo-field.md) will cause Stick Bug to briefly get stuck there when it tries to follow the player.
-* In Beesmas 2019, Stick Bug gave the most [Honey](honey.md) when given a present (33,333,333 [Honey](honey.md)), the next being [Bambo](panda-bear.md) at only 5,000 [Honey](honey.md).
+  * Another glitch is on the [Valor Bee Gate](valor-bee-gate.md) ramp, where walking to the bottom of the ramp and on the corner of the [Bamboo Field](bamboo-field.md) will cause Stick Bug to briefly get stuck there when it tries to follow the player.
+* In Beesmas 2019, Stick Bug gave the most [Honey](honey.md) when given a present (33,333,333 [Honey](honey.md)), the next being [Bambo](bambo.md) at only 5,000 [Honey](honey.md).
 * If Stick Bug moves to the [Mountain Top Field](mountain-top-field.md), it has a chance of falling and getting stuck in the [Pineapple Patch](pineapple-patch.md) or [Pumpkin Patch](pumpkin-patch.md).
-* Stick Bug and [Wild Gale Bee](wild-windy-bee.md) are the only mobs that are impossible to defeat, as depleting all of their HP will only level them up and regain their HP.
+* Stick Bug and [Wild Gale Bee](wild-gale-bee.md) are the only mobs that are impossible to defeat, as depleting all of their HP will only level them up and regain their HP.
 * Stick Bug waves when the [Stick Bug Challenge](stick-bug-challenge.md) ends.
-* Stick Bug is one of the three NPCs that requires a [Translator](translator.md) to interact with, the others being [Blessed Crimson Captain Bee](gifted-riley-bee.md) and [Blessed Cobalt Captain Bee](gifted-bucko-bee.md).
+* Stick Bug is one of the three NPCs that requires a [Translator](translator.md) to interact with, the others being [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) and [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md).
 * Stick Bug's boss fight theme became part of the popular bait-and-switch meme "[Get stickbugged lol](https://www.youtube.com/watch?v=fC7oUOUEEi4)", which spread far from the BSS Community.
-  * Stick Bug is aware of this meme, indicated by his Beesmas 2020 dialogue for receiving a [Gift Box](present.md).
-* In [Mrs. Petalita's](spirit-bear.md) dialogue, she states that Stick Bug scared her as a cub, which indicates that Stick Bug has been around for a long time.
-* Stick Bug's Beesmas 2022 Quest originally gave 1 [Corrosive Resin](caustic-wax.md), no [Marbled Resins](swirled-wax.md), no [Ticket Planters](ticket-planter.md), and 1 [Fierce Syrup](invigorating-vial.md). This was soon buffed to 3 [Corrosive Resins](caustic-wax.md), 1 [Marbled Resin](swirled-wax.md), 1 [Ticket Tumbler](ticket-planter.md), and 2 [Invigorating Vials](invigorating-vial.md).
-* As stated by [Mrs. Petalita](spirit-bear.md), Stick Bug loves [pineapples](pineapple.md).
+  * Stick Bug is aware of this meme, indicated by his Beesmas 2020 dialogue for receiving a [Gift Box](gift-box.md).
+* In [Mrs. Petalita's](mrs-petalita.md) dialogue, she states that Stick Bug scared her as a cub, which indicates that Stick Bug has been around for a long time.
+* Stick Bug's Beesmas 2022 Quest originally gave 1 [Corrosive Resin](corrosive-resin.md), no [Marbled Resins](marbled-resin.md), no [Ticket Planters](ticket-tumbler.md), and 1 [Fierce Syrup](fierce-syrup.md). This was soon buffed to 3 [Corrosive Resins](corrosive-resin.md), 1 [Marbled Resin](marbled-resin.md), 1 [Ticket Tumbler](ticket-tumbler.md), and 2 [Invigorating Vials](fierce-syrup.md).
+* As stated by [Mrs. Petalita](mrs-petalita.md), Stick Bug loves [pineapples](pineapple.md).
 * Stick Bug is the only NPC that needs a [Translator](translator.md) that isn't also a permanent quest giver.
 * During Beesmas 2024, Chicken would start a Festive [Stick Bug Challenge](stick-bug-challenge.md) at random every few days.
 * During the Egg Hunt 2019 Event Update, Stick Bug would plant an Epic, Legendary, and Supreme [Sprout](sprout.md) after finishing its Egg Hunt quest.
@@ -192,7 +192,7 @@ Allows <a href="festive-nymph.html">Festive Nymphs</a> to spawn during the Stick
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -212,14 +212,14 @@ Allows <a href="festive-nymph.html">Festive Nymphs</a> to spawn during the Stick
 <td class="NavLinks NavLinksBasicEven"><b><strong class="mw-selflink selflink">Stick Bug</strong> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

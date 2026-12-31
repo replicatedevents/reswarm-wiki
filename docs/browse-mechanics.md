@@ -32,7 +32,7 @@ All 48 pages in Mechanics.
 <a class="wiki-card" href="field-wind.html"><img src="img/Field_Wind.png" alt="" loading="lazy"><span>Field Wind</span></a>
 <a class="wiki-card" href="flame.html"><img src="img/Dark_Flame.png" alt="" loading="lazy"><span>Flame</span></a>
 <a class="wiki-card" href="flowers.html"><img src="img/Flowers.png" alt="" loading="lazy"><span>Flowers</span></a>
-<a class="wiki-card" href="gifted-bee.html"><img src="img/Gifted_Bee.png" alt="" loading="lazy"><span>Blessed Bee</span></a>
+<a class="wiki-card" href="blessed-bee.html"><img src="img/Gifted_Bee.png" alt="" loading="lazy"><span>Blessed Bee</span></a>
 <a class="wiki-card" href="goo.html"><img src="img/Goo.png" alt="" loading="lazy"><span>Goo</span></a>
 <a class="wiki-card" href="hive.html"><img src="img/Hive.png" alt="" loading="lazy"><span>Hive</span></a>
 <a class="wiki-card" href="honey.html"><img src="img/Honey.png" alt="" loading="lazy"><span>Honey</span></a>

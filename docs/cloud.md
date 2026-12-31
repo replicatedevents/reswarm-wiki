@@ -7,9 +7,9 @@ tags: ["Mechanics"]
 
 
 
-**Clouds** are small, white rain clouds that can be summoned through various methods (listed below). They move around the field aimlessly over a 1-5 minute time span, depending on the source of the cloud, raining over 49 surrounding flowers and functioning as secondary [sprinklers](sprinklers.md). Clouds can also help grow a [sprout](sprout.md) if there is a player in the same field although the [pollen](pollen.md) given to the sprout depends on the type of sprout and the field. If a player is under a cloud, they will receive the Cloud Boost buff which gives +25% pollen and +10% Unique Instant Conversion (+50% Pollen and +20% Unique Instant Conversion if the player has a [Blessed](gifted-bee.md) [Gale Bee](windy-bee.md)) and lasts for up to 8 seconds. Clouds can also accelerate a [planter](planter.md) by up to 20% with 6 clouds (around 8% with 1 cloud), however keeping a cloud in a field for hours is expensive making this method not viable for buffing planters.
+**Clouds** are small, white rain clouds that can be summoned through various methods (listed below). They move around the field aimlessly over a 1-5 minute time span, depending on the source of the cloud, raining over 49 surrounding flowers and functioning as secondary [sprinklers](sprinklers.md). Clouds can also help grow a [sprout](sprout.md) if there is a player in the same field although the [pollen](pollen.md) given to the sprout depends on the type of sprout and the field. If a player is under a cloud, they will receive the Cloud Boost buff which gives +25% pollen and +10% Unique Instant Conversion (+50% Pollen and +20% Unique Instant Conversion if the player has a [Blessed](blessed-bee.md) [Gale Bee](gale-bee.md)) and lasts for up to 8 seconds. Clouds can also accelerate a [planter](planter.md) by up to 20% with 6 clouds (around 8% with 1 cloud), however keeping a cloud in a field for hours is expensive making this method not viable for buffing planters.
 
-There can only be a maximum of 6 clouds on a field at a time. If the player attempts to use a [cloud jar](cloud-vial.md) to summon another cloud, a message will pop up saying:
+There can only be a maximum of 6 clouds on a field at a time. If the player attempts to use a [cloud jar](cloud-jar.md) to summon another cloud, a message will pop up saying:
 There are too many clouds in this field.
 
 Clouds cannot be summoned in the [Ant Field](ant-field.md). Attempting to do so will result in the following message: 
@@ -19,8 +19,8 @@ You can't make clouds in a challenge field.
 
 * Using a cloud jar (3 minute duration).
 * Receiving field winds from the [Wind Shrine](wind-shrine.md) (5 minute duration).
-* Activating/Defeating [Wild Gale Bee](wild-windy-bee.md) (3 minute duration).
-* Summoned by a player's [Gale Bee](windy-bee.md) (1 min duration + 10 sec per level of Gale Bee)
+* Activating/Defeating [Wild Gale Bee](wild-gale-bee.md) (3 minute duration).
+* Summoned by a player's [Gale Bee](gale-bee.md) (1 min duration + 10 sec per level of Gale Bee)
 
 ## Types
 

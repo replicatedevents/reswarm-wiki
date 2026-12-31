@@ -9,7 +9,7 @@ tags: ["Locations", "Machines", "Beesmas", "Summoner", "Beesmas Decorations", "S
 
 
 
-The **Snow Machine** is a machine added in the Beesmas 2020 that appeared in every Beesmas event thereafter. It's usable after completing [Blessed Cobalt Captain Bee's](gifted-bucko-bee.md) Beesmas quest. The Snow Machine has only one primary purpose, which is to summon a [Snow Storm](snow-storm.md) across the map, lasting 30 seconds.
+The **Snow Machine** is a machine added in the Beesmas 2020 that appeared in every Beesmas event thereafter. It's usable after completing [Blessed Cobalt Captain Bee's](blessed-cobalt-captain-bee.md) Beesmas quest. The Snow Machine has only one primary purpose, which is to summon a [Snow Storm](snow-storm.md) across the map, lasting 30 seconds.
 
 When a player uses the Snow Machine, the following message would appear:
 ❄ {Username} has activated the Snow Machine! ❄

@@ -130,13 +130,13 @@ While this step doesn't have any notable quirk in of itself, **if an ability poo
 
 ## Items
 
-[Resins](waxes.md) and [Turpentines](turpentine.md) can have an effect on a Beequip. Their exact effect is listed here:
+[Resins](resins.md) and [Turpentines](turpentine.md) can have an effect on a Beequip. Their exact effect is listed here:
 
 * Non-Swirled waxes: If successful, **runs the beequip's random number generation a random number of times** and then **applies a certain number of wax points to the beequip**.
-  * [Soft Resin](soft-wax.md): 1 wax point, 100% success rate
-  * [Hard Resin](hard-wax.md): 2 wax points, 60% success rate
-  * [Corrosive Resin](caustic-wax.md): 4 wax points, 25% success rate, destroys the beequip if it fails
-  * [Debug Resin](debug-wax.md): 4 wax points, 100% success rate
-* [Marbled Resin](swirled-wax.md): **Changes the seed of the beequip**. This effectively changes the base stats and upgrade values of the beequip, but *does not change the number of times each wax runs the beequip's random number generation*.
+  * [Soft Resin](soft-resin.md): 1 wax point, 100% success rate
+  * [Hard Resin](hard-resin.md): 2 wax points, 60% success rate
+  * [Corrosive Resin](corrosive-resin.md): 4 wax points, 25% success rate, destroys the beequip if it fails
+  * [Debug Resin](debug-resin.md): 4 wax points, 100% success rate
+* [Marbled Resin](marbled-resin.md): **Changes the seed of the beequip**. This effectively changes the base stats and upgrade values of the beequip, but *does not change the number of times each wax runs the beequip's random number generation*.
 * [Turpentine](turpentine.md): **Resets the beequip's seed to its original seed**, and **runs the beequip's random number generation** once for each time a Turpentine has been applied after its base bee stats and hive bonuses have been generated, **but before its abilities are generated**.
   * This makes it so that while a beequip's base bee stats and hive bonuses revert to their original base values, *if the beequip has an ability pool, the chosen ability may be different from the original one*.

@@ -16,15 +16,15 @@ tags: ["Mobs"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="timer">
 <h3 class="pi-data-label pi-secondary-font">Respawns Every</h3>
-<div class="pi-data-value pi-font">5 minutes (4 minutes 15 seconds with <a href="gifted-bee.html">Spiked Bee's</a> hive bonus)</div>
+<div class="pi-data-value pi-font">5 minutes (4 minutes 15 seconds with <a href="blessed-bee.html">Spiked Bee's</a> hive bonus)</div>
 </div>
 </aside>
 
 The **Rhino Beetle** is a mob that defends four different [fields](fields.md). It is the blue variant of the [Ladybug](ladybug.md).
 
-This is one of the first mobs a player may encounter, as they are in 2 out of 5 of the [Starting Fields](starter-zone.md) (the others being [Ladybugs](ladybug.md) and the possibility of [Aphids](aphid.md), [Wild Gale Bee](wild-windy-bee.md), and [Rogue Spiked Bee](rogue-vicious-bee.md)).
+This is one of the first mobs a player may encounter, as they are in 2 out of 5 of the [Starting Fields](starter-zone.md) (the others being [Ladybugs](ladybug.md) and the possibility of [Aphids](aphid.md), [Wild Gale Bee](wild-gale-bee.md), and [Rogue Spiked Bee](rogue-spiked-bee.md)).
 
-It takes 5 minutes for a rhino beetle to respawn after being defeated (4 minutes 15 seconds with [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md)). Defeating it gives 1 [Battle Point](battle-points.md) and about 75 [Honey](honey.md) spread across 4 honey tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).
+It takes 5 minutes for a rhino beetle to respawn after being defeated (4 minutes 15 seconds with [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md)). Defeating it gives 1 [Battle Point](battle-points.md) and about 75 [Honey](honey.md) spread across 4 honey tokens. Various other rewards are also possible with their probability increasing with [Loot Luck](loot-luck.md).
 
 A Rhino Beetle's level can range from 1–5, depending on the Field that it spawns in.
 
@@ -81,15 +81,15 @@ Possible:
 
 * [Tickets](ticket.md) (2% chance) (Loot Luck: + drop rate) (Increments of 1, 5, or 15)
 * [Blueberries](blueberry.md) (Loot Luck: + drop rate) (Increments of 1, 5, or 10)
-* [Fruit Drops](gumdrops.md) (Loot Luck: + drop rate) (Increments of 1, 5, 10, 25, or 50)
-* [Sweets](treat.md) (1-25)
-* [Royal Serums](royal-jelly.md) (Rare)
-* [Blue Jams](blue-extract.md) (Increments of 1 or 3 Rare)
+* [Fruit Drops](fruit-drops.md) (Loot Luck: + drop rate) (Increments of 1, 5, 10, 25, or 50)
+* [Sweets](sweet.md) (1-25)
+* [Royal Serums](royal-serum.md) (Rare)
+* [Blue Jams](blue-jam.md) (Increments of 1 or 3 Rare)
 * [Robo Pass](robo-pass.md)
-* [Pinwheel](whirligig.md) (Rare)
-* [Wonder Bean](magic-bean.md) (Rare)
-* [Pocket Converter](micro-converter.md) (Rare)
-* [Glowberry](neonberry.md) (Very rare)
+* [Pinwheel](pinwheel.md) (Rare)
+* [Wonder Bean](wonder-bean.md) (Rare)
+* [Pocket Converter](pocket-converter.md) (Rare)
+* [Glowberry](glowberry.md) (Very rare)
 * [Buzzy Bee Egg](egg.md#Bumble_Bee_Egg) (Exceptionally rare)
 * [Single Mitten](single-mitten.md) (Uncommon, Beesmas only)
 * [Bubble Light](bubble-light.md) (Rare, Beesmas only)
@@ -129,7 +129,7 @@ Possible:
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -149,14 +149,14 @@ Possible:
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

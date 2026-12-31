@@ -11,9 +11,9 @@ tags: ["Shops", "Locations"]
 
 The **Badge Bearer's Guild** is a [shop](shops.md) located near the [Pine Tree Forest](pine-tree-forest.md). The player will need at least 15 [badges](badges.md) of any rank past Junior to be permitted to enter the shop.
 
-The shop sells a set of tools called [sprinklers](sprinklers.md). There are currently 5 sprinklers that can be bought in the shop. The player can also find the [Blender](blender.md) here, where they can craft certain [items](items.md) from other materials. There is a [Blessed Serum](royal-jelly.md#Star_Jelly) token on top of the Blender that requires an accessory that boosts [Jump Boost](system-page.md#Jump_Boost) or [Bear morph](ability-tokens.md#Bear_Morph) activated to reach it. The [Mega Memory Match](memory-match.md#Mega_Memory_Match) can also be found inside of this building.
+The shop sells a set of tools called [sprinklers](sprinklers.md). There are currently 5 sprinklers that can be bought in the shop. The player can also find the [Blender](blender.md) here, where they can craft certain [items](items.md) from other materials. There is a [Blessed Serum](royal-serum.md#Star_Jelly) token on top of the Blender that requires an accessory that boosts [Jump Boost](system-page.md#Jump_Boost) or [Bear morph](ability-tokens.md#Bear_Morph) activated to reach it. The [Mega Memory Match](memory-match.md#Mega_Memory_Match) can also be found inside of this building.
 
-On the opposite side of where the sprinklers are is a gate that requires 1 Ace Badge to pass through. Behind it, the player will discover another shop. This shop sells the [HexCell Bandolier](honeycomb-belt.md), [Supreme Scarlet Pauldron](crimson-guard.md), [Supreme Azure Pauldron](cobalt-guard.md), and [Nectar Visor](honey-mask.md), which appear to be hanging inside of a large honeycomb. In front of the honeycomb, there is another Blessed Serum token. Behind the honeycomb, there is a secret glass-like passage that cannot be entered. It leads to a void-like area below the map.
+On the opposite side of where the sprinklers are is a gate that requires 1 Ace Badge to pass through. Behind it, the player will discover another shop. This shop sells the [HexCell Bandolier](hexcell-bandolier.md), [Supreme Scarlet Pauldron](supreme-scarlet-pauldron.md), [Supreme Azure Pauldron](supreme-azure-pauldron.md), and [Nectar Visor](nectar-visor.md), which appear to be hanging inside of a large honeycomb. In front of the honeycomb, there is another Blessed Serum token. Behind the honeycomb, there is a secret glass-like passage that cannot be entered. It leads to a void-like area below the map.
 
 Outside, it is decorated with the Badge icon in the menu on top of the entrance, along with a large [Basic Sprinkler](basic-sprinkler.md) on the roof. The large sprinkler is not solid and can be walked through. The [Mythic Meteor Shower](mythic-meteor-shower.md) Summoner also resides on the roof.
 
@@ -113,12 +113,12 @@ Outside, it is decorated with the Badge icon in the menu on top of the entrance,
 <th>Description
 </th></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Nectar Visor" data-image-key="Honey_Mask.png" data-image-name="Honey Mask.png" data-relevant="1" height="80" src="img/Honey_Mask.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="honey-mask.html">Nectar Visor</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Nectar Visor" data-image-key="Honey_Mask.png" data-image-name="Honey Mask.png" data-relevant="1" height="80" src="img/Honey_Mask.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="nectar-visor.html">Nectar Visor</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>100,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>9,999 <a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
-<img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>50 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
-<img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>25 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
+<p><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>9,999 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
+<img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>50 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
+<img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>25 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
 <img alt="Gold Egg" height="25" src="img/Gold_Egg.png" width="25"/>5 <a href="egg.html#Gold_Egg"><span class="color-template color-template-gold-egg color-template-background-clip">Gold Eggs</span></a>
 </p>
 </td>
@@ -133,13 +133,13 @@ Outside, it is decorated with the Badge icon in the menu on top of the entrance,
 <li><a href="passive-abilities.html#Coin_Scatter">+Passive: Honey Spill</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Supreme Azure Pauldron" data-image-key="Cobalt_Guard.png" data-image-name="Cobalt Guard.png" data-relevant="1" height="80" src="img/Cobalt_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="cobalt-guard.html">Supreme Azure Pauldron</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Supreme Azure Pauldron" data-image-key="Cobalt_Guard.png" data-image-name="Cobalt Guard.png" data-relevant="1" height="80" src="img/Cobalt_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="supreme-azure-pauldron.html">Supreme Azure Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>100 <a href="blue-extract.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
+<p><img alt="Blue Jam" height="25" src="img/Blue_Extract.png" width="25"/>100 <a href="blue-jam.html"><span class="color-template color-template-blue-extract color-template-background-clip">Blue Jams</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>100 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
-<img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>50 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
-<img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>25 <a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
+<img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>50 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
+<img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>25 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </p>
 </td>
 <td>A guard bestowed with the heroic power of Azure Bee - Defender of the Blue Bees.
@@ -152,13 +152,13 @@ Outside, it is decorated with the Badge icon in the menu on top of the entrance,
 <li><a href="passive-abilities.html#Haste_Pulser">+Passive Ability: Swift Chain</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Supreme Scarlet Pauldron" data-image-key="Crimson_Guard.png" data-image-name="Crimson Guard.png" data-relevant="1" height="80" src="img/Crimson_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="crimson-guard.html">Supreme Scarlet Pauldron</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="Supreme Scarlet Pauldron" data-image-key="Crimson_Guard.png" data-image-name="Crimson Guard.png" data-relevant="1" height="80" src="img/Crimson_Guard.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="supreme-scarlet-pauldron.html">Supreme Scarlet Pauldron</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>200,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>100 <a href="red-extract.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
+<p><img alt="Red Jam" height="25" src="img/Red_Extract.png" width="25"/>100 <a href="red-jam.html"><span class="color-template color-template-red-extract color-template-background-clip">Red Jams</span></a><br/>
 <img alt="Stinger" height="25" src="img/Stinger.png" width="25"/>100 <a href="stinger.html"><span class="color-template color-template-stinger color-template-background-clip">Stingers</span></a><br/>
-<img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>50 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
-<img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>25 <a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
+<img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>50 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
+<img alt="Moon Dust" height="25" src="img/Glitter.png" width="25"/>25 <a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a>
 </p>
 </td>
 <td>A guard bestowed with the heroic power of Scarlet Bee - Defender of the Red Bees.
@@ -171,12 +171,12 @@ Outside, it is decorated with the Badge icon in the menu on top of the entrance,
 <li><a href="passive-abilities.html#Focus_Pulser">+Passive Ability: Keen Chain</a>.</li></ul>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:File"><img alt="HexCell Bandolier" data-image-key="Honeycomb_Belt.png" data-image-name="Honeycomb Belt.png" data-relevant="1" height="80" src="img/Honeycomb_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="honeycomb-belt.html">HexCell Bandolier</a></div>
+<td><figure class="mw-halign-center" typeof="mw:File"><img alt="HexCell Bandolier" data-image-key="Honeycomb_Belt.png" data-image-name="Honeycomb Belt.png" data-relevant="1" height="80" src="img/Honeycomb_Belt.png" width="80"/><figcaption></figcaption></figure><div style="text-align: center;"><a href="hexcell-bandolier.html">HexCell Bandolier</a></div>
 </td>
 <td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>75,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
-<p><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>50 <a href="enzymes.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
-<img alt="Taffy" height="25" src="img/Glue.png" width="25"/>50 <a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
-<img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
+<p><img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>50 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
+<img alt="Taffy" height="25" src="img/Glue.png" width="25"/>50 <a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
+<img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a>
 </p>
 </td>
 <td>A luxurious faux honeycomb you can wear as a belt to greatly enhance your pollen capacity.
@@ -196,11 +196,11 @@ The [music](music.md) here is "Vendor", which also plays inside the [Noob Shop](
 
 ## Trivia
 
-* This shop is one of the shops that don't have ‘Shop’ in its name, the other shops being the [Ticket Tent](ticket-tent.md), the [Red HQ](red-hq.md), the [Blue HQ](blue-hq.md), [Jelly Ant Queen's Lair](gummy-bear-s-lair.md), and the [Coconut Cave](coconut-cave.md).
+* This shop is one of the shops that don't have ‘Shop’ in its name, the other shops being the [Ticket Tent](ticket-tent.md), the [Red HQ](red-hq.md), the [Blue HQ](blue-hq.md), [Jelly Ant Queen's Lair](jelly-ant-queen-s-lair.md), and the [Coconut Cave](coconut-cave.md).
 * The Badge Bearer's Guild, Ace Shop, and Jelly Ant Queen's Lair are the only locations that require [badges](badges.md) to enter.
 * All the sprinklers on display in the shop except The Supreme Saturator are solid.
 * The blessed serum on the Blender used to be on the ground in the middle of the shop, but that has changed since the 2018-11-25 update.
-* In the 2018-12-19 update, a [present](present.md) token was added inside the shop. It was located on top of the honeycomb of the Ace Shop but has since been removed.
+* In the 2018-12-19 update, a [present](gift-box.md) token was added inside the shop. It was located on top of the honeycomb of the Ace Shop but has since been removed.
 * Behind the Ace Badge section is a narrow corridor with a transparent barrier that prevents the player from progressing further.
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -215,17 +215,17 @@ The [music](music.md) here is "Vendor", which also plays inside the [Noob Shop](
 <tr>
 <th class="NavCategory"><a href="shops.html">Shops</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="basic-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="treat-shop.html">Sweet Shop</a> • <a href="gumdrop-shop.html">Fruit Drop Shop</a> • <a href="royal-jelly-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="magic-bean-shop.html">Wonder Bean Shop</a> • <strong class="mw-selflink selflink">Badge Bearer's Guild</strong> • <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="robo-bear-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="starter-egg-shop.html">Starter Egg Shop</a> • <a href="boost-market.html">Boost Market</a> • <a href="sweet-shop.html">Sweet Shop</a> • <a href="fruit-drop-shop.html">Fruit Drop Shop</a> • <a href="royal-serum-shop.html">Royal Serum Shop</a> • <a href="ticket-shop.html">Ticket Shop</a> • <a href="noob-shop.html">Noob Shop</a> • <a href="pro-shop.html">Pro Shop</a> • <a href="wonder-bean-shop.html">Wonder Bean Shop</a> • <strong class="mw-selflink selflink">Badge Bearer's Guild</strong> • <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a> • <a href="stinger-shop.html">Stinger Shop</a> • <a href="mountain-top-shop.html">Mountain Top Shop</a> • <a href="blue-hq.html">Blue HQ</a> • <a href="red-hq.html">Red HQ</a> • <a href="hub-field-shop.html">Hub Field Shop</a> • <a href="m0u23-s-shop.html">M0U23's Shop</a> • <a href="petal-shop.html">Petal Shop</a> • <a href="coconut-cave.html">Coconut Cave</a> • <a href="ticket-tent.html">Ticket Tent</a> • <a href="robux-shop.html">Robux Shop</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Gates
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="basic-bee-gate.html">Starter Bee Gate</a> • <a href="brave-bee-gate.html">Valor Bee Gate</a> • <a href="honey-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lion-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="windy-bee-gate.html">Gale Bee Gate</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="starter-bee-gate.html">Starter Bee Gate</a> • <a href="valor-bee-gate.html">Valor Bee Gate</a> • <a href="nectar-bee-gate.html">Nectar Bee Gate</a> • <a href="ant-gate.html">Ant Gate</a> • <a href="lionel-bee-gate.html">Lionel Bee Gate</a> • <a href="bear-gate.html">Bear Gate</a> • <a href="gale-bee-gate.html">Gale Bee Gate</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Machines
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-jelly-dispenser.html">Royal Serum Dispenser</a> • <a href="treat-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-extract-dispenser.html">Blue Jam Dispenser</a> • <a href="red-extract-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="glue-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="honey-dispenser.html">Honey Dispenser</a> • <a href="royal-serum-dispenser.html">Royal Serum Dispenser</a> • <a href="sweet-dispenser.html">Sweet Dispenser</a> • <a href="instant-converter.html">Instant Converter</a> • <a href="wealth-clock.html">Wealth Clock</a> • <a href="moon-amulet-generator.html">Moon Amulet Generator</a> • <a href="memory-match.html">Memory Match</a> • <a href="blue-field-booster.html">Blue Field Booster</a> • <a href="red-field-booster.html">Red Field Booster</a> • <a href="field-booster.html">Field Booster</a> • <a href="blueberry-dispenser.html">Blueberry Dispenser</a> • <a href="strawberry-dispenser.html">Strawberry Dispenser</a> • <a href="blue-jam-dispenser.html">Blue Jam Dispenser</a> • <a href="red-jam-dispenser.html">Red Jam Dispenser</a> • <a href="honeystorm.html">Honeystorm</a> • <a href="special-sprout-summoner.html">Special Sprout Summoner</a> • <a href="free-ant-pass-dispenser.html">Free Ant Pass Dispenser</a> • <a href="ant-pass-dispenser.html">Ant Pass Dispenser</a> • <a href="taffy-dispenser.html">Taffy Dispenser</a> • <a href="blender.html">Blender</a> • <a href="coconut-dispenser.html">Coconut Dispenser</a> • <a href="mythic-meteor-shower.html">Mythic Meteor Shower</a> • <a href="free-robo-pass-dispenser.html">Free Robo Pass Dispenser</a> • <a href="robo-pass-dispenser.html">Robo Pass Dispenser</a> • <a href="sticker-stack.html">Sticker Stack</a> • <a href="sticker-printer.html">Sticker Printer</a> • <a href="nectar-condenser.html">Nectar Condenser</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Transportation
@@ -240,11 +240,11 @@ The [music](music.md) here is "Vendor", which also plays inside the [Noob Shop](
 <tr>
 <th class="NavCategory">Other<br/>Places
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="vicious-bee-egg-claim.html">Spiked Bee Claimer</a> • <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="hive.html">Hive</a> • <a href="obstacle-courses.html">Obstacle Courses</a> • King Beetle Lair • <a href="white-tunnel.html">White Tunnel</a> • <a href="werewolf-s-cave.html">Werewolf's Cave</a> • <a href="ant-challenge.html">Ant Challenge</a> • <a href="star-hall.html">Star Hall</a> • <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a> • <a href="ant-challenge-info.html">Ant Challenge Info</a> • <a href="spiked-bee-claimer.html">Spiked Bee Claimer</a> • <a href="jelly-bee-claimer.html">Jelly Bee Claimer</a> • <a href="wind-shrine.html">Wind Shrine</a> • <a href="mazes.html">Mazes</a> • <a href="hive-hub.html">Hive Hub</a> • <a href="sticker-seeker-quest-machine.html">Sticker-Seeker Quest Machine</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Event<br/>Locations
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="beesmas-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="onett-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="gummy-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="beesmas-tree.html">Beesmas Tree</a> • <a href="gift-boxes.html">Gift Boxes</a> • <a href="honey-wreath.html">Honey Wreath</a> • <a href="stockings.html">Stockings</a> • <a href="gingerbread-house.html">Gingerbread House</a> • <a href="snowbear-summoner.html">Snowbear Summoner</a> • <a href="twinkle-lights.html">Twinkle Lights</a> • <a href="samovar.html">Samovar</a> • <a href="beesmas-feast.html">Beesmas Feast</a> • <a href="chicken-s-lid-art.html">Chicken's Lid Art</a> • <a href="wind-shrine.html#Galentine_Shrine">Galentine Shrine</a> • <a href="memory-match.html#Winter_Memory_Match">Winter Memory Match</a> • <a href="snow-machine.html">Snow Machine</a> • <a href="honeyday-candles.html">Honeyday Candles</a> • <a href="robo-party-cake.html">Robo Party Cake</a> • <a href="jelly-beacon.html">Jelly Beacon</a> • <a href="naughty-list.html">Naughty List</a></b>
 </td></tr></tbody></table>
 

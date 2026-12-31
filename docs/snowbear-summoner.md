@@ -7,7 +7,7 @@ tags: ["Summoner", "Machines", "Beesmas", "Locations", "Beesmas Decorations"]
 
 ![Snowbear Summoner](img/places/Snowbear_Summoner.png){ .wiki-photo }
 
-The **Snowbear Summoner** is a Beesmas-exclusive summoner machine. It is located next to the [Starter Bee Gate](basic-bee-gate.md) and the [Spider Field](spider-field.md). It works in Re://:Swarm after completing Bambo's 2025 Beesmas quest, and has a 15-second cooldown. It can be used after completing [Bambo](panda-bear.md)'s Snowbear quest. It has a cooldown of 90 minutes before being able to be used again to avoid instant farming or overcrowding of [Snowbears](snowbear.md) in the Spider Field.
+The **Snowbear Summoner** is a Beesmas-exclusive summoner machine. It is located next to the [Starter Bee Gate](starter-bee-gate.md) and the [Spider Field](spider-field.md). It works in Re://:Swarm after completing Bambo's 2025 Beesmas quest, and has a 15-second cooldown. It can be used after completing [Bambo](bambo.md)'s Snowbear quest. It has a cooldown of 90 minutes before being able to be used again to avoid instant farming or overcrowding of [Snowbears](snowbear.md) in the Spider Field.
 
 If a player attempts to use the summoner without completing Bambo's Snowbear quest, the following message will appear: *'Last year's Snowbear is already complete! But it's starting to melt...'*
 
@@ -24,4 +24,4 @@ The Snowbear Summoner summons a snowbear onto the Spider Field, which at first u
 * This is the first machine that can summon a bear manually by the player.
   * However, this was the second feature mechanic to summon a mob manually. The first one being summoning [Stick Bug](stick-bug-challenge.md).
 * It is the first mechanic to summon a [mob](mobs.md) that has a defined level into a specific field, which is the Spider Field.
-* The cooldown of the Snowbear Summoner is not affected by owning a [Blessed Spiked Bee](vicious-bee.md) because the player had to summon it, unlike regular mobs who automatically respawn.
+* The cooldown of the Snowbear Summoner is not affected by owning a [Blessed Spiked Bee](spiked-bee.md) because the player had to summon it, unlike regular mobs who automatically respawn.

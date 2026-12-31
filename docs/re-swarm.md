@@ -15,7 +15,7 @@ tags: ["Community", "Re://:Swarm"]
 
 ## Gameplay
 
-New players start by claiming a free [hive](hive.md). [Chicken](onett.md) greets them with the Honeyday welcome, and then the game offers the optional [Tutorial](tutorial.md): a short walkthrough led by [Honey Bear](black-bear.md) that teaches hatching the starting [Starter Egg](egg.md), collecting pollen and making honey.
+New players start by claiming a free [hive](hive.md). [Chicken](chicken.md) greets them with the Honeyday welcome, and then the game offers the optional [Tutorial](tutorial.md): a short walkthrough led by [Honey Bear](honey-bear.md) that teaches hatching the starting [Starter Egg](egg.md), collecting pollen and making honey.
 
 Players collect pollen with their [tool](tools.md) in the [Fields](fields.md). Their bag stores the pollen, and their bees turn it into honey while the player is at their hive. Honey buys new tools, bags, [Eggs](egg.md), hive slots and other [Items](items.md).
 

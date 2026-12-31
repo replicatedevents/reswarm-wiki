@@ -100,7 +100,7 @@ While Crimbolt Bee is in your hive, you get:
 
 ## Passive: Trio (Blessed only)
 
-While gathering, a [Blessed](gifted-bee.md) Crimbolt Bee has an independent 33% chance every 4.5 seconds to spawn a Red, Blue and White [Boost](ability-tokens.md#boost) token together. This doesn't lower its other ability chances.
+While gathering, a [Blessed](blessed-bee.md) Crimbolt Bee has an independent 33% chance every 4.5 seconds to spawn a Red, Blue and White [Boost](ability-tokens.md#boost) token together. This doesn't lower its other ability chances.
 
 ## Crimbolt Flame and Crimbolt's Heat
 
@@ -123,10 +123,10 @@ Crimbolt's Heat and Flame Heat are separate buffs, so you can have both. It is l
 
 ## How to obtain
 
-* **[Leon](sun-bear.md)'s 15th Crimbolt quest, "Crimbolt's Final Test"**, gives a [Crimbolt Bee Egg](egg.md#crimbolt-bee-egg). See [Crimbolt Quests](sun-bear.md#crimbolt-quests-15).
+* **[Leon](leon.md)'s 15th Crimbolt quest, "Crimbolt's Final Test"**, gives a [Crimbolt Bee Egg](egg.md#crimbolt-bee-egg). See [Crimbolt Quests](leon.md#crimbolt-quests-15).
 * **Rebirth 34** rewards a Crimbolt Bee Egg. See [Rebirths](rebirths.md).
 
-Hatching the egg also gives a **Crimbolt Bee Serum**, which turns any bee into a Crimbolt Bee. Like other Event bees, it can be made Blessed with a [Blessing Sweet](star-treat.md).
+Hatching the egg also gives a **Crimbolt Bee Serum**, which turns any bee into a Crimbolt Bee. Like other Event bees, it can be made Blessed with a [Blessing Sweet](blessing-sweet.md).
 
 The game also has a Blessed Crimbolt Bee Egg, but nothing gives it yet. No shop, code or Robux pack sells any Crimbolt item.
 
@@ -145,7 +145,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 * [Ability Tokens](ability-tokens.md#crimbolt-rockets)
 * [Bees/Event](bees-event.md)
-* [Leon](sun-bear.md#crimbolt-quests-15)
+* [Leon](leon.md#crimbolt-quests-15)
 * [Mortar Bee](mortar-bee.md), which uses the same rocket code but fires one rocket at a time and makes no Crimbolt Flames
 
 ## All bees

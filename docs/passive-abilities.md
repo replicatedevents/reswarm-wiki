@@ -23,9 +23,9 @@ Some passive abilities have a cooldown. When in cooldown, the number of seconds 
 
 **Swift Chain** activates every 30th [Swiftness token](ability-tokens.md#Haste) collected.
 
-When activated, it fires a blue chain that hops to each blue bee, identical to that of [Azure Bee](cobalt-bee.md).
+When activated, it fires a blue chain that hops to each blue bee, identical to that of [Azure Bee](azure-bee.md).
 
-Swift Chain is granted by equipping the [Supreme Azure Pauldron](cobalt-guard.md).
+Swift Chain is granted by equipping the [Supreme Azure Pauldron](supreme-azure-pauldron.md).
 
 If the player has no blue bees, then nothing happens.
 
@@ -35,9 +35,9 @@ If the player has no blue bees, then nothing happens.
 
 **Keen Chain** activates every 30th [Keen Eye token](ability-tokens.md#Focus) collected.
 
-When activated, it fires a red chain that hops to each red bee, identical to that of [Scarlet Bee](crimson-bee.md).
+When activated, it fires a red chain that hops to each red bee, identical to that of [Scarlet Bee](scarlet-bee.md).
 
-Keen Chain is granted by equipping the [Supreme Scarlet Pauldron](crimson-guard.md).
+Keen Chain is granted by equipping the [Supreme Scarlet Pauldron](supreme-scarlet-pauldron.md).
 
 If the player has no red bees, then nothing happens.
 
@@ -49,7 +49,7 @@ If the player has no red bees, then nothing happens.
 
 When activated, it spawns 25 [bubbles](bubble.md) randomly in the [field](fields.md) the player is in.
 
-Bubble Blast is only granted by equipping the [Foam Visor](bubble-mask.md), or the [Crystal Scuba Helm](diamond-mask.md) if the player owns the Foam Visor.
+Bubble Blast is only granted by equipping the [Foam Visor](foam-visor.md), or the [Crystal Scuba Helm](crystal-scuba-helm.md) if the player owns the Foam Visor.
 
 ### Crystal Siphon
 
@@ -63,7 +63,7 @@ Bubble Blast is only granted by equipping the [Foam Visor](bubble-mask.md), or t
 
 When activated, it summons a giant diamond that instantly converts 5 million pollen plus the [total conversion amount](system-page.md#Convert_Total). The conversion amount increases by 10% for every Blue bee the player has and increases by 50% for every Blessed Blue bee type they have. It also pollinates 10 (+3 per Blue bee) blue flowers within the field.
 
-Crystal Siphon is granted by equipping the [Crystal Scuba Helm](diamond-mask.md).
+Crystal Siphon is granted by equipping the [Crystal Scuba Helm](crystal-scuba-helm.md).
 
 
 ### Ember Burst
@@ -76,7 +76,7 @@ Crystal Siphon is granted by equipping the [Crystal Scuba Helm](diamond-mask.md)
 
 When activated, it creates 5 [flames](flame.md) in a plus shape where the 15th red token is collected.
 
-Ember Burst is granted by equipping the [Scorching Visor](fire-mask.md), or the [Battle Fiend Helm](demon-mask.md) if the player owns the Scorching Visor.
+Ember Burst is granted by equipping the [Scorching Visor](scorching-visor.md), or the [Battle Fiend Helm](battle-fiend-helm.md) if the player owns the Scorching Visor.
 
 ### Cross Blaze
 
@@ -88,7 +88,7 @@ Ember Burst is granted by equipping the [Scorching Visor](fire-mask.md), or the 
 
 When activated, it creates 29 [flames](flame.md) in an X shape around the player.
 
-Cross Blaze is granted by equipping the [Battle Fiend Helm](demon-mask.md).
+Cross Blaze is granted by equipping the [Battle Fiend Helm](battle-fiend-helm.md).
 
 
 ### Honey Spill
@@ -105,7 +105,7 @@ Each token will give a minimum of 1000 honey, increasing with the amount of poll
 
 The honey tokens cannot be collected by [Token Magnet](ability-tokens.md#Token_Link), but can be collected by [Prism Snare](ability-tokens.md#Triangulate).
 
-Honey Spill is granted by equipping the [Nectar Visor](honey-mask.md), or the [Jelly Royal Helm](gummy-mask.md) if the player owns the Nectar Visor.
+Honey Spill is granted by equipping the [Nectar Visor](nectar-visor.md), or the [Jelly Royal Helm](jelly-royal-helm.md) if the player owns the Nectar Visor.
 
 
 ### Jelly Bear Form
@@ -116,15 +116,15 @@ Honey Spill is granted by equipping the [Nectar Visor](honey-mask.md), or the [J
 
 
 
-**Jelly Bear Form** activates every 30 [Fruit Drops](gumdrops.md) used or 10 [Jelly Bee](gummy-bee.md) ability tokens collected (Jelly Bee ability tokens count as 3 fruit drops).
+**Jelly Bear Form** activates every 30 [Fruit Drops](fruit-drops.md) used or 10 [Jelly Bee](jelly-bee.md) ability tokens collected (Jelly Bee ability tokens count as 3 fruit drops).
 
-When activated, the player will be transformed into [Jelly Ant Queen](gummy-bear.md), Jelly Bee will glow, and the field will be covered fully in [goo](goo.md).
+When activated, the player will be transformed into [Jelly Ant Queen](jelly-ant-queen.md), Jelly Bee will glow, and the field will be covered fully in [goo](goo.md).
 
 As Jelly Ant Queen, the player will be granted +75% [Goo](system-page.md#Goo), +100% [Instant Goo Conversion](system-page.md#Goo_Conversion), +24 [Movespeed](system-page.md#Movespeed), and +60 [Jump Power](system-page.md#Jump_Power).
 
 As Jelly Bee glows, it is granted +1000% [Gather Amount](stats.md#Gather_Amount), +300 [Attack](stats.md#Attack), and +200% [Movespeed](stats.md#Speed) for 10 seconds. The Jelly Bee also leaves a trail while glowing.
 
-Jelly Bear Form is granted by equipping the [Jelly Royal Helm](gummy-mask.md).
+Jelly Bear Form is granted by equipping the [Jelly Royal Helm](jelly-royal-helm.md).
 
 
 ### Coconut Rush
@@ -135,7 +135,7 @@ Jelly Bear Form is granted by equipping the [Jelly Royal Helm](gummy-mask.md).
 
 When activated, the player gains a single stack of [Swiftness](buffs-debuffs.md#From_Ability_Tokens) and 2 seconds of [Coconut Surge](buffs-debuffs.md#From_Ability_Tokens), giving x1.5 [Bee Movespeed](stats.md#Speed) and +10 [Player Movespeed](system-page.md#Movespeed).
 
-Coconut Rush is granted from equipping the [Tropical Sneakers](coconut-clogs.md) or [Jelly Sneakers](gummy-boots.md).
+Coconut Rush is granted from equipping the [Tropical Sneakers](tropical-sneakers.md) or [Jelly Sneakers](jelly-sneakers.md).
 
 ### Goo Trail
 
@@ -145,7 +145,7 @@ Coconut Rush is granted from equipping the [Tropical Sneakers](coconut-clogs.md)
 
 Flowers directly behind the player will have more goo than those surrounding.
 
-Goo Trail is granted by equipping the [Jelly Sneakers](gummy-boots.md).
+Goo Trail is granted by equipping the [Jelly Sneakers](jelly-sneakers.md).
 
 ### Coconut Guard
 
@@ -159,7 +159,7 @@ When it activates, it summons 5 [Coconuts](coconut.md) in the field the player i
 
 This does not protect the player from kill bricks, [Tunnel Bear](tunnel-bear.md) or [Cave Monsters](cave-monster.md), as these all instantly kill the player upon contact; however, using the shield early can be used to prevent this.
 
-Coconut Guard is granted by equipping the [Coconut Delight Canister](coconut-canister.md).
+Coconut Guard is granted by equipping the [Coconut Delight Canister](coconut-delight-canister.md).
 
 
 ### Rally Coconuts
@@ -168,11 +168,11 @@ Coconut Guard is granted by equipping the [Coconut Delight Canister](coconut-can
 
 
 
-**Rally Coconuts** activates every 5th [Rally token](ability-tokens.md#Inspire), Meteor Shower's shooting stars or [Beesmas Light](beesmas-lights.md) collected.
+**Rally Coconuts** activates every 5th [Rally token](ability-tokens.md#Inspire), Meteor Shower's shooting stars or [Beesmas Light](twinkle-lights.md) collected.
 
 When activated, it summons 5 falling [Coconuts](coconut.md) in the field the player is last in.
 
-Rally Coconuts is granted by equipping the [Coconut Delight Canister](coconut-canister.md).
+Rally Coconuts is granted by equipping the [Coconut Delight Canister](coconut-delight-canister.md).
 
 ### Petal Barrage
 
@@ -184,7 +184,7 @@ Rally Coconuts is granted by equipping the [Coconut Delight Canister](coconut-ca
 
 When activated, it fires 30 Petal Darts around the player in a spiral pattern. When the shuriken passes through a bee, the bee instantly converts 10,000 pollen, increased by 7% of its conversion amount.
 
-Petal Barrage is granted by equipping the [Blossom Weaver's Sash](petal-belt.md), or the [Tropic Husk Girdle](coconut-belt.md) if the player has the Blossom Weaver's Sash.
+Petal Barrage is granted by equipping the [Blossom Weaver's Sash](blossom-weaver-s-sash.md), or the [Tropic Husk Girdle](tropic-husk-girdle.md) if the player has the Blossom Weaver's Sash.
 
 ### Kickup Coconuts
 
@@ -213,7 +213,7 @@ There is a limit of 50 Kickup Coconut kicks before it ends prematurely.
 
 The blue circle doesn't work as intended and even if caught within it on the first drop, the coconut will fall onto another player's field.
 
-Kickup Coconuts is granted by equipping the [Tropic Husk Girdle](coconut-belt.md).
+Kickup Coconuts is granted by equipping the [Tropic Husk Girdle](tropic-husk-girdle.md).
 
 ## [Star Amulet](star-amulet.md) Passives
 
@@ -231,7 +231,7 @@ The Wander Star grants x2.5 [Pollen](system-page.md#Pollen), Convert Rate, and [
 
 Wander Star is granted by having a Diamond or Supreme Star Amulet with the Wander Star passive.
 
-Wander Star can also be summoned if a player used [Chicken's Lid Art](onett-s-lid-art.md) during the Beesmas event.
+Wander Star can also be summoned if a player used [Chicken's Lid Art](chicken-s-lid-art.md) during the Beesmas event.
 
 ### Meteor Shower
 
@@ -245,7 +245,7 @@ When activated, 10 shooting stars will fall onto the field the player is standin
 
 Meteor Shower is granted by having a Diamond or Supreme Star Amulet with the Meteor Shower passive.
 
-The passive is similar to the falling Twinkle Lights, which can be activated by completing [Professor Buck](science-bear.md)'s [Twinkle Lights](beesmas-lights.md) quest during the Beesmas events.
+The passive is similar to the falling Twinkle Lights, which can be activated by completing [Professor Buck](professor-buck.md)'s [Twinkle Lights](twinkle-lights.md) quest during the Beesmas events.
 
 
 ### Foam Star
@@ -277,7 +277,7 @@ Foam Star is granted by having a Supreme Star Amulet with the Foam Star passive.
 
 When activated, it summons a Jelly Star, which grants 10% Instant [White](system-page.md#White_Pollen) and Goo Conversion for 45 seconds. Collecting goo during this time will make the star grow, granting bonus White Pollen and Goo (up to x2).
 
-After the 45 seconds are up, the Jelly Star will pop, scattering honey tokens and [Fruit Drops](gumdrops.md) tokens on the field the player was last in. The honey tokens are worth, in total, a percentage of the goo collected during the Jelly Star's duration, equal to 1.5% per blessed colorless bee type on the player's hive. The number of [Fruit Drops](gumdrops.md) tokens increases with the amount of goo collected.
+After the 45 seconds are up, the Jelly Star will pop, scattering honey tokens and [Fruit Drops](fruit-drops.md) tokens on the field the player was last in. The honey tokens are worth, in total, a percentage of the goo collected during the Jelly Star's duration, equal to 1.5% per blessed colorless bee type on the player's hive. The number of [Fruit Drops](fruit-drops.md) tokens increases with the amount of goo collected.
 
 Jelly Star is granted by having a Supreme Star Amulet with the Jelly Star passive.
 
@@ -324,7 +324,7 @@ Main article: [Bubble](bubble.md)
 
 **Bubbles** have a percentage chance to be spawned by certain bees when gathering.
 
-Bubbles spawned by this passive ability can be generated by [Suds Bee](bubble-bee.md), [Polliwog Bee](tadpole-bee.md), and [frogs](frog.md). There is a 35% chance (50% if blessed) for Suds Bees to spawn a bubble while gathering, and a 65% (85% if blessed) chance for Polliwog Bees to spawn a bubble while gathering.
+Bubbles spawned by this passive ability can be generated by [Suds Bee](suds-bee.md), [Polliwog Bee](polliwog-bee.md), and [frogs](frog.md). There is a 35% chance (50% if blessed) for Suds Bees to spawn a bubble while gathering, and a 65% (85% if blessed) chance for Polliwog Bees to spawn a bubble while gathering.
 
 
 ### Ember Trail
@@ -337,7 +337,7 @@ Main article: [Flame](flame.md)
 
 **[Flames](flame.md)** have a percentage chance to be spawned by certain bees when gathering.
 
-Flames spawned by this passive ability can be generated by the [Ember Bee](fire-bee.md), [Fiend Bee](demon-bee.md), [Inferno Bee's](spicy-bee.md) [Blaze Ring](ability-tokens.md#Inferno), and bees with the [Electric Candle](electric-candle.md) Beequip. There is a 35% chance (50% if blessed) for Ember Bees to spawn a flame while gathering, and a 65% (85% if blessed) chance for Fiend Bees to spawn a flame while gathering.
+Flames spawned by this passive ability can be generated by the [Ember Bee](ember-bee.md), [Fiend Bee](fiend-bee.md), [Inferno Bee's](inferno-bee.md) [Blaze Ring](ability-tokens.md#Inferno), and bees with the [Electric Candle](electric-candle.md) Beequip. There is a 35% chance (50% if blessed) for Ember Bees to spawn a flame while gathering, and a 65% (85% if blessed) chance for Fiend Bees to spawn a flame while gathering.
 
 ### Steam Engine
 
@@ -345,29 +345,29 @@ Flames spawned by this passive ability can be generated by the [Ember Bee](fire-
 
 ### Fluffy Coat
 
-**Fluffy Coat** is a passive ability exclusive to [Fluffy Bee](fuzzy-bee.md). It has a chance to [pollinate](pollination.md) up to 5 surrounding [flowers](flowers.md) (9 if blessed) when gathering. Lower-tier flowers have a higher chance of being pollinated than higher-tier flowers.
+**Fluffy Coat** is a passive ability exclusive to [Fluffy Bee](fluffy-bee.md). It has a chance to [pollinate](pollination.md) up to 5 surrounding [flowers](flowers.md) (9 if blessed) when gathering. Lower-tier flowers have a higher chance of being pollinated than higher-tier flowers.
 
 ### Syrup Lover
 
-**Syrup Lover** is a passive ability exclusive to [Timid Bee](shy-bee.md). It makes Timid Bee twice as likely to sip from a [planter](planter.md) than any other bee. When sipping, it also collects twice as much [nectar](nectar.md) and contributes twice as much to the growth of the planter.
+**Syrup Lover** is a passive ability exclusive to [Timid Bee](timid-bee.md). It makes Timid Bee twice as likely to sip from a [planter](planter.md) than any other bee. When sipping, it also collects twice as much [nectar](nectar.md) and contributes twice as much to the growth of the planter.
 
 ### Golden Glaze
 
 
 
-**Golden Glaze** is a passive ability exclusive to [Crystal Bee](diamond-bee.md). Whenever this bee converts at the hive, it grants a 25% bonus honey (+2.5% per level). This bonus is doubled if the bee is Blessed.
+**Golden Glaze** is a passive ability exclusive to [Crystal Bee](crystal-bee.md). Whenever this bee converts at the hive, it grants a 25% bonus honey (+2.5% per level). This bonus is doubled if the bee is Blessed.
 
 ### Party Animal
 
-**Party Animal** is a passive ability exclusive to [Jester Bee](buoyant-bee.md). When converting from Balloons, this bee gains x3 its normal [convert amount](system-page.md#Convert_Amount). Additionally, this bee's base attack scales linearly up to x3 with [Balloon Boon](buffs-debuffs.md#From_Ability_Tokens).
+**Party Animal** is a passive ability exclusive to [Jester Bee](jester-bee.md). When converting from Balloons, this bee gains x3 its normal [convert amount](system-page.md#Convert_Amount). Additionally, this bee's base attack scales linearly up to x3 with [Balloon Boon](buffs-debuffs.md#From_Ability_Tokens).
 
 ### Sniper
 
-**Sniper** is a passive ability exclusive to [Sniper Bee](precise-bee.md). In battle, this bee uses slow, long-range, more accurate shots and deals x2 damage. The accuracy is calculated as if the bee were 1 level higher (2 if blessed), and it can never be below 5%. If the shot is a [Critical Hit](critical-hits.md), the reload time after shots is cut in half. If it's a [Super-Crit](critical-hits.md#Super-Crit), it's reduced by 75%.
+**Sniper** is a passive ability exclusive to [Sniper Bee](sniper-bee.md). In battle, this bee uses slow, long-range, more accurate shots and deals x2 damage. The accuracy is calculated as if the bee were 1 level higher (2 if blessed), and it can never be below 5%. If the shot is a [Critical Hit](critical-hits.md), the reload time after shots is cut in half. If it's a [Super-Crit](critical-hits.md#Super-Crit), it's reduced by 75%.
 
 ### Chip Upgrade
 
-**Chip Upgrade** is a passive ability exclusive to [Cyber Bee](digital-bee.md). Using a [Chip](drives.md) while this bee is active in [M0U23's Challenge](robo-bear-challenge.md) corrupts the field you're standing in by an amount proportional to the number of flowers that match the Chip's color (Glitched Chips corrupt all fields equally). Additionally, it permanently enhances this bee, increasing the Corruption of its abilities and granting it the following stats:
+**Chip Upgrade** is a passive ability exclusive to [Cyber Bee](cyber-bee.md). Using a [Chip](chips.md) while this bee is active in [M0U23's Challenge](m0u23-challenge.md) corrupts the field you're standing in by an amount proportional to the number of flowers that match the Chip's color (Glitched Chips corrupt all fields equally). Additionally, it permanently enhances this bee, increasing the Corruption of its abilities and granting it the following stats:
   
 - Red Chip: +0.03 [Attack](stats.md#Attack)
   
@@ -377,7 +377,7 @@ Flames spawned by this passive ability can be generated by the [Ember Bee](fire-
   
 - Glitched Chip: +0.05% [Ability Rate](system-page.md#Bee_Ability_Rate)
 
-Every 10 [Glitched Chips](drives.md#Glitched_Drive) Enhancements grants a Hive Bonus of 0.03% Ability Duplication Chance.
+Every 10 [Glitched Chips](chips.md#Glitched_Drive) Enhancements grants a Hive Bonus of 0.03% Ability Duplication Chance.
 
 Cyber Bee can be enhanced with up to 500 of each type of Chip. You can view the number of enhancements by clicking on Cyber Bee's [hive slot](hive-slot.md).
 
@@ -389,9 +389,9 @@ Upon maxing out with all 2000 Chips, Cyber Bee gains +10 [Movespeed](stats.md#Sp
 
 
 
-**Free Fruit Drops** is a passive ability that can only be obtained through the [Unlimited Fruit Drops](buffs-debuffs.md#From_Areas) buff, which can be activated through certain [codes](codes.md) and the [Taffy Dispenser](glue-dispenser.md).
+**Free Fruit Drops** is a passive ability that can only be obtained through the [Unlimited Fruit Drops](buffs-debuffs.md#From_Areas) buff, which can be activated through certain [codes](codes.md) and the [Taffy Dispenser](taffy-dispenser.md).
 
-It allows the player to use their [Fruit Drops](gumdrops.md) without losing any from their inventory. Having this buff active does not increase the amount of [Fruit Drops](gumdrops.md) in the player's inventory.
+It allows the player to use their [Fruit Drops](fruit-drops.md) without losing any from their inventory. Having this buff active does not increase the amount of [Fruit Drops](fruit-drops.md) in the player's inventory.
 
 ## Trivia
 

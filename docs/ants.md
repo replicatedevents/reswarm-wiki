@@ -55,36 +55,36 @@ Main article: [Fire Ant](fire-ant.md)
 
 
 
-**Fire Ants** are colored red and act the same as regular ants, but they leave a damaging fire trail behind them as they move. Their flames deal 30 damage if touched. The flames will linger even after the Fire Ant that left it is defeated. The fire disappears after a short amount of time. Fire Ants typically spawn in the later waves, such as after the first Giant Ant. Noted by [Bambo](panda-bear.md), the fire from a Fire Ant is not affected by [Defense](system-page.md#Defense), but this seems to be untrue. However, having 100% defense (though [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield)) will nullify the damage.
+**Fire Ants** are colored red and act the same as regular ants, but they leave a damaging fire trail behind them as they move. Their flames deal 30 damage if touched. The flames will linger even after the Fire Ant that left it is defeated. The fire disappears after a short amount of time. Fire Ants typically spawn in the later waves, such as after the first Giant Ant. Noted by [Bambo](bambo.md), the fire from a Fire Ant is not affected by [Defense](system-page.md#Defense), but this seems to be untrue. However, having 100% defense (though [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield)) will nullify the damage.
 
 ## Use in Quests
 
-* After completing [Bambo's Gold Egg questline](panda-bear.md#Gold_Egg_Quests), Bambo has 15 [Ant Quests](panda-bear.md#Star_Treat_Quests/Ant_Quests). Each of these quests requires the player to defeat several ants, with an occasional other requirement added in. Each ant quest grants at least one [ticket](ticket.md) and one Ant Pass. Most of the quests also grant [royal serums](royal-jelly.md). The main prizes from the questline are a [Crystal Egg](egg.md#Diamond_Egg) (after five ant quests), [Blessed Egg](egg.md#Star_Egg) (after ten), and [Blessing Sweet](star-treat.md) (after all 15).
-* Each of [Chicken's](onett.md) five Star Journey quests requires the player to defeat ants along with several other requirements.
-* In [Leon's](sun-bear.md) second visit, he has some quests that require the player to defeat normal Ants and Giant Ants.
-* [Professor Buck's](science-bear.md) "Limits of Language" quest requires defeating ants along with several other requirements.
-* [Blessed Cobalt Captain Bee's](gifted-bucko-bee.md) "Bombard" and "Picnic" quests require the player to defeat Ants and Army Ants.
-* [Blessed Crimson Captain Bee's](gifted-riley-bee.md) "Rampage" and "Picnic" quests require the player to defeat Fire Ants.
-* [Jelly Ant Queen's](gummy-bear.md) Beesmas 2020 quest, "Jelly Ant Queen's Goo Years Beacon", requires the player to defeat 75 ants. This quest is no longer obtainable.
+* After completing [Bambo's Gold Egg questline](bambo.md#Gold_Egg_Quests), Bambo has 15 [Ant Quests](bambo.md#Star_Treat_Quests/Ant_Quests). Each of these quests requires the player to defeat several ants, with an occasional other requirement added in. Each ant quest grants at least one [ticket](ticket.md) and one Ant Pass. Most of the quests also grant [royal serums](royal-serum.md). The main prizes from the questline are a [Crystal Egg](egg.md#Diamond_Egg) (after five ant quests), [Blessed Egg](egg.md#Star_Egg) (after ten), and [Blessing Sweet](blessing-sweet.md) (after all 15).
+* Each of [Chicken's](chicken.md) five Star Journey quests requires the player to defeat ants along with several other requirements.
+* In [Leon's](leon.md) second visit, he has some quests that require the player to defeat normal Ants and Giant Ants.
+* [Professor Buck's](professor-buck.md) "Limits of Language" quest requires defeating ants along with several other requirements.
+* [Blessed Cobalt Captain Bee's](blessed-cobalt-captain-bee.md) "Bombard" and "Picnic" quests require the player to defeat Ants and Army Ants.
+* [Blessed Crimson Captain Bee's](blessed-crimson-captain-bee.md) "Rampage" and "Picnic" quests require the player to defeat Fire Ants.
+* [Jelly Ant Queen's](jelly-ant-queen.md) Beesmas 2020 quest, "Jelly Ant Queen's Goo Years Beacon", requires the player to defeat 75 ants. This quest is no longer obtainable.
 
 ## Tips
 
-* Jumping usually helps get away from Army Ants, Flying Ants, and Giant Ants (a [Leaf Parachute](parachute.md) or [Hang Glider](glider.md) helps in this strategy).
+* Jumping usually helps get away from Army Ants, Flying Ants, and Giant Ants (a [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) helps in this strategy).
 * Bees will focus on one ant at a time. If the player wants a specific ant defeated, they just have to get closer to it than any other ant, which will cause the bees to attack it.
   * In this regard, prioritizing defeating Fire Ants is a good choice, since their flames can easily become extremely disruptive.
 * Getting higher level bees will make sure that the bees will land their hits.
-* Bees with high attack like [Lionel Bee](lion-bee.md), [Azure Bee](cobalt-bee.md), [Scarlet Bee](crimson-bee.md), [Valor Bee](brave-bee.md), etc., are very helpful in dealing good damage.
-* [Blessed Bees](gifted-bee.md) do extra damage and can provide bonuses (e.g., Valor Bee give +1 [Attack](bee-attack.md), [Observant Bee](looker-bee.md) gives +25% [Critical Power](system-page.md#Critical_Power), and [Marshal Bee](commander-bee.md) give +25% [Critical Chance](system-page.md#Critical_Chance)).
-* [Spiked Bee](vicious-bee.md) and [Gale Bee](windy-bee.md) provide excellent crowd control, especially since ants often come in pairs or packs. [Cyber Bee](digital-bee.md) can also stun many ants at once, and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
+* Bees with high attack like [Lionel Bee](lionel-bee.md), [Azure Bee](azure-bee.md), [Scarlet Bee](scarlet-bee.md), [Valor Bee](valor-bee.md), etc., are very helpful in dealing good damage.
+* [Blessed Bees](blessed-bee.md) do extra damage and can provide bonuses (e.g., Valor Bee give +1 [Attack](bee-attack.md), [Observant Bee](observant-bee.md) gives +25% [Critical Power](system-page.md#Critical_Power), and [Marshal Bee](marshal-bee.md) give +25% [Critical Chance](system-page.md#Critical_Chance)).
+* [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control, especially since ants often come in pairs or packs. [Cyber Bee](cyber-bee.md) can also stun many ants at once, and allow them to take extra damage via [Overload](ability-tokens.md#Mind_Hack).
 * When a wave starts, the player should stay by the glass wall opposite the anthill to avoid ants pouncing/landing on them when they spawn.
 
 ## Trivia
 
-* Normal and Fire Ants, along with [Wild Gale Bee](wild-windy-bee.md), [Rogue Spiked Bee](rogue-vicious-bee.md), [Mondo Chick](mondo-chick.md), [Stick Bug](stick-bug.md), and [stick nymphs](stick-nymph.md) are the only mobs that do not grant [battle points](battle-points.md) when defeated.
-* All ants, along with the [Coconut Crab](coconut-crab.md), [Cave Monsters](cave-monster.md), [M0U23 Challenge](robo-bear-challenge.md) mobs and [Snowbear](snowbear.md) are the only mobs to not drop [Honey](honey.md) upon defeat.
+* Normal and Fire Ants, along with [Wild Gale Bee](wild-gale-bee.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Mondo Chick](mondo-chick.md), [Stick Bug](stick-bug.md), and [stick nymphs](stick-nymph.md) are the only mobs that do not grant [battle points](battle-points.md) when defeated.
+* All ants, along with the [Coconut Crab](coconut-crab.md), [Cave Monsters](cave-monster.md), [M0U23 Challenge](m0u23-challenge.md) mobs and [Snowbear](snowbear.md) are the only mobs to not drop [Honey](honey.md) upon defeat.
 * Ants and Stick Bug don't have a respawn timer or time range, unlike other mobs. The only way to spawn them is by starting a Challenge.
 * The amount and types of ants vary for each round, and it's possible to get a different score each time.
-* Ants, [aphids](aphid.md), [chicks](chicks.md), [Stick Nymphs](stick-nymph.md) ([Festive Nymphs](festive-nymph.md)), [Mechsquitos](mechsquito.md), [Cogmowers](cogmower.md), [Cogturrets](cogturret.md), and [Mega Mechsquitos](mega-mechsquito.md) are the only mobs that come in different varieties.
+* Ants, [aphids](aphid.md), [chicks](chicks.md), [Stick Nymphs](stick-nymph.md) ([Festive Nymphs](festive-nymph.md)), [Mechsquitos](buzzkill.md), [Cogmowers](cogbeetle.md), [Cogturrets](bugapult.md), and [Mega Mechsquitos](mega-buzzkill.md) are the only mobs that come in different varieties.
 * All types of ants, Mechsquitos, Cogmowers, Cogturrets, and Mega Mechsquitos are the only mobs to not drop any loot upon defeat.
 * The Supreme Ant Amulet is the only Ant Amulet that resembles a Flying Ant while the others are normal Ants.
 
@@ -105,7 +105,7 @@ Main article: [Fire Ant](fire-ant.md)
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -125,14 +125,14 @@ Main article: [Fire Ant](fire-ant.md)
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

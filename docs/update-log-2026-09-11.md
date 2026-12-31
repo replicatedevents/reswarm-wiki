@@ -13,7 +13,7 @@ Rebirth 35, three new Melittology paths and five new stickers.
 
 ## What's new
 
-* **Rebirth 35** and its quest from [Dapper Bear](dapper-bear.md).
+* **Rebirth 35** and its quest from [Dapper Bear](madame-velvet.md).
 * **5 new Melittology quests**, needed for the 3 new paths after Honey Hammer: Supreme White, Supreme Red and Supreme Blue. You can go 5-2-0 (max one path and take 2 upgrades in another). The path also changes the color of your [sprinklers](sprinklers.md).
 * The Melittology machine has a model now.
 * Buy Max in the Melittology tree.

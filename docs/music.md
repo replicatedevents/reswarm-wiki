@@ -55,7 +55,7 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td><b>Plays anywhere past the <a href="basic-bee-gate.html">Starter Bee Gate</a>.</b>
+<td><b>Plays anywhere past the <a href="starter-bee-gate.html">Starter Bee Gate</a>.</b>
 </td></tr>
 <tr>
 <td>Crawlers
@@ -81,7 +81,7 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td><b>Plays past the <a href="bear-gate.html">Bear Gate</a>, inside The Computer, and the <a href="windy-bee-gate.html">Gale Bee Gate</a>.</b>
+<td><b>Plays past the <a href="bear-gate.html">Bear Gate</a>, inside The Computer, and the <a href="gale-bee-gate.html">Gale Bee Gate</a>.</b>
 </td></tr>
 <tr>
 <td>AntMarch
@@ -133,7 +133,7 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td><b>Plays inside <a href="gummy-bear-s-lair.html">Jelly Ant Queen's Lair</a>, near the <a href="gummy-bee-egg-claim.html">Jelly Bee Claimer</a>, and near the Gooey Gift Box area.</b>
+<td><b>Plays inside <a href="jelly-ant-queen-s-lair.html">Jelly Ant Queen's Lair</a>, near the <a href="jelly-bee-claimer.html">Jelly Bee Claimer</a>, and near the Gooey Gift Box area.</b>
 </td></tr>
 <tr>
 <td>Vendor
@@ -198,7 +198,7 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td><b>Plays inside of <a href="dapper-bear-s-shop.html">Madame Velvet's Shop</a>.</b>
+<td><b>Plays inside of <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</b>
 </td></tr>
 <tr>
 <td>Digitize
@@ -211,7 +211,7 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td><b>Plays during a round of the <a href="robo-bear-challenge.html">M0U23 Challenge</a> or when a Robo Party is active.</b>
+<td><b>Plays during a round of the <a href="m0u23-challenge.html">M0U23 Challenge</a> or when a Robo Party is active.</b>
 </td></tr>
 <tr>
 <td>RBCLoading
@@ -224,7 +224,7 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td><b>Plays before a round of the <a href="robo-bear-challenge.html">M0U23 Challenge</a> starts.</b>
+<td><b>Plays before a round of the <a href="m0u23-challenge.html">M0U23 Challenge</a> starts.</b>
 </td></tr></tbody></table>
 
 ## Trivia

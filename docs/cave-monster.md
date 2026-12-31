@@ -24,9 +24,9 @@ tags: ["Mobs"]
 
 The **Cave Monster** is a level 11 [mob](mobs.md) that spawns inside the [Werewolf's Cave](werewolf-s-cave.md). They look identical to a [spider](spider.md), except that they lack eyes. Cave Monsters make eerie whispering noises when the player gets close to them. A [Honeystorm](honeystorm.md) and a [Mythic Meteor Shower](mythic-meteor-shower.md) (and during the Beesmas events, a [Snow Storm](snow-storm.md)) can make it bright enough to see their bodies.
 
-Their primary purpose is to guard a [Gold Egg](egg.md#Gold_Egg) located at the end of the cave. The best way to reach it is to have [Swiftness+](ability-tokens.md#Haste), Swiftness x5 or higher, or by using the [glider](glider.md). Be aware that the roof of the cave is not very high, so it is easy to hit your head and slow you down.
+Their primary purpose is to guard a [Gold Egg](egg.md#Gold_Egg) located at the end of the cave. The best way to reach it is to have [Swiftness+](ability-tokens.md#Haste), Swiftness x5 or higher, or by using the [glider](hang-glider.md). Be aware that the roof of the cave is not very high, so it is easy to hit your head and slow you down.
 
-It is possible to defeat the cave monster. However, they move very fast, so some slower [bees](bees.md) will be unable to reach them. The best way to defeat them is by activating the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield) and running quickly toward the gold egg token. Cave Monsters are the only mobs to (albeit rarely) drop a [Nectar Bee Egg](egg.md#Specific_Bee_Eggs). If the player does not have the [Coconut Delight Canister](coconut-canister.md), another method is to quickly move into and then out of their spawning zone. You can also use the [Star Blade](passive-abilities.md#Star_Saw) passive ability from the [Supreme Star Amulet](star-amulet.md) or Jolly Bee's Beesmas Cheer ability. It takes 30 minutes for one to respawn and they don't count as spiders towards [quests](quests.md) from bears.
+It is possible to defeat the cave monster. However, they move very fast, so some slower [bees](bees.md) will be unable to reach them. The best way to defeat them is by activating the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield) and running quickly toward the gold egg token. Cave Monsters are the only mobs to (albeit rarely) drop a [Nectar Bee Egg](egg.md#Specific_Bee_Eggs). If the player does not have the [Coconut Delight Canister](coconut-delight-canister.md), another method is to quickly move into and then out of their spawning zone. You can also use the [Star Blade](passive-abilities.md#Star_Saw) passive ability from the [Supreme Star Amulet](star-amulet.md) or Jolly Bee's Beesmas Cheer ability. It takes 30 minutes for one to respawn and they don't count as spiders towards [quests](quests.md) from bears.
 
 ## Drops
 
@@ -34,15 +34,15 @@ It is possible to defeat the cave monster. However, they move very fast, so some
 
 ## Trivia
 
-* Onett had stated that cave monsters have a rare drop and can only be obtained by defeating them, but he also said that the drop is not very useful. This was later confirmed to be a Nectar Bee egg. Onett had also jokingly said that "Saving the [honey bee](honey-bee.md) from the cave monsters was the ultimate goal of [Re://:Swarm](re-swarm.md)."[1]
+* Onett had stated that cave monsters have a rare drop and can only be obtained by defeating them, but he also said that the drop is not very useful. This was later confirmed to be a Nectar Bee egg. Onett had also jokingly said that "Saving the [honey bee](nectar-bee.md) from the cave monsters was the ultimate goal of [Re://:Swarm](re-swarm.md)."[1]
 * Their noises can be heard throughout the entire map, along with [Mondo Chick](mondo-chick.md), [Commando Chick](commando-chick.md), and a few other things.
 * Cave monsters were the first mobs that are able to instantly kill the player and one of two mobs that instantly kill the player upon touching them (the other being [Tunnel Bear](tunnel-bear.md)).
   * This makes the cave monsters the most lethal non-boss mob in the game.
 * Cave monsters have the second highest base level of any mob in-game, with the [Coconut Crab](coconut-crab.md) having the highest.
-* Cave monsters, [King Beetle](king-beetle.md), Tunnel Bear, [Rogue Spiked Bee](rogue-vicious-bee.md), [Stick Bug](stick-bug.md), [RBC mobs](robo-bear-challenge.md), [Wild Gale Bee](wild-windy-bee.md), [aphids](aphid.md) and [Commando Chick](commando-chick.md) are the mobs who don't belong to any particular fields.
+* Cave monsters, [King Beetle](king-beetle.md), Tunnel Bear, [Rogue Spiked Bee](rogue-spiked-bee.md), [Stick Bug](stick-bug.md), [RBC mobs](m0u23-challenge.md), [Wild Gale Bee](wild-gale-bee.md), [aphids](aphid.md) and [Commando Chick](commando-chick.md) are the mobs who don't belong to any particular fields.
 * There used to be 4 cave monsters because the gold egg was once the rarest [item](items.md) in the game.
-* Cave monsters have one of the fewest possible amounts of drops in the game, only behind [ants](ants.md), and [RBC mobs](robo-bear-challenge.md), which have none.
-  * Cave monsters, Coconut Crab, [RBC Mobs](robo-bear-challenge.md), [Snowbear](snowbear.md), and ants are the only mobs that don't drop honey upon death.
+* Cave monsters have one of the fewest possible amounts of drops in the game, only behind [ants](ants.md), and [RBC mobs](m0u23-challenge.md), which have none.
+  * Cave monsters, Coconut Crab, [RBC Mobs](m0u23-challenge.md), [Snowbear](snowbear.md), and ants are the only mobs that don't drop honey upon death.
 * Cave monsters are currently the only mobs with a set respawn time that [quest givers](quest-givers.md) do not require the player to defeat.
 * Cave monsters are the only defeatable mobs that do not have a health bar.
   * Between the 2018-11-25 and the 2018-12-25 updates, the Cave Monsters had a health bar that revealed they were level 11 and had 400 health.
@@ -69,7 +69,7 @@ It is possible to defeat the cave monster. However, they move very fast, so some
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -89,14 +89,14 @@ It is possible to defeat the cave monster. However, they move very fast, so some
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

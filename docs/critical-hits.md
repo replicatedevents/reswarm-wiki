@@ -58,14 +58,14 @@ You can see the stats for all critical hit statistics in the [System Page](syste
 * [Sniper Zone](ability-tokens.md#Target_Practice) from the [Shooting Range](ability-tokens.md#Target_Practice) ability gives +7% Critical Chance per token and caps at +21% Critical Chance from three Zones.
 * The [Calico Pride Bonus](buffs-debuffs.md#From_Ability_Tokens) buff, granted from collecting [Calico Pride](ability-tokens.md#Tabby_Love) while having maximum Calico Pride stacks, grants +1% Critical Chance.
 
-#### [Blessed Hive Bonuses](gifted-bee.md#List_of_Hive_Bonuses)
+#### [Blessed Hive Bonuses](blessed-bee.md#List_of_Hive_Bonuses)
 
-* Blessed [Marshal Bee](commander-bee.md) gives +3% Critical Chance.
+* Blessed [Marshal Bee](marshal-bee.md) gives +3% Critical Chance.
 
 #### [Beequips](beequip.md)
 
 * Individual Bee:
-  * A [Bottle Cap](bottle-cap.md) gives from +1% Critical Chance to +2% Critical Chance. Using [waxes](waxes.md) can increase the amount up to +12% Critical Chance.
+  * A [Bottle Cap](bottle-cap.md) gives from +1% Critical Chance to +2% Critical Chance. Using [waxes](resins.md) can increase the amount up to +12% Critical Chance.
   * A [Charm Bracelet](charm-bracelet.md) gives from +1% Critical Chance to +14% Critical Chance.
   * A [Bang Snap](bang-snap.md) gives from +1% Critical Chance to +3% Critical Chance. Using waxes can increase the amount up to +23% Critical Chance.
   * [Pink Shades](pink-shades.md) can give from +22% Critical Chance to +26% Critical Chance. Using waxes can increase the amount up to +50% Critical Chance.
@@ -76,10 +76,10 @@ You can see the stats for all critical hit statistics in the [System Page](syste
 
 ### Guards
 
-* The [Observant Pauldron](looker-guard.md) gives +1% Critical Chance.
-* The [Royal Scarlet Pauldron](elite-red-guard.md) gives +5% Critical Chance.
-* The [Briar Pauldron](riley-guard.md) gives +8% Critical Chance.
-* The [Supreme Scarlet Pauldron](crimson-guard.md) gives +10% Critical Chance.
+* The [Observant Pauldron](observant-pauldron.md) gives +1% Critical Chance.
+* The [Royal Scarlet Pauldron](royal-scarlet-pauldron.md) gives +5% Critical Chance.
+* The [Briar Pauldron](briar-pauldron.md) gives +8% Critical Chance.
+* The [Supreme Scarlet Pauldron](supreme-scarlet-pauldron.md) gives +10% Critical Chance.
 
 ### [Amulets](amulet.md)
 
@@ -91,14 +91,14 @@ You can see the stats for all critical hit statistics in the [System Page](syste
 
 ### [Buffs](buffs-debuffs.md)
 
-* Using a [Piña Colada](tropical-drink.md) gives +5% Critical Chance.
-* Using a [Mega Smoothie](super-smoothie.md) gives +6% Critical Chance. The buff can also be given from certain codes.
-* Collecting [green candy beans](jelly-beans.md) gives +3% Critical Chance per candy bean and caps and +5% Critical Chance from 3 candy beans.
+* Using a [Piña Colada](pina-colada.md) gives +5% Critical Chance.
+* Using a [Mega Smoothie](mega-smoothie.md) gives +6% Critical Chance. The buff can also be given from certain codes.
+* Collecting [green candy beans](candy-beans.md) gives +3% Critical Chance per candy bean and caps and +5% Critical Chance from 3 candy beans.
 * Collecting green petals from blooms gives 1% Critical Chance
 
-### [M0U23 Challenge](robo-bear-challenge.md)
+### [M0U23 Challenge](m0u23-challenge.md)
 
-There are several upgrades that can be bought with [Gears](cog.md) during the M0U23 Challenge which can upgrade Critical Chance.
+There are several upgrades that can be bought with [Gears](gear.md) during the M0U23 Challenge which can upgrade Critical Chance.
 
 * Rare Upgrades:
   * Commit: This upgrade starts at +5% Critical Chance and maxes at 2 upgrades with +10% Critical Chance.
@@ -131,8 +131,8 @@ There are certain upgrades that can be bought with cogs during the M0U23 Challen
 
 #### Blessed Hive Bonuses
 
-* Blessed [Observant Bee](looker-bee.md) gives +25% Critical Power.
-* Blessed [Calico Bee](tabby-bee.md) gives +50% Critical Power.
+* Blessed [Observant Bee](observant-bee.md) gives +25% Critical Power.
+* Blessed [Calico Bee](calico-bee.md) gives +50% Critical Power.
 
 #### Beequips
 
@@ -150,10 +150,10 @@ There are certain upgrades that can be bought with cogs during the M0U23 Challen
 
 ### Guards
 
-* The [Observant Pauldron](looker-guard.md) gives +25% Critical Power.
-* The [Royal Azure Pauldron](looker-guard.md) gives +50% Critical Power.
-* The [Bramble Guard](bucko-guard.md) gives +75% Critical Power.
-* The [Supreme Azure Pauldron](cobalt-guard.md) gives +100% Critical Power.
+* The [Observant Pauldron](observant-pauldron.md) gives +25% Critical Power.
+* The [Royal Azure Pauldron](observant-pauldron.md) gives +50% Critical Power.
+* The [Bramble Guard](bramble-guard.md) gives +75% Critical Power.
+* The [Supreme Azure Pauldron](supreme-azure-pauldron.md) gives +100% Critical Power.
 
 ### Amulets
 
@@ -187,7 +187,7 @@ There are certain upgrades that can be bought with cogs during the M0U23 Challen
 
 ### M0U23 Challenge
 
-There are several upgrades that can be bought with [Gears](cog.md) during the M0U23 Challenge which can upgrade Critical Power.
+There are several upgrades that can be bought with [Gears](gear.md) during the M0U23 Challenge which can upgrade Critical Power.
 
 * Rare Upgrades:
   * Nullify: This upgrade starts at x1.5 Critical Power and maxes at 2 upgrades with x2 Critical Power.
@@ -231,12 +231,12 @@ A **Super-Crit** is a stronger critical hit. Whenever a hit is already a crit, t
 **Super-Crit Chance** is how often a critical hit becomes a Super-Crit. It can be raised by:
 
 * **Bees**
-    * [Sniper Bee](precise-bee.md): +3% Super-Crit Chance, and another +3% when [Blessed](gifted-bee.md).
+    * [Sniper Bee](sniper-bee.md): +3% Super-Crit Chance, and another +3% when [Blessed](blessed-bee.md).
 * **Buffs**
     * Sniper Zone (from Sniper Bee's ability): +7% Super-Crit Chance and +7% Critical Chance per stack, up to 3 stacks (+21%).
     * Steady Aim: +2% Super-Crit Chance per stack, up to 10 stacks (+20%) for 60 seconds.
     * Crimbolt's Heat ([Crimbolt Bee](crimbolt-bee.md)): +0% to +5% Super-Crit Chance, higher the more time the buff has left.
-    * [Mega Smoothie](super-smoothie.md): +1%.
+    * [Mega Smoothie](mega-smoothie.md): +1%.
     * Calico Pride Bonus+: +1% (also +1% Critical Chance and +25% Critical Power).
     * Galentine's Blessing: +1%.
     * Console Launch Boost (event buff): +1%.
@@ -245,7 +245,7 @@ A **Super-Crit** is a stronger critical hit. Whenever a hit is already a crit, t
     * Six-Point Shuriken: +15% to +20%, plus +1% to +2% per wax upgrade (up to 12).
     * [Demon Talisman](demon-talisman.md): +5% to +10%, plus +2% per wax upgrade (up to 10).
     * [Pink Shades](pink-shades.md): +10% to +15%, more from wax upgrades, and +1% from Corrosive Resin.
-* **[M0U23 Challenge](robo-bear-challenge.md)**
+* **[M0U23 Challenge](m0u23-challenge.md)**
     * Bruteforce (Legendary): +6% Super-Crit Chance and x1.25 Red pollen.
 * **Other**
     * Violet petals from blooms: +5%, growing slightly with each stack.
@@ -256,7 +256,7 @@ A **Super-Crit** is a stronger critical hit. Whenever a hit is already a crit, t
 **Super-Crit Power** is how strong a Super-Crit is. It can be raised by:
 
 * **Buffs**
-    * Dark Heat (from the [Scorching Hot Scythe](dark-scythe.md) and [Nectar Hammer](honey-hammer.md)): x1.05 Super-Crit Power per stack, up to 100 stacks.
+    * Dark Heat (from the [Scorching Hot Scythe](scorching-hot-scythe.md) and [Nectar Hammer](nectar-hammer.md)): x1.05 Super-Crit Power per stack, up to 100 stacks.
     * Crimbolt's Heat ([Crimbolt Bee](crimbolt-bee.md)): x1 to x2 Super-Crit Power, higher the more time the buff has left.
 * **[Beequips](beequip.md)**
     * Six-Point Shuriken: +75% to +110%, plus +7% to +10% per wax upgrade (up to 12).
@@ -264,9 +264,9 @@ A **Super-Crit** is a stronger critical hit. Whenever a hit is already a crit, t
     * [Demon Talisman](demon-talisman.md): +2% hive bonus per Corrosive Resin (up to 5).
     * [Whistle](whistle.md), [Kazoo](kazoo.md) (+1%) and [Camo Bandana](camo-bandana.md) (+1%): Super-Crit Power hive bonuses from Corrosive Resin.
 * **[Amulets](amulet.md)**
-    * [Diamond Gear Amulet](cog-amulet.md): +10% to +15% (one of its random stats).
-    * [Supreme Gear Amulet](cog-amulet.md): +15% to +25% (one of its random stats).
-* **[M0U23 Challenge](robo-bear-challenge.md)**
+    * [Diamond Gear Amulet](gear-amulet.md): +10% to +15% (one of its random stats).
+    * [Supreme Gear Amulet](gear-amulet.md): +15% to +25% (one of its random stats).
+* **[M0U23 Challenge](m0u23-challenge.md)**
     * Pseudo-RNG (Legendary): x1.25 Super-Crit Power, +3% Critical Chance and x2 Clover Field pollen.
 * **[Stickers](sticker.md)** in the Sticker Stack, +1% each: Purple 4-Point Flower, Stretched Head Bear, Squashed Head Bear, Royal Bear, Purple Fleuron, Sniper Eye and Royal Symbol.
 * **Other**

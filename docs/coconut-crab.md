@@ -20,11 +20,11 @@ tags: ["Mobs", "Bosses"]
 </div>
 </aside>
 
-The **Coconut Crab** is a level 12 boss mob that defends the [Coconut Field](coconut-field.md). It has 250,000 health and moves along the back wall of the Coconut Field. Like [Tunnel Bear](tunnel-bear.md), [chicks](chicks.md) (besides the [Commando Chick](commando-chick.md)), [Aphids](aphid.md), [Wild Gale Bee](wild-windy-bee.md) and [Puffshrooms](puffshroom.md), the player has a limited amount of time (two hours) to defeat it. After 2 hours, its health resets. The amount of time left can be found above its health.
+The **Coconut Crab** is a level 12 boss mob that defends the [Coconut Field](coconut-field.md). It has 250,000 health and moves along the back wall of the Coconut Field. Like [Tunnel Bear](tunnel-bear.md), [chicks](chicks.md) (besides the [Commando Chick](commando-chick.md)), [Aphids](aphid.md), [Wild Gale Bee](wild-gale-bee.md) and [Puffshrooms](puffshroom.md), the player has a limited amount of time (two hours) to defeat it. After 2 hours, its health resets. The amount of time left can be found above its health.
 
-Unlike the [Mossback Turtle](stump-snail.md) and the [Commando Chick](commando-chick.md), its health will not save, meaning it must be defeated without leaving the field. If the player leaves, its health will reset, and it will go back inside the [Coconut Cave](coconut-cave.md). Once defeated, it will take 36 hours (1.5 days) or 30 hours and 36 minutes (1.275 days) if the player has a [Blessed](gifted-bee.md) [Spiked Bee](vicious-bee.md) to respawn.
+Unlike the [Mossback Turtle](mossback-turtle.md) and the [Commando Chick](commando-chick.md), its health will not save, meaning it must be defeated without leaving the field. If the player leaves, its health will reset, and it will go back inside the [Coconut Cave](coconut-cave.md). Once defeated, it will take 36 hours (1.5 days) or 30 hours and 36 minutes (1.275 days) if the player has a [Blessed](blessed-bee.md) [Spiked Bee](spiked-bee.md) to respawn.
 
-The loot it drops is scattered around the field, similar to a [Sprout](sprout.md)'s drops and the [Mondo Chick](chicks.md#Mondo_Chick)'s drops. However, only the player who has defeated their own Coconut Crab can see and pick up the tokens. A [Token Magnet](ability-tokens.md#Token_Link) can also be used to pick up the tokens, along with the [Gale Bee](windy-bee.md)'s [Whirlwind](ability-tokens.md#Tornado), [Prism Bee](vector-bee.md)'s [Prism Snare](ability-tokens.md#Triangulate), or [Sniper Bee](precise-bee.md)'s [Shooting Range](ability-tokens.md#Target_Practice). The quality, quantity, and rarity of the items dropped vary depending on the time taken to defeat the Coconut Crab, similar to the Mondo Chick. But even if you kill it in a slow time the drops you get can still be rare.
+The loot it drops is scattered around the field, similar to a [Sprout](sprout.md)'s drops and the [Mondo Chick](chicks.md#Mondo_Chick)'s drops. However, only the player who has defeated their own Coconut Crab can see and pick up the tokens. A [Token Magnet](ability-tokens.md#Token_Link) can also be used to pick up the tokens, along with the [Gale Bee](gale-bee.md)'s [Whirlwind](ability-tokens.md#Tornado), [Prism Bee](prism-bee.md)'s [Prism Snare](ability-tokens.md#Triangulate), or [Sniper Bee](sniper-bee.md)'s [Shooting Range](ability-tokens.md#Target_Practice). The quality, quantity, and rarity of the items dropped vary depending on the time taken to defeat the Coconut Crab, similar to the Mondo Chick. But even if you kill it in a slow time the drops you get can still be rare.
 
 ## Attacks
 
@@ -43,11 +43,11 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 </th></tr>
 <tr>
 <td><img alt="Coconut" height="35" src="img/Coconut.png" width="35"/><a href="coconut.html"><span class="color-template color-template-coconut color-template-background-clip">Coconuts</span></a><br/>
-<p><img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/><a href="micro-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
-<img alt="Piña Colada" height="35" src="img/Tropical_Drink.png" width="35"/><a href="tropical-drink.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
-<img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
-<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-jelly.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
-<img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/><a href="gingerbread-bear.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a> (Exclusive to Beesmas only)
+<p><img alt="Pocket Converter" height="35" src="img/Micro-Converter.png" width="35"/><a href="pocket-converter.html"><span class="color-template color-template-micro-converter color-template-background-clip">Pocket Converters</span></a><br/>
+<img alt="Piña Colada" height="35" src="img/Tropical_Drink.png" width="35"/><a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
+<img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="sourberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a><br/>
+<img alt="Blessed Serum" height="35" src="img/Star_Jelly.png" width="35"/><a href="royal-serum.html#Star_Jelly"><span class="color-template color-template-star-jelly color-template-background-clip">Blessed Serums</span></a><br/>
+<img alt="Gingerbread Cub" height="35" src="img/Gingerbread_Bear.png" width="35"/><a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a> (Exclusive to Beesmas only)
 </p>
 </td></tr></tbody></table>
 
@@ -56,22 +56,22 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 <th>Possible Drops List
 </th></tr>
 <tr>
-<td><img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="glitter.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
-<p><img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
-<img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="magic-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
-<img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="glue.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
+<td><img alt="Moon Dust" height="35" src="img/Glitter.png" width="35"/><a href="moon-dust.html"><span class="color-template color-template-glitter color-template-background-clip">Moon Dust</span></a><br/>
+<p><img alt="Sunflower Oil" height="35" src="img/Oil.png" width="35"/><a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a><br/>
+<img alt="Wonder Bean" height="35" src="img/Magic_Bean.png" width="35"/><a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Beans</span></a><br/>
+<img alt="Taffy" height="35" src="img/Glue.png" width="35"/><a href="taffy.html"><span class="color-template color-template-glue color-template-background-clip">Taffies</span></a><br/>
 <img alt="Robo Pass" height="35" src="img/Robo_Pass.png" width="35"/><a href="robo-pass.html"><span class="color-template color-template-robo-pass color-template-background-clip">Robo Pass</span></a> (Uncommon)<br/>
-<img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/><a href="neonberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberry</span></a> (Somewhat Rare)<br/>
+<img alt="Glowberry" height="35" src="img/Neonberry.png" width="35"/><a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberry</span></a> (Somewhat Rare)<br/>
 <img alt="Silver Egg" height="35" src="img/Silver_Egg.png" width="35"/><a href="egg.html#Silver_Egg"><span class="color-template color-template-silver-egg color-template-background-clip">Silver Egg</span></a> (Very Rare)<br/>
 <img alt="Crystal Egg" height="35" src="img/Diamond_Egg.png" width="35"/><a href="egg.html#Diamond_Egg"><span class="color-template color-template-diamond-egg color-template-background-clip">Crystal Egg</span></a> (Very Rare)<br/>
-<img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/><a href="night-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a> (Very Rare)<br/>
-<img alt="Mutation Sweet" height="35" src="img/Atomic_Treat.png" width="35"/><a href="atomic-treat.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a> (Very Rare)<br/>
-<img alt="Mega Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/><a href="super-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a> (Extremely Rare)<br/>
+<img alt="Dusk Bell" height="35" src="img/Night_Bell.png" width="35"/><a href="dusk-bell.html"><span class="color-template color-template-night-bell color-template-background-clip">Dusk Bell</span></a> (Very Rare)<br/>
+<img alt="Mutation Sweet" height="35" src="img/Atomic_Treat.png" width="35"/><a href="mutation-sweet.html"><span class="color-template color-template-atomic-treat color-template-background-clip">Mutation Sweet</span></a> (Very Rare)<br/>
+<img alt="Mega Smoothie" height="35" src="img/Super_Smoothie.png" width="35"/><a href="mega-smoothie.html"><span class="color-template color-template-super-smoothie color-template-background-clip">Mega Smoothie</span></a> (Extremely Rare)<br/>
 <img alt="Blessed Gold Egg" height="35" src="img/Gifted_Gold_Egg.png" width="35"/><a href="egg.html#Gifted_Gold_Egg"><span class="color-template color-template-gifted-gold-egg color-template-background-clip">Blessed Gold Egg</span></a> (Extremely Rare)<br/>
 <img alt="Blessed Crystal Egg" height="35" src="img/Gifted_Diamond_Egg.png" width="35"/><a href="egg.html#Gifted_Diamond_Egg"><span class="color-template color-template-gifted-diamond-egg color-template-background-clip">Blessed Crystal Egg</span></a> (Extremely Rare)<br/>
 <img alt="Mythic Egg" height="35" src="img/Mythic_Egg.png" width="35"/><a href="egg.html#Mythic_Egg"><span class="color-template color-template-mythic-egg color-template-background-clip">Mythic Egg</span></a> (Extremely Rare)<br/>
 <img alt="Basic White Hive Skin" height="35" src="img/Basic_White_Hive_Skin.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-basic-white-hive-skin color-template-background-clip">Basic White Hive Skin</span></a> (Extremely Rare)<br/>
-<img alt="Blessing Sweet" height="35" src="img/Star_Treat.png" width="35"/><a href="star-treat.html"><span class="color-template color-template-star-treat color-template-background-clip">Blessing Sweet</span></a> (Exceptionally Rare)<br/>
+<img alt="Blessing Sweet" height="35" src="img/Star_Treat.png" width="35"/><a href="blessing-sweet.html"><span class="color-template color-template-star-treat color-template-background-clip">Blessing Sweet</span></a> (Exceptionally Rare)<br/>
 <img alt="Sticker" height="35" src="img/Sticker.png" width="35"/><a href="sticker.html#Sticker_Index"><span class="color-template color-template-cyan-hilted-sword-sticker color-template-background-clip">Cyan Hilted Sword Sticker</span></a> (Unbelievably Rare)
 </p>
 </td></tr></tbody></table>
@@ -80,25 +80,25 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 
 * Avoid making contact with the Coconut Crab's hitbox, as doing so will deal a large amount of damage. If your defense is too low, it may be lethal.
 * The claw attack can be avoided by passing the Coconut Crab by walking or gliding as it moves closer. It will lock onto the player's position once the player is in front, wait for a moment, and jab its claws. If they continue moving, they will pass by the attack. Sometimes, the Crab may not stop in place and will continue to follow in the opposite direction. If this happens, it is often easiest to change direction and cross it once more.
-  * Using the [Hang Glider](glider.md) and gliding around the claws can allow players to dodge all hits from the claws and may get 1 or 2 hits from them.
+  * Using the [Hang Glider](hang-glider.md) and gliding around the claws can allow players to dodge all hits from the claws and may get 1 or 2 hits from them.
 * Do not stay in the middle of the field when the Coconut Crab's coconut attack is finished (unless the player has high movement speed), as the Crab will almost immediately begin its claw attack, resulting in massive damage.
 * Avoid stepping outside the field while fighting, as this will reset the Coconut Crab's heatlh.
   * Touching the walls of the Coconut Field can reset Coconut Crab's health occasionally.
   * Having too much jump power may cause the player to exit the field's range vertically, thereby causing Coconut Crab to reset its health.
 * It is possible to stand on the edge of the Coconut Field's walls and defeat the Coconut Crab from there due to a bug that allows players to. When the player jumps at the right time, they can avoid the falling coconut attack (right after its second jump hold space until the coconut falls on top).
-* Have bees that have a high attack and/or are specialized in attacking, such as [Fury Bee](rage-bee.md), [Inferno Bee](spicy-bee.md), [Lionel Bee](lion-bee.md), [Sniper Bee](precise-bee.md) and [Spiked Bee](vicious-bee.md) will be necessary to quickly defeat the Coconut Crab.
-  * Be sure to also have [Melody Bees](music-bee.md) and other bees who produce [Keen Eye](ability-tokens.md#Focus) tokens for Critical Chance/Power, as they will also play a major role.
+* Have bees that have a high attack and/or are specialized in attacking, such as [Fury Bee](fury-bee.md), [Inferno Bee](inferno-bee.md), [Lionel Bee](lionel-bee.md), [Sniper Bee](sniper-bee.md) and [Spiked Bee](spiked-bee.md) will be necessary to quickly defeat the Coconut Crab.
+  * Be sure to also have [Melody Bees](melody-bee.md) and other bees who produce [Keen Eye](ability-tokens.md#Focus) tokens for Critical Chance/Power, as they will also play a major role.
   * Bees with the [Token Magnet](ability-tokens.md#Token_Link) ability are recommended to collect tokens that are in high-risk areas.
   * Activating all 3 Targets or getting shot by Sniper Bee's [Shooting Range](ability-tokens.md#Target_Practice) will collect all tokens.
 * Own certain blessed bees:
-  * The Blessed [Observant Bee](looker-bee.md) grants +25% [Critical Power](system-page.md#Critical_Power) and Blessed [Calico Bee](tabby-bee.md) grants +50% Critical Power.
-  * The Blessed [Valor Bee](brave-bee.md) grants +1 [Bee Attack](bee-attack.md) while the Blessed [Fury Bee](rage-bee.md) grants +10% Bee Attack.
-  * The Blessed [Marshal Bee](commander-bee.md) grants +3% [Critical Chance](system-page.md#Critical_Chance).
-  * The Blessed [Sniper Bee](precise-bee.md) grants +3% [Super-Crit Chance](system-page.md#Critical_Chance).
+  * The Blessed [Observant Bee](observant-bee.md) grants +25% [Critical Power](system-page.md#Critical_Power) and Blessed [Calico Bee](calico-bee.md) grants +50% Critical Power.
+  * The Blessed [Valor Bee](valor-bee.md) grants +1 [Bee Attack](bee-attack.md) while the Blessed [Fury Bee](fury-bee.md) grants +10% Bee Attack.
+  * The Blessed [Marshal Bee](marshal-bee.md) grants +3% [Critical Chance](system-page.md#Critical_Chance).
+  * The Blessed [Sniper Bee](sniper-bee.md) grants +3% [Super-Crit Chance](system-page.md#Critical_Chance).
   * ALL blessed [bees](bees.md) deal ×1.5 more damage.
 * Before fighting the Crab, collect Keen Eye tokens first on the [Pepper Patch](pepper-patch.md). Once the player has a ×10 stack of focus, jump immediately to the Coconut Field.
   * Players can also collect a [Crescendo](ability-tokens.md#Melody) token (if possible, without losing the focus stack) for more critical power, making the focus tokens much more effective.
-  * If the player owns a [Sniper Bee](precise-bee.md), try and stack [Steady Aim](buffs-debuffs.md#From_Ability_Tokens) to increase Super-Crit chance.
+  * If the player owns a [Sniper Bee](sniper-bee.md), try and stack [Steady Aim](buffs-debuffs.md#From_Ability_Tokens) to increase Super-Crit chance.
   * Stand behind the Coconut Tree farthest from the Coconut Cave and closest to Mrs. Petalita. The Crab gets stuck and cannot move. This gives the bees a better opportunity to defeat the Crab.
 * [Level](bond.md) bees up to Level 12 or higher. Bees with a lower level than the mob will most likely miss when they attack. Bees with levels much lower than the level of the mob will have a higher chance of missing their attacks on the mob. Bees with an equal level or higher than the mob will never miss.
 * Using a [Stinger](stinger.md) gives a ×1.5 Bee Attack buff for 30 seconds.
@@ -106,25 +106,25 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 * Since the Coconut Crab has a large hitbox, using [Coconuts](coconut.md) has a good chance of hitting it and dealing large amounts of damage.
   * The Coconut Crab drops many coconuts, so the player will most likely get all of their used coconuts back.
     * If the player has coconut delight canister equipped, they could intentionally go up to coconut crab before he does his falling coconuts attack to deal heavy damage to him, though this is risky as you lose a ton of health and it only usually ends up with only 1 falling coconut, but it does trigger the 5 falling coconuts from coconut emergency.
-* Using [Sunflower Oil](oil.md) gives ×1.2 to both [Player Movespeed](system-page.md#Movespeed) and [Bee Movespeed](stats.md#Speed) for 10 minutes, which helps bees attack faster and helps the player in avoiding the claw and coconut attacks.
-* Using a [Piña Colada](tropical-drink.md) gives +5% [Critical Chance](critical-hits.md) for 10 minutes, which increases critical chance.
-* The [Battle Fiend Helm](demon-mask.md) or [Scorching Visor](fire-mask.md) are recommended to defeat bosses like Coconut Crab as their passives and bonuses allow the player to get higher attack damage.
-  * If owned, try equipping [Grand Explorer's Striders](beekeeper-s-boots.md), [Tropical Sneakers](coconut-clogs.md) or [Jelly Sneakers](gummy-boots.md) for an extra +1, +2 and +3 Bee Attack each respectively.
-  * If the player only has the [Jelly Royal Helm](gummy-mask.md) equipped, they can still trigger [Jelly Bear Form](passive-abilities.md#Gummy_Morph) to temporarily increase their [Jelly Bee](gummy-bee.md)'s [attack](bee-attack.md) by using [Fruit Drops](gumdrops.md). The Jelly Royal Helm also increases [bee ability rate](system-page.md#Bee_Ability_Rate), which can be useful for defeating the Coconut Crab.
-* [Green candy beans](jelly-beans.md) give +3% [critical chance](critical-hits.md) for 1 minute. If the player can collect 3 green candy beans, it will give a +5% critical chance total.
-* A player with the [Coconut Delight Canister](coconut-canister.md) equipped can intentionally activate the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield) which for 10 seconds, grants ×1.25 Bee Attack and 100% Defense and drops 5 falling coconuts onto the field.
+* Using [Sunflower Oil](sunflower-oil.md) gives ×1.2 to both [Player Movespeed](system-page.md#Movespeed) and [Bee Movespeed](stats.md#Speed) for 10 minutes, which helps bees attack faster and helps the player in avoiding the claw and coconut attacks.
+* Using a [Piña Colada](pina-colada.md) gives +5% [Critical Chance](critical-hits.md) for 10 minutes, which increases critical chance.
+* The [Battle Fiend Helm](battle-fiend-helm.md) or [Scorching Visor](scorching-visor.md) are recommended to defeat bosses like Coconut Crab as their passives and bonuses allow the player to get higher attack damage.
+  * If owned, try equipping [Grand Explorer's Striders](grand-explorer-s-striders.md), [Tropical Sneakers](tropical-sneakers.md) or [Jelly Sneakers](jelly-sneakers.md) for an extra +1, +2 and +3 Bee Attack each respectively.
+  * If the player only has the [Jelly Royal Helm](jelly-royal-helm.md) equipped, they can still trigger [Jelly Bear Form](passive-abilities.md#Gummy_Morph) to temporarily increase their [Jelly Bee](jelly-bee.md)'s [attack](bee-attack.md) by using [Fruit Drops](fruit-drops.md). The Jelly Royal Helm also increases [bee ability rate](system-page.md#Bee_Ability_Rate), which can be useful for defeating the Coconut Crab.
+* [Green candy beans](candy-beans.md) give +3% [critical chance](critical-hits.md) for 1 minute. If the player can collect 3 green candy beans, it will give a +5% critical chance total.
+* A player with the [Coconut Delight Canister](coconut-delight-canister.md) equipped can intentionally activate the [Coconut Guard](passive-abilities.md#Emergency_Coconut_Shield) which for 10 seconds, grants ×1.25 Bee Attack and 100% Defense and drops 5 falling coconuts onto the field.
 * Owning a [Cub Buddy](cub-buddy.md#Skins) while fighting the Coconut Crab can be beneficial as they can collect tokens even in the Coconut Crab or in front of a Coconut Crab attack.
-* (Only during Beesmas Events) Using Chicken's Lid Art, Jelly Beacon, Honeyday Candles, and Honey Wreath (after completing [Nectar Bee](honey-bee-npc.md)'s Beesmas quest) grants extra bees to help the player defeat the Crab.
-* The timer is very lenient, even for a player who just got to the 35 Bee Zone. However, it would most likely be a tight timer if the player doesn't own the [Spiked Bee](vicious-bee.md).
+* (Only during Beesmas Events) Using Chicken's Lid Art, Jelly Beacon, Honeyday Candles, and Honey Wreath (after completing [Nectar Bee](nectar-bee-npc.md)'s Beesmas quest) grants extra bees to help the player defeat the Crab.
+* The timer is very lenient, even for a player who just got to the 35 Bee Zone. However, it would most likely be a tight timer if the player doesn't own the [Spiked Bee](spiked-bee.md).
 * Having [Nectars](nectar.md) like Invigorating Nectar grants x1.01 - 1.1 Bee Attack and Motivating Nectar for +1% - 5% Bee Ability Rate.
 * If the crab is lagging, try moving opposite the crab to the other side of the field. If it is doing its Coconut Attack, then move to the corner of the field to avoid getting hit by one. However, sometimes the coconut may hit the corner of the field, so the player must keep moving around until they find an empty space in the field.
 * Standing half-side in the field and half-side out can cause the crab to go left and right constantly and can't attack. Be aware that any more into the field can cause it to start attacking and any less will cause it to run back to the cave (i.e. despawning).
-* The [Beesmas Cheer](ability-tokens.md) buff gives x2 Bee Movespeed, this benefits the player similarly to how [Sunflower Oil](oil.md) does.
+* The [Beesmas Cheer](ability-tokens.md) buff gives x2 Bee Movespeed, this benefits the player similarly to how [Sunflower Oil](sunflower-oil.md) does.
 
 ## Trivia
 
 * The Coconut Crab has the highest base level of any mob in the game, even surpassing [Cave Monsters](cave-monster.md), which are level 11.
-* The Coconut Crab has the third-highest base health out of all mobs, right behind the [Mondo Chick](mondo-chick.md) at 300,000 health, and the [Mossback Turtle](stump-snail.md) at 30 million health.
+* The Coconut Crab has the third-highest base health out of all mobs, right behind the [Mondo Chick](mondo-chick.md) at 300,000 health, and the [Mossback Turtle](mossback-turtle.md) at 30 million health.
 * The Coconut Crab is the only boss mob that spawns in a cave (not including the Mossback Turtle as it is considered a mini-boss).
 * The Coconut Crab is the only mob to deal enough damage instantly kill the player upon getting hit by its falling coconut or touching it. [Stick Bug](stick-bug.md) is the only one to rival this with its flailing sticks attack at higher levels.
 * The Coconut Crab is based on the real-life equivalent *["Birgus latro"](https://en.wikipedia.org/wiki/Coconut_Crab)*, more commonly known as the "Coconut Crab".
@@ -132,17 +132,17 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 * The Coconut Crab is the largest mob in the game. The only thing to rival this mob would be a high-level [Snowbear](snowbear.md).
 * The Coconut Crab is similar to the Mossback Turtle in the sense that it stops the player from easily grinding in their guarded fields without defeating the "guardian" of the said fields.
   * The Coconut Crab is also the only mob that is protecting a [shop](shops.md). Defeating the Coconut Crab will allow the player to gain access to the [Coconut Cave](coconut-cave.md) and will allow the player to farm in the Coconut Field with ease.
-* According to [Mrs. Petalita](spirit-bear.md), the Coconut Crab isn't native to the game. It's an invasive species, accidentally brought in when she imported coconuts from far away. It used to be very small, but with Mrs. Petalita's neglect to remove it, the Coconut Crab grew big and now defends the Coconut Field.
+* According to [Mrs. Petalita](mrs-petalita.md), the Coconut Crab isn't native to the game. It's an invasive species, accidentally brought in when she imported coconuts from far away. It used to be very small, but with Mrs. Petalita's neglect to remove it, the Coconut Crab grew big and now defends the Coconut Field.
 * The sound that plays when a coconut from the Coconut Crab's coconut attack can be found [here](https://www.roblox.com/library/3576239937/coconutthud).
 * Once the Coconut Crab has been defeated, standing on top of the Coconut Cave will not cause the player to teleport back to spawn. The teleportation is to prevent players from cheating by defeating the Crab on that platform, so it does not teleport the player if it has been defeated as that removes the purpose.
 * If looked closely, two tiny green spheres can be spotted right in front of the Coconut Crab. The purpose of those spheres is to collide with Coconut Crab's claws to stop them from extending.
-* This, cave monsters, [M0U23 Challenge](robo-bear-challenge.md) mobs and [ants](ants.md) are the only mobs that don't drop [Honey](honey.md) upon defeat.
+* This, cave monsters, [M0U23 Challenge](m0u23-challenge.md) mobs and [ants](ants.md) are the only mobs that don't drop [Honey](honey.md) upon defeat.
   * The Coconut Crab is the only one of these to drop item loot.
 * Around the Beesmas 2022 update, if the player had beaten their record of how fast they had defeated the crab, their record would not have been recorded and would revert to their former best time before the update. This was the same case as Mondo Chick's.
 * This, Mondo Chick and Puffshrooms are the only mobs that scatter their loot on the field when defeated instead of a ring, being in the form of rings if it is outside the field.
 * Onett once accidentally put Coconut Crab's HP to 20.
 * If you jump out of the coconut field but quickly get back in it, the coconut crab's HP bar will be reset, but not its timer.
-* If [Cyber Bee](digital-bee.md) stuns the Coconut Crab as it is dropping coconuts, it will immediately revert to the claw phase after the stun wears off.
+* If [Cyber Bee](cyber-bee.md) stuns the Coconut Crab as it is dropping coconuts, it will immediately revert to the claw phase after the stun wears off.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -161,7 +161,7 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 <tr>
 <th class="NavCategory">Mini-Bosses
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-vicious-bee.html">Rogue Spiked Bee</a> • <a href="wild-windy-bee.html">Wild Gale Bee</a> • <a href="stump-snail.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="rogue-spiked-bee.html">Rogue Spiked Bee</a> • <a href="wild-gale-bee.html">Wild Gale Bee</a> • <a href="mossback-turtle.html">Mossback Turtle</a> • <a href="chicks.html#Commando_Chick">Commando Chick</a> • <a href="snowbear.html">Snowbear</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Bosses
@@ -181,14 +181,14 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 <td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="robo-bear-challenge.html">M0U23 Challenge</a>
+<th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="mechsquito.html">Buzzkill</a> • <a href="cogmower.html">Cogbeetle</a> • <a href="cogturret.html">Bugapult</a> • <a href="mega-mechsquito.html">Mega Buzzkill</a> • <a href="golden-cogmower.html">Golden Cogbeetle</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="buzzkill.html">Buzzkill</a> • <a href="cogbeetle.html">Cogbeetle</a> • <a href="bugapult.html">Bugapult</a> • <a href="mega-buzzkill.html">Mega Buzzkill</a> • <a href="golden-cogbeetle.html">Golden Cogbeetle</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="robo-party-cake.html#Robo_Party">Robo Party</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="party-mechsquito.html">Party Buzzkill</a> • <a href="party-cogmower.html">Party Cogbeetle</a> • <a href="party-cogturret.html">Party Bugapult</a> • <a href="party-mega-mechsquito.html">Party Mega Buzzkill</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="party-buzzkill.html">Party Buzzkill</a> • <a href="party-cogbeetle.html">Party Cogbeetle</a> • <a href="party-bugapult.html">Party Bugapult</a> • <a href="party-mega-buzzkill.html">Party Mega Buzzkill</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Passive

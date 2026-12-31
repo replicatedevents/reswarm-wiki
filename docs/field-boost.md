@@ -13,8 +13,8 @@ Field boosts are obtained through the following methods:
 
 * Using the [Field Booster](field-booster.md), [Red Field Booster](red-field-booster.md), [Blue Field Booster](blue-field-booster.md),
 * Using the [Coconut Dispenser](coconut-dispenser.md) (only boosts the [Coconut Field](coconut-field.md)).
-* Using [Moon Dust](glitter.md).
-* Giving [Gift Boxes](present.md) to NPCs during the Beesmas 2018, 2020, 2021, 2022, 2024 and 2025 events.
+* Using [Moon Dust](moon-dust.md).
+* Giving [Gift Boxes](gift-box.md) to NPCs during the Beesmas 2018, 2020, 2021, 2022, 2024 and 2025 events.
 * Using [Field Dice](field-dice.md), [Smooth Dice](smooth-dice.md) or [Loaded Dice](loaded-dice.md).
 * Redeeming certain [codes](codes.md).
 
@@ -25,7 +25,7 @@ A field that has been boosted by a field booster or field dice gives off white s
 ## Trivia
 
 * Sometimes, the field glitches after the boost is gone and keeps sparkling. This is a purely visual bug, meaning that the boost is not active.
-* Field boosts used to stack up to x10, but after the 2019-04-05 update, it was nerfed to x5. After that, it was nerfed to x3 in the 2019-09-28 update, but it was buffed to x4 in the 2021-12-26 update to help compensate for the [Candy Beans](jelly-beans.md) nerf.
+* Field boosts used to stack up to x10, but after the 2019-04-05 update, it was nerfed to x5. After that, it was nerfed to x3 in the 2019-09-28 update, but it was buffed to x4 in the 2021-12-26 update to help compensate for the [Candy Beans](candy-beans.md) nerf.
   * If the player redeems certain codes that give a field boost that is x5 or more, it will only give the player a x4 boost.
 * The old icon for field boosts was simply an image of grass placed on a background with a color that corresponded to that of the boosted field.
 * The [Ant Field](ant-field.md) cannot be boosted using moon dust, field dice, or field boosters. Trying to boost the Ant Field will result in a message that says, "You can't boost a challenge field."

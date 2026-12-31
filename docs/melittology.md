@@ -7,7 +7,7 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 
 ![Melittology](img/Melittology.png){ align=right width=150 }
 
-**Melittology** is Re://:Swarm's research tree. It unlocks at [Rebirth 10](rebirths.md) and lets you spend [Research Points](research-points.md) on permanent upgrades, ending with the [Nectar Hammer](honey-hammer.md) and upgrades for [The Supreme Saturator](the-supreme-saturator.md).
+**Melittology** is Re://:Swarm's research tree. It unlocks at [Rebirth 10](rebirths.md) and lets you spend [Research Points](research-points.md) on permanent upgrades, ending with the [Nectar Hammer](nectar-hammer.md) and upgrades for [The Supreme Saturator](the-supreme-saturator.md).
 
 ## How it works
 
@@ -15,7 +15,7 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 * **Opening it:** use the **Melittology Tree** tile in your Boosts bar, or the [Melittology Machine](melittology-machine.md) on the mountain top.
 * **Paths:** you pick **one Color path** (Red, Blue or White) and **one Discipline path** (Bees, Tools or Abilities). Each path has 10 nodes in a line, and each node needs the one before it.
 * **Costs:** tiers 1 to 9 cost **1** Research Point each and the tier 10 finale costs **5**, so a full path costs **14**.
-* **Capstone:** once both of your paths are finished, the capstone costs **10** Research Points and gives you the [Nectar Hammer](honey-hammer.md). The whole base tree costs 38.
+* **Capstone:** once both of your paths are finished, the capstone costs **10** Research Points and gives you the [Nectar Hammer](nectar-hammer.md). The whole base tree costs 38.
 * **Supreme paths:** after the capstone, three Supreme paths upgrade [The Supreme Saturator](the-supreme-saturator.md).
 * **Respec:** free. You can reset your Color path, your Discipline path, both, or only your Supreme paths. Resetting a base path also removes the capstone, everything after it and the Nectar Hammer. A Supreme-only reset keeps the capstone.
 * **Rebirths** don't reset the tree.
@@ -140,7 +140,7 @@ tags: ["Gameplay", "Mechanics", "Melittology", "Re://:Swarm"]
 
 ![Nectar Hammer](img/Honey_Hammer.png){ align=right width=60 }
 
-**A Beginning to a end.** costs **10** Research Points and needs both of your paths fully researched. *"Master both active paths to unlock the Nectar Hammer, the ultimate collector."* It adds the [Nectar Hammer](honey-hammer.md) to your collectors. If the capstone is reset, the Nectar Hammer is taken away again.
+**A Beginning to a end.** costs **10** Research Points and needs both of your paths fully researched. *"Master both active paths to unlock the Nectar Hammer, the ultimate collector."* It adds the [Nectar Hammer](nectar-hammer.md) to your collectors. If the capstone is reset, the Nectar Hammer is taken away again.
 
 ## Supreme paths
 
@@ -197,5 +197,5 @@ These open after the capstone and only work through [The Supreme Saturator](the-
 * [Melittology Research](melittology-research.md)
 * [Melittology Machine](melittology-machine.md)
 * [Melittology Quests](melittology-quest-giver.md)
-* [Nectar Hammer](honey-hammer.md)
+* [Nectar Hammer](nectar-hammer.md)
 * [The Supreme Saturator](the-supreme-saturator.md)

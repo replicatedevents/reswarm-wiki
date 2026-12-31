@@ -14,9 +14,9 @@ tags: ["Mechanics"]
 ## Ways to Obtain
 
 * Donating certain stickers to the sticker stack can grant field capacity.
-* Red Field Capacity can be obtained from [Crimson Captain Bee's](riley-bee.md) blessed hive bonus, the [Battle Fiend Helm](demon-mask.md) and [Blaze Star](passive-abilities.md#Scorching_Star).
-* Blue Field Capacity can be obtained from [Cobalt Captain Bee's](bucko-bee.md) blessed hive bonus and [Foam Swell](buffs-debuffs.md#From_Passives) (Foam Swell can only be obtained if the player has [Foam Star](passive-abilities.md) passive on [Supreme Star Amulet](star-amulet.md)).
-* White Field Capacity can be obtained from [Drowsy Bee's](exhausted-bee.md) blessed hive bonus, the [Jelly Royal Helm](gummy-mask.md) and [Jelly Star](passive-abilities.md#Gummy_Star).
+* Red Field Capacity can be obtained from [Crimson Captain Bee's](crimson-captain-bee.md) blessed hive bonus, the [Battle Fiend Helm](battle-fiend-helm.md) and [Blaze Star](passive-abilities.md#Scorching_Star).
+* Blue Field Capacity can be obtained from [Cobalt Captain Bee's](cobalt-captain-bee.md) blessed hive bonus and [Foam Swell](buffs-debuffs.md#From_Passives) (Foam Swell can only be obtained if the player has [Foam Star](passive-abilities.md) passive on [Supreme Star Amulet](star-amulet.md)).
+* White Field Capacity can be obtained from [Drowsy Bee's](drowsy-bee.md) blessed hive bonus, the [Jelly Royal Helm](jelly-royal-helm.md) and [Jelly Star](passive-abilities.md#Gummy_Star).
 * Coconut Field Capacity can be obtained from the Coconut Delight Canister (x1.25).
 * Redeeming certain valid [codes](codes.md):
   * ThreeBeeVee (gives [Mountain Top Field](mountain-top-field.md) Code Buff, granting +100% Mountain Top Field Capacity).
@@ -38,6 +38,6 @@ Capacity multiplier in the field = \((x-1)\times \frac{y}{100}+1\)
 ## Trivia
 
 * The [Spider Field](spider-field.md) is the only field where the player is guaranteed to get 100% of a colored capacity bonus, specifically white field capacity.
-  * This is achievable with Drowsy Bee's blessed hive bonus, by using the [Jelly Royal Helm](gummy-mask.md), activating Jelly Star, the Warm Scarf's hive bonus, or the Snow Tiara's hive bonus.
+  * This is achievable with Drowsy Bee's blessed hive bonus, by using the [Jelly Royal Helm](jelly-royal-helm.md), activating Jelly Star, the Warm Scarf's hive bonus, or the Snow Tiara's hive bonus.
   * The only opposite version of this is in the [Mountain Top Field](mountain-top-field.md); it generates no white flowers and therefore doesn't give white field capacity.
   * It is also possible to get 100% of a colored capacity bonus on any other field if they generate entirely with one color of flowers, but the odds of a field generating like that is mathematically impossible.

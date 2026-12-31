@@ -43,7 +43,7 @@ The player can increase their Honey Per Pollen from the following sources.
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td><a href="gummy-bee.html">Jelly Bee's</a> <a href="gifted-bee.html">Blessed Hive Bonus</a>
+<td><a href="jelly-bee.html">Jelly Bee's</a> <a href="blessed-bee.html">Blessed Hive Bonus</a>
 </td>
 <td>+5%
 </td>

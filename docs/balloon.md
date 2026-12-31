@@ -5,7 +5,7 @@ tags: ["Mechanics", "Items", "Inventory", "Consumables", "Balloons"]
 
 # Balloon
 
-**Balloons** are items that hold [pollen](pollen.md) for players and bring it back to the [hive](hive.md) to convert into [honey](honey.md) later. There are 6 types of balloons: pink, red, white, black, blue and gold. [Pink](pink-balloon.md), [red](red-balloon.md), [white](white-balloon.md), and [black](black-balloon.md) balloons are summoned with [items](items.md). Blue and gold balloons are summoned by [Jester Bee](buoyant-bee.md)'s abilities. The balloons return to the hive after reaching full capacity or after reaching their time limit. Capacity and time limit depends on the balloon type.
+**Balloons** are items that hold [pollen](pollen.md) for players and bring it back to the [hive](hive.md) to convert into [honey](honey.md) later. There are 6 types of balloons: pink, red, white, black, blue and gold. [Pink](pink-balloon.md), [red](red-balloon.md), [white](white-balloon.md), and [black](black-balloon.md) balloons are summoned with [items](items.md). Blue and gold balloons are summoned by [Jester Bee](jester-bee.md)'s abilities. The balloons return to the hive after reaching full capacity or after reaching their time limit. Capacity and time limit depends on the balloon type.
 
 ## In Fields
 
@@ -15,7 +15,7 @@ The pollen in balloons can also be increased by Jester Bee's [Pump Up](ability-t
 
 Standing underneath any player's balloon grants a stack of the [Balloon Aura](buffs-debuffs.md#From_Ability_Tokens) buff. Each balloon the player is in radius of gives 1 stack of the buff, capping at x10 Balloon Aura. Each stack gives x1.02 pollen and +2% honey from tokens, capping at x1.2 pollen and +20% honey from tokens.
 
-Blessed [Frogs](ability-tokens.md#Summon_Frog) from [Blessed](gifted-bee.md) [Polliwog Bee](tadpole-bee.md), the [Bubble Breaker](tide-popper.md)'s waves and [Gale Bee](windy-bee.md)'s [Whirlwind](ability-tokens.md#Tornado) can also convert some pollen in the player's balloon into honey tokens. If the balloon is returning to the hive, it can still be converted from, and will drop its tokens around its last location on the field.
+Blessed [Frogs](ability-tokens.md#Summon_Frog) from [Blessed](blessed-bee.md) [Polliwog Bee](polliwog-bee.md), the [Bubble Breaker](bubble-breaker.md)'s waves and [Gale Bee](gale-bee.md)'s [Whirlwind](ability-tokens.md#Tornado) can also convert some pollen in the player's balloon into honey tokens. If the balloon is returning to the hive, it can still be converted from, and will drop its tokens around its last location on the field.
 
 When a [balloon bash](ability-tokens.md#Surprise_Party) activates, all balloons (regardless of color) will generate random ability tokens for a few seconds. These can be white and blue bloom tokens, buzz and blue blasts, marks, Swiftness, Token Magnet, and Crescendo tokens. The boost tokens spawned seem to be based off the primary color of the field.
 
@@ -125,9 +125,9 @@ Gold balloons are able to buff [bubbles](passive-abilities.md#Gathering_Bubbles)
 </td>
 <td>Drop from <a href="mobs.html">Mobs</a>
 </td>
-<td>Summoned by <a href="buoyant-bee.html">Jester Bee's</a> <a href="ability-tokens.html#Inflate_Balloons">Pump Up</a>
+<td>Summoned by <a href="jester-bee.html">Jester Bee's</a> <a href="ability-tokens.html#Inflate_Balloons">Pump Up</a>
 </td>
-<td>Summoned by <a href="gifted-bee.html">Blessed</a> Jester Bee's Pump Up or <a href="ability-tokens.html#Surprise_Party">Balloon Bash</a>
+<td>Summoned by <a href="blessed-bee.html">Blessed</a> Jester Bee's Pump Up or <a href="ability-tokens.html#Surprise_Party">Balloon Bash</a>
 </td></tr></tbody></table>
 
 ## Audio

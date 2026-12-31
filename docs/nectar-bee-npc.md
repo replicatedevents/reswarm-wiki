@@ -1,0 +1,298 @@
+---
+title: "Nectar Bee (NPC)"
+tags: ["NPC", "Quest Bees", "Quest Giver", "Bees"]
+---
+
+# Nectar Bee (NPC)
+
+![Nectar Bee (NPC)](img/Honey_Bee_(NPC).png){ align=right width=150 }
+
+*This page is for the quest-giving NPC. For the worker bee version, see [Nectar Bee](nectar-bee.md).*
+
+<table class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;">
+<tbody><tr>
+<td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Nectar Bee (NPC)</b>
+</td></tr>
+<tr>
+<td colspan="2"><center> <span typeof="mw:Error mw:File"></span></center>
+</td></tr>
+<tr>
+<td colspan="2" style="background-color:#684a12; text-align:center">Overview
+</td></tr>
+<tr>
+<td style="padding-left:5px;">Species
+</td>
+<td>Bee
+</td></tr>
+<tr>
+<td style="padding-left:5px;">Location
+</td>
+<td>Next to the Pine Tree Forest and to the right of the <a href="sticker-stack.html">Sticker Stack</a>
+<p>Next to the <a href="starter-bee-gate.html">Starter Bee Gate</a> ramp (formerly)
+</p>
+</td></tr>
+<tr>
+<td style="padding-left:5px;">Bee Prerequisites
+</td>
+<td>15 bees
+<table>
+</table>
+</td></tr></tbody></table>
+
+**Nectar Bee** is a [Quest Giver](quest-givers.md) and one of the three permanent Quest Bees, the others being [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) and [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md). Nectar Bee is located on the rock near the [Pine Tree Forest](pine-tree-forest.md). Added in the 2019-02-01 Update, its original purpose was to give players something to do while the next update was being worked on, but it has now become a Permanent Quest Giver.
+
+It doesn't require a [Translator](translator.md) to give quests, making it different from the other quest-giving bees.
+
+## General Quest - Nectar Bee's Honey Hunt
+
+Nectar Bee only gives one single, repeatable quest that solely revolve around collecting [Honey Tokens](ability-tokens.md#Honey_Gift).
+
+<table class="article-table mw-collapsible">
+<tbody><tr>
+<th>Requirements
+</th>
+<th>Rewards
+</th></tr>
+<tr>
+<td>
+<ul><li>Collect <span class="arithmatex">\(500\times n\)</span> Honey Tokens</li></ul>
+<p>(n being the quest's number)
+</p>
+</td>
+<td><span typeof="mw:Error mw:File"></span><span class="arithmatex">\(1,000\times n^{2}+10,000\)</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a>
+<p><img alt="Conversion Boost" height="35" src="img/Conversion_Boost.png" width="35"/> <a href="buffs-debuffs.html#From_NPCs">Conversion Boost</a> (30 minutes) <br/>
+Other items (see #Rewards)
+</p>
+</td></tr></tbody></table>
+
+### Rewards
+
+An extra reward is chosen based on this table:
+
+<table class="article-table mw-collapsible">
+<tbody><tr>
+<th>Item
+</th>
+<th>Chance
+</th></tr>
+<tr>
+<td><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>1 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Ticket</span></a>
+</td>
+<td>~24.39%
+</td></tr>
+<tr>
+<td><img alt="Sweet" height="25" src="img/Treat.png" width="25"/>10 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a>
+</td>
+<td>~24.39%
+</td></tr>
+<tr>
+<td><img alt="Royal Serum" height="25" src="img/Royal_Jelly.png" width="25"/>1 <a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serum</span></a>
+</td>
+<td>~24.39%
+</td></tr>
+<tr>
+<td><img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>5 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a>
+</td>
+<td>~24.39%
+</td></tr>
+<tr>
+<td><img alt="Wonder Bean" height="25" src="img/Magic_Bean.png" width="25"/>1 <a href="wonder-bean.html"><span class="color-template color-template-magic-bean color-template-background-clip">Wonder Bean</span></a>
+</td>
+<td>~2.439%
+</td></tr></tbody></table>
+
+For every 10th quest completed between the 10th and 100th quest, 1 [Blessed Serum](royal-serum.md#Star_Jelly) is rewarded instead.
+
+## Dialogue
+
+<table class="article-table mw-collapsible mw-collapsed">
+<tbody><tr>
+<th>Dialogue
+</th></tr>
+<tr>
+<td>
+<p><i>- Accepting -</i><br/>
+BuzzzUh zz zz.. buzz buzz! (Nectar Bee stares deeply into your eyes) (It's trying to tell you something) (If you complete its quests, it'll boost your conversion rate for a while!) Bzz bzz buzz bz!!! (It smiles in agreement, it can sense that you understand)
+</p><p><i>- During -</i><br/>
+BuzzzZZZzz zzz zz z z z z z z z z (You can see the rabid desire for Honey Tokens in its eyes) (It's contagious - you want those Honey Tokens too!)
+</p><p><i>- Completion -</i><br/>
+Buzz zz buzz zz buzz zz BUZZZZZZZZ!! (Nectar Bee will now bless you with 30 minutes of x2 Conversion Rate)
+</p>
+</td></tr></tbody></table>
+
+## Beesmas Quest - Nectar Bee's Honey Wreath?
+
+### 2025
+
+You need to be equipping the [Nectar Visor](nectar-visor.md) and have completed [Honey Bear](honey-bear.md)'s Honey Wreath quest to receive this quest.
+
+<table class="article-table mw-collapsible mw-collapsed">
+<tbody><tr>
+<th>Requirements
+</th>
+<th>Rewards
+</th></tr>
+<tr>
+<td>
+<ul><li>Collect 99,999,999 <a href="honey.html">Honey</a> from <a href="bloom.html">Bloom</a> Petals.</li>
+<li>Complete 99,999 Honey Conversion Links</li>
+<li>Collect 99,999 Honey Tokens.</li>
+<li>Collect 9,999 Tokens from <a href="honeystorm.html">Honeystorms</a>.</li>
+<li>Collect 999 Honey Tokens in the <a href="hub-field.html">Hub Field</a>.</li>
+<li>Collect 999 Honey Tokens in the <a href="sunflower-field.html">Sunflower Field</a>.</li>
+<li>Collect 999 <a href="ability-tokens.html#Honey_Gift">Honey Stash</a> Tokens.</li>
+<li>Collect 99 Tokens from the <a href="honey-wreath.html">Honey Wreath</a>.</li>
+<li>Catch 99 Merigold Bloom Petals.</li></ul>
+</td>
+<td><img alt="Honey" height="25" src="img/Honey.png" width="25"/>9,999,999,999 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
+<p><img alt="Ticket" height="25" src="img/Ticket.png" width="25"/>99 <a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
+<img alt="Sweet" height="25" src="img/Treat.png" width="25"/>999,999 <a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a><br/>
+<img alt="Bloom Shaker" height="25" src="img/Bloom_Shaker.png" width="25"/>9 <a href="bloom-shaker.html"><span class="color-template color-template-bloom-shaker color-template-background-clip">Bloom Shakers</span></a><br/>
+<img alt="Catalyst" height="25" src="img/Enzymes.png" width="25"/>9 <a href="catalyst.html"><span class="color-template color-template-enzymes color-template-background-clip">Catalyst</span></a><br/>
+<img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>9 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
+<img alt="Pudding Bee" height="25" src="img/Marshmallow_Bee.png" width="25"/>9 <a href="pudding-bee.html"><span class="color-template color-template-marshmallow-bee color-template-background-clip">Pudding Bees</span></a><br/>
+<img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>9 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
+<img alt="Pink Shades" height="25" src="img/Pink_Shades.png" width="25"/>1 <a href="pink-shades.html"><span class="color-template color-template-pink-shades color-template-background-clip">Pink Shades</span></a><br/>
+<span typeof="mw:Error mw:File"></span> Conversion Boost (2 hours)<br/>
+Summons a <a href="honeystorm.html">Honeystorm</a><br/>
+An upgrade to the <a href="honey-wreath.html">Honey Wreath</a>
+</p>
+</td></tr></tbody></table>
+
+<table class="article-table mw-collapsible mw-collapsed">
+<tbody><tr>
+<th>Dialogue
+</th></tr>
+<tr>
+<td>
+<p>Bzzzz... BUZZ BZZZZ! Buzzz zz ZZ? (Nectar Bee sounds concerned) Buzz bzzz? Bzz bzz? BZ BZZ?  (It's staring longingly towards the Honey Wreath) (Its buzz sounds woefully disappointed) Buzz bzz zuh... zz... ZUHZZ BUZZUH!
+</p><p><i>-During-</i>
+</p><p>N/A
+</p><p><i>-Completion-</i>
+</p><p>Bzz zzuh zuh! (Nectar Bee smiles towards the Honey Wreath) (Its smile grows more and more grotesquely wide) BUZZZUH!! (Pure satisfaction can be felt in the bee's gaze) Bzzz zzz buzz zuh. Zuh zuzh zhhzhh zzz zuh zuh. Buzz buzz zuh. Zzzz ZZZZ bzz. (You aren't sure what the bee is trying to say) (But somehow you can sense that the Honey Wreath will now grant x2 honey) (And that it'll summon a Lvl 20 Nectar Bee with each use... maybe) Buzz buzz!
+</p>
+</td></tr></tbody></table>
+
+### Quest Dialogue
+
+<table class="article-table mw-collapsible mw-collapsed">
+<tbody><tr>
+<th>Dialogue
+</th></tr>
+<tr>
+<td>Bzzzz... BUZZ BZZZZ! Buzzz zz ZZ?<br/>
+<p>(Nectar Bee Sounds concerned)<br/>
+{Player's camera is looking at Honey Wreath} Buzz bzzz? Bzz bzz BZ BZZ?<br/>
+(It's staring longingly towards the Honey Wreath)<br/>
+Its buzz sounds woefully disappointed)<br/>
+Buzz bzz zuh... zz...<br/>
+ZUHZZ BUZZUH
+</p><p><i>-During-</i>
+</p><p>N/A
+</p><p><i>-Completion-</i>
+</p><p>Bzz zzuh zuh!<br/>
+{Player's camera is looking at Honey Wreath} (Nectar Bee Smiles towards the Honey Wreath)<br/>
+(Its smile grows more and more protesquely wide)<br/>
+{Gifted Honey Bee's face appears in the middle of Honey Wreath} BUZZZUH!!<br/>
+(Pure satisfaction can be felt in the bee's gaze)<br/>
+Bzzz zzz buzz zuh. Zuh zuzh zhhzhh zzz zuh zuh.<br/>
+{Player's camera returns to Honey Bee} Buzz buzz zuh. Zzzz ZZZZ bzz.<br/>
+(You aren't sure what the bee is trying to say)<br/>
+(But somehow you can sense that the Honey Wreath will now grant x2 honey)<br/>
+(Ant that it'll summon a Lvl 20 Nectar Bee with each use... maybe)<br/>
+Buzz buzz!
+</p>
+</td></tr></tbody></table>
+
+### Quest Dialogue
+
+<table class="article-table mw-collapsible mw-collapsed">
+<tbody><tr>
+<th>Dialogue
+</th></tr>
+<tr>
+<td>Bzzzz... BUZZ BZZZZ! Buzzz zz ZZ? (Nectar Bee sounds concerned) Buzz bzzz? Bzz bzz? BZ BZZ? (It's staring longingly towards the Honey Wreath) (Its buzz sounds woefully disappointed) Buzz bzz zuh... zz... ZUHZZ BUZZUH!
+<p><i>-During-</i>
+</p><p>N/A
+</p><p><i>-Completion-</i>
+</p><p>Bzz zzuh zuh! (Honey bee smile towards the Honey Wreath) (Its smile grows more and more grotesquely wide) BUZZZUH!! (Pure satisfaction can be felt in the bee's gaze) Bzzz zzz buzz zuh. Zuh zuzh zhhzhh zzz zuh zuh. Buzz buzz zuh. Zzzz ZZZZ bzz. (You aren't  sure what the bee is trying to say )(But somehow you can sense that the Honey Wreath will now grant 50% more honey) (And that it'll summon a Lvl 20 Nectar Bee with each use... maybe) Buzz buzz! 
+</p>
+</td></tr></tbody></table>
+
+### Quest Dialogue
+
+<table class="article-table mw-collapsible mw-collapsed">
+<tbody><tr>
+<th>Dialogue
+</th></tr>
+<tr>
+<td>Bzzzz... BUZZ BZZZZ! Buzzz zz ZZ? (Nectar Bee sounds concerned) Buzz bzzz? Bzz bzz? BZ BZZ? (It's staring longingly towards the Honey Wreath) (Its buzz sounds woefully disappointed) Buzz bzz zuh... zz... ZUHZZ BUZZUH!
+<p><i>-During-</i>
+</p><p>N/A
+</p><p><i>-Completion-</i>
+</p><p>Bzz zzuh zuh! (Nectar Bee smiles towards the wreath) (It’s smile grows more and more grotesquely wide) BUZZUH!! (Pure satisfaction can be felt in the bee’s gaze) Bzzz zzz buzz zuh. Zuh zuzh zhhzhh zzz zuh zuh. Buzz buzz zuh. Zzzz ZZZZ bzz. (You aren’t sure what the bee is trying to say) (But somehow you can sense that the Honey Wreath will now grant 50% more honey) (And that it’ll summon a Lvl 20 Nectar Bee with each use... maybe)
+</p>
+</td></tr></tbody></table>
+
+## Tips
+
+* Fighting [Stick Bug](stick-bug.md) and [Stick Nymphs](stick-nymph.md) and/or the [Mondo Chick](mondo-chick.md) are very effective for completing its quests, as they spawn many honey tokens. Defeating normal [mobs](mobs.md) for their token rewards can also help with Nectar Bee's quests.
+* Defeating many [Wild Gale Bees](wild-gale-bee.md) is another way of completing this quest faster.
+* Farming [sprouts](sprout.md) is a viable way, as they spawn many honey tokens.
+* [Honey Spill](passive-abilities.md#Coin_Scatter) is also an effective way of collecting honey tokens quickly.
+  * Honey Spill can be easily triggered by having multiple [Grumpy Bees](grumpy-bee.md), [Nectar Bees](nectar-bee.md), [Timber Bees](timber-bee.md) and [Prism Bees](prism-bee.md).
+  * Use Honey Spill on fields where there aren't many decorations blocking them, such as the [Mountain Top Field](mountain-top-field.md).
+* Catching [coconuts](coconut.md) and [meteors](mythic-meteor-shower.md) produces many honey tokens.
+  * Summoning a [honeystorm](honeystorm.md) is also an option.
+* Lower level [fields](fields.md) such as the [Sunflower Field](sunflower-field.md) spawn more honey tokens than higher-level fields such as the Mountain Top Field.
+* Have bees that can spawn [honey stash](ability-tokens.md#Honey_Gift) tokens in your hive in order to complete the quests faster.
+* Using the [Jelly Star](passive-abilities.md#Gummy_Star) passive would be effective as it spawns many honey tokens.
+* When the quest is finished, claim it **ONLY** when you're about to boost due to its 2x conversion.
+
+## Trivia
+
+* This is the third bee-based NPC in the game. It is also first bee-based NPC that isn't in its blessed form, the second being the Cyber Bee NPC.
+* Nectar Bee is the only Bee Quest giver that you don't need a translator to talk to.
+* Nectar Bee, [Professor Buck](professor-buck.md), and [Chef Penny](chef-penny.md) are the only quest givers to give a buff as a reward for finishing a quest.
+* Nectar Bee, along with [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), [Chicken](chicken.md), [Stick Bug](stick-bug.md), and [Silly Bee](silly-bee.md) are the only non-bear quest givers.
+* In the Egg Hunt 2019 update, there was a Plastic Egg token hidden behind it.
+  * It has been replaced by a ticket token granting 3 [Tickets](ticket.md).
+  * Nectar Bee was one of the three quest givers that did not give an Egg Hunt quest, the others being Chicken and [Mrs. Petalita](mrs-petalita.md).
+* Nectar Bee is the only NPC whose Beesmas quest affected another NPC's machine (Honey Bear's Honey Wreath).
+* Nectar Bee along with Mrs. Petalita are the only quest givers that can summon a [Honeystorm](honeystorm.md).
+  * According to [Santa Claws](santa-claws.md), [Silly Bee](silly-bee.md) can also summon honeystorms.[1]
+* Nectar Bee is one of 3 NPCs who have moved place, the others being [Silly Bee](silly-bee.md) and [Jelly Ant Queen](jelly-ant-queen.md).
+* Nectar Bee's quests are the only repeatable quests which don't contain the NPCs name followed by a colon (:).
+* During Beemas 2021, there was an error with Nectar Bee’s ornament that made the Bag of Honey ornament and buffs are not visible to the player. This bug has been fixed and all players who gave Nectar Bee a present before 2022-01-06 were refunded.
+* Nectar Bee is one of the 2 NPCs (the other being Professor Buck) that require you to join the [Bee Swarm Simulator Club](https://www.roblox.com/groups/3982592/Bee-Swarm-Simulator-Club#!/about) in order to access the Club Dispensers and complete their quests. Its Beesmas quests require you to use the Honey Dispenser.
+* It used to be located next to the ramp leading to the [Starter Bee Gate](starter-bee-gate.md), but it was moved behind the biggest tree in the Pine Tree Forest in the 2020-06-06 Update.
+  * It was possible to start the quest before the 2020-06-06 Update, and not have 15 bees when it moved, making the quest incompletable until you got 15 bees.
+* Nectar Bee is the only Bee NPC who doesn't have a specific HQ since Blessed Cobalt Captain and Blessed Crimson Captain represent the Blue and Red HQ respectively and there is currently no Colorless HQ.
+
+## References
+
+1. ↑ [Honeystorm](honeystorm.md)
+
+<table class="mw-collapsible NavTable">
+<tbody><tr>
+<th class="NavTitle" colspan="3">Quest Givers
+</th></tr>
+<tr>
+<th class="NavCategory">Permanent Bears
+</th>
+<td class="NavLinks NavLinksBasicOdd"><img alt="Honey Bear" height="35" src="img/Black_Bear.png" width="44"/> <b><a href="honey-bear.html">Honey Bear</a></b> • <img alt="Miss Buttercup" height="35" src="img/bears/Mother_Bear.png" width="44"/> <b><a href="miss-buttercup.html">Miss Buttercup</a></b> • <img alt="Ted" height="35" src="img/bears/Brown_Bear.png" width="44"/> <b><a href="ted.html">Ted</a></b> • <img alt="Bambo" height="35" src="img/Panda_Bear.png" width="44"/> <b><a href="bambo.html">Bambo</a></b> • <img alt="Professor Buck" height="35" src="img/bears/Science_Bear.png" width="44"/> <b><a href="professor-buck.html">Professor Buck</a></b>
+<p><img alt="Madame Velvet" height="35" src="img/Dapper_Bear.png" width="35"/> <b><a href="madame-velvet.html">Madame Velvet</a></b> • <img alt="Chef Penny" height="35" src="img/bears/Polar_Bear.png" width="44"/> <b><a href="chef-penny.html">Chef Penny</a></b> • <img alt="M0U23" height="35" src="img/bears/Robo_Bear.png" width="44"/> <b><a href="m0u23.html">M0U23</a></b> •<img alt="Mrs. Petalita" height="35" src="img/bears/Spirit_Bear.png" width="44"/> <b><a href="mrs-petalita.html">Mrs. Petalita</a></b>
+</p>
+</td></tr>
+<tr>
+<th class="NavCategory">Traveling Bears
+</th>
+<td class="NavLinks NavLinksBasicEven"><img alt="Leon" height="35" src="img/bears/Sun_Bear.png" width="44"/> <b><a href="leon.html">Leon</a></b> • <img alt="Jelly Ant Queen" height="35" src="img/bears/Gummy_Bear.png" width="44"/> <b><a href="jelly-ant-queen.html">Jelly Ant Queen</a></b> • <img alt="Santa Claws" height="35" src="img/bears/Bee_Bear.png" width="44"/> <b><a href="santa-claws.html">Santa Claws</a></b>
+</td></tr>
+<tr>
+<th class="NavCategory">Other
+</th>
+<td class="NavLinks NavLinksBasicOdd"><img alt="Blessed Cobalt Captain Bee" height="35" src="img/Gifted_Bucko_Bee.png" width="35"/> <b><a href="blessed-cobalt-captain-bee.html">Blessed Cobalt Captain Bee</a></b> • <img alt="Blessed Crimson Captain Bee" height="35" src="img/Gifted_Riley_Bee.png" width="35"/> <b><a href="blessed-crimson-captain-bee.html">Blessed Crimson Captain Bee</a></b> • <span typeof="mw:Error mw:File"></span> <b><strong class="mw-selflink selflink">Nectar Bee</strong></b>
+<p><span typeof="mw:File"><a href="chicken.html"><img alt="Apiarist's Veil" data-image-key="Beekeeper%27s_Mask.png" data-image-name="Beekeeper's Mask.png" data-relevant="1" height="35" src="img/Beekeeper's_Mask.png" width="35"/></a></span> <b><a href="chicken.html">Chicken</a></b> • <img alt="Silly Bee" height="35" src="img/Bubble_Bee_Man.png" width="35"/> <b><a href="silly-bee.html">Silly Bee</a></b>
+</p>
+</td></tr></tbody></table>

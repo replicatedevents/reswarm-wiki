@@ -12,7 +12,7 @@ All 50 probability pages, grouped by item type.
 
 <div class="wiki-cards">
 <a class="wiki-card" href="ant-amulet-probability.html"><img src="img/Ant_Amulet.png" alt="" loading="lazy"><span>Ant Amulet</span></a>
-<a class="wiki-card" href="cog-amulet-probability.html"><img src="img/Cog_Amulet.png" alt="" loading="lazy"><span>Gear Amulet</span></a>
+<a class="wiki-card" href="gear-amulet-probability.html"><img src="img/Cog_Amulet.png" alt="" loading="lazy"><span>Gear Amulet</span></a>
 <a class="wiki-card" href="king-beetle-amulet-probability.html"><img src="img/King_Beetle_Amulet.png" alt="" loading="lazy"><span>King Beetle Amulet</span></a>
 <a class="wiki-card" href="moon-amulet-probability.html"><img src="img/Moon_Amulet.png" alt="" loading="lazy"><span>Moon Amulet</span></a>
 <a class="wiki-card" href="shell-amulet-probability.html"><img src="img/Shell_Amulet.png" alt="" loading="lazy"><span>Shell Amulet</span></a>

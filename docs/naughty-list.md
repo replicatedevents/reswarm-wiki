@@ -7,7 +7,7 @@ tags: ["Beesmas", "Locations", "Machines", "Summoner", "Beesmas Decorations"]
 
 ![Naughty List](img/places/Naughty_List.png){ .wiki-photo }
 
-The **Naughty List** is a recurring Beesmas machine that is unlocked after completing [Silly Bee](bubble-bee-man.md)'s Beesmas quest.
+The **Naughty List** is a recurring Beesmas machine that is unlocked after completing [Silly Bee](silly-bee.md)'s Beesmas quest.
 
 It is located on top of the [30 Bee Gate](bear-gate.md), between [Night Memory Match](memory-match.md) and Silly Bee. When used, a voiceline of presumably Silly Bee saying "*Naughty Naughty Naughty"* will play server wide, and a lump of coal will fall onto each player in the server, which deals lethal damage if the player does not move out of the way. The falling coal is similar to [Coconut Crab](coconut-crab.md)'s *Coconut Attack*. If a player is killed by the falling coal, the player receives a [Lump Of Coal](lump-of-coal.md) [Beequip](beequip.md) and the [Beesmas Repentance buff](buffs-debuffs.md#Buffs) for 2 hours. Players can use the Naughty List every 8 hours.
 
@@ -15,7 +15,7 @@ If a player attempts to use it without completing Silly Bee's quest, the pop up 
 
 ## Trivia
 
-* The [Honey Wreath](honey-wreath.md) and [Chicken's Lid Art](onett-s-lid-art.md) are the only Beesmas decorations to have voices play upon activation.
+* The [Honey Wreath](honey-wreath.md) and [Chicken's Lid Art](chicken-s-lid-art.md) are the only Beesmas decorations to have voices play upon activation.
   * It is also the only Beesmas decoration to play an audio that contains words.
 * If a player stands on a mob while the coal was falling, it can kill the player and deal 100 damage to the [mob](mobs.md).
 * The names that the player could see that are stated are: Aardvark Joe, Apple BEe *[sic]*, and Applebee's Cofounder 1.

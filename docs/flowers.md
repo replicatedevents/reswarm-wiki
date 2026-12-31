@@ -95,5 +95,5 @@ Sometimes, a flower patch might emit green [leaves](leaves.md). Collecting polle
 * Ant Field flowers hold 50 pollen, plus 10 pollen per tier (up to 90 pollen).
 * Before the 2020-04-06 update, the flower designs were different, and the sizes were only small, double, and large.
 * If the player looks at a field from a nearly flat angle, the flowers will appear to turn to their corresponding colors.
-* [Fluffy Bee's](fuzzy-bee.md) abilities and [passive ability](passive-abilities.md#Fuzzy_Coat), the [Crystal Siphon](passive-abilities.md#Diamond_Drain) passive, the [Wander Star](passive-abilities.md#Guiding_Star) passive, and a bee with the [Poinsettia](poinsettia.md) or [Lei](lei.md) Beequip are the only ways to pollinate flowers.
-* Blue flowers are stated by [Honey Bear](black-bear.md) to taste minty, with red flowers tasting spicy, and white flowers tasting neutral.
+* [Fluffy Bee's](fluffy-bee.md) abilities and [passive ability](passive-abilities.md#Fuzzy_Coat), the [Crystal Siphon](passive-abilities.md#Diamond_Drain) passive, the [Wander Star](passive-abilities.md#Guiding_Star) passive, and a bee with the [Poinsettia](poinsettia.md) or [Lei](lei.md) Beequip are the only ways to pollinate flowers.
+* Blue flowers are stated by [Honey Bear](honey-bear.md) to taste minty, with red flowers tasting spicy, and white flowers tasting neutral.

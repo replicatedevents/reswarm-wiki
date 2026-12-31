@@ -11,7 +11,7 @@ tags: ["Machines", "Locations", "Beesmas", "Beesmas Decorations"]
 <h2 class="pi-item pi-header pi-secondary-font pi-item-spacing pi-secondary-background">Information</h2>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="usage">
 <h3 class="pi-data-label pi-secondary-font">Usage</h3>
-<div class="pi-data-value pi-font">Obtaining <a href="bond.html">bond</a>, <img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>, and various <a href="treats.html">sweets</a></div>
+<div class="pi-data-value pi-font">Obtaining <a href="bond.html">bond</a>, <img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="sourberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a>, and various <a href="sweets.html">sweets</a></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="requirement">
 <h3 class="pi-data-label pi-secondary-font">Requirement(s)</h3>
@@ -23,14 +23,14 @@ tags: ["Machines", "Locations", "Beesmas", "Beesmas Decorations"]
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
-<div class="pi-data-value pi-font">Behind <a href="polar-bear.html">Chef Penny</a></div>
+<div class="pi-data-value pi-font">Behind <a href="chef-penny.html">Chef Penny</a></div>
 </div>
 </section>
 </aside>
 
-The **Beesmas Feast** is a Beesmas-exclusive machine which can be unlocked after completing [Chef Penny](polar-bear.md)'s Beesmas [quest](quests.md).
+The **Beesmas Feast** is a Beesmas-exclusive machine which can be unlocked after completing [Chef Penny](chef-penny.md)'s Beesmas [quest](quests.md).
 
-It can be used every 90 minutes. When used, it grants the player [bond](bond.md) for all of their [bees](bees.md) and a variety of [sweets](treats.md). It is positioned behind Chef Penny. The amount of bond and rewards are affected by the amount of [Polar Power](buffs-debuffs.md#From_NPCs) the player currently has.
+It can be used every 90 minutes. When used, it grants the player [bond](bond.md) for all of their [bees](bees.md) and a variety of [sweets](sweets.md). It is positioned behind Chef Penny. The amount of bond and rewards are affected by the amount of [Polar Power](buffs-debuffs.md#From_NPCs) the player currently has.
 
 Upon digging into the feast, two notifications appear:  
 🍴 Serving up some Beesmas Dinner 🍴  
@@ -53,12 +53,12 @@ If a player walks onto the platform without completing his quest, it displays th
 <td><span class="arithmatex">\(100+\left\lfloor {\frac {{\text{PolarPower}}^{1.5}}{10}}\right\rfloor \cdot 10\)</span>
 </td></tr>
 <tr>
-<td><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="treat.html"><span class="color-template color-template-treat">Sweets</span></a> (total)
+<td><img alt="Sweet" height="35" src="img/Treat.png" width="35"/><a href="sweet.html"><span class="color-template color-template-treat">Sweets</span></a> (total)
 </td>
 <td><span class="arithmatex">\(2\cdot \left\lfloor {\frac {25+\left\lfloor {\text{PolarPower}}^{1.5}+0.5\right\rfloor }{2}}+0.5\right\rfloor\)</span>
 </td></tr>
 <tr>
-<td><img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="bitterberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a> (total)
+<td><img alt="Sourberry" height="35" src="img/Bitterberry.png" width="35"/><a href="sourberry.html"><span class="color-template color-template-bitterberry color-template-background-clip">Sourberries</span></a> (total)
 </td>
 <td><span class="arithmatex">\(2\cdot \left\lfloor {\frac {10+\left\lfloor {\text{PolarPower}}^{0.4}+0.5\right\rfloor }{2}}+0.5\right\rfloor\)</span>
 </td></tr>

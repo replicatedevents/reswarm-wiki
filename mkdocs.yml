@@ -21,6 +21,258 @@ theme:
 plugins:
   - search
   - tags
+  - redirects:
+      redirect_maps:
+        ability-atomic-treat.md: ability-mutation-sweet.md
+        all-time-top-brown-bear-helpers.md: all-time-top-ted-helpers.md
+        all-time-top-bucko-bee-helpers.md: all-time-top-cobalt-captain-bee-helpers.md
+        all-time-top-gummy-soldiers.md: all-time-top-jelly-soldiers.md
+        all-time-top-honey-bee-helpers.md: all-time-top-nectar-bee-helpers.md
+        all-time-top-polar-bear-helpers.md: all-time-top-chef-penny-helpers.md
+        all-time-top-riley-bee-helpers.md: all-time-top-crimson-captain-bee-helpers.md
+        all-time-top-robo-bear-challenge-scores.md: all-time-top-m0u23-challenge-scores.md
+        atomic-treat.md: mutation-sweet.md
+        baby-bee.md: newborn-bee.md
+        basic-bee.md: starter-bee.md
+        basic-bee-gate.md: starter-bee-gate.md
+        basic-boots.md: novice-field-treads.md
+        basic-egg-shop.md: starter-egg-shop.md
+        bear-bee.md: cub-bee.md
+        bee-bear.md: santa-claws.md
+        bee-bear-s-catalog.md: santa-claws-s-catalog.md
+        beekeeper-s-boots.md: grand-explorer-s-striders.md
+        beekeeper-s-mask.md: apiarist-s-veil.md
+        beesmas-lights.md: twinkle-lights.md
+        belt-bag.md: satchel.md
+        belt-pocket.md: waistpouch.md
+        bitterberry.md: sourberry.md
+        black-bear.md: honey-bear.md
+        blue-clay-planter.md: cobalt-cachepot.md
+        blue-extract.md: blue-jam.md
+        blue-extract-dispenser.md: blue-jam-dispenser.md
+        blue-guard.md: azure-pauldron.md
+        blue-port-o-hive.md: foamy-backpack.md
+        bomber-bee.md: demolition-bee.md
+        bomber-guard.md: demolition-pauldron.md
+        brave-bee.md: valor-bee.md
+        brave-bee-gate.md: valor-bee-gate.md
+        brave-guard.md: valor-pauldron.md
+        broken-drive.md: corrupted-chip.md
+        brown-bear.md: ted.md
+        bubble-bee.md: suds-bee.md
+        bubble-bee-man.md: silly-bee.md
+        bubble-mask.md: foam-visor.md
+        bubble-wand.md: triple-bubble-blower.md
+        bucko-bee.md: cobalt-captain-bee.md
+        bucko-guard.md: bramble-guard.md
+        bumble-bee.md: buzzy-bee.md
+        buoyant-bee.md: jester-bee.md
+        candy-planter.md: bonbon-bowl.md
+        canister.md: gas-can.md
+        carpenter-bee.md: timber-bee.md
+        caustic-wax.md: corrosive-resin.md
+        clippers.md: snip-snips.md
+        cloud-vial.md: cloud-jar.md
+        cobalt-bee.md: azure-bee.md
+        cobalt-guard.md: supreme-azure-pauldron.md
+        coconut-belt.md: tropic-husk-girdle.md
+        coconut-canister.md: coconut-delight-canister.md
+        coconut-clogs.md: tropical-sneakers.md
+        cog.md: gear.md
+        cog-amulet.md: gear-amulet.md
+        cog-amulet-probability.md: gear-amulet-probability.md
+        cogmower.md: cogbeetle.md
+        cogturret.md: bugapult.md
+        comforting-vial.md: soothing-syrup.md
+        commander-bee.md: marshal-bee.md
+        conversion-atomic-treat.md: conversion-mutation-sweet.md
+        cool-bee.md: chill-bee.md
+        crimson-bee.md: scarlet-bee.md
+        crimson-guard.md: supreme-scarlet-pauldron.md
+        critical-atomic-treat.md: critical-mutation-sweet.md
+        daily-top-buzz-bomb-pollen-collectors.md: daily-top-pollen-blast-pollen-collectors.md
+        daily-top-gummy-soldiers.md: daily-top-jelly-soldiers.md
+        daily-top-haste-token-collectors.md: daily-top-swiftness-token-collectors.md
+        daily-top-honey-gift-receivers.md: daily-top-honey-stash-receivers.md
+        daily-top-robo-bear-challenge-scores.md: daily-top-m0u23-challenge-scores.md
+        daily-top-wild-windy-token-collectors.md: daily-top-wild-gale-token-collectors.md
+        dapper-bear.md: madame-velvet.md
+        dapper-bear-s-shop.md: madame-velvet-s-shop.md
+        dark-scythe.md: scorching-hot-scythe.md
+        debug-wax.md: debug-resin.md
+        demo-bee.md: sapper-bee.md
+        demon-bee.md: fiend-bee.md
+        demon-mask.md: battle-fiend-helm.md
+        diamond-bee.md: crystal-bee.md
+        diamond-mask.md: crystal-scuba-helm.md
+        digital-bee.md: cyber-bee.md
+        drives.md: chips.md
+        electro-magnet.md: whirly-whacker.md
+        elite-blue-guard.md: royal-azure-pauldron.md
+        elite-red-guard.md: royal-scarlet-pauldron.md
+        energized-atomic-treat.md: energy-mutation-sweet.md
+        enzymes.md: catalyst.md
+        exhausted-bee.md: drowsy-bee.md
+        festive-bean.md: jolly-bean.md
+        festive-bee.md: jolly-bee.md
+        festive-planter.md: gingerbread-garden.md
+        fierce-atomic-treat.md: attack-mutation-sweet.md
+        fire-bee.md: ember-bee.md
+        fire-mask.md: scorching-visor.md
+        fluxite-wax.md: flux-resin.md
+        free-royal-jelly-dispenser.md: free-royal-serum-dispenser.md
+        frosty-bee.md: glacier-bee.md
+        fuzzy-bee.md: fluffy-bee.md
+        gathering-atomic-treat.md: gathering-mutation-sweet.md
+        gifted-bee.md: blessed-bee.md
+        gifted-bucko-bee.md: blessed-cobalt-captain-bee.md
+        gifted-riley-bee.md: blessed-crimson-captain-bee.md
+        gingerbread-bear.md: gingerbread-cub.md
+        glider.md: hang-glider.md
+        glitter.md: moon-dust.md
+        glue.md: taffy.md
+        glue-dispenser.md: taffy-dispenser.md
+        golden-cogmower.md: golden-cogbeetle.md
+        golden-rake.md: diamond-rake.md
+        gumdrop-shop.md: fruit-drop-shop.md
+        gumdrops.md: fruit-drops.md
+        gummy-beacon.md: jelly-beacon.md
+        gummy-bear.md: jelly-ant-queen.md
+        gummy-bear-s-lair.md: jelly-ant-queen-s-lair.md
+        gummy-bee.md: jelly-bee.md
+        gummy-bee-egg-claim.md: jelly-bee-claimer.md
+        gummy-boots.md: jelly-sneakers.md
+        gummy-mask.md: jelly-royal-helm.md
+        gummyballer.md: jelly-impactor.md
+        hard-wax.md: hard-resin.md
+        hasty-bee.md: swift-bee.md
+        hasty-guard.md: swifty-pauldron.md
+        heat-treated-planter.md: molten-melting-pot.md
+        helmet.md: worker-s-hardhat.md
+        hiking-boots.md: trailblazer-striders.md
+        honey-bee.md: nectar-bee.md
+        honey-bee-gate.md: nectar-bee-gate.md
+        honey-bee-npc.md: nectar-bee-npc.md
+        honey-hammer.md: nectar-hammer.md
+        honey-mask.md: nectar-visor.md
+        honeycomb-belt.md: hexcell-bandolier.md
+        honeycomb-blueprint.md: hive-blueprint.md
+        hydroponic-planter.md: mother-o-pearl.md
+        ic-atomic-treat.md: instant-conversion-mutation-sweet.md
+        invigorating-vial.md: fierce-syrup.md
+        jar.md: honey-mug.md
+        jelly-beans.md: candy-beans.md
+        lion-bee.md: lionel-bee.md
+        lion-bee-gate.md: lionel-bee-gate.md
+        looker-bee.md: observant-bee.md
+        looker-guard.md: observant-pauldron.md
+        magic-bean.md: wonder-bean.md
+        magic-bean-shop.md: wonder-bean-shop.md
+        magnet.md: big-ol-spoon.md
+        marshmallow-bee.md: pudding-bee.md
+        mechsquito.md: buzzkill.md
+        mega-jug.md: honey-barrel.md
+        mega-mechsquito.md: mega-buzzkill.md
+        micro-converter.md: pocket-converter.md
+        mondo-belt-bag.md: grand-explorer-s-pack.md
+        moon-charm.md: moon-cake.md
+        mother-bear.md: miss-buttercup.md
+        motivating-vial.md: energizing-syrup.md
+        music-bee.md: melody-bee.md
+        mythic-jelly.md: mythic-serum.md
+        nectar-shower-vial.md: syrup-shower.md
+        nectar-tester.md: supreme-syrup-sampler.md
+        neonberry.md: glowberry.md
+        night-bell.md: dusk-bell.md
+        ninja-bee.md: shinobi-bee.md
+        noob-bear.md: barnaby.md
+        oil.md: sunflower-oil.md
+        onett.md: chicken.md
+        onett-s-lid-art.md: chicken-s-lid-art.md
+        panda-bear.md: bambo.md
+        paper-planter.md: sack-o-soil.md
+        parachute.md: leaf-parachute.md
+        party-cogmower.md: party-cogbeetle.md
+        party-cogturret.md: party-bugapult.md
+        party-mechsquito.md: party-buzzkill.md
+        party-mega-mechsquito.md: party-mega-buzzkill.md
+        pesticide-planter.md: venom-vat.md
+        petal-belt.md: blossom-weaver-s-sash.md
+        petal-planter.md: petal-pedestal.md
+        petal-wand.md: petal-parasol.md
+        photon-bee.md: electron-bee.md
+        plastic-planter.md: basic-bucket.md
+        polar-bear.md: chef-penny.md
+        porcelain-dipper.md: grandmaster-s-dipper.md
+        porcelain-port-o-hive.md: grandmaster-s-backpack.md
+        port-o-hive.md: port-o-jar.md
+        precise-bee.md: sniper-bee.md
+        present.md: gift-box.md
+        pro-bear.md: rusty.md
+        propeller-hat.md: bee-cap.md
+        pulsar.md: lick-o-pop.md
+        puppy-bee.md: doggy-bee.md
+        purple-potion.md: purple-jam.md
+        rad-bee.md: groovy-bee.md
+        rage-bee.md: fury-bee.md
+        rake.md: prickly-pitchfork.md
+        rascal-bee.md: scamp-bee.md
+        red-clay-planter.md: crimson-crackpot.md
+        red-extract.md: red-jam.md
+        red-extract-dispenser.md: red-jam-dispenser.md
+        red-guard.md: scarlet-pauldron.md
+        red-port-o-hive.md: flaming-backpack.md
+        refreshing-vial.md: restorative-syrup.md
+        riley-bee.md: crimson-captain-bee.md
+        riley-guard.md: briar-pauldron.md
+        robo-bear.md: m0u23.md
+        robo-bear-challenge.md: m0u23-challenge.md
+        robo-bear-s-shop.md: m0u23-s-shop.md
+        rogue-vicious-bee.md: rogue-spiked-bee.md
+        royal-jelly.md: royal-serum.md
+        royal-jelly-dispenser.md: royal-serum-dispenser.md
+        royal-jelly-shop.md: royal-serum-shop.md
+        satisfying-vial.md: rich-syrup.md
+        science-bear.md: professor-buck.md
+        scissors.md: super-snip-snips.md
+        scooper.md: starter-spade.md
+        scythe.md: crimson-cutter.md
+        shocked-bee.md: jolted-bee.md
+        shy-bee.md: timid-bee.md
+        soft-wax.md: soft-resin.md
+        spark-staff.md: zip-zap-staff.md
+        spicy-bee.md: inferno-bee.md
+        spirit-bear.md: mrs-petalita.md
+        star-treat.md: blessing-sweet.md
+        sticker-planter.md: sticker-stash.md
+        stubborn-bee.md: grumpy-bee.md
+        stump-snail.md: mossback-turtle.md
+        sun-bear.md: leon.md
+        super-scooper.md: super-spade.md
+        super-smoothie.md: mega-smoothie.md
+        swift-atomic-treat.md: speed-mutation-sweet.md
+        swirled-wax.md: marbled-resin.md
+        tabby-bee.md: calico-bee.md
+        tacky-planter.md: toadstool-trunk.md
+        tadpole-bee.md: polliwog-bee.md
+        the-planter-of-plenty.md: the-planter-o-time.md
+        ticket-planter.md: ticket-tumbler.md
+        tide-popper.md: bubble-breaker.md
+        top-bear.md: hazel.md
+        treat.md: sweet.md
+        treat-dispenser.md: sweet-dispenser.md
+        treat-shop.md: sweet-shop.md
+        treats.md: sweets.md
+        tropical-drink.md: pina-colada.md
+        vacuum.md: pollen-buster.md
+        vector-bee.md: prism-bee.md
+        vicious-bee.md: spiked-bee.md
+        vicious-bee-egg-claim.md: spiked-bee-claimer.md
+        waxes.md: resins.md
+        whirligig.md: pinwheel.md
+        wild-windy-bee.md: wild-gale-bee.md
+        windy-bee.md: gale-bee.md
+        windy-bee-gate.md: gale-bee-gate.md
 markdown_extensions:
   - md_in_html
   - pymdownx.snippets:
@@ -49,9 +301,7 @@ nav:
   - "Home": index.md
   - "Bees":
       - browse-bees.md
-      - "Baby Bee": baby-bee.md
-      - "Basic Bee": basic-bee.md
-      - "Bear Bee": bear-bee.md
+      - "Azure Bee": azure-bee.md
       - "Bees": bees.md
       - "Bees/Common": bees-common.md
       - "Bees/Epic": bees-epic.md
@@ -59,104 +309,106 @@ nav:
       - "Bees/Legendary": bees-legendary.md
       - "Bees/Mythic": bees-mythic.md
       - "Bees/Rare": bees-rare.md
-      - "Bomber Bee": bomber-bee.md
-      - "Brave Bee": brave-bee.md
-      - "Bubble Bee": bubble-bee.md
-      - "Bucko Bee": bucko-bee.md
-      - "Bumble Bee": bumble-bee.md
-      - "Buoyant Bee": buoyant-bee.md
-      - "Carpenter Bee": carpenter-bee.md
-      - "Cobalt Bee": cobalt-bee.md
-      - "Commander Bee": commander-bee.md
-      - "Cool Bee": cool-bee.md
+      - "Blessed Bee": blessed-bee.md
+      - "Buzzy Bee": buzzy-bee.md
+      - "Calico Bee": calico-bee.md
+      - "Chill Bee": chill-bee.md
+      - "Cobalt Captain Bee": cobalt-captain-bee.md
       - "Crimbolt Bee": crimbolt-bee.md
-      - "Crimson Bee": crimson-bee.md
-      - "Demo Bee": demo-bee.md
-      - "Demon Bee": demon-bee.md
-      - "Diamond Bee": diamond-bee.md
-      - "Digital Bee": digital-bee.md
-      - "Exhausted Bee": exhausted-bee.md
-      - "Festive Bee": festive-bee.md
-      - "Fire Bee": fire-bee.md
+      - "Crimson Captain Bee": crimson-captain-bee.md
+      - "Crystal Bee": crystal-bee.md
+      - "Cub Bee": cub-bee.md
+      - "Cyber Bee": cyber-bee.md
+      - "Demolition Bee": demolition-bee.md
+      - "Doggy Bee": doggy-bee.md
+      - "Drowsy Bee": drowsy-bee.md
+      - "Electron Bee": electron-bee.md
+      - "Ember Bee": ember-bee.md
+      - "Fiend Bee": fiend-bee.md
       - "First Edition Bee": first-edition-bee.md
-      - "Frosty Bee": frosty-bee.md
-      - "Fuzzy Bee": fuzzy-bee.md
-      - "Gifted Bee": gifted-bee.md
-      - "Gummy Bee": gummy-bee.md
-      - "Hasty Bee": hasty-bee.md
-      - "Honey Bee": honey-bee.md
-      - "Honey Bee (NPC)": honey-bee-npc.md
-      - "Lion Bee": lion-bee.md
-      - "Looker Bee": looker-bee.md
+      - "Fluffy Bee": fluffy-bee.md
+      - "Fury Bee": fury-bee.md
+      - "Gale Bee": gale-bee.md
+      - "Glacier Bee": glacier-bee.md
+      - "Groovy Bee": groovy-bee.md
+      - "Grumpy Bee": grumpy-bee.md
+      - "Inferno Bee": inferno-bee.md
+      - "Jelly Bee": jelly-bee.md
+      - "Jester Bee": jester-bee.md
+      - "Jolly Bee": jolly-bee.md
+      - "Jolted Bee": jolted-bee.md
+      - "Lionel Bee": lionel-bee.md
+      - "Marshal Bee": marshal-bee.md
+      - "Melody Bee": melody-bee.md
       - "Mortar Bee": mortar-bee.md
-      - "Music Bee": music-bee.md
-      - "Ninja Bee": ninja-bee.md
+      - "Nectar Bee (NPC)": nectar-bee-npc.md
+      - "Nectar Bee": nectar-bee.md
+      - "Newborn Bee": newborn-bee.md
+      - "Observant Bee": observant-bee.md
       - "Painter Bee": painter-bee.md
-      - "Photon Bee": photon-bee.md
-      - "Precise Bee": precise-bee.md
-      - "Puppy Bee": puppy-bee.md
-      - "Rad Bee": rad-bee.md
-      - "Rage Bee": rage-bee.md
-      - "Rascal Bee": rascal-bee.md
-      - "Riley Bee": riley-bee.md
-      - "Rogue Vicious Bee": rogue-vicious-bee.md
-      - "Shocked Bee": shocked-bee.md
-      - "Shy Bee": shy-bee.md
-      - "Spicy Bee": spicy-bee.md
-      - "Stubborn Bee": stubborn-bee.md
-      - "Tabby Bee": tabby-bee.md
-      - "Tadpole Bee": tadpole-bee.md
-      - "Vector Bee": vector-bee.md
-      - "Vicious Bee": vicious-bee.md
-      - "Wild Windy Bee": wild-windy-bee.md
-      - "Windy Bee": windy-bee.md
+      - "Polliwog Bee": polliwog-bee.md
+      - "Prism Bee": prism-bee.md
+      - "Rogue Spiked Bee": rogue-spiked-bee.md
+      - "Sapper Bee": sapper-bee.md
+      - "Scamp Bee": scamp-bee.md
+      - "Scarlet Bee": scarlet-bee.md
+      - "Shinobi Bee": shinobi-bee.md
+      - "Sniper Bee": sniper-bee.md
+      - "Spiked Bee": spiked-bee.md
+      - "Starter Bee": starter-bee.md
+      - "Suds Bee": suds-bee.md
+      - "Swift Bee": swift-bee.md
+      - "Timber Bee": timber-bee.md
+      - "Timid Bee": timid-bee.md
+      - "Valor Bee": valor-bee.md
+      - "Wild Gale Bee": wild-gale-bee.md
   - "Hive Builder": hive-builder.md
   - "Bears":
       - browse-bears.md
       - "Artisan Bear": artisan-bear.md
-      - "Bee Bear": bee-bear.md
-      - "Black Bear": black-bear.md
-      - "Brown Bear": brown-bear.md
-      - "Dapper Bear": dapper-bear.md
-      - "Gummy Bear": gummy-bear.md
-      - "Mother Bear": mother-bear.md
-      - "Noob Bear": noob-bear.md
-      - "Panda Bear": panda-bear.md
-      - "Polar Bear": polar-bear.md
-      - "Pro Bear": pro-bear.md
+      - "Bambo": bambo.md
+      - "Barnaby": barnaby.md
+      - "Chef Penny": chef-penny.md
+      - "Hazel": hazel.md
+      - "Honey Bear": honey-bear.md
+      - "Jelly Ant Queen": jelly-ant-queen.md
+      - "Leon": leon.md
+      - "M0U23": m0u23.md
+      - "Madame Velvet": madame-velvet.md
+      - "Miss Buttercup": miss-buttercup.md
+      - "Mrs. Petalita": mrs-petalita.md
+      - "Professor Buck": professor-buck.md
       - "Quest Givers": quest-givers.md
-      - "Robo Bear": robo-bear.md
-      - "Science Bear": science-bear.md
+      - "Rusty": rusty.md
+      - "Santa Claws": santa-claws.md
       - "Shadow Bear": shadow-bear.md
       - "Snowbear": snowbear.md
-      - "Spirit Bear": spirit-bear.md
-      - "Sun Bear": sun-bear.md
-      - "Top Bear": top-bear.md
+      - "Ted": ted.md
       - "Tunnel Bear": tunnel-bear.md
   - "Quests":
       - browse-quests.md
       - "Artisan Bear": artisan-bear.md
-      - "Bee Bear": bee-bear.md
-      - "Black Bear": black-bear.md
-      - "Brown Bear": brown-bear.md
-      - "Bubble Bee Man": bubble-bee-man.md
-      - "Dapper Bear": dapper-bear.md
-      - "Gifted Bucko Bee": gifted-bucko-bee.md
-      - "Gifted Riley Bee": gifted-riley-bee.md
-      - "Gummy Bear": gummy-bear.md
-      - "Honey Bee (NPC)": honey-bee-npc.md
+      - "Bambo": bambo.md
+      - "Blessed Cobalt Captain Bee": blessed-cobalt-captain-bee.md
+      - "Blessed Crimson Captain Bee": blessed-crimson-captain-bee.md
+      - "Chef Penny": chef-penny.md
+      - "Chicken": chicken.md
+      - "Honey Bear": honey-bear.md
       - "Hub Field Shop": hub-field-shop.md
+      - "Jelly Ant Queen": jelly-ant-queen.md
+      - "Leon": leon.md
+      - "M0U23": m0u23.md
+      - "Madame Velvet": madame-velvet.md
       - "Melittology Quests": melittology-quest-giver.md
-      - "Mother Bear": mother-bear.md
-      - "Onett": onett.md
-      - "Panda Bear": panda-bear.md
-      - "Polar Bear": polar-bear.md
-      - "Robo Bear": robo-bear.md
-      - "Science Bear": science-bear.md
-      - "Spirit Bear": spirit-bear.md
+      - "Miss Buttercup": miss-buttercup.md
+      - "Mrs. Petalita": mrs-petalita.md
+      - "Nectar Bee (NPC)": nectar-bee-npc.md
+      - "Professor Buck": professor-buck.md
+      - "Santa Claws": santa-claws.md
+      - "Silly Bee": silly-bee.md
       - "Stick Bug": stick-bug.md
       - "Sticker-Seeker Quest Machine": sticker-seeker-quest-machine.md
-      - "Sun Bear": sun-bear.md
+      - "Ted": ted.md
   - "Fields":
       - browse-fields.md
       - "Ant Field": ant-field.md
@@ -191,7 +443,7 @@ nav:
       - "Scorpion": scorpion.md
       - "Werewolf": werewolf.md
       - "King Beetle": king-beetle.md
-      - "Stump Snail": stump-snail.md
+      - "Mossback Turtle": mossback-turtle.md
       - "Tunnel Bear": tunnel-bear.md
       - "Cave Monster": cave-monster.md
       - "Commando Chick": commando-chick.md
@@ -203,19 +455,19 @@ nav:
       - "Flying Ant": flying-ant.md
       - "Army Ant": army-ant.md
       - "Giant Ant": giant-ant.md
-      - "Cogmower": cogmower.md
-      - "Golden Cogmower": golden-cogmower.md
-      - "Cogturret": cogturret.md
-      - "Mechsquito": mechsquito.md
-      - "Mega Mechsquito": mega-mechsquito.md
+      - "Cogbeetle": cogbeetle.md
+      - "Golden Cogbeetle": golden-cogbeetle.md
+      - "Bugapult": bugapult.md
+      - "Buzzkill": buzzkill.md
+      - "Mega Buzzkill": mega-buzzkill.md
       - "Stick Bug": stick-bug.md
       - "Stick Nymph": stick-nymph.md
-      - "Party Cogmower": party-cogmower.md
-      - "Party Cogturret": party-cogturret.md
-      - "Party Mechsquito": party-mechsquito.md
-      - "Party Mega Mechsquito": party-mega-mechsquito.md
-      - "Rogue Vicious Bee": rogue-vicious-bee.md
-      - "Wild Windy Bee": wild-windy-bee.md
+      - "Party Cogbeetle": party-cogbeetle.md
+      - "Party Bugapult": party-bugapult.md
+      - "Party Buzzkill": party-buzzkill.md
+      - "Party Mega Buzzkill": party-mega-buzzkill.md
+      - "Rogue Spiked Bee": rogue-spiked-bee.md
+      - "Wild Gale Bee": wild-gale-bee.md
       - "Chicks": chicks.md
       - "Snowbear": snowbear.md
       - "Festive Nymph": festive-nymph.md
@@ -229,72 +481,72 @@ nav:
   - "Items":
       - browse-items.md
       - "Items": items.md
-      - "Treats": treats.md
-      - "Treat": treat.md
+      - "Sweets": sweets.md
+      - "Sweet": sweet.md
       - "Sunflower Seed": sunflower-seed.md
       - "Strawberry": strawberry.md
       - "Blueberry": blueberry.md
       - "Pineapple": pineapple.md
-      - "Bitterberry": bitterberry.md
-      - "Moon Charm": moon-charm.md
-      - "Neonberry": neonberry.md
-      - "Gingerbread Bear": gingerbread-bear.md
+      - "Sourberry": sourberry.md
+      - "Moon Cake": moon-cake.md
+      - "Glowberry": glowberry.md
+      - "Gingerbread Cub": gingerbread-cub.md
       - "Aged Gingerbread Bear": aged-gingerbread-bear.md
-      - "Atomic Treat": atomic-treat.md
-      - "Gathering Atomic Treat": gathering-atomic-treat.md
-      - "Energized Atomic Treat": energized-atomic-treat.md
-      - "Critical Atomic Treat": critical-atomic-treat.md
-      - "Conversion Atomic Treat": conversion-atomic-treat.md
-      - "Swift Atomic Treat": swift-atomic-treat.md
-      - "Fierce Atomic Treat": fierce-atomic-treat.md
-      - "Ability Atomic Treat": ability-atomic-treat.md
-      - "IC Atomic Treat": ic-atomic-treat.md
-      - "Star Treat": star-treat.md
-      - "Royal Jelly": royal-jelly.md
-      - "Mythic Jelly": mythic-jelly.md
+      - "Mutation Sweet": mutation-sweet.md
+      - "Gathering Mutation Sweet": gathering-mutation-sweet.md
+      - "Energy Mutation Sweet": energy-mutation-sweet.md
+      - "Critical Mutation Sweet": critical-mutation-sweet.md
+      - "Conversion Mutation Sweet": conversion-mutation-sweet.md
+      - "Speed Mutation Sweet": speed-mutation-sweet.md
+      - "Attack Mutation Sweet": attack-mutation-sweet.md
+      - "Ability Mutation Sweet": ability-mutation-sweet.md
+      - "Instant Conversion Mutation Sweet": instant-conversion-mutation-sweet.md
+      - "Blessing Sweet": blessing-sweet.md
+      - "Royal Serum": royal-serum.md
+      - "Mythic Serum": mythic-serum.md
       - "Egg": egg.md
-      - "Red Extract": red-extract.md
-      - "Blue Extract": blue-extract.md
-      - "Enzymes": enzymes.md
-      - "Oil": oil.md
-      - "Glue": glue.md
-      - "Glitter": glitter.md
-      - "Tropical Drink": tropical-drink.md
-      - "Purple Potion": purple-potion.md
-      - "Super Smoothie": super-smoothie.md
-      - "Marshmallow Bee": marshmallow-bee.md
+      - "Red Jam": red-jam.md
+      - "Blue Jam": blue-jam.md
+      - "Catalyst": catalyst.md
+      - "Sunflower Oil": sunflower-oil.md
+      - "Taffy": taffy.md
+      - "Moon Dust": moon-dust.md
+      - "Piña Colada": pina-colada.md
+      - "Purple Jam": purple-jam.md
+      - "Mega Smoothie": mega-smoothie.md
+      - "Pudding Bee": pudding-bee.md
       - "Stinger": stinger.md
       - "Field Dice": field-dice.md
       - "Smooth Dice": smooth-dice.md
       - "Loaded Dice": loaded-dice.md
-      - "Jelly Beans": jelly-beans.md
-      - "Gumdrops": gumdrops.md
+      - "Candy Beans": candy-beans.md
+      - "Fruit Drops": fruit-drops.md
       - "Coconut": coconut.md
-      - "Micro-Converter": micro-converter.md
+      - "Pocket Converter": pocket-converter.md
       - "Honeysuckle": honeysuckle.md
-      - "Whirligig": whirligig.md
+      - "Pinwheel": pinwheel.md
       - "Bloom Shaker": bloom-shaker.md
-      - "Magic Bean": magic-bean.md
-      - "Festive Bean": festive-bean.md
-      - "Cloud Vial": cloud-vial.md
+      - "Wonder Bean": wonder-bean.md
+      - "Jolly Bean": jolly-bean.md
+      - "Cloud Jar": cloud-jar.md
       - "Box-O-Frogs": box-o-frogs.md
-      - "Night Bell": night-bell.md
+      - "Dusk Bell": dusk-bell.md
       - "Nectar Vial": nectar-vial.md
-      - "Comforting Vial": comforting-vial.md
-      - "Invigorating Vial": invigorating-vial.md
-      - "Motivating Vial": motivating-vial.md
-      - "Refreshing Vial": refreshing-vial.md
-      - "Satisfying Vial": satisfying-vial.md
-      - "Nectar Shower Vial": nectar-shower-vial.md
-      - "Nectar Tester": nectar-tester.md
-      - "Waxes": waxes.md
-      - "Soft Wax": soft-wax.md
-      - "Hard Wax": hard-wax.md
-      - "Caustic Wax": caustic-wax.md
-      - "Swirled Wax": swirled-wax.md
-      - "Fluxite Wax": fluxite-wax.md
+      - "Soothing Syrup": soothing-syrup.md
+      - "Fierce Syrup": fierce-syrup.md
+      - "Energizing Syrup": energizing-syrup.md
+      - "Restorative Syrup": restorative-syrup.md
+      - "Rich Syrup": rich-syrup.md
+      - "Syrup Shower": syrup-shower.md
+      - "Supreme Syrup Sampler": supreme-syrup-sampler.md
+      - "Resins": resins.md
+      - "Soft Resin": soft-resin.md
+      - "Hard Resin": hard-resin.md
+      - "Corrosive Resin": corrosive-resin.md
+      - "Marbled Resin": marbled-resin.md
+      - "Flux Resin": flux-resin.md
       - "Turpentine": turpentine.md
-      - "Debug Wax": debug-wax.md
+      - "Debug Resin": debug-resin.md
       - "Balloon": balloon.md
       - "Pink Balloon": pink-balloon.md
       - "Red Balloon": red-balloon.md
@@ -303,92 +555,92 @@ nav:
       - "Ticket": ticket.md
       - "Ant Pass": ant-pass.md
       - "Robo Pass": robo-pass.md
-      - "Cog": cog.md
-      - "Drives": drives.md
-      - "Broken Drive": broken-drive.md
+      - "Gear": gear.md
+      - "Chips": chips.md
+      - "Corrupted Chip": corrupted-chip.md
       - "Snowflake": snowflake.md
       - "Spirit Petal": spirit-petal.md
       - "Research Points": research-points.md
-      - "Present": present.md
+      - "Gift Box": gift-box.md
       - "Ornaments": ornaments.md
       - "Translator": translator.md
       - "Hive Slot": hive-slot.md
       - "Eviction": eviction.md
-      - "Honeycomb Blueprint": honeycomb-blueprint.md
+      - "Hive Blueprint": hive-blueprint.md
       - "Beequip Case": beequip-case.md
       - "Sprinkler Builder": sprinkler-builder.md
   - "Equipment":
       - browse-equipment.md
       - "Bags": bags.md
       - "Pouch": pouch.md
-      - "Jar": jar.md
+      - "Honey Mug": honey-mug.md
       - "Backpack": backpack.md
-      - "Canister": canister.md
-      - "Mega-Jug": mega-jug.md
+      - "Gas Can": gas-can.md
+      - "Honey Barrel": honey-barrel.md
       - "Compressor": compressor.md
       - "Elite Barrel": elite-barrel.md
-      - "Port-O-Hive": port-o-hive.md
-      - "Red Port-O-Hive": red-port-o-hive.md
-      - "Blue Port-O-Hive": blue-port-o-hive.md
-      - "Porcelain Port-O-Hive": porcelain-port-o-hive.md
-      - "Coconut Canister": coconut-canister.md
+      - "Port-O-Jar": port-o-jar.md
+      - "Flaming Backpack": flaming-backpack.md
+      - "Foamy Backpack": foamy-backpack.md
+      - "Grandmaster's Backpack": grandmaster-s-backpack.md
+      - "Coconut Delight Canister": coconut-delight-canister.md
       - "Tools": tools.md
-      - "Scooper": scooper.md
-      - "Rake": rake.md
-      - "Clippers": clippers.md
-      - "Magnet": magnet.md
-      - "Vacuum": vacuum.md
-      - "Super-Scooper": super-scooper.md
-      - "Pulsar": pulsar.md
-      - "Electro-Magnet": electro-magnet.md
-      - "Scissors": scissors.md
+      - "Starter Spade": starter-spade.md
+      - "Prickly Pitchfork": prickly-pitchfork.md
+      - "Snip-Snips": snip-snips.md
+      - "Big Ol' Spoon": big-ol-spoon.md
+      - "Pollen Buster": pollen-buster.md
+      - "Super Spade": super-spade.md
+      - "Lick-O-Pop": lick-o-pop.md
+      - "Whirly Whacker": whirly-whacker.md
+      - "Super Snip-Snips": super-snip-snips.md
       - "Honey Dipper": honey-dipper.md
-      - "Bubble Wand": bubble-wand.md
-      - "Scythe": scythe.md
-      - "Golden Rake": golden-rake.md
-      - "Spark Staff": spark-staff.md
-      - "Porcelain Dipper": porcelain-dipper.md
-      - "Petal Wand": petal-wand.md
-      - "Tide Popper": tide-popper.md
-      - "Dark Scythe": dark-scythe.md
-      - "Gummyballer": gummyballer.md
+      - "Triple Bubble Blower": triple-bubble-blower.md
+      - "Crimson Cutter": crimson-cutter.md
+      - "Diamond Rake": diamond-rake.md
+      - "Zip-Zap Staff": zip-zap-staff.md
+      - "Grandmaster's Dipper": grandmaster-s-dipper.md
+      - "Petal Parasol": petal-parasol.md
+      - "Bubble Breaker": bubble-breaker.md
+      - "Scorching Hot Scythe": scorching-hot-scythe.md
+      - "Jelly Impactor": jelly-impactor.md
       - "Sticker-Seeker": sticker-seeker.md
-      - "Honey Hammer": honey-hammer.md
-      - "Helmet": helmet.md
-      - "Propeller Hat": propeller-hat.md
-      - "Beekeeper's Mask": beekeeper-s-mask.md
-      - "Honey Mask": honey-mask.md
-      - "Fire Mask": fire-mask.md
-      - "Bubble Mask": bubble-mask.md
-      - "Gummy Mask": gummy-mask.md
-      - "Demon Mask": demon-mask.md
-      - "Diamond Mask": diamond-mask.md
-      - "Looker Guard": looker-guard.md
-      - "Bomber Guard": bomber-guard.md
-      - "Red Guard": red-guard.md
-      - "Elite Red Guard": elite-red-guard.md
-      - "Riley Guard": riley-guard.md
-      - "Crimson Guard": crimson-guard.md
-      - "Brave Guard": brave-guard.md
-      - "Hasty Guard": hasty-guard.md
-      - "Blue Guard": blue-guard.md
-      - "Elite Blue Guard": elite-blue-guard.md
-      - "Bucko Guard": bucko-guard.md
-      - "Cobalt Guard": cobalt-guard.md
-      - "Belt Pocket": belt-pocket.md
-      - "Belt Bag": belt-bag.md
-      - "Mondo Belt Bag": mondo-belt-bag.md
-      - "Honeycomb Belt": honeycomb-belt.md
-      - "Petal Belt": petal-belt.md
-      - "Coconut Belt": coconut-belt.md
-      - "Basic Boots": basic-boots.md
-      - "Hiking Boots": hiking-boots.md
-      - "Beekeeper's Boots": beekeeper-s-boots.md
-      - "Coconut Clogs": coconut-clogs.md
-      - "Gummy Boots": gummy-boots.md
+      - "Nectar Hammer": nectar-hammer.md
+      - "Worker's Hardhat": worker-s-hardhat.md
+      - "Bee Cap": bee-cap.md
+      - "Apiarist's Veil": apiarist-s-veil.md
+      - "Nectar Visor": nectar-visor.md
+      - "Scorching Visor": scorching-visor.md
+      - "Foam Visor": foam-visor.md
+      - "Jelly Royal Helm": jelly-royal-helm.md
+      - "Battle Fiend Helm": battle-fiend-helm.md
+      - "Crystal Scuba Helm": crystal-scuba-helm.md
+      - "Observant Pauldron": observant-pauldron.md
+      - "Demolition Pauldron": demolition-pauldron.md
+      - "Scarlet Pauldron": scarlet-pauldron.md
+      - "Royal Scarlet Pauldron": royal-scarlet-pauldron.md
+      - "Briar Pauldron": briar-pauldron.md
+      - "Supreme Scarlet Pauldron": supreme-scarlet-pauldron.md
+      - "Valor Pauldron": valor-pauldron.md
+      - "Swifty Pauldron": swifty-pauldron.md
+      - "Azure Pauldron": azure-pauldron.md
+      - "Royal Azure Pauldron": royal-azure-pauldron.md
+      - "Bramble Guard": bramble-guard.md
+      - "Supreme Azure Pauldron": supreme-azure-pauldron.md
+      - "Waistpouch": waistpouch.md
+      - "Satchel": satchel.md
+      - "Grand Explorer's Pack": grand-explorer-s-pack.md
+      - "HexCell Bandolier": hexcell-bandolier.md
+      - "Blossom Weaver's Sash": blossom-weaver-s-sash.md
+      - "Tropic Husk Girdle": tropic-husk-girdle.md
+      - "Novice Field Treads": novice-field-treads.md
+      - "Trailblazer Striders": trailblazer-striders.md
+      - "Grand Explorer's Striders": grand-explorer-s-striders.md
+      - "Tropical Sneakers": tropical-sneakers.md
+      - "Jelly Sneakers": jelly-sneakers.md
       - "Amulet": amulet.md
       - "Ant Amulet": ant-amulet.md
-      - "Cog Amulet": cog-amulet.md
+      - "Gear Amulet": gear-amulet.md
       - "Moon Amulet": moon-amulet.md
       - "Shell Amulet": shell-amulet.md
       - "Star Amulet": star-amulet.md
@@ -400,8 +652,8 @@ nav:
       - "Golden Gushers": golden-gushers.md
       - "Diamond Drenchers": diamond-drenchers.md
       - "The Supreme Saturator": the-supreme-saturator.md
-      - "Glider": glider.md
-      - "Parachute": parachute.md
+      - "Hang Glider": hang-glider.md
+      - "Leaf Parachute": leaf-parachute.md
   - "Beequips":
       - browse-beequips.md
       - "Beequip": beequip.md
@@ -450,20 +702,20 @@ nav:
   - "Planters":
       - browse-planters.md
       - "Planter": planter.md
-      - "Paper Planter": paper-planter.md
-      - "Plastic Planter": plastic-planter.md
-      - "Ticket Planter": ticket-planter.md
-      - "Sticker Planter": sticker-planter.md
-      - "Candy Planter": candy-planter.md
-      - "Festive Planter": festive-planter.md
-      - "Red Clay Planter": red-clay-planter.md
-      - "Blue Clay Planter": blue-clay-planter.md
-      - "Tacky Planter": tacky-planter.md
-      - "Pesticide Planter": pesticide-planter.md
-      - "Heat-Treated Planter": heat-treated-planter.md
-      - "Hydroponic Planter": hydroponic-planter.md
-      - "Petal Planter": petal-planter.md
-      - "The Planter Of Plenty": the-planter-of-plenty.md
+      - "Sack-O-Soil": sack-o-soil.md
+      - "Basic Bucket": basic-bucket.md
+      - "Ticket Tumbler": ticket-tumbler.md
+      - "Sticker Stash": sticker-stash.md
+      - "Bonbon Bowl": bonbon-bowl.md
+      - "Gingerbread Garden": gingerbread-garden.md
+      - "Crimson Crackpot": crimson-crackpot.md
+      - "Cobalt Cachepot": cobalt-cachepot.md
+      - "Toadstool Trunk": toadstool-trunk.md
+      - "Venom Vat": venom-vat.md
+      - "Molten Melting Pot": molten-melting-pot.md
+      - "Mother-O-Pearl": mother-o-pearl.md
+      - "Petal Pedestal": petal-pedestal.md
+      - "The Planter O' Time": the-planter-o-time.md
   - "Update Logs":
       - update-logs.md
       - "Oct 3, 2026: Bee levels, sticker inventory and fixes": update-log-2026-10-03.md
@@ -472,7 +724,7 @@ nav:
           - painter-bee-event.md
           - "Painter Bee": painter-bee.md
           - "Painter Stickers": painter-stickers.md
-          - "Fluxite Wax": fluxite-wax.md
+          - "Flux Resin": flux-resin.md
       - "Sep 29, 2026: SSA locking on mobile": update-log-2026-09-29.md
       - "Sep 27, 2026: Quest fix": update-log-2026-09-27.md
       - "Sep 26, 2026: Equipment models and amulets": update-log-2026-09-26.md
@@ -510,6 +762,7 @@ nav:
       - "Bee Attack": bee-attack.md
       - "Beequip Generation": beequip-generation.md
       - "Blender": blender.md
+      - "Blessed Bee": blessed-bee.md
       - "Bond": bond.md
       - "Bubble": bubble.md
       - "Buffs & Debuffs": buffs-debuffs.md
@@ -525,11 +778,10 @@ nav:
       - "Field Wind": field-wind.md
       - "Flame": flame.md
       - "Flowers": flowers.md
-      - "Gifted Bee": gifted-bee.md
       - "Goo": goo.md
       - "Hive": hive.md
-      - "Honey": honey.md
       - "Honey Per Pollen": honey-per-pollen.md
+      - "Honey": honey.md
       - "Instant Conversion": instant-conversion.md
       - "Leaves": leaves.md
       - "Loot Luck": loot-luck.md
@@ -555,7 +807,7 @@ nav:
       - "Easter Eggs": easter-eggs.md
       - "FAQ": faq.md
       - "Medals": medals.md
-      - "Onett's Lid Art": onett-s-lid-art.md
+      - "Chicken's Lid Art": chicken-s-lid-art.md
       - "Public Sticker Board": public-sticker-board.md
       - "Re://:Swarm": re-swarm.md
       - "Tutorial": tutorial.md
@@ -563,25 +815,24 @@ nav:
       - browse-places-objects.md
       - "Ant Gate": ant-gate.md
       - "Badge Bearer's Guild": badge-bearer-s-guild.md
-      - "Basic Bee Gate": basic-bee-gate.md
       - "Bear Gate": bear-gate.md
       - "Blue Cannon": blue-cannon.md
       - "Blue Field Booster": blue-field-booster.md
       - "Blue HQ": blue-hq.md
       - "Blue Teleporter": blue-teleporter.md
-      - "Brave Bee Gate": brave-bee-gate.md
       - "Coconut Cave": coconut-cave.md
       - "Commando Chick's Hideout": commando-chick-s-hideout.md
       - "Field Booster": field-booster.md
-      - "Gummy Bear's Lair": gummy-bear-s-lair.md
+      - "Gale Bee Gate": gale-bee-gate.md
       - "Hive Hub": hive-hub.md
-      - "Honey Bee Gate": honey-bee-gate.md
       - "Instant Converter": instant-converter.md
+      - "Jelly Ant Queen's Lair": jelly-ant-queen-s-lair.md
       - "King Beetle's Lair": king-beetle-s-lair.md
-      - "Lion Bee Gate": lion-bee-gate.md
+      - "Lionel Bee Gate": lionel-bee-gate.md
       - "Melittology Machine": melittology-machine.md
       - "Melittology Quests": melittology-quest-giver.md
       - "Moon Amulet Generator": moon-amulet-generator.md
+      - "Nectar Bee Gate": nectar-bee-gate.md
       - "Nectar Condenser": nectar-condenser.md
       - "Nectar Pot": nectar-pot.md
       - "Red Cannon": red-cannon.md
@@ -592,78 +843,79 @@ nav:
       - "Snowbear Summoner": snowbear-summoner.md
       - "Special Sprout Summoner": special-sprout-summoner.md
       - "Star Hall": star-hall.md
+      - "Starter Bee Gate": starter-bee-gate.md
       - "Starter Zone": starter-zone.md
       - "Sticker Printer": sticker-printer.md
       - "Sticker Stack": sticker-stack.md
       - "Ticket Tent": ticket-tent.md
+      - "Valor Bee Gate": valor-bee-gate.md
       - "Wealth Clock": wealth-clock.md
       - "Werewolf's Cave": werewolf-s-cave.md
       - "White Tunnel": white-tunnel.md
       - "Wind Shrine": wind-shrine.md
-      - "Windy Bee Gate": windy-bee-gate.md
       - "Yellow Cannon": yellow-cannon.md
   - "Shops":
       - browse-shops.md
-      - "Basic Egg Shop": basic-egg-shop.md
-      - "Bee Bear's Catalog": bee-bear-s-catalog.md
       - "Boost Market": boost-market.md
-      - "Dapper Bear's Shop": dapper-bear-s-shop.md
-      - "Gumdrop Shop": gumdrop-shop.md
-      - "Magic Bean Shop": magic-bean-shop.md
+      - "Fruit Drop Shop": fruit-drop-shop.md
+      - "M0U23's Shop": m0u23-s-shop.md
+      - "Madame Velvet's Shop": madame-velvet-s-shop.md
       - "Mountain Top Shop": mountain-top-shop.md
       - "Noob Shop": noob-shop.md
       - "Petal Shop": petal-shop.md
       - "Pro Shop": pro-shop.md
-      - "Robo Bear's Shop": robo-bear-s-shop.md
-      - "Royal Jelly Shop": royal-jelly-shop.md
+      - "Royal Serum Shop": royal-serum-shop.md
+      - "Santa Claws's Catalog": santa-claws-s-catalog.md
       - "Shops": shops.md
+      - "Starter Egg Shop": starter-egg-shop.md
       - "Stinger Shop": stinger-shop.md
+      - "Sweet Shop": sweet-shop.md
       - "Ticket Shop": ticket-shop.md
-      - "Treat Shop": treat-shop.md
+      - "Wonder Bean Shop": wonder-bean-shop.md
   - "Dispensers":
       - browse-dispensers.md
-      - "Honey Dispenser": honey-dispenser.md
-      - "Royal Jelly Dispenser": royal-jelly-dispenser.md
-      - "Free Royal Jelly Dispenser": free-royal-jelly-dispenser.md
-      - "Blueberry Dispenser": blueberry-dispenser.md
-      - "Blue Extract Dispenser": blue-extract-dispenser.md
-      - "Strawberry Dispenser": strawberry-dispenser.md
-      - "Red Extract Dispenser": red-extract-dispenser.md
-      - "Vicious Bee Claimer": vicious-bee-egg-claim.md
-      - "Treat Dispenser": treat-dispenser.md
       - "Ant Pass Dispenser": ant-pass-dispenser.md
-      - "Free Ant Pass Dispenser": free-ant-pass-dispenser.md
-      - "Gummy Bee Claimer": gummy-bee-egg-claim.md
-      - "Robo Pass Dispenser": robo-pass-dispenser.md
-      - "Free Robo Pass Dispenser": free-robo-pass-dispenser.md
+      - "Blue Jam Dispenser": blue-jam-dispenser.md
+      - "Blueberry Dispenser": blueberry-dispenser.md
       - "Coconut Dispenser": coconut-dispenser.md
-      - "Glue Dispenser": glue-dispenser.md
       - "Dispensers": dispensers.md
+      - "Free Ant Pass Dispenser": free-ant-pass-dispenser.md
+      - "Free Robo Pass Dispenser": free-robo-pass-dispenser.md
+      - "Free Royal Serum Dispenser": free-royal-serum-dispenser.md
+      - "Honey Dispenser": honey-dispenser.md
+      - "Jelly Bee Claimer": jelly-bee-claimer.md
+      - "Red Jam Dispenser": red-jam-dispenser.md
+      - "Robo Pass Dispenser": robo-pass-dispenser.md
+      - "Royal Serum Dispenser": royal-serum-dispenser.md
+      - "Spiked Bee Claimer": spiked-bee-claimer.md
+      - "Strawberry Dispenser": strawberry-dispenser.md
+      - "Sweet Dispenser": sweet-dispenser.md
+      - "Taffy Dispenser": taffy-dispenser.md
   - "Events":
       - browse-events.md
-      - "Ant Challenge": ant-challenge.md
       - "Ant Challenge Info": ant-challenge-info.md
+      - "Ant Challenge": ant-challenge.md
       - "Beesmas Feast": beesmas-feast.md
-      - "Beesmas Lights": beesmas-lights.md
       - "Beesmas Tree": beesmas-tree.md
       - "Gift Boxes": gift-boxes.md
       - "Gingerbread House": gingerbread-house.md
-      - "Gummy Beacon": gummy-beacon.md
       - "Honey Wreath": honey-wreath.md
       - "Honeyday Candles": honeyday-candles.md
       - "Honeystorm": honeystorm.md
+      - "Jelly Beacon": jelly-beacon.md
+      - "M0U23 Challenge": m0u23-challenge.md
       - "Mazes": mazes.md
       - "Memory Match": memory-match.md
       - "Mythic Meteor Shower": mythic-meteor-shower.md
       - "Naughty List": naughty-list.md
       - "Obstacle Courses": obstacle-courses.md
-      - "Robo Bear Challenge": robo-bear-challenge.md
       - "Robo Party Cake": robo-party-cake.md
       - "Samovar": samovar.md
       - "Snow Machine": snow-machine.md
       - "Snow Storm": snow-storm.md
       - "Stick Bug Challenge": stick-bug-challenge.md
       - "Stockings": stockings.md
+      - "Twinkle Lights": twinkle-lights.md
   - "Leaderboards":
       - browse-leaderboards.md
       - "All-Time Fastest Crab Slayers": all-time-fastest-crab-slayers.md
@@ -671,19 +923,19 @@ nav:
       - "All-Time Top Ant Exterminators": all-time-top-ant-exterminators.md
       - "All-Time Top Battlers (Most Battle Points)": all-time-top-battlers-most-battle-points.md
       - "All-Time Top Blue Pollen Collectors": all-time-top-blue-pollen-collectors.md
-      - "All-Time Top Brown Bear Helpers": all-time-top-brown-bear-helpers.md
-      - "All-Time Top Bucko Bee Helpers": all-time-top-bucko-bee-helpers.md
+      - "All-Time Top Chef Penny Helpers": all-time-top-chef-penny-helpers.md
+      - "All-Time Top Cobalt Captain Bee Helpers": all-time-top-cobalt-captain-bee-helpers.md
+      - "All-Time Top Crimson Captain Bee Helpers": all-time-top-crimson-captain-bee-helpers.md
       - "All-Time Top Damage to a Single Puffshroom": all-time-top-damage-to-a-single-puffshroom.md
-      - "All-Time Top Gummy Soldiers": all-time-top-gummy-soldiers.md
-      - "All-Time Top Honey Bee Helpers": all-time-top-honey-bee-helpers.md
       - "All-Time Top Honeymakers": all-time-top-honeymakers.md
+      - "All-Time Top Jelly Soldiers": all-time-top-jelly-soldiers.md
+      - "All-Time Top M0U23 Challenge Scores": all-time-top-m0u23-challenge-scores.md
+      - "All-Time Top Nectar Bee Helpers": all-time-top-nectar-bee-helpers.md
       - "All-Time Top Nectar Collectors": all-time-top-nectar-collectors.md
-      - "All-Time Top Polar Bear Helpers": all-time-top-polar-bear-helpers.md
       - "All-Time Top Red Pollen Collectors": all-time-top-red-pollen-collectors.md
-      - "All-Time Top Riley Bee Helpers": all-time-top-riley-bee-helpers.md
-      - "All-Time Top Robo Bear Challenge Scores": all-time-top-robo-bear-challenge-scores.md
       - "All-Time Top Stick Bug Fighters": all-time-top-stick-bug-fighters.md
       - "All-Time Top Sticker-Seekers": all-time-top-sticker-seekers.md
+      - "All-Time Top Ted Helpers": all-time-top-ted-helpers.md
       - "All-Time Top White Pollen Collectors": all-time-top-white-pollen-collectors.md
       - "Daily Fastest Crab Slayers": daily-fastest-crab-slayers.md
       - "Daily Top Ant Exterminators": daily-top-ant-exterminators.md
@@ -691,7 +943,6 @@ nav:
       - "Daily Top Bamboo Field Collectors": daily-top-bamboo-field-collectors.md
       - "Daily Top Blue Flower Field Collectors": daily-top-blue-flower-field-collectors.md
       - "Daily Top Blue Pollen Collectors": daily-top-blue-pollen-collectors.md
-      - "Daily Top Buzz Bomb Pollen Collectors": daily-top-buzz-bomb-pollen-collectors.md
       - "Daily Top Cactus Field Collectors": daily-top-cactus-field-collectors.md
       - "Daily Top Clover Field Collectors": daily-top-clover-field-collectors.md
       - "Daily Top Coconut Field Collectors": daily-top-coconut-field-collectors.md
@@ -700,12 +951,12 @@ nav:
       - "Daily Top Dandelion Field Collectors": daily-top-dandelion-field-collectors.md
       - "Daily Top Epic Bee Pollen Collectors": daily-top-epic-bee-pollen-collectors.md
       - "Daily Top Firefly Chasers": daily-top-firefly-chasers.md
-      - "Daily Top Gummy Soldiers": daily-top-gummy-soldiers.md
-      - "Daily Top Haste Token Collectors": daily-top-haste-token-collectors.md
-      - "Daily Top Honey Gift Receivers": daily-top-honey-gift-receivers.md
+      - "Daily Top Honey Stash Receivers": daily-top-honey-stash-receivers.md
       - "Daily Top Honeymakers": daily-top-honeymakers.md
       - "Daily Top Hub Field Collectors": daily-top-hub-field-collectors.md
+      - "Daily Top Jelly Soldiers": daily-top-jelly-soldiers.md
       - "Daily Top Legendary Bee Pollen Collectors": daily-top-legendary-bee-pollen-collectors.md
+      - "Daily Top M0U23 Challenge Scores": daily-top-m0u23-challenge-scores.md
       - "Daily Top Memory Matchers": daily-top-memory-matchers.md
       - "Daily Top Mountain Top Field Collectors": daily-top-mountain-top-field-collectors.md
       - "Daily Top Mushroom Field Collectors": daily-top-mushroom-field-collectors.md
@@ -714,10 +965,10 @@ nav:
       - "Daily Top Pepper Patch Collectors": daily-top-pepper-patch-collectors.md
       - "Daily Top Pine Tree Forest Collectors": daily-top-pine-tree-forest-collectors.md
       - "Daily Top Pineapple Patch Collectors": daily-top-pineapple-patch-collectors.md
+      - "Daily Top Pollen Blast Pollen Collectors": daily-top-pollen-blast-pollen-collectors.md
       - "Daily Top Pumpkin Patch Collectors": daily-top-pumpkin-patch-collectors.md
       - "Daily Top Rare Bee Pollen Collectors": daily-top-rare-bee-pollen-collectors.md
       - "Daily Top Red Pollen Collectors": daily-top-red-pollen-collectors.md
-      - "Daily Top Robo Bear Challenge Scores": daily-top-robo-bear-challenge-scores.md
       - "Daily Top Rose Field Collectors": daily-top-rose-field-collectors.md
       - "Daily Top Spider Field Collectors": daily-top-spider-field-collectors.md
       - "Daily Top Sprout Token Collectors": daily-top-sprout-token-collectors.md
@@ -725,8 +976,9 @@ nav:
       - "Daily Top Strawberry Field Collectors": daily-top-strawberry-field-collectors.md
       - "Daily Top Stump Field Collectors": daily-top-stump-field-collectors.md
       - "Daily Top Sunflower Field Collectors": daily-top-sunflower-field-collectors.md
+      - "Daily Top Swiftness Token Collectors": daily-top-swiftness-token-collectors.md
       - "Daily Top White Pollen Collectors": daily-top-white-pollen-collectors.md
-      - "Daily Top Wild Windy Token Collectors": daily-top-wild-windy-token-collectors.md
+      - "Daily Top Wild Gale Token Collectors": daily-top-wild-gale-token-collectors.md
       - "Highest Robo Party Cake Rank": highest-robo-party-cake-rank.md
       - "Highest Snowbear Level": highest-snowbear-level.md
       - "Leaderboards": leaderboards.md
@@ -748,11 +1000,11 @@ nav:
       - "Camphor Lip Balm/Probability": camphor-lip-balm-probability.md
       - "Candy Ring/Probability": candy-ring-probability.md
       - "Charm Bracelet/Probability": charm-bracelet-probability.md
-      - "Cog Amulet/Probability": cog-amulet-probability.md
       - "Demon Talisman/Probability": demon-talisman-probability.md
       - "Electric Candle/Probability": electric-candle-probability.md
       - "Elf Cap/Probability": elf-cap-probability.md
       - "Festive Wreath/Probability": festive-wreath-probability.md
+      - "Gear Amulet/Probability": gear-amulet-probability.md
       - "Icicles/Probability": icicles-probability.md
       - "Kazoo/Probability": kazoo-probability.md
       - "King Beetle Amulet/Probability": king-beetle-amulet-probability.md

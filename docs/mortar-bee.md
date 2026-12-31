@@ -39,7 +39,7 @@ The game uses the same picture for normal and Blessed Mortar Bee.
 ## Stats
 
 * Does not collect [pollen](pollen.md) or make [honey](honey.md).
-* 🌟 [Blessed Hive Bonus](gifted-bee.md): x1.75 Blast Pollen.
+* 🌟 [Blessed Hive Bonus](blessed-bee.md): x1.75 Blast Pollen.
 
 ### Abilities
 

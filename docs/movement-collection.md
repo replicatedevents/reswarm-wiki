@@ -15,11 +15,11 @@ The player can get this boost from wearing boots or from a [Moon Amulet](moon-am
 
 * The Moon Amulet can give from +1 Movement Collection to +3 Movement Collection.
 * Boots:
-  * The [Novice Field Treads](basic-boots.md) give +2 Movement Collection.
-  * The [Trailblazer Striders](hiking-boots.md) give +6 Movement Collection.
-  * The [Grand Explorer's Striders](beekeeper-s-boots.md) give +10 Movement Collection.
-  * The [Tropical Sneakers](coconut-clogs.md) give +14 Movement Collection.
-  * The [Jelly Sneakers](gummy-boots.md) give +16 Movement Collection.
+  * The [Novice Field Treads](novice-field-treads.md) give +2 Movement Collection.
+  * The [Trailblazer Striders](trailblazer-striders.md) give +6 Movement Collection.
+  * The [Grand Explorer's Striders](grand-explorer-s-striders.md) give +10 Movement Collection.
+  * The [Tropical Sneakers](tropical-sneakers.md) give +14 Movement Collection.
+  * The [Jelly Sneakers](jelly-sneakers.md) give +16 Movement Collection.
 
 ## Trivia
 

@@ -48,27 +48,27 @@ For example, if a player has **50%** of **four** different conversion variants a
 ## Increasing Instant Conversion
 
 * Instant Conversion is increased by:
-  * [Catalyst](enzymes.md) (+10%)
-  * [Piña Coladas](tropical-drink.md) (+10%)
-  * [Mega Smoothies](super-smoothie.md) (+20%, overwrites [Catalyst](enzymes.md) and [Piña Coladas](tropical-drink.md))
+  * [Catalyst](catalyst.md) (+10%)
+  * [Piña Coladas](pina-colada.md) (+10%)
+  * [Mega Smoothies](mega-smoothie.md) (+20%, overwrites [Catalyst](catalyst.md) and [Piña Coladas](pina-colada.md))
   * Cactus Badge (+5%)
-  * [Blessed](gifted-bee.md) [Electron Bee](photon-bee.md) (+5%)
-  * [Port-O-Jar](port-o-hive.md) (5%)
-  * [Coconut Delight Canister](coconut-canister.md) or [Grandmaster's Backpack](porcelain-port-o-hive.md) (10%)
+  * [Blessed](blessed-bee.md) [Electron Bee](electron-bee.md) (+5%)
+  * [Port-O-Jar](port-o-jar.md) (5%)
+  * [Coconut Delight Canister](coconut-delight-canister.md) or [Grandmaster's Backpack](grandmaster-s-backpack.md) (10%)
   * [Star Amulet](star-amulet.md) (up to 12%)
   * [Moon Amulet](moon-amulet.md) (up to 5%)
   * [Jolly Cheer Buff](buffs-debuffs.md#From_Ability_Tokens) (100%)
 * Maximum Instant Conversion is 157% not accounting for codes.
-* Instant White Conversion is increased by amulets, the [Pineapple Badge](badges.md#Pineapple_Badge), Blessed [Gale Bee](windy-bee.md) or with the [Coconut Delight Canister](coconut-canister.md).
-* Instant Red Conversion is increased by the [Mushroom Badge](badges.md#Mushroom_Badge) (up to 15%), Blessed [Scarlet Bee](crimson-bee.md) (15%), or the [Battle Fiend Helm](demon-mask.md) (20%).
-* Instant Blue Conversion is increased by the [Blue Flower Badge](badges.md#Blue_Flower_Badge) (up to 15%), Blessed [Azure Bee](cobalt-bee.md) (15%) or the [Crystal Scuba Helm](diamond-mask.md)(15%).
+* Instant White Conversion is increased by amulets, the [Pineapple Badge](badges.md#Pineapple_Badge), Blessed [Gale Bee](gale-bee.md) or with the [Coconut Delight Canister](coconut-delight-canister.md).
+* Instant Red Conversion is increased by the [Mushroom Badge](badges.md#Mushroom_Badge) (up to 15%), Blessed [Scarlet Bee](scarlet-bee.md) (15%), or the [Battle Fiend Helm](battle-fiend-helm.md) (20%).
+* Instant Blue Conversion is increased by the [Blue Flower Badge](badges.md#Blue_Flower_Badge) (up to 15%), Blessed [Azure Bee](azure-bee.md) (15%) or the [Crystal Scuba Helm](crystal-scuba-helm.md)(15%).
 * Instant Field Conversion (field winds) are granted by donating to the [Wind Shrine](wind-shrine.md) or from certain [codes](codes.md).
-* Goo Conversion is increased by the [Shell Amulet](shell-amulet.md), [Jelly Royal Helm](gummy-mask.md), [Jelly Bear Form](passive-abilities.md#Gummy_Morph), or [Jelly Star](passive-abilities.md#Gummy_Star).
-* Instant Flame Conversion is granted by the [Scorching Visor](fire-mask.md), [Battle Fiend Helm](demon-mask.md) and [Blaze Star](passive-abilities.md#Scorching_Star).
-* Instant Blast Conversion is granted by [Jolly Zone](ability-tokens.md#Festive_Mark) and Blessed [Fiend Bee](demon-bee.md).
-* Unique Instant Conversion is granted by [Kickup Streak](coconut-belt.md), Clouds, [Puffshroom Blessing](puffshroom.md), [Beequips](beequip.md), [Refreshing Nectar](nectar.md) and [Blooms](bloom.md)
-* Instant Bee Gather Conversion is granted by the [Pink Candy Bean](jelly-beans.md#Types_and_Effects) buff.
-* Instant Tool Conversion is granted by the [Teal Candy Bean](jelly-beans.md#Types_and_Effects) buff.
+* Goo Conversion is increased by the [Shell Amulet](shell-amulet.md), [Jelly Royal Helm](jelly-royal-helm.md), [Jelly Bear Form](passive-abilities.md#Gummy_Morph), or [Jelly Star](passive-abilities.md#Gummy_Star).
+* Instant Flame Conversion is granted by the [Scorching Visor](scorching-visor.md), [Battle Fiend Helm](battle-fiend-helm.md) and [Blaze Star](passive-abilities.md#Scorching_Star).
+* Instant Blast Conversion is granted by [Jolly Zone](ability-tokens.md#Festive_Mark) and Blessed [Fiend Bee](fiend-bee.md).
+* Unique Instant Conversion is granted by [Kickup Streak](tropic-husk-girdle.md), Clouds, [Puffshroom Blessing](puffshroom.md), [Beequips](beequip.md), [Refreshing Nectar](nectar.md) and [Blooms](bloom.md)
+* Instant Bee Gather Conversion is granted by the [Pink Candy Bean](candy-beans.md#Types_and_Effects) buff.
+* Instant Tool Conversion is granted by the [Teal Candy Bean](candy-beans.md#Types_and_Effects) buff.
 
 ## Effects
 
@@ -185,7 +185,7 @@ For example, if a player has **50%** of **four** different conversion variants a
 
 ## Trivia
 
-* The [Jolly Cheer](ability-tokens.md#Festive_Blessing) [buff](buffs-debuffs.md) from [Jolly Bee's](festive-bee.md) Jolly Gifts token or [Festive Sprouts](sprout.md) grants 100% Instant Conversion temporarily. If the player has a full container with 100% Instant Conversion, collecting pollen will not transfer into honey.
+* The [Jolly Cheer](ability-tokens.md#Festive_Blessing) [buff](buffs-debuffs.md) from [Jolly Bee's](jolly-bee.md) Jolly Gifts token or [Festive Sprouts](sprout.md) grants 100% Instant Conversion temporarily. If the player has a full container with 100% Instant Conversion, collecting pollen will not transfer into honey.
   * The [Jelly Bear Form](passive-abilities.md#Gummy_Morph) also grants 200% Goo Conversion while covering the whole field in goo.
   * The [Ant Challenge Buff](buffs-debuffs.md#From_Ability_Tokens) grants 100% instant [Ant Field](ant-field.md) Conversion.
   * Pollen collected from the [Hub Field](hub-field.md) is instantly converted.
