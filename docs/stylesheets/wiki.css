@@ -429,6 +429,38 @@ figure img { max-width: 100%; height: auto; }
   border: 1px dashed var(--md-default-fg-color--lighter); color: var(--md-default-fg-color--light); }
 .hive-builder.hb-dragging .hb-trash { border-color: #e53935; color: #e53935; }
 .hb-ghost { position: fixed; left: 0; top: 0; z-index: 1000; width: 3rem; height: 3rem; margin: -1.5rem 0 0 -1.5rem; object-fit: contain; pointer-events: none; opacity: .9; }
+.hive-builder .hb-cell.hb-combo-cell { background: var(--combo); }
+.hive-builder .hb-cell.hb-combo-cell .hb-hex { inset: 9% 7%; }
+.hive-builder .hb-cell.hb-combo-cell.hb-gifted::before { content: ""; position: absolute; inset: 6% 4.5%; background: #ffd700;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); }
+.hive-builder .hb-cell.hb-combo-cell.hb-gifted .hb-hex { inset: 12% 9%; }
+.hive-builder .hb-hive.hb-focus .hb-cell:not(.hb-hl):not(.hb-locked) { opacity: .35; }
+.hive-builder .hb-combos { margin-top: .6rem; }
+.md-typeset .hive-builder .hb-combos-title { margin: 0 0 .4rem; font-size: .85rem; font-weight: 700; }
+.hive-builder .hb-combo-list { display: flex; flex-direction: column; gap: .4rem; }
+.hive-builder .hb-combo { display: flex; gap: .6rem; align-items: flex-start; padding: .45rem .55rem; border-radius: 6px;
+  border: 1px solid var(--md-default-fg-color--lightest); border-left: 3px solid var(--combo); outline: none; }
+.hive-builder .hb-combo[hidden] { display: none; }
+.hive-builder .hb-combo:focus-visible { border-color: var(--md-typeset-a-color); }
+.hive-builder .hb-combo-text { min-width: 0; font-size: .65rem; }
+.hive-builder .hb-combo-name { font-size: .72rem; font-weight: 700; }
+.hive-builder .hb-combo-on .hb-combo-name::after { content: " (in your hive)"; font-weight: 400; color: var(--md-default-fg-color--light); }
+.md-typeset .hive-builder .hb-combo-bonus { margin: .15rem 0; padding-left: 1rem; }
+.md-typeset .hive-builder .hb-combo-bonus li { margin: 0; }
+.hive-builder .hb-combo-needs { color: var(--md-default-fg-color--light); }
+.hive-builder .hb-combo .hb-btn { margin-top: .3rem; }
+.hive-builder .hb-shape { position: relative; flex: none; }
+.hive-builder .hb-shape-cell { position: absolute; background: var(--md-default-fg-color--lighter);
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); }
+.hive-builder .hb-shape-cell.hb-gifted { background: #ffd700; }
+.hive-builder .hb-shape-cell .hb-hex { inset: 6% 4%; }
+.hive-builder .hb-shape-cell.hb-gifted .hb-hex { inset: 11% 8%; }
+.hive-builder .hb-shape-cell img { width: 72%; height: 72%; object-fit: contain; }
+.hive-builder .hb-all { margin-top: .6rem; }
+.hive-builder .hb-all-body { margin-top: .4rem; }
+.hive-builder .hb-all-body > .hb-combo-list { max-height: 36rem; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.hive-builder .hb-all-body[hidden] { display: none; }
+.hive-builder .hb-all .hb-search { margin-bottom: .4rem; }
 @media screen and (max-width: 44.9375em) {
   .md-typeset .hive-builder { grid-template-columns: minmax(0, 1fr); }
   .hive-builder .hb-picker { top: 2.4rem; z-index: 3; max-height: 11.5rem; }
