@@ -87,9 +87,9 @@ Players can also just go through the [Nectar Bee Gate](nectar-bee-gate.md), then
 * The werewolf uses the ["White Fang Package"](https://www.roblox.com/bundles/204/White-Fang) on the Roblox Catalog.
 * This was the first non-bug/arachnid mob added into the game.
 * The player can earn more than one egg after defeating the werewolf; for example, he can drop 5 [Silver Eggs](egg.md) at once.
-* This is the second strongest normal mob in the game, only beaten by the estimated health of the [cave monsters](cave-monster.md).
+* This is the second strongest normal mob in the game, only beaten by the estimated health of the [cave crawlers](cave-crawler.md).
 * This is the first mob in which the respawn timer is 1 hour or more, the other 7 being [Mossback Turtle](mossback-turtle.md), [Snowbear](snowbear.md) and all other bosses.
-* If you run inside the [Werewolf's Cave](werewolf-s-cave.md), you would be faced with a tunnel, which, if you cross, rewards you with a [Gold Egg](egg.md). However, the cave is guarded by [Cave Monsters](cave-monster.md) that you will have to rush past to reach the egg.
+* If you run inside the [Werewolf's Cave](werewolf-s-cave.md), you would be faced with a tunnel, which, if you cross, rewards you with a [Gold Egg](egg.md). However, the cave is guarded by [Cave Crawlers](cave-crawler.md) that you will have to rush past to reach the egg.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -98,7 +98,7 @@ Players can also just go through the [Nectar Bee Gate](nectar-bee-gate.md), then
 <tr>
 <th class="NavCategory" rowspan="2">Normal
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <strong class="mw-selflink selflink">Werewolf</strong> • <a href="cave-monster.html">Cave Monster</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <strong class="mw-selflink selflink">Werewolf</strong> • <a href="cave-crawler.html">Cave Crawler</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>

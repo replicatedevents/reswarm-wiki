@@ -17,7 +17,7 @@ The player can see how many battle points they have by stepping on the pad in fr
 
 ## Battle Points per Mob
 
-* [Ladybugs](ladybug.md), [rhino beetles](rhino-beetle.md), and [cave monsters](cave-monster.md): 1 point.
+* [Ladybugs](ladybug.md), [rhino beetles](rhino-beetle.md), and [cave crawlers](cave-crawler.md): 1 point.
 * [Mantises](mantis.md) and [scorpions](scorpion.md): 5 points.
 * [Spiders](spider.md): 10 points.
 * [Aphids](aphid.md): 10 points if normal. If not, 20 points.

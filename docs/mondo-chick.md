@@ -149,7 +149,7 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 ## Trivia
 
 * The Mondo Chick's noises can be heard throughout the entire map.
-  * This is also the case with the [Cave Monsters](cave-monster.md).
+  * This is also the case with the [Cave Crawlers](cave-crawler.md).
 * The Mondo Chick is the only mob that has a fixed spawn point in the Mountain Top Field.
 * During the soft launch of the Egg Hunt 2020 update, the Mondo Chick only had 250,000 health. It was later changed to 300,000 the following day.
 * If the player already has the Mondo Chick Blessing buff and defeats another Mondo Chick, the new blessing will override the old buff, resetting its timer and possibly degrading or upgrading the buff depending on the time taken to defeat the Mondo Chick.
@@ -169,7 +169,7 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 <tr>
 <th class="NavCategory" rowspan="2">Normal
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-monster.html">Cave Monster</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-crawler.html">Cave Crawler</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>

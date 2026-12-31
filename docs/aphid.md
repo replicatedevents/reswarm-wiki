@@ -168,7 +168,7 @@ The Diamond Aphid is one of the 3 rare types of aphids, the others being Fury Ap
 <tr>
 <th class="NavCategory" rowspan="2">Normal
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <strong class="mw-selflink selflink">Aphid</strong> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-monster.html">Cave Monster</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <strong class="mw-selflink selflink">Aphid</strong> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-crawler.html">Cave Crawler</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><strong class="mw-selflink selflink">Aphids</strong>

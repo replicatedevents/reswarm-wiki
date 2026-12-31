@@ -156,7 +156,7 @@ Note: Players can possibly get more than one of a single type of drop (for examp
 * Tunnel Bear is 1 of the 5 bosses in the game, the others being King Beetle, [Stick Bug](stick-bug.md), [Coconut Crab](coconut-crab.md), and the [Mondo Chick](chicks.md#mondo-chick).
 * Tunnel Bear got added as the first of three bears in the game that acts hostile to players, with [Jelly Ant Queen](jelly-ant-queen.md) as the second and [Snowbear](snowbear.md) as the third. [Shadow Bear](shadow-bear.md) does not count because it does not kill players, the floor does.
 * Tunnel Bear serves as the second boss added to the game.
-* Tunnel Bear (1,000 damage) and [cave monsters](cave-monster.md) (10,000 damage) are the most powerful [mobs](mobs.md) in the game in terms of damage, as they can instantly kill players upon contact, the only exception being if the [Coconut Guard](passive-abilities.md#coconut-guard) is active.
+* Tunnel Bear (1,000 damage) and [cave crawlers](cave-crawler.md) (10,000 damage) are the most powerful [mobs](mobs.md) in the game in terms of damage, as they can instantly kill players upon contact, the only exception being if the [Coconut Guard](passive-abilities.md#coconut-guard) is active.
 * Tunnel Bear takes the second most amount of time to respawn with [Mossback Turtle](mossback-turtle.md) being the first.
 * Tunnel Bear, [Chicken](chicken.md), and Jelly Ant Queen acted "Naughty this year”, as stated by [Santa Claws](santa-claws.md) during Beesmas 2018.
 * Tunnel Bear looks exactly the same as Shadow Bear. However, Shadow Bear does not act hostile to other players and it is much larger than Tunnel Bear in terms of width and length.
@@ -176,7 +176,7 @@ Note: Players can possibly get more than one of a single type of drop (for examp
 <tr>
 <th class="NavCategory" rowspan="2">Normal
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-monster.html">Cave Monster</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-crawler.html">Cave Crawler</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>

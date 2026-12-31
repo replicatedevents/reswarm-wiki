@@ -27,7 +27,7 @@ Occasionally, Chicken would spawn a Snow Storm, usually under an alias. This is 
 
 ## Trivia
 
-* Like Honeystorms and Mythic Meteor Showers, Snow Storms can light up the [Werewolf's Cave](werewolf-s-cave.md) enough to see the [Cave Monsters](cave-monster.md) and the [Gold Egg](egg.md#gold-egg) at the end of the cave.
+* Like Honeystorms and Mythic Meteor Showers, Snow Storms can light up the [Werewolf's Cave](werewolf-s-cave.md) enough to see the [Cave Crawlers](cave-crawler.md) and the [Gold Egg](egg.md#gold-egg) at the end of the cave.
   * Unlike Honeystorms, Snow Storms don't spawn snowflake tokens in the [Ant Field](ant-challenge.md).
 * During Beesmas 2020, 2021, 2022, 2024, and 2025, giving [Mrs. Petalita](mrs-petalita.md) a [Gift Box](gift-box.md) would trigger a Snow Storm after her dialogue finishes and the [ornament](ornaments.md) was given.
   * Finishing Mrs. Petalita's Beesmas quest would also summon a Snow Storm.

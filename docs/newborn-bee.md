@@ -431,7 +431,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Before 2018-11-25 update, the Blessed Hive Bonus of Newborn Bee was +5% Loot Luck, which was then changed to +10% in said update. This was then changed to +20% Loot Luck in the 2019-04-05 Update and once again to +25% Loot Luck in the Beesmas 2019 update.
 * Chicken paid $2 for the laughing baby sound that Cuddle uses. It can be bought [here](https://audiojungle.net/item/baby-laughing/21354817).
 * There is a small chance that a Newborn Bee egg will drop from [Tunnel Bear](tunnel-bear.md).
-  * This is one of the only 4 bees that has a specific egg obtainable from mob drops, with the others being a Scamp Bee egg from ladybugs, a Buzzy Bee egg from rhino beetles, or a Nectar Bee egg from cave monsters.
+  * This is one of the only 4 bees that has a specific egg obtainable from mob drops, with the others being a Scamp Bee egg from ladybugs, a Buzzy Bee egg from rhino beetles, or a Nectar Bee egg from cave crawlers.
 * Newborn Bee, along with [Starter Bee](starter-bee.md) and Buzzy Bee, are shown on [Chicken's Lid Art](chicken-s-lid-art.md).
 * When blessed and in the [Dandelion Field](dandelion-field.md), [Sunflower Field](sunflower-field.md), [Mushroom Field](mushroom-field.md), or [Blue Flower Field](blue-flower-field.md) it has a very rare chance to find a [Pale Heart Sticker](sticker.md#sticker-index).
 

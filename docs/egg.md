@@ -85,7 +85,7 @@ Ways to obtain a Gold Egg:
 * Purchasing from the [Robux Shop](robux-shop.md) for 200 Robux each.
 * A rare reward from the [M0U23 Challenge](m0u23-challenge.md).
 * A rare reward from the [Extreme Memory Match](memory-match.md#extreme-memory-match).
-* In token form in the [Werewolf's Cave](werewolf-s-cave.md), which is guarded by two [cave monsters](cave-monster.md).
+* In token form in the [Werewolf's Cave](werewolf-s-cave.md), which is guarded by two [cave crawlers](cave-crawler.md).
 * Completing [Honey Bear's](honey-bear.md) and [Bambo's](bambo.md) Gold Egg [questline](quests.md).
 * As a reward from [Ted's](ted.md) 50th, 340th and 390th quest.
 * Completing the [Sticker-Seeker Quest Machine](sticker-seeker-quest-machine.md)'s 50th quest rewards 1 Gold Egg.
@@ -282,7 +282,7 @@ The Nectar Bee Egg will always hatch into a Nectar Bee (100%)
 
 Ways to obtain a Nectar Bee Egg:
 
-* As a drop from Cave Monster (Uncommon)
+* As a drop from Cave Crawler (Uncommon)
 
 ### Fluffy Bee Egg
 

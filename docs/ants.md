@@ -81,7 +81,7 @@ Main article: [Fire Ant](fire-ant.md)
 ## Trivia
 
 * Normal and Fire Ants, along with [Wild Gale Bee](wild-gale-bee.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Mondo Chick](mondo-chick.md), [Stick Bug](stick-bug.md), and [stick nymphs](stick-nymph.md) are the only mobs that do not grant [battle points](battle-points.md) when defeated.
-* All ants, along with the [Coconut Crab](coconut-crab.md), [Cave Monsters](cave-monster.md), [M0U23 Challenge](m0u23-challenge.md) mobs and [Snowbear](snowbear.md) are the only mobs to not drop [Honey](honey.md) upon defeat.
+* All ants, along with the [Coconut Crab](coconut-crab.md), [Cave Crawlers](cave-crawler.md), [M0U23 Challenge](m0u23-challenge.md) mobs and [Snowbear](snowbear.md) are the only mobs to not drop [Honey](honey.md) upon defeat.
 * Ants and Stick Bug don't have a respawn timer or time range, unlike other mobs. The only way to spawn them is by starting a Challenge.
 * The amount and types of ants vary for each round, and it's possible to get a different score each time.
 * Ants, [aphids](aphid.md), [chicks](chicks.md), [Stick Nymphs](stick-nymph.md) ([Festive Nymphs](festive-nymph.md)), [Buzzkills](buzzkill.md), [Cogbeetles](cogbeetle.md), [Bugapults](bugapult.md), and [Mega Buzzkills](mega-buzzkill.md) are the only mobs that come in different varieties.
@@ -95,7 +95,7 @@ Main article: [Fire Ant](fire-ant.md)
 <tr>
 <th class="NavCategory" rowspan="2">Normal
 </th>
-<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-monster.html">Cave Monster</a></b>
+<td class="NavLinks NavLinksBasicOdd" colspan="2"><b><a href="ladybug.html">Ladybug</a> • <a href="rhino-beetle.html">Rhino Beetle</a> • <a href="aphid.html">Aphid</a> • <a href="spider.html">Spider</a> • <a href="mantis.html">Mantis</a> • <a href="scorpion.html">Scorpion</a> • <a href="werewolf.html">Werewolf</a> • <a href="cave-crawler.html">Cave Crawler</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="aphid.html">Aphids</a>

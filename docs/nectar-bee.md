@@ -350,8 +350,8 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 ## Trivia
 
 * There is a gate dedicated to the bee, the [Nectar Bee Gate](nectar-bee-gate.md) (or the 15 Bee Zone).
-* The only way to obtain a [Nectar Bee Egg](egg.md#nectar-bee-egg) is to defeat [cave monsters](cave-monster.md).
-  * This may be the reason why Nectar Bee dislikes the [Spider Field](spider-field.md), due to the similarities between [spiders](spider.md) and cave monsters.
+* The only way to obtain a [Nectar Bee Egg](egg.md#nectar-bee-egg) is to defeat [cave crawlers](cave-crawler.md).
+  * This may be the reason why Nectar Bee dislikes the [Spider Field](spider-field.md), due to the similarities between [spiders](spider.md) and cave crawlers.
 * The [Nectar Visor](nectar-visor.md), which can be purchased in the [Ace Badge](badges.md) area of the [Badge Bearer's Guild](badge-bearer-s-guild.md), resembles Nectar Bee's face decal and color scheme.
 * Before the 2018-11-25 Update, the [Blessed](blessed-bee.md) Hive Bonus of Nectar Bee was +250% [Conversion Rate](system-page.md#convert-rate). This was later updated to x1.5 Honey From Tokens.
 * Nectar Bee is one of the two bees that generate honey stashs, the other being [Crystal Bee](crystal-bee.md).

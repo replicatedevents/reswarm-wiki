@@ -24,7 +24,7 @@ Fields with bigger [flowers](flowers.md) give higher amounts of honey per token,
 * The honeystorm fog is normally tinted yellow, but during Beesmas in 2018 and 2019, the fog is white.
   * As of Beesmas 2020, this is no longer the case, since Snowstorms use the white fog instead.
 * This and the [Special Sprout Summoner](special-sprout-summoner.md) are the only machines that require the player to discover Legendary bee types to be activated, with this requiring 4 and the Special Sprout Summoner requiring 8.
-* A honeystorm's yellow tint could generate enough light to make the [cave monsters](cave-monster.md) in the Werewolf's cave visible.
+* A honeystorm's yellow tint could generate enough light to make the [cave crawlers](cave-crawler.md) in the Werewolf's cave visible.
 * There is a glitch where if a switch between day and [night](day-night-cycle.md) occurs while a honeystorm is active, the fog will disappear. This is purely visual and the honeystorm will still function as normal. This glitch is shared with Mythic Meteor Showers and Snowstorms.
 * There was a short-lived issue around 2018-05-26 that caused the Honeystorm Summoner to be removed. If a player encountered a server without a Honeystorm Summoner, they could simply leave the game and come back. This was, of course, fixed later.
 * After the 2018-09-10 update, the Honeystorm Summoner was moved and the [Wealth Clock](wealth-clock.md) now sits in its former spot. Now it is located between the [Clover Field](clover-field.md) and [Blue HQ](blue-hq.md).
