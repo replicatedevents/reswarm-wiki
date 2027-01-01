@@ -11,7 +11,7 @@ tags: ["Mobs", "Bosses", "Mini Bosses", "Multiplayer Bosses", "Passive Mobs"]
 
 **Chicks** are [mobs](mobs.md) that were added as part of the Egg Hunt 2020 event. They could spawn in a variety of places depending on their type, and have a special ability to hide inside their eggshells, increasing their defense and the chance for a bee's attacks to be blocked.
 
-There are five different types of chicks: Chicks, Hostage Chicks, Spotted Chicks, Commando Chicks, and Mondo Chicks. Chicks, Spotted Chicks and Hostage Chicks cannot deal damage to players while the Commando Chick and Mondo Chick can. When a chick loses all of its health points, it gets captured, and the game will notify the player in the chat. Chicks, Hostage Chicks, and Spotted Chicks were removed from the game at the end of Egg Hunt 2020.
+There are five different types of chicks: Chicks, Hostage Chicks, Spotted Chicks, Commando Chicks, and Mondo Chicks. Chicks, Spotted Chicks and Hostage Chicks cannot deal damage to players while the Commando Chick and Mondo Chick can. Chicks, Spotted Chicks and Hostage Chicks crouch for 0.4 seconds before each leap. When a chick loses all of its health points, it gets captured, and the game will notify the player in the chat. Chicks, Hostage Chicks, and Spotted Chicks were removed from the game at the end of Egg Hunt 2020.
 
 ## Chick
 
@@ -56,7 +56,7 @@ This was removed from the game.
 </div>
 </aside>
 
-The **Hostage Chicks** were passive mobs that had a chance of spawning after defeating a hostile mob or a Boss (Defeating [ants](ants.md) or other chicks would not spawn a hostage chick). They could spawn with a level range of 1-15 and would always despawn 30 seconds after spawning. Mobs that are more difficult to defeat, such as [Tunnel Bear](tunnel-bear.md), were more likely to cause a hostage chick to spawn. Hostage chicks that spawn from more difficult mobs will have higher health, level, and better rewards than ones that spawn from easier mobs.
+The **Hostage Chicks** were passive mobs that had a chance of spawning after defeating a hostile mob or a Boss (Defeating [ants](ants.md) or other chicks would not spawn a hostage chick). They could spawn with a level range of 1-15 and would always despawn 30 seconds after spawning. Mobs that are more difficult to defeat, such as [Tunnel Bear](tunnel-bear.md), were more likely to cause a hostage chick to spawn. Hostage chicks that spawn from more difficult mobs will have higher health, level, and better rewards than ones that spawn from easier mobs. Hostage Chicks use the same model as normal Chicks.
 
 
 
@@ -136,7 +136,7 @@ This was removed from the game.
 </div>
 </aside>
 
-The **Spotted Chicks** were passive mobs that could appear inside of the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Ticket Tent](ticket-tent.md), and the [Blue Maze](mazes.md#blue-maze). Spotted chicks could spawn with a level range of 3–9.
+The **Spotted Chicks** were passive mobs that could appear inside of the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Ticket Tent](ticket-tent.md), and the [Blue Maze](mazes.md#blue-maze). Spotted chicks could spawn with a level range of 3–9. A Spotted Chick uses the same model as a normal Chick at 0.81 times the size, and for now it has no spots.
 
 Capturing a spotted chick would cause another spotted chick to spawn in a different location. If a spotted chick was captured in the Barnaby's Shop, another spotted chick would spawn in the Ticket Tent, and vice versa. Similarly, if a spotted chick was captured in the Pro Shop, another spotted chick will spawn in the Blue Maze, and vice versa.
 
@@ -202,7 +202,7 @@ The Mondo Chick will always spawn at level 8 with 300,000 health. It automatical
 
 Sometimes, the Mondo Chick will hide in its egg, allowing it to block some attacks. However, when it is hiding, it stops moving until it comes out again. The egg can be cracked early by dealing 7500 damage to it.
 
-When it runs out of time, it will jump out of the field towards the [Lionel Bee Gate](lionel-bee-gate.md) entrance.
+When it runs out of time, it flies away out of the field.
 
 <table class="article-table">
 <tbody><tr>
