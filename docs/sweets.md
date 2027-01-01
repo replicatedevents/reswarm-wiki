@@ -110,7 +110,7 @@ Aged Gingerbread Cub
 * Despite being mentioned by Mrs. Petalita as once being a Blueberry Field, the Blue Flower Field doesn't seem to yield more blueberries than other blue fields.
 * Sweets, pineapples, strawberries, and blueberries are the only sweets that can be obtained from dispensers.
 * There is a glitch in which dragging an item that is not a sweet (ex: wonder bean, fruit drops) to the bee causes the hive slot to turn red.
-* Onett has said that bees don't actually eat the sweets, instead, they take them as gifts and hide them in [fields](fields.md) for others to find, though Miss Buttercup says to feed a sweet to a bee in her first quest.
+* Bees don't actually eat the sweets, instead, they take them as gifts and hide them in [fields](fields.md) for others to find, though Miss Buttercup says to feed a sweet to a bee in her first quest.
 * Before the 2018-11-25 update, moon cake tokens from [fireflies](fireflies.md) didn't glow.
 * Before Beesmas 2019 ended, star sweets were the most expensive [item](items.md) in the [Ticket Tent](ticket-tent.md), at the price of 1,000 [tickets](ticket.md). Since then, the cub buddy went on sale for 2,000 tickets. The mythic egg is currently the most expensive item after the removal of cub buddy from the Ticket Tent, at 2,500 tickets.
 * Before the 2019-02-01 update, [Doggy Bee's](doggy-bee.md) [Kickball](ability-tokens.md#kickball) sweet and [Jolly Gifts's](ability-tokens.md#jolly-gifts) sweet tokens were the only sweets that the player could collect with [Token Magnet](ability-tokens.md#token-magnet).

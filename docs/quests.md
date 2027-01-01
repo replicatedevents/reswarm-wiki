@@ -4308,7 +4308,7 @@ x1 <a href="purple-jam.html">Purple Jam</a>
 
 ## Sticker Seeker, Quest Bees & Chicken
 
-Quest Bees are a variant of quest givers that are based of different types of bees. Onett is a quest giver who is a NPC version of the developer.
+Quest Bees are a variant of quest givers that are based of different types of bees.
 
 ### Sticker Seeker Quest Machine
 
@@ -4688,7 +4688,7 @@ Below is a list of all possible requirements:
 
 ### Chicken
 
-<figure class="thumb mw-halign-right" style="width: 180px" typeof="mw:File/Thumb">  <figcaption class="thumbcaption"> </figcaption> </figure>
+<img align="right" alt="Chicken" src="img/npcs/Chicken.png" width="150"/>
 
 [Chicken](chicken.md) is one of the last quest givers and can be found past the [Bear Gate](bear-gate.md). He hands out 5 quests to the player, which largely consist of collecting pollen in certain fields, collecting goo, collecting a variety of tokens, defeating mobs, and more.
 

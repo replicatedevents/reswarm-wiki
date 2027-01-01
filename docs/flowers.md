@@ -86,7 +86,7 @@ Sometimes, a flower patch might emit green [leaves](leaves.md). Collecting polle
 
 ## Trivia
 
-* There are decals of yellow flowers in Onett's inventory, but they have never made an appearance in the game itself. They were most likely scrapped during the game's development.
+* There are decals of yellow flowers in the game's files, but they have never made an appearance in the game itself. They were most likely scrapped during the game's development.
 * White flowers are the most common in the game, as practically all fields have white flowers. The only field that doesn't have white flowers is the [Mountain Top Field](mountain-top-field.md).
   * The only field with exactly one color of flowers is the [Spider Field](spider-field.md), the color being white.
 * [Stump Field](stump-field.md) is the only blue field to have red flowers.

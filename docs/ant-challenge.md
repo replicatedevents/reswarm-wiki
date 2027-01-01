@@ -175,7 +175,7 @@ If the player already has an existing Ant Amulet, they may choose to keep their 
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427573109600550919/492424387262152726) Discord message from Onett.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/427573109600550919/492424387262152726) Discord message.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

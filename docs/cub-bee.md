@@ -330,7 +330,6 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This is the only Event bee that can become blessed without the use of a star sweet or gingerbread cub, as all First Edition Cub Bees become automatically blessed when the owner joins the game if they are not blessed yet.
 * There is a glitch in which dying with bear suit active will leave the player's character without a head when it deactivates.
 * There is a [sticker](sticker.md) that can be obtained by a Blessed Cub Bee, that being the Cub Bee Offer Sticker, as an extremely rare drop while gathering in the [Pineapple Patch](pineapple-patch.md), or a 1/3 chance from feeding it a [Blessing Sweet](blessing-sweet.md).
-* Cub Bee LLC, the company created by Onett that owns the Re://:Swarm trademark, uses this bee for the company's name.[1]
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>
@@ -362,7 +361,6 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 <td class="NavLinks NavLinksEvent"><b><img alt="Cub Bee" height="35" src="img/Bear_Bee.png" width="35"/> <strong class="mw-selflink selflink">Cub Bee</strong> • <img alt="Azure Bee" height="35" src="img/Cobalt_Bee.png" width="35"/> <a href="azure-bee.html">Azure Bee</a> • <img alt="Scarlet Bee" height="35" src="img/Crimson_Bee.png" width="35"/> <a href="scarlet-bee.html">Scarlet Bee</a> • <img alt="Cyber Bee" height="35" src="img/Digital_Bee.png" width="35"/> <a href="cyber-bee.html">Cyber Bee</a> • <img alt="Jolly Bee" height="35" src="img/Festive_Bee.png" width="35"/> <a href="jolly-bee.html">Jolly Bee</a> • <img alt="Jelly Bee" height="35" src="img/Gummy_Bee.png" width="35"/> <a href="jelly-bee.html">Jelly Bee</a> • <img alt="Electron Bee" height="35" src="img/Photon_Bee.png" width="35"/> <a href="electron-bee.html">Electron Bee</a> • <img alt="Doggy Bee" height="35" src="img/Puppy_Bee.png" width="35"/> <a href="doggy-bee.html">Doggy Bee</a> • <img alt="Calico Bee" height="35" src="img/Tabby_Bee.png" width="35"/> <a href="calico-bee.html">Calico Bee</a> • <img alt="Spiked Bee" height="35" src="img/Vicious_Bee.png" width="35"/> <a href="spiked-bee.html">Spiked Bee</a> • <img alt="Gale Bee" height="35" src="img/Windy_Bee.png" width="35"/> <a href="gale-bee.html">Gale Bee</a></b>
 </td></tr></tbody></table>
 
-1. ↑ [[1]](https://trademarks.justia.com/owners/bear-bee-llc-3823322/) Trademarks owned by Cub Bee LLC.
 
 ## All bees
 

@@ -19,6 +19,8 @@ All ants deal 40 damage on contact except the giant ant, which deals 60 damage.
 
 ### Ants
 
+![Ants](img/mobs/Ant.png){ align=right width=120 }
+
 Main article: [Ant](ant.md)
 
 
@@ -27,21 +29,27 @@ Main article: [Ant](ant.md)
 
 ### Army Ants
 
+![Army Ants](img/mobs/Big_Headed_Ant.png){ align=right width=120 }
+
 Main article: [Army Ant](army-ant.md)
 
 
 
-**Army Ants** have army helmets on their heads and will pursue the player. They have the ability to pounce, have a higher damage output, and have a little more health than normal and fire ants (about 35 at level one). Less damage is dealt to these ants because of their defense. Army Ants can spawn as early as the first wave, but they usually start appearing at around the second or third waves. If they appear, they occasionally spawn in waves, but not always.
+**Army Ants** have a big dark green head and will pursue the player. They have the ability to pounce, have a higher damage output, and have a little more health than normal and fire ants (about 35 at level one). Less damage is dealt to these ants because of their defense. Army Ants can spawn as early as the first wave, but they usually start appearing at around the second or third waves. If they appear, they occasionally spawn in waves, but not always.
 
 ### Flying Ants
+
+![Flying Ants](img/mobs/Electric_Ant.png){ align=right width=120 }
 
 Main article: [Flying Ant](flying-ant.md)
 
 
 
-**Flying Ants** are ants with wings that track the player. They are the fastest out of the five ant types and have the ability to pounce on players from a considerably farther distance than the army ant. However, the twist is that they also have low health, similar to the amount of an Army Ant or even sometimes a normal one. Flying Ants can spawn as early as the first wave, but they usually start appearing at around the second or third wave. They deal higher damage than a normal ant.
+**Flying Ants** are yellow ants with a brown head and a lightning-bolt antenna that track the player. They are the fastest out of the five ant types and have the ability to pounce on players from a considerably farther distance than the army ant. However, the twist is that they also have low health, similar to the amount of an Army Ant or even sometimes a normal one. Flying Ants can spawn as early as the first wave, but they usually start appearing at around the second or third wave. They deal higher damage than a normal ant.
 
 ### Giant Ants
+
+![Giant Ants](img/mobs/Giant_Ant.png){ align=right width=120 }
 
 Main article: [Giant Ant](giant-ant.md)
 
@@ -50,6 +58,8 @@ Main article: [Giant Ant](giant-ant.md)
 **Giant Ants** are enormous versions of the normal ant that relentlessly pursue the player. They are relatively slow, ensuring that if the player constantly moves away, it cannot reach them. However, they have large amounts of health (about 10 times the health of an ordinary ant) and high attack power to compensate. Because of their high health, they can 'tank' hits from bees and allow their smaller, faster comrades to attack the player without any chance of being defeated. Their size makes them harder to avoid. A Giant Ant will spawn every five waves (5th, 10th, 15th, etc.)
 
 ### Fire Ants
+
+![Fire Ants](img/mobs/Fire_Ant.png){ align=right width=120 }
 
 Main article: [Fire Ant](fire-ant.md)
 

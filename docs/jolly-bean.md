@@ -95,7 +95,7 @@ A **Jolly Bean** is a special variant of the [Wonder Bean](wonder-bean.md) that 
   * If summoned by Chicken (or one of his many aliases), a Festive Sprout's [Jolly Cheer](ability-tokens.md#jolly-cheer), and [Beesmas Cheer](ability-tokens.md#beesmas-cheer) can be shared between all the players. They cannot be grabbed by abilities that collect personal tokens (e.g. [Token Magnet](ability-tokens.md#token-magnet) or [Prism Snare](ability-tokens.md#prism-snare)) as the tokens do not belong to any player.
 * This bean is the only variant of [Wonder Beans](wonder-bean.md).
 * This and the [Pudding Bee](pudding-bee.md) are the only event items that can be donated to the [Wind Shrine](wind-shrine.md).
-* The **Jolly Bean** is the only way for a Festive Sprout to be planted, with the exception of Onett planting them.
+* The **Jolly Bean** is the only way for a Festive Sprout to be planted, with the exception of the developer planting them.
 * The **Jolly Bean** is the item with the longest cooldown in the game, being 2 hours.
 * This and the [Gingerbread Cub](gingerbread-cub.md) are the only event items that are infinitely renewable outside of an event.
 * This item cannot be used during the [M0U23 Challenge](m0u23-challenge.md).

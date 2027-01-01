@@ -190,11 +190,9 @@ This is a 17×43 field made up of 731 [flowers](flowers.md). The flowers are blu
 * In the early days of the game, the decorative flowers in this field used to face upwards. This was changed since rhino beetles would get stuck behind the flowers, unable to attack.
   * However, you can still see the decorative flowers facing upwards in the tutorial.
 * According to [Mrs. Petalita](mrs-petalita.md), this field used to be the "Blueberry Field."
-  * According to Onett, the reason why it isn't Blueberry Field is because the blueberry 3D texture he finds/makes are too close to being a "Blue ball".[1]
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/712139739112669194) Discord message from Onett.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

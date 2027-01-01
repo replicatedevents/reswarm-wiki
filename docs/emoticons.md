@@ -361,4 +361,4 @@ A bee will express unhappiness if it is working in a field it dislikes or if the
 
 ## References
 
-1. ↑ 1.0 1.1 1.2 Discord messages from Onett. [[1]](https://discord.com/channels/427553293862961153/427573109600550919/697205673729065070) [[2]](https://discord.com/channels/427553293862961153/427573109600550919/697205703714144336)
+1. ↑ 1.0 1.1 1.2 Discord messages. [[1]](https://discord.com/channels/427553293862961153/427573109600550919/697205673729065070) [[2]](https://discord.com/channels/427553293862961153/427573109600550919/697205703714144336)

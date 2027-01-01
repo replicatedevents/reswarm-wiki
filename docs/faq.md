@@ -29,7 +29,7 @@ Finish [Professor Buck](professor-buck.md)'s new quests.
 
 ### Who should I give my [translator](translator.md) to?
 
-It is commonly recommended to give your translator to either [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) or [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md). [Stick Bug](stick-bug.md) should be last, because the quest bees have good rewards and other players/Onett can summon Stick Bug. Depending on whether you're a better red [pollen](pollen.md) [collector](tools.md) or blue pollen collector, your first translator should go to the color you specialize in. Give it to Blessed Crimson Captain Bee if you are better in red, and Blessed Cobalt Captain Bee in blue. This is so you can start doing the easier quests for you and get rewards. If you're balanced in both red and blue pollen, give the translator to Blessed Crimson Captain Bee, as its quests may reward [stingers](stinger.md), an [item](items.md) that is very useful for acquiring [Spiked Bee](spiked-bee.md) and the [Battle Fiend Helm](battle-fiend-helm.md).
+It is commonly recommended to give your translator to either [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) or [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md). [Stick Bug](stick-bug.md) should be last, because the quest bees have good rewards and other players can summon Stick Bug. Depending on whether you're a better red [pollen](pollen.md) [collector](tools.md) or blue pollen collector, your first translator should go to the color you specialize in. Give it to Blessed Crimson Captain Bee if you are better in red, and Blessed Cobalt Captain Bee in blue. This is so you can start doing the easier quests for you and get rewards. If you're balanced in both red and blue pollen, give the translator to Blessed Crimson Captain Bee, as its quests may reward [stingers](stinger.md), an [item](items.md) that is very useful for acquiring [Spiked Bee](spiked-bee.md) and the [Battle Fiend Helm](battle-fiend-helm.md).
 
 Your second translator should go to the other bee that you *didn't* choose. For example, if you gave your first translator to Blessed Crimson Captain Bee, you would be recommended to give it to Blessed Cobalt Captain Bee. This is so you can get started on the other quests for more rewards.
 
@@ -70,7 +70,7 @@ There are currently no plans to remove any of the Event bees. "Event Bee" does n
 
 ### How do I access the Test Realm?
 
-You must be in Onett's Testing Group to join the Test Realm when it is open. Only Onett approves new members of the group. He tends to only approve new members when he is testing a new update.
+You must be in the game's testing group to join the Test Realm when it is open. New members are usually only approved when a new update is being tested.
 
 ### Royal Serum Questions
 
@@ -102,7 +102,7 @@ It means that your bee is a [1st edition](first-edition-bee.md). [Cub Bees](cub-
 
 ### There's a player stuck in my hive! He never moves, and I can't read their name.
 
-You're in hive #6, aren't you? That's the Onett statue from on top of the hives. (Onett is the game's creator.) Sometimes, he falls down and lands in odd places, like in the honeycomb of hive #6. You should be able to just play as if he weren't there - your bees will ignore him, and the hive will still be functional.
+You're in hive #6, aren't you? That's the [Chicken Statue](easter-eggs.md#chicken-statue) from on top of the hives. Sometimes, he falls down and lands in odd places, like in the honeycomb of hive #6. You should be able to just play as if he weren't there - your bees will ignore him, and the hive will still be functional.
 
 ### Do the royal serums or tickets hidden around the map ever respawn?
 

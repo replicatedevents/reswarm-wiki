@@ -68,7 +68,7 @@ The **Petal** **Belt** is a belt accessory located in the [Petal Shop](petal-sho
 * The Petal Darts can pop [bubbles](passive-abilities.md#foam-trail), [fluff balls](ability-tokens.md#fluff-balls), and also spawn a petal when they hit [blooms](bloom.md).
 * This is the only belt on display which doesn't have a hitbox.
 * This is one of two belts to have a [passive](passive-abilities.md), the other being the [Tropic Husk Girdle](tropic-husk-girdle.md).
-* Although the Blossom Weaver's Sash's passive in-game states that a Petal Shuriken converts 10,000 pollen +7% of the bee's convert amount, Onett has stated in the change log during the 2024-05-23 update that it was changed to its current state.
+* Although the Blossom Weaver's Sash's passive in-game states that a Petal Shuriken converts 10,000 pollen +7% of the bee's convert amount, the change log of the 2024-05-23 update states that it was changed to its current state.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>

@@ -894,7 +894,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 <tr>
 <td>⌛Waiting With Leon (6/6): Still Stranded
 </td>
-<td>Man, you did ALL that and the rest of the golf courses still ain't done? Amazing how this game still has players when it takes this long to update! I can't wait around forever - I have places to be! And I'm not even sure if my RV will start up at this point. Anyways, we'll go ahead with one last quest. Finish this, and the Limited Edition [Stranded Sun Bear Sticker] is all yours! With that, you'll get to stare at my cool sunglasses even when I'm gone. Go out there and impress me! Uh, but don't finish it too fast. We're still waiting here, after all...<br/><br/><i>-Completion-</i><br/><br/>Hot diggity! You and your bees put on an impressive show. At least you've kept me entertained while I've been stuck here waiting on Onett. You've really earned this: the [Stranded Sun Bear Sticker]! It's cool, handsome, rare, and will probably be worth a fortune some day. Great stuff. ... Welp. That was fun. But, uh. Back to waiting...
+<td>Man, you did ALL that and the rest of the golf courses still ain't done? Amazing how this game still has players when it takes this long to update! I can't wait around forever - I have places to be! And I'm not even sure if my RV will start up at this point. Anyways, we'll go ahead with one last quest. Finish this, and the Limited Edition [Stranded Sun Bear Sticker] is all yours! With that, you'll get to stare at my cool sunglasses even when I'm gone. Go out there and impress me! Uh, but don't finish it too fast. We're still waiting here, after all...<br/><br/><i>-Completion-</i><br/><br/>Hot diggity! You and your bees put on an impressive show. At least you've kept me entertained while I've been stuck here waiting on Chicken. You've really earned this: the [Stranded Sun Bear Sticker]! It's cool, handsome, rare, and will probably be worth a fortune some day. Great stuff. ... Welp. That was fun. But, uh. Back to waiting...
 </td></tr></tbody></table>
 
 ## Trivia
@@ -923,7 +923,7 @@ The last quest, "Crimbolt's Final Test", ends with: *"Take this Crimbolt Bee Egg
 * It was possible for his trapped Bean Bug to jump out of its cage.
   * It was also possible for the player to go in and out of the Bean Bug's cage.
   * This could possibly be the reason that they got out in the first place
-* Onett has stated that Leon isn't welcome on the mountain anymore for accidentally releasing Bean Bugs and the [chicks](chicks.md). It seems as if Leon was unbanned in 2024 with his visit during The Games.
+* Leon isn't welcome on the mountain anymore for accidentally releasing Bean Bugs and the [chicks](chicks.md). It seems as if Leon was unbanned in 2024 with his visit during The Games.
 * In “Boot Lootin” Leon mentions that he has been to a desert before.
 * In “Light Up The Night” Leon mentions that he prefers [Nighttime](day-night-cycle.md) to Daytime, as he is able to relax.
 * Leon likes [mantises](mantis.md). Referring to them as ‘cool’ in his quest “Show Me The Honey”.

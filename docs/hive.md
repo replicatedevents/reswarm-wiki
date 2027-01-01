@@ -11,7 +11,7 @@ The **Hive** is where the player's [bees](bees.md) go to rest when they run out 
 
 There are 6 hives in a server. A basic hive contains 25 slots for bees. The player can expand their hive by buying additional [hive slots](hive-slot.md) at the [Mountain Top Shop](mountain-top-shop.md). The maximum number of bees a hive can contain is 50, but the price of that many hive slots is quite high.
 
-On top of the 6th hive, there is a [statue of Onett](easter-eggs.md), the game's creator. This statue can very rarely fall off and land in the rightmost hive.
+On top of the 6th hive, there is a [statue of Chicken](easter-eggs.md#chicken-statue). This statue can very rarely fall off and land in the rightmost hive.
 
 Each bee's hive slot has the face of the bee icon in the bee's color. The background color of the hive slot is based on the bee's rarity; bronze for [Common](bees-common.md), white for [Rare](bees-rare.md), bright yellow for [Epic](bees-epic.md), aqua blue for [Legendary](bees-legendary.md), light purple for [Mythic](bees-mythic.md), and green for [Event](bees-event.md). If a bee is [blessed](blessed-bee.md), then a thin yellow glowing line will trace the hive slot border. If a bee is [mutated](mutation.md), then the bee's [level](bond.md) will turn a different color depending on the mutation.
 
@@ -35,7 +35,7 @@ The combos are on the **Combos** tab of the hive page. Each combo has a tile and
 
 * Once a player dies, all of their bees return to the hive to rest, but do not recover energy. This is to prevent abusing resetting to get all bees to max energy.
   * There was once a bug that could bypass this by resetting twice in a row, of which all the player's bees returned to the hive and recovered energy, and the energy would go back up to maximum. This could be abused if the player's best bee was out of energy. This bug has been patched; however, and attempting to do this won't recover their energy anymore.
-* The statue of Onett on the top of the 6th hive has 38217 pollen in his [Port-O-Jar](port-o-jar.md), which is a reference to a [code](codes.md) with the reward of 5 [Tickets](ticket.md).
+* The statue of Chicken on the top of the 6th hive has 38217 pollen in his [Port-O-Jar](port-o-jar.md), which is a reference to a [code](codes.md) with the reward of 5 [Tickets](ticket.md).
 * The 2018-07-11 update introduced a glitch that when looking on another hive, it shows the wrong rarity. This is mostly patched, but still occasionally happens.
 * Prior to the 2018-11-25 update, there were only 5 hives in the game.
 * In the earlier days of Re://:Swarm, bee faces on hive slots were bigger and they also used to sparkle depending on what rarity the bee was. The rarer the bee, the more sparkles they would've emitted (excluding the [Starter Bee](starter-bee.md) hive slot).

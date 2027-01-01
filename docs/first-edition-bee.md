@@ -26,6 +26,6 @@ This designation is currently only available for [Cub Bee](cub-bee.md), [Calico 
 
 ## Trivia
 
-* Onett has stated that the reason a First Edition [Spiked Bee](spiked-bee.md) does not exist is because there is no room for a 1st Flag on its back with the spikes.
+* The reason a First Edition [Spiked Bee](spiked-bee.md) does not exist is because there is no room for a 1st Flag on its back with the spikes.
 * The earliest 1st Edition Bee was [Cub Bee](cub-bee.md), coming in at the game's release.
 * Even though First Edition Cub Bees are automatically blessed, the blessed status can still be removed if a player adds it to the hive again.

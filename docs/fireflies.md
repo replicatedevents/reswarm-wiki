@@ -88,7 +88,6 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/711716939726323794) Discord message from Onett.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

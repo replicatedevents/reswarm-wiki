@@ -194,4 +194,4 @@ For example, if a player has **50%** of **four** different conversion variants a
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/621029175339515914) Discord message from Onett
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/621029175339515914) Discord message

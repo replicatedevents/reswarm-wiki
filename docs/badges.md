@@ -1546,7 +1546,7 @@ There are currently no obtainable event badges.
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure> <a href="https://www.roblox.com/badges/2124445685/Counterfeit-Beesmas-Overachiever">Counterfeit Beesmas Overachiever</a>
 </td>
-<td>Whoops! For a short while, Onett accidentally gave this badge out the first time you spoke to Silly Bee during the Beesmas 2018 event.
+<td>Whoops! For a short while, the game accidentally gave this badge out the first time you spoke to Silly Bee during the Beesmas 2018 event.
 </td>
 <td>353 Players
 </td></tr></tbody></table>

@@ -46,7 +46,7 @@ Neither players nor frogs can inflict harm on one another, nor can they be harme
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427573109600550919/793608414894227496) Discord message from Onett. Note that this message is old, but the fact is still true in-game.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/427573109600550919/793608414894227496) Discord message. Note that this message is old, but the fact is still true in-game.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

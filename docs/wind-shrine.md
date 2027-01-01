@@ -1512,7 +1512,7 @@ The following equation determines the probability of receiving the Galentine's B
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/804918158388363305) Onett's message on Discord.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/804918158388363305) Discord message.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

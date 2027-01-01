@@ -422,7 +422,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Fiend Bee, [Crimson Captain Bee](crimson-captain-bee.md), and [Scamp Bee](scamp-bee.md) have the same skin colors.
 * Both Fiend Bee and [Ember Bee](ember-bee.md) have the same flame effect.
 * The [Battle Fiend Helm](battle-fiend-helm.md), which can be purchasable in the [Lava Obby](obstacle-courses.md#lava-obby), has a special design, name, and stats dedicated to Fiend Bee.
-* Onett has said on Discord that during early stages, it was supposed to summon Ember Bees. This role has now been taken over by [Inferno Bee](inferno-bee.md).
+* During early stages, it was supposed to summon Ember Bees. This role has now been taken over by [Inferno Bee](inferno-bee.md).
 * Before the 2020-04-06 Update, Fiend Bee had the highest base gather amount in the game with the exception of a [Calico Bee](calico-bee.md) with a 500+ stack of Calico Pride. Since then, [Fluffy Bee](fluffy-bee.md) has taken that position.
 * Fiend Bee is the red counterpart of [Crystal Bee](crystal-bee.md).
 * One reason Fiend Bee dislikes the Mountain Top Field might be because it is closer to heaven (the sky) than all other Fields.

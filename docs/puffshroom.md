@@ -747,7 +747,7 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 * Chicken can spawn Puffshrooms of any rarity and level globally, just like how he can control [Mythic Meteor Showers](mythic-meteor-shower.md), [Snow Storms](snow-storm.md), [Dusk Bells](dusk-bell.md) and more.
   * On 2021-12-28, Chicken spawned a global Level 30 Epic Puffshroom in the [Sunflower Field](sunflower-field.md) with 2.68 trillion HP to troll people who complained that [Stick Bug's](stick-bug.md) Beesmas quest was too hard.
   * On 2022-03-31, Chicken spawned a global Level 4 Legendary Puffshroom in the [Dandelion Field](dandelion-field.md) while also summoning nighttime with a message in chat reading; "The Legendary Puffshroom *[sic]* in the Dandelion Field has summoned nighttime..." This was most likely done to help players that were still stuck on Santa Claws's final quest which required a Legendary Puffshroom to be defeated.
-    * Later that same day, he spawned multiple Legendary Puffshrooms in the Sunflower Field. According to Onett in one of his Discord messages, the Puffshrooms were supposed to be Common, but he accidentally spawned Legendary ones instead.
+    * Later that same day, he spawned multiple Legendary Puffshrooms in the Sunflower Field. According to a Discord message, the Puffshrooms were supposed to be Common, but he accidentally spawned Legendary ones instead.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

@@ -84,7 +84,7 @@ If a player walks onto the platform without completing his quest, it displays th
 
 * Chef Penny's feast design is reminiscent to Big Ol' Turkey Legs, a running gag within the [ThnxCya](https://www.youtube.com/user/ThnxCya) community.
   * Chef Penny's dialogue after you complete his Beesmas 2020 quest directly referenced this, with the phrase "*A big ol' turkey and sweet...*".
-* Onett stated on Discord that the Beesmas Feast was made using the Hostage Chicks from the Egg Hunt 2020 event.[1]
+* The Beesmas Feast was said to be made using the Hostage Chicks from the Egg Hunt 2020 event.[1]
 * The eating sound is a cut out section of the song "*[Nom Nom Nom Nom Nom Nom Nom](https://www.youtube.com/watch?v=SMWi7CLoZ2Q)*", made by Parry Grip.
 * The Beesmas Feast used to drop all the 4 sweets but was changed in Beesmas 2022.
 * It was introduced in Beesmas 2020, and has returned in every Beesmas since.
@@ -92,4 +92,4 @@ If a player walks onto the platform without completing his quest, it displays th
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/794047192759009302) Discord message from Onett in Bee Swarm Simulator Discord server.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/794047192759009302) Discord message.

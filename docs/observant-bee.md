@@ -361,8 +361,8 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/481505875253526552) Discord message from Onett
-2. ↑ [[2]](https://discord.com/channels/427553293862961153/427553293862961155/481505908023885846) Discord message from Onett
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/481505875253526552) Discord message
+2. ↑ [[2]](https://discord.com/channels/427553293862961153/427553293862961155/481505908023885846) Discord message
 3. ↑ [[3]](https://youtu.be/NqHgAhGfRns?si=uk9KVdYp5v5uIfv6&t=130) Episode 2 of "Now Playing on Roblox" series on YouTube.
 
 <table class="mw-collapsible mw-collapsed NavTable">

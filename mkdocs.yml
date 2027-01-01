@@ -24,8 +24,8 @@ plugins:
   - redirects:
       redirect_maps:
         cave-monster.md: cave-crawler.md
-        electric-ant.md: flying-ant.md#electric-ant
-        big-headed-ant.md: army-ant.md#big-headed-ant
+        electric-ant.md: flying-ant.md
+        big-headed-ant.md: army-ant.md
         aged-gingerbread-bear.md: aged-gingerbread-cub.md
         noob-shop.md: barnaby-s-shop.md
         ability-atomic-treat.md: ability-mutation-sweet.md

@@ -119,7 +119,6 @@ It collects 2 [pollen](pollen.md) from 9 surrounding patches every 0.8 seconds. 
 
 ## Trivia
 
-* According to Slaries, an administrator on the official Bee Swarm Simulator Discord, the Big Ol' Spoon was the first tool Onett ever made when developing the game.
 * The Big Ol' Spoon is a weaker version of the [Whirly Whacker](whirly-whacker.md), a tool that can be purchased in the [Pro Shop](pro-shop.md) for 300,000 honey.
   * In addition, the Whirly Whacker bears a different appearance to the Big Ol' Spoon; instead of the body color being red, it is yellow. In addition, it has four poles instead of two, and there is electricity in between the poles, unlike the Big Ol' Spoon.
   * The two are the only tools to collect pollen in a square pattern. They also have the same exact collecting pattern.

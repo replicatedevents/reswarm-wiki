@@ -42,7 +42,7 @@ There are currently no methods to obtain the **Eviction**, as it has been remove
 
 ## Removal Reason
 
-As of the 2019-09-28 update, the player can now use eggs on existing bees, removing the need to evict bees, while also allowing a bee to keep its level. Thus, Onett removed the **Eviction** from both the shop and every player's inventory.
+As of the 2019-09-28 update, the player can now use eggs on existing bees, removing the need to evict bees, while also allowing a bee to keep its level. Thus, the **Eviction** was removed from both the shop and every player's inventory.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>

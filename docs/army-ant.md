@@ -11,7 +11,7 @@ An **Army Ant** is one of five mobs that is part of a family called [Ants](ants.
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Army Ant</h2>
 <figure class="pi-item pi-image">
-<img alt="Army Ant" src="img/mobs/Army_Ant.png"/>
+<img alt="Army Ant" src="img/mobs/Big_Headed_Ant.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -21,7 +21,7 @@ An **Army Ant** is one of five mobs that is part of a family called [Ants](ants.
 
 This is one of the first Ant Challenge [mobs](mobs.md) that the player will encounter, capable of appearing on the very first wave. Despite being able to appear on the first wave, Army Ants usually start appearing at around the second or third waves.
 
-Army Ants have army helmets on their heads and will pursue the player. They have the ability to pounce on the player and have a little more health than most other ants. Less damage is dealt to these ants because of their defense.
+Army Ants have a big dark green head and will pursue the player. They have the ability to pounce on the player and have a little more health than most other ants. Less damage is dealt to these ants because of their defense.
 
 An Army Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
 
@@ -133,7 +133,6 @@ TBD
 
 ## Trivia
 
-* These are the only mobs to wear equipment that gives defense against attacks.
 * There is a gate dedicated to it, which is the Ant Gate.
 * This mob is depicted on the [Ant Pass](ant-pass.md).
 

@@ -8,7 +8,7 @@ tags: ["Mobs", "Ant Challenge"]
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Flying Ant</h2>
 <figure class="pi-item pi-image">
-<img alt="Flying Ant" src="img/mobs/Flying_Ant.png"/>
+<img alt="Flying Ant" src="img/mobs/Electric_Ant.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -20,7 +20,7 @@ tags: ["Mobs", "Ant Challenge"]
 
 This is one of the first Ant Challenge [mobs](mobs.md) that the player will encounter, capable of appearing on the very first wave. Despite being able to appear on the first wave, Flying Ants usually start appearing at around the second or third waves.
 
-Flying Ants are ants with wings and they will pursue the player. They have the ability to pounce on players from quite a distance are the fastest out of the five ant types. However, they also have low health, much lower than any other ant type.
+Flying Ants are yellow ants with a brown head and a lightning-bolt antenna, and they will pursue the player. They have the ability to pounce on players from quite a distance are the fastest out of the five ant types. However, they also have low health, much lower than any other ant type.
 
 A Flying Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
 
@@ -132,7 +132,7 @@ TBD
 
 ## Trivia
 
-* The [Supreme Ant Amulet](ant-amulet.md) resembles a Flying Ant.
+* The [Supreme Ant Amulet](ant-amulet.md) resembles the Flying Ant's old look, with wings.
 * Despite having "flying" in its name, it doesn't actually fly, but it simply jumps.
   * Flying could mean to move quickly in this context since the Flying Ant moves quite fast.
 

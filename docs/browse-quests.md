@@ -22,7 +22,7 @@ All 22 pages in Quests.
 <a class="wiki-card" href="hub-field-shop.html"><img src="img/Hub_Field_Shop.png" alt="" loading="lazy"><span>Hub Field Shop</span></a>
 <a class="wiki-card wiki-card--photo" href="melittology-quest-giver.html"><img src="img/places/Melittology_Quests.png" alt="" loading="lazy"><span>Melittology Quests</span></a>
 <a class="wiki-card" href="miss-buttercup.html"><img src="img/bears/idle/Miss_Buttercup.png" alt="" loading="lazy"><span>Miss Buttercup</span></a>
-<a class="wiki-card wiki-card--noicon" href="chicken.html"><img src="images/no-icon.svg" alt="" loading="lazy"><span>Chicken</span></a>
+<a class="wiki-card" href="chicken.html"><img src="img/npcs/Chicken.png" alt="" loading="lazy"><span>Chicken</span></a>
 <a class="wiki-card" href="bambo.html"><img src="img/bears/idle/Bambo.png" alt="" loading="lazy"><span>Bambo</span></a>
 <a class="wiki-card" href="chef-penny.html"><img src="img/bears/idle/Chef_Penny.png" alt="" loading="lazy"><span>Chef Penny</span></a>
 <a class="wiki-card" href="m0u23.html"><img src="img/bears/idle/M0U23.png" alt="" loading="lazy"><span>M0U23</span></a>

@@ -400,5 +400,5 @@ It allows the player to use their [Fruit Drops](fruit-drops.md) without losing a
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/1243135794789613610) Update log from Onett.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/1243135794789613610) Update log.
 

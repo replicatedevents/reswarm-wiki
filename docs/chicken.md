@@ -10,7 +10,7 @@ tags: ["NPC", "Quest Giver"]
 <td colspan="2" style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"><b>Chicken</b>
 </td></tr>
 <tr>
-<td colspan="2"><center> <span typeof="mw:Error mw:File"></span></center>
+<td colspan="2"><center><img alt="Chicken" src="img/npcs/Chicken.png" width="220"/></center>
 </td></tr>
 <tr>
 <td colspan="2" style="background-color:#684a12; text-align:center">Overview
@@ -18,7 +18,7 @@ tags: ["NPC", "Quest Giver"]
 <tr>
 <td style="padding-left:5px;">Species
 </td>
-<td>Robloxian
+<td>Chicken
 </td></tr>
 <tr>
 <td style="padding-left:5px;">Location
@@ -32,8 +32,6 @@ tags: ["NPC", "Quest Giver"]
 <table>
 </table>
 </td></tr></tbody></table>
-
-*This is the quest giver Chicken. To see the developer page of Onett, click here.*
 
 **Chicken** is a quest giver located past the [Bear Gate](bear-gate.md). He gives out a series of five challenging [quests](quests.md). The rewards for the last quest include a [Blessing Sweet](blessing-sweet.md). His quests require the player to complete different tasks, requesting the player to collect 3,673,750,000 [pollen](pollen.md), 136,000,000 [goo](goo.md), 153,000 [tokens](ability-tokens.md), and to defeat 940 [mobs](mobs.md) throughout all of his Star Journey quests.
 
@@ -345,31 +343,29 @@ Access to <a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
 
 ## Trivia
 
-* He is the first and only robloxian-species [quest giver](quest-givers.md).
-  * He and the Mysterious Figure are the only NPCs of the robloxian-species.
+* He is a yellow chicken with a red comb.
   * He is the only quest giver whose appearance changes during every event.
-* There is a [Statue of Onett](easter-eggs.md#onett-statue) on top of the 6th [hive](hive.md) (from Left to Right) with the [Honey Dipper](honey-dipper.md) and the [Port-O-Jar](port-o-jar.md) as a backpack, while the Chicken NPC has a [Grandmaster's Dipper](grandmaster-s-dipper.md), [Grandmaster's Backpack](grandmaster-s-backpack.md), [Grand Explorer's Pack](grand-explorer-s-pack.md), [Briar Pauldron](briar-pauldron.md), [Bramble Guard](bramble-guard.md), [Apiarist's Veil](apiarist-s-veil.md), and [Grand Explorer's Striders](grand-explorer-s-striders.md).
+* There is a [Chicken Statue](easter-eggs.md#chicken-statue) on top of the 6th [hive](hive.md) (from Left to Right) with the [Honey Dipper](honey-dipper.md) and the [Port-O-Jar](port-o-jar.md) as a backpack.
   * The pollen in the backpack of said statue is a [Code](codes.md).
 * Star Journey 1 was originally planned for players to collect 500 [haste tokens](ability-tokens.md#swiftness), not 5,000. But because of a scripting error, the requirement was set to 5,000 haste tokens.
   * The requirement was later reduced to 2,500 haste tokens.
 * The total amount of [pollen](pollen.md) required to complete his quests is 3,673,750,000 pollen and the total amount of [Goo](goo.md) required to complete the quests is 136,000,000 goo.
-* The amount of pollen in Onett's backpack (32318) represents the date when [Re://:Swarm](re-swarm.md) was first released (on March 23, 2018).
+* The amount of pollen in the statue's backpack (32318) represents the date when [Re://:Swarm](re-swarm.md) was first released (on March 23, 2018).
 * Ever since [Jelly Ant Queen](jelly-ant-queen.md) left, Chicken's and [Professor Buck's](professor-buck.md) quests were the only ones that included collecting goo. However, the 2018-11-25 update introduced [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md) and [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), requiring goo for their "Clean-up," "Goo," and "Medley" quests. During all three of the Beesmas Events, [Santa Claws](santa-claws.md) also required goo in certain quests, and during the Egg Hunt 2019 Event, [Chef Penny](chef-penny.md) also required collecting goo for his "Egg Hunt: Chef Penny" quest. [Mrs. Petalita](mrs-petalita.md) also has goo requirements for her quests.
 * He and [Bambo](bambo.md) were the first quest givers to give quests that required defeating [Tunnel Bear](tunnel-bear.md), with Professor Buck being the last.
-* On Onett's backpack, it says that its capacity is the equivalent to 500k. However, considering the [items](items.md) he wears, it should be about at least 900k of total capacity.
+* On the statue's backpack, it says that its capacity is the equivalent to 500k. However, considering the [items](items.md) he wears, it should be about at least 900k of total capacity.
 * Chicken gives 8 quests (including limited quests), the least of all non-event quest givers in the game.
   * If counting event quests, he is surpassed by [Silly Bee](silly-bee.md), who gives 4 of them and [Stick Bug](stick-bug.md), who gives only 3.
 * Chicken is currently the fourth to last quest giver to be accessed in the game, the third to last being Silly Bee, the second to last being Mrs. Petalita, and the last being [Madame Velvet](madame-velvet.md).
 * During the Beesmas events 2018-2021, Chicken wore a wreath around his head.
 * During Beesmas 2022, Chicken wore a robot mask and a gear on his belt.
 * During Beesmas, once the player finished all of their quests, the player could give him a [Gift Box](gift-box.md). However, there was a temporary glitch where it wasn't possible to give him one.
-* Onett, Tunnel Bear, and Jelly Ant Queen were "Naughty" in 2018, as stated by Santa Claws.
+* Chicken, Tunnel Bear, and Jelly Ant Queen were "Naughty" in 2018, as stated by Santa Claws.
   * Chicken was also the only NPC who could have been given a present to who was on Santa Claws's "naughty" list.
-* If the player had finished all of his quests during the Beesmas 2019 event, Onett stated that he's been "twisting the lid the wrong way for months."
+* If the player had finished all of his quests during the Beesmas 2019 event, Chicken stated that he's been "twisting the lid the wrong way for months."
 * He is one of the two quest givers who did not give an Egg Hunt quest, the other being [Nectar Bee](nectar-bee-npc.md).
 * During the Egg Hunt 2020 Event, Chicken wore the Swarming Egg of the Hive, which given to players when they completed the egg hunt with [Leon](leon.md).
 * When you give Chicken a present in Beesmas 2020, the present you gave him includes a collection of Korean skin care products. The detail that states the products are specifically Korean refers to how Korean skin care products are generally very high-quality.
-* Chicken the quest giver and the statue are the only NPCs with a bag.
 * During Beesmas 2020, there was a temporary glitch which allowed players to claim the Honeyday Event buff and other stuff from Chicken by talking to him (or rejoining the game) multiple times. This glitch was soon fixed after a shutdown.
 * Chicken and [Chef Penny](chef-penny.md) are the only NPCs whose interaction have been a requirement to complete a [quest](quests.md).
   * The player needs to talk to Chicken for [Miss Buttercup's](miss-buttercup.md) "⌛Waiting With Leon (5/6): And Miss Buttercup. Again" quest.

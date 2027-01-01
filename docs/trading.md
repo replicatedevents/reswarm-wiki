@@ -41,7 +41,7 @@ Chicken may decide to disable trading for any number of reasons for a period of 
   * Trading was already re-enabled on December 17, 2025, but only in the Hive Hub and players could not trade [Cub Buddy Skins](cub-buddy.md) at the time. The restriction on Cub Buddy Skins was lifted on December 19, 2025 but was reverted almost immediately.
 * The second long period started on July 20, 2026, and ended on August 13, 2026, lasting 24 days.
 
-Onett may also decide to restrict trading items that were created or traded during a period of time. This has been observed once, restricting items created or traded between July 15, 2026 and July 31, 2026.
+The developer may also restrict trading items that were created or traded during a period of time. This has been observed once, restricting items created or traded between July 15, 2026 and July 31, 2026.
 
 ## Tips
 

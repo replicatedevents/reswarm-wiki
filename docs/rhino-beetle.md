@@ -106,13 +106,11 @@ Possible:
 
 * The respawn timer for a rhino beetle currently counts down from 5 minutes. However, as with most mobs, a rhino beetle doesn't always respawn immediately after its timer runs out. (Usually a 5-10 second delay).
 * Rhino beetles are the most common mob, having five distinct spawning points. It also guards the most fields; being four.
-* There is a mob similar to the rhino beetle called the [King Beetle](king-beetle.md). In fact, King Beetle is a hybrid, made up of a Ladybug and a Rhino beetle, as stated by Onett on Discord.
+* There is a mob similar to the rhino beetle called the [King Beetle](king-beetle.md). In fact, King Beetle is a hybrid, made up of a Ladybug and a Rhino beetle.
 * It has the lowest health out of all mobs, with merely 10 health at level 1.
-* This is Onett's favorite mob. [1]
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/954273465161097227) Discord message from Onett.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
