@@ -9,7 +9,7 @@ hide:
 All 41 pages in Places & Objects.
 
 <div class="wiki-cards">
-<a class="wiki-card wiki-card--photo" href="ant-gate.html"><img src="img/places/Ant_Gate.png" alt="" loading="lazy"><span>Ant Gate</span></a>
+<a class="wiki-card" href="ant-gate.html"><img src="img/places/Ant_Gate.png" alt="" loading="lazy"><span>Ant Gate</span></a>
 <a class="wiki-card wiki-card--photo" href="badge-bearer-s-guild.html"><img src="img/places/Badge_Bearer's_Guild.png" alt="" loading="lazy"><span>Badge Bearer&#x27;s Guild</span></a>
 <a class="wiki-card wiki-card--photo" href="starter-bee-gate.html"><img src="img/places/Basic_Bee_Gate.png" alt="" loading="lazy"><span>Starter Bee Gate</span></a>
 <a class="wiki-card wiki-card--photo" href="bear-gate.html"><img src="img/places/Bear_Gate.png" alt="" loading="lazy"><span>Bear Gate</span></a>
