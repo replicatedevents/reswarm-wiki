@@ -748,7 +748,7 @@ Below are tables of every upgrade found in the challenge:
 
 #### Cost
 
-Most upgrades cost a random number of [Gears](gear.md) from their rarity's range, multiplied by 1 + (round − 1) × 0.04 and rounded. That's +4% per round, so costs at round 25 are x1.96.
+Most upgrades cost a random number of [Gears](gear.md) from their rarity's range, multiplied by \(1+(rnd-1)\times 0.04\) and rounded, where *rnd* is the current round. That's +4% per round, so costs at round 25 are x1.96.
 
 | Rarity | Cost at round 1 | Cost at round 25 |
 |---|---|---|
@@ -907,8 +907,8 @@ After the challenge ends, a message box displays the rewards. The number of rewa
 * While receiving a quest, the players movespeed is set to 0, meaning it's impossible for them to move.
 * If a bee isn't picked in the challenge, its blessed hive bonus, or any bonus on its beequip doesn't apply.
 * Despite being unable to harvest [planters](planter.md) during the 5 minutes timer of the challenge, your bees can still sip on it.
-* The final score is calculated with the following formula: *Score = (5000 \* Rounds\_Completed) + (1000 \* Last\_Round\_Progress%) + (Total\_Gears\_Earned)*
-  * If the player manages to triumph the challenge, the score formula is instead: *125,000 + (Total\_Gears\_Earned)*
+* The final score is calculated with the following formula: \(score=5000\times rounds+1000\times progress+gears\), where *rounds* is the number of rounds completed, *progress* is how far the last round got (as a fraction, so 50% is 0.5) and *gears* is the total number of Gears earned.
+  * If the player manages to triumph the challenge, the score formula is instead: \(score=125{,}000+gears\)
 * 
 
 

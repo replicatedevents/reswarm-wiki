@@ -527,7 +527,7 @@ Access to the <a href="snow-machine.html">Snow Machine</a>
 
 ## Trivia
 
-* Since the quests are all chosen at random, including the first, the formula for the first requirements of any quest is "x divided by (number of Blessed Cobalt Captain Bee quests completed +1)".
+* Since the quests are all chosen at random, including the first, the formula for the first requirements of any quest is \({\frac {x}{done+1}}\), where *x* is the requirement's base amount and *done* is the number of Blessed Cobalt Captain Bee quests completed.
 * Blessed Cobalt Captain Bee is one of the three NPCs to be based on [bees](bees.md), the other two being [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) and [Nectar Bee (NPC)](nectar-bee-npc.md).
   * This Bee is the only quest bee to reside indoors, though Blessed Crimson Captain Bee resided indoors too before an update.
 * In the Cobalt Captain Bee's [Snow Machine](snow-machine.md) for Beesmas 2020 dialogue, Blessed Cobalt Captain Bee says to defeat ten spiders. However, the [quest](quests.md) requires the player to defeat five spiders.

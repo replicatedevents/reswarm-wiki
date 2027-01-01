@@ -154,17 +154,10 @@ The cost begins at 1,000 honey and increases exponentially (see Formula section 
 
 ## Formula
 
-The cost of egg number N is calculated as follows:
+The cost of egg number *N* is calculated as follows, starting from the first egg:
 
-```
-base = 1000
-cost = base
-i = 0
-while i < N-1 do
-    cost = 1.5*cost + base/(i+1)
-    i = i + 1
-end
-```
+* \(cost_{1}=1000\)
+* \(cost_{N}=1.5\times cost_{N-1}+{\frac {1000}{N-1}}\), for \(N\geq 2\)
 
 This comes out roughly exponential, but there isn't a "nice neat numbers" exponential formula.
 

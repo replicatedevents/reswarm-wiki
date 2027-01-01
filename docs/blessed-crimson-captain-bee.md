@@ -500,7 +500,7 @@ Access to the <a href="honeyday-candles.html">Honeyday Candles</a>
 
 ## Trivia
 
-* Since the quests are all chosen at random, including the first, the formula for the first requirements of any quest is, "x multiplied by (number of Blessed Crimson Captain Bee quests completed +1)"
+* Since the quests are all chosen at random, including the first, the formula for the first requirements of any quest is \(x\times (done+1)\), where *x* is the requirement's base amount and *done* is the number of Blessed Crimson Captain Bee quests completed.
 * Blessed Crimson Captain Bee is one of the three NPCs that are based on [bees](bees.md), the others being Blessed Cobalt Captain Bee and Nectar Bee (NPC).
 * Blessed Crimson Captain Bee is the first and only quest giver so far to be in the Red HQ.
 * There was a visual glitch where if you looked through the glass roof over the Red HQ and looked at Blessed Crimson Captain Bee, Blessed Crimson Captain Bee would have appeared wingless. However, in the 2019-09-28 Update, the glass roof was removed.

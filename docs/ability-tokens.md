@@ -178,8 +178,8 @@ The token lasts for 4 seconds before despawning, without any Ability Token Lifes
 
 There are 2 types of Honey Stash tokens in the game, visually identical to each other. They serve the same purpose of giving the player honey.
 
-* **Honey Stash** tokens are worth 100 [honey](honey.md) multiplied by bee [level](bond.md) squared.
-* **Honey Stash+** tokens are worth 250 honey multiplied by bee level squared.
+* **Honey Stash** tokens are worth \(100\times level^{2}\) [honey](honey.md), where *level* is the bee's [level](bond.md).
+* **Honey Stash+** tokens are worth \(250\times level^{2}\) honey.
 
 These amounts can be increased by having a higher [Honey from Tokens](system-page.md#honey-from-tokens) percentage.
 

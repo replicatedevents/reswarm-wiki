@@ -37,8 +37,8 @@ It has a cooldown of 8 hours and has no requirements, so any player can use it.
 
 The amount of honey and Red Jams given is based on the number of Red bees the player has in their hive. More specifically, let *cnt* be the number of Red bees in the player's hive:
 
-* The amount of Red Jams the player receives is equal to 10 + *cnt*, so it always gives at least 10.
-* The amount of honey the player receives is equal to (10 + *cnt*)<sup>1.5</sup> rounded to the nearest whole number, times 200, or 500 if the result is less than 500.
+* The amount of Red Jams the player receives is equal to \(10+cnt\), so it always gives at least 10.
+* The amount of honey the player receives is equal to \(\left\lfloor (10+cnt)^{1.5}+0.5\right\rfloor \times 200\), or 500 if the result is less than 500.
 
 <table class="article-table">
 <tbody><tr><th>Red bees</th><th>Red Jams</th><th>Honey</th></tr>

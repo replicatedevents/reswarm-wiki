@@ -161,7 +161,7 @@ Stick Nymphs will follow the player closest to them and will deal damage if they
 Stick Nymphs will drop 5 random tokens in a pentagonal formation when defeated.  
 Rewards can include:
 
-* [Honey](honey.md) calculated by the formula 200x, with x being the stick nymph's level.
+* [Honey](honey.md) calculated by the formula \(200x\), with *x* being the stick nymph's level.
 * [Fruit Drops](fruit-drops.md).
 * [Pineapples](pineapple.md).
 * [Sunflower Seeds](sunflower-seed.md).

@@ -245,7 +245,7 @@ In this section, there will be some tips to progress further in the Stick Bug Ch
 
 ## Points and Health per Level
 
-Points earned are equal to the amount of damage dealt to Stick Bug multiplied by its level squared (for example, 2,000 damage against a level 6 Stick Bug would be worth 2,000 \* 6 \* 6 = 72,000 points). Sometimes the player may gain a few extra points.
+Points earned are equal to \(damage\times level^{2}\), where *damage* is the damage dealt to Stick Bug and *level* is its level (for example, 2,000 damage against a level 6 Stick Bug would be worth 2,000 \* 6 \* 6 = 72,000 points). Sometimes the player may gain a few extra points.
 
 <table class="wikitable">
 <tbody><tr>
