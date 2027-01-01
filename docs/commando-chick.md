@@ -33,7 +33,7 @@ The Commando Chick has a respawn time of 30:00 (25:30 with [Blessed](blessed-bee
 
 The Commando Chick deals 20 damage when colliding with the player and 50 damage if the player is near a grenade when it explodes. Starting at 150 health and level 3, the chick increases in health and level with each successive capture, reaching level 6 by the fifth capture. The chick will grow another level after a progressively higher amount of captures per level up.
 
-Commando Chick has a similar appearance to other Chicks but is twice as large as a normal one. It also has a green shell and red eyes.
+Commando Chick is twice as large as a normal Chick. It has an orange head with a red comb, a dark red body, brown wings and red eyes.
 
 The Commando Chick stays still and blocks attacks when it is in its shell. After some time, it jumps out of its shell and resumes running around within the hideout.
 

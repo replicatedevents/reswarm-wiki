@@ -46,7 +46,7 @@ Sometimes, the notification box may glitch out, and this would be seen instead:
 
  Captured Mondo Chick in [Time] (Fastest Time:)
 
-When its time runs out, it will jump out of the field towards the [Lionel Bee Gate](lionel-bee-gate.md) entrance. A message notifies players who damaged it when Mondo Chick's time runs out, displaying:
+When its time runs out, it flies away out of the field. A message notifies players who damaged it when Mondo Chick's time runs out, displaying:
 
  The Mondo Chick got away!
 
