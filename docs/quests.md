@@ -2190,11 +2190,11 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 </p>
 </td></tr>
 <tr>
-<td>Winged Wack Attack
+<td>Wired Wack Attack
 </td>
 <td>
 <ul><li>Defeat 15 Ants.</li>
-<li>Defeat 10 <a href="ants.html">Flying Ants</a>.</li></ul>
+<li>Defeat 10 <a href="ants.html">Electric Ants</a>.</li></ul>
 </td>
 <td>75,000 Honey<br/>
 <p>1x Ticket<br/>
@@ -2214,11 +2214,11 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 </p>
 </td></tr>
 <tr>
-<td>Army Ant Assault
+<td>Big Headed Ant Assault
 </td>
 <td>
 <ul><li>Defeat 25 Ants.</li>
-<li>Defeat 15 <a href="ants.html">Army Ants</a>.</li></ul>
+<li>Defeat 15 <a href="ants.html">Big Headed Ants</a>.</li></ul>
 </td>
 <td>200,000 Honey<br/>
 <p>1x Royal Serum<br/>
@@ -2258,7 +2258,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 <td>Leaper Lickin'
 </td>
 <td>
-<ul><li>Defeat 30 Flying Ants.</li>
+<ul><li>Defeat 30 Electric Ants.</li>
 <li>Defeat 15 Mantises.</li>
 <li>Defeat 3 Werewolves.</li></ul>
 </td>
@@ -2288,7 +2288,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 </td>
 <td>
 <ul><li>Defeat 100 Ants.</li>
-<li>Defeat 50 Army Ants.</li>
+<li>Defeat 50 Big Headed Ants.</li>
 <li>Defeat 30 Ladybugs.</li>
 <li>Defeat 20 Mantises.</li>
 <li>Defeat 5 Werewolves.</li></ul>
@@ -2334,7 +2334,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 </td>
 <td>
 <ul><li>Defeat 250 Ants.</li>
-<li>Defeat 150 Flying Ants.</li>
+<li>Defeat 150 Electric Ants.</li>
 <li>Defeat 50 Scorpions.</li>
 <li>Defeat 1 King Beetle.</li></ul>
 </td>
@@ -2349,7 +2349,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 </td>
 <td>
 <ul><li>Defeat 500 Ants.</li>
-<li>Defeat 150 Army Ants.</li>
+<li>Defeat 150 Big Headed Ants.</li>
 <li>Defeat 75 Mantises.</li>
 <li>Defeat 1 King Beetle.</li></ul>
 </td>
@@ -2364,7 +2364,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 </td>
 <td>
 <ul><li>Defeat 500 Fire Ants.</li>
-<li>Defeat 250 Flying Ants.</li>
+<li>Defeat 250 Electric Ants.</li>
 <li>Defeat 250 Ladybugs.</li>
 <li>Defeat 250 Rhino Beetles.</li>
 <li>Defeat 1 King Beetle.</li></ul>
@@ -2380,7 +2380,7 @@ Amount of pollen required for a quest = \(x+(y-x)\times \left(\frac{numberofques
 </td>
 <td>
 <ul><li>Defeat 1,000 Ants.</li>
-<li>Defeat 500 Army Ants.</li>
+<li>Defeat 500 Big Headed Ants.</li>
 <li>Defeat 100 Giant Ants.</li>
 <li>Defeat 3 King Beetles.</li>
 <li>Defeat 1 <a href="tunnel-bear.html">Tunnel Bear</a>.</li>
@@ -2902,7 +2902,7 @@ x3 Red Jam
 <ul><li>Discover 33 Bee Types.</li>
 <li>Collect 330,000,000 White Pollen.</li>
 <li>Collect 11,000,000 Goo.</li>
-<li>Defeat 110 Army Ants.</li>
+<li>Defeat 110 Big Headed Ants.</li>
 <li>Collect 5,500 Blast Tokens.</li>
 <li>Collect 3,300 Token Magnet Tokens.</li>
 <li>Collect 880 Mark Tokens.</li>
@@ -4308,7 +4308,7 @@ x1 <a href="purple-jam.html">Purple Jam</a>
 
 ## Sticker Seeker, Quest Bees & Chicken
 
-Quest Bees are a variant of quest givers that are based of different types of bees. Onett is a quest giver who is a NPC version of the developer.
+Quest Bees are a variant of quest givers that are based of different types of bees.
 
 ### Sticker Seeker Quest Machine
 
@@ -4427,7 +4427,7 @@ Below is a list of all possible requirements:
 <ul><li>Collect [395 + 5<i>X</i>] Blast Tokens.</li>
 <li>Defeat 10 <a href="rhino-beetle.html">Rhino Beetles.</a></li>
 <li>Defeat 20 <a href="ants.html">Ants</a>.</li>
-<li>Defeat 10 Army Ants.</li></ul>
+<li>Defeat 10 Big Headed Ants.</li></ul>
 </td></tr>
 <tr>
 <td>Cobalt Captain Bee: Booster
@@ -4480,7 +4480,7 @@ Below is a list of all possible requirements:
 <li>Collect [25 + 5<i>Y</i>] blueberry tokens.</li>
 <li>Feed 25 blueberries to your bees.</li>
 <li>Defeat [10 + 5<i>Y</i>] Ants.</li>
-<li>Defeat [5 + 5<i>Y</i>] Army Ants.</li></ul>
+<li>Defeat [5 + 5<i>Y</i>] Big Headed Ants.</li></ul>
 </td></tr>
 <tr>
 <td>Cobalt Captain Bee: Pine Trees
@@ -4688,7 +4688,7 @@ Below is a list of all possible requirements:
 
 ### Chicken
 
-<figure class="thumb mw-halign-right" style="width: 180px" typeof="mw:File/Thumb">  <figcaption class="thumbcaption"> </figcaption> </figure>
+<img align="right" alt="Chicken" src="img/npcs/Chicken.png" width="150"/>
 
 [Chicken](chicken.md) is one of the last quest givers and can be found past the [Bear Gate](bear-gate.md). He hands out 5 quests to the player, which largely consist of collecting pollen in certain fields, collecting goo, collecting a variety of tokens, defeating mobs, and more.
 
@@ -4758,7 +4758,7 @@ Below is a list of all possible requirements:
 <li>Collect 7,500 Blue Bloom Tokens.</li>
 <li>Collect 250 <a href="blueberry.html">Blueberry</a> Tokens.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>1,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
-<li>Defeat 200 <a href="ants.html#flying-ants">Flying Ants</a>.</li>
+<li>Defeat 200 <a href="ants.html#electric-ants">Electric Ants</a>.</li>
 <li>Defeat 200 <a href="rhino-beetle.html">Rhino Beetles</a>.</li>
 <li>Defeat 1 <a href="king-beetle.html">King Beetle</a>.</li>
 <li>Use the <a href="blue-teleporter.html">Blue Portal</a> 20 Times.</li>
@@ -4781,7 +4781,7 @@ Below is a list of all possible requirements:
 <li>Collect 5,000 Keen Eye Tokens.</li>
 <li>Collect 5,000 Token Magnets.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>5,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens.</li>
-<li>Defeat 150 <a href="ants.html#army-ants">Army Ants</a>.</li>
+<li>Defeat 150 <a href="ants.html#big-headed-ants">Big Headed Ants</a>.</li>
 <li>Defeat 30 <a href="mantis.html">Mantises</a>.</li>
 <li>Defeat 30 <a href="scorpion.html">Scorpions</a>.</li>
 <li>Defeat 3 <a href="king-beetle.html">King Beetles</a>.</li>

@@ -643,7 +643,7 @@ Access to the <a href="jelly-beacon.html">Jelly Beacon</a>
 ## Trivia
 
 * Jelly Ant Queen was originally the traveling bear for the Jelly Invasion event, spanning from May 26 to June 24, 2018 (30 days, or 4 weeks and 2 days). He gave 15 [quests](quests.md) with a final reward of a [Jelly Bee Egg](egg.md#jelly-bee-egg). He came back in the 2018-11-25 Update.
-  * Onett added 1 more week to the Jelly Ant Queen's timer when he first arrived because many players requested an extension.
+  * 1 more week was added to the Jelly Ant Queen's timer when he first arrived because many players requested an extension.
 * Jelly Ant Queen uses the [Levitation Animation Pack](https://www.roblox.com/catalog/619547874/Levitation-Animation-Pack).
   * Jelly Ant Queen is one of two bears (the other being [Shadow Bear](shadow-bear.md)) to float, rather than stand on the ground.
 * Like all of the permanent bears (except [Mrs. Petalita](mrs-petalita.md) and [Madame Velvet](madame-velvet.md)), he also has his own Bear Suit. Unlike them, the player doesn't need a [Cub Bee](cub-bee.md) to get it, but rather it can be activated by Jelly Royal Helm's [Jelly Bear Form Passive Ability](passive-abilities.md#jelly-bear-form).
@@ -661,7 +661,6 @@ Access to the <a href="jelly-beacon.html">Jelly Beacon</a>
 * Jelly Ant Queen, [Tunnel Bear](tunnel-bear.md) and [Chicken](chicken.md) were "Naughty" during the Beesmas Event, as stated by Santa Claws.
 * Jelly Ant Queen was featured in the "Dance Party" advert.
 * Jelly Ant Queen appears in the [Goo Badge](badges.md#goo-badges) for its icon.
-* He was voted as the strongest bear in Onett’s StrawPoll voting.[1]
 * He is also the first and only quest-giver that can kill the player.
   * He is the second bear out of three bears that can kill the player, the first being [Tunnel Bear](tunnel-bear.md) and the third being [Snowbear](snowbear.md).
 * Jelly Ant Queen, [Leon](leon.md) and Santa Claws have all had a second visit to the mountain, but Jelly Ant Queen is the only one to stay permanently (for now).
@@ -670,7 +669,6 @@ Access to the <a href="jelly-beacon.html">Jelly Beacon</a>
 
 ## References
 
-1. ↑ [[1]](https://twitter.com/OnettDev/status/1611171069540409345) Tweet posted by Onett linking the poll
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>

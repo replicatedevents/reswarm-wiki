@@ -7,10 +7,10 @@ tags: ["Locations", "Gates", "Ant Challenge"]
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-default" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title1">Ant Gate</h2>
-<figure class="pi-item pi-image pi-photo"><img alt="Ant Gate" src="img/places/Ant_Gate.png" width="640" height="385"/></figure>
+<figure class="pi-item pi-image pi-photo"><img alt="Ant Gate" src="img/places/Ant_Gate.png" width="300"/></figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="mobs">
 <h3 class="pi-data-label pi-secondary-font">Mobs</h3>
-<div class="pi-data-value pi-font"><ul><li>Ant</li><li><a href="army-ant.html">Army Ant</a></li><li><a href="flying-ant.html">Flying Ant</a></li><li><a href="giant-ant.html">Giant Ant</a></li><li><a href="fire-ant.html">Fire Ant</a></li></ul></div>
+<div class="pi-data-value pi-font"><ul><li>Ant</li><li><a href="big-headed-ant.html">Big Headed Ant</a></li><li><a href="electric-ant.html">Electric Ant</a></li><li><a href="giant-ant.html">Giant Ant</a></li><li><a href="fire-ant.html">Fire Ant</a></li></ul></div>
 </div>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="shops">
 <h3 class="pi-data-label pi-secondary-font">Shops</h3>
@@ -26,7 +26,7 @@ tags: ["Locations", "Gates", "Ant Challenge"]
 </div>
 </aside>
 
-The **Ant Gate**, also called the **20 Bee Gate**, is a gate that requires 20 [bees](bees.md) to pass through. It is found near the [Barnaby's Shop](barnaby-s-shop.md), behind the traveling/event bear (e.g. [Leon](leon.md)) area. The gate gets its name from the large [Army Ant](army-ant.md) on it.
+The **Ant Gate**, also called the **20 Bee Gate**, is a gate that requires 20 [bees](bees.md) to pass through. It is found near the [Barnaby's Shop](barnaby-s-shop.md), behind the traveling/event bear (e.g. [Leon](leon.md)) area. The gate gets its name from the large [Big Headed Ant](big-headed-ant.md) on it.
 
 ## Music
 
@@ -42,7 +42,7 @@ During Beesmas, the audio "Drone" plays during daytime instead.
 * This gate and the Gale Bee Gate are also the only gates that is designed based on a component of the zone (e. g. The Ant Gate has the [Ant Challenge](ant-challenge.md) in it).
 * The [Jelly Bee Claimer](jelly-bee-claimer.md) is near this gate, to the side of the Ant Gate closest to the [hives](hive.md).
 * There is a [Ticket](ticket.md) token on top of the gate.
-* The [Army Ant](army-ant.md) on top of the gate has glowing eyes, but in the [Ant Challenge](ant-challenge.md), Army Ants (and all the other [ants](ants.md)) do not have glowing eyes.
+* The [Big Headed Ant](big-headed-ant.md) on top of the gate has glowing eyes, but in the [Ant Challenge](ant-challenge.md), Big Headed Ants (and all the other [ants](ants.md)) do not have glowing eyes.
 * As of the 2019-09-28 update, you will get teleported back to spawn if you manage to bypass the gate.
 * There is a secret path behind the Global Top Ant Exterminators Leaderboard, which leads to an [Ant Pass](ant-pass.md) and the Jelly Bee Claimer.
 * This gate indirectly has a temporary quest giver, being [Jelly Ant Queen](jelly-ant-queen.md) and his quest "Jelly Ant Queen's Goo Years Beacon".

@@ -132,7 +132,7 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
   2. At the end of a dark tunnel above the [Pro Shop](pro-shop.md) - it's the one the player can tantalizingly see, but not reach when they're doing the parkour for the royal serum above a pine tree. (Leaf Parachute down and around from the ramp to the Lionel Bee Gate. Make sure to start by jumping up, and making as small a circle as possible onto the roof of the shop. *Alternatively*, if the player has 25 bees, walking off the edge of the [Mountain Top Field](mountain-top-field.md) onto the Pro Shop works).
 * 25 bee types are required:
   1. On top of the [Mountain Top Shop](mountain-top-shop.md) (Use the Red Cannon, then land on the top of the shop using a parachute/glider).
-  2. Behind the Onett statue on top of the sixth beehive (Use the Red Cannon, then deploy the parachute/glider once the player is high enough up to curve back around to the top of the hive. *Alternatively*, the player may be able to reach this one with the other cannons + Leaf Parachute + perseverance or jump from the top of the [Doggy Bee](doggy-bee.md) on the ticket tent with enough speed and jump power).
+  2. Behind the [Chicken Statue](easter-eggs.md#chicken-statue) on top of the sixth beehive (Use the Red Cannon, then deploy the parachute/glider once the player is high enough up to curve back around to the top of the hive. *Alternatively*, the player may be able to reach this one with the other cannons + Leaf Parachute + perseverance or jump from the top of the [Doggy Bee](doggy-bee.md) on the ticket tent with enough speed and jump power).
 * Need 30 bees plus at [night](day-night-cycle.md):
   1. On top of the 30-bee area in the front of [Silly Bee](silly-bee.md) (Parkour starting at the right of the big platform from the entrance where Chicken and the lid are on there).
 
@@ -195,7 +195,7 @@ Instead of transforming into a random bee of a particular rarity, **specific bee
 * [Suds Bee](suds-bee.md) Jelly is obtained from completing B.B.M Mission quest from Silly Bee in the 30 Bee Area; it turns any bee into a Suds Bee.
 * [Marshal Bee](marshal-bee.md) Jelly was obtained from the code *Keen4* [Expired]; it turns any bee into a Marshal Bee.
 * [Sapper Bee](sapper-bee.md) Jelly was obtained from the code *Poke* [Expired]; it turns any bee into a Sapper Bee.
-* [Drowsy Bee](drowsy-bee.md) Jelly was obtained from purchasing Night Bundle from [Santa Claws's Catalog](santa-claws-s-catalog.md), and from the codes *OnettJelly* and *CantSleep* [Both expired]; it turns any bee into an Drowsy Bee).
+* [Drowsy Bee](drowsy-bee.md) Jelly was obtained from purchasing Night Bundle from [Santa Claws's Catalog](santa-claws-s-catalog.md), and from an expired code and the code *CantSleep* [Both expired]; it turns any bee into an Drowsy Bee).
 * [Ember Bee](ember-bee.md) Jelly was obtained from purchasing Cozy Bundle from Santa Claws's Catalog; it turns any bee into a Ember Bee.
 * [Glacier Bee](glacier-bee.md) Jelly was obtained from purchasing Snowglobe Bundle from Santa Claws's Catalog; it turns any bee into a Glacier Bee.
 * [Nectar Bee](nectar-bee.md) Jelly was obtained from buying the Honeysuckle Bundle in Santa Claws’s Catalog 2021 or by giving a present to Nectar Bee during Beesmas 2020 and 2021; turns any bee into a Nectar Bee.

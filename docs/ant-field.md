@@ -43,7 +43,7 @@ This field can produce [honey](honey.md) and [ticket](ticket.md) tokens while co
 
 The only [bee](bees.md) that likes the Ant Field is [Lionel Bee](lionel-bee.md). There are no bees that dislike the Ant Field.
 
-[Planters](planter.md) cannot be planted in this field, although Onett has stated that the Ant Field contains [Invigorating Nectar](nectar.md).
+[Planters](planter.md) cannot be planted in this field, although the Ant Field is said to contain [Invigorating Nectar](nectar.md).
 
 This is a 12×32 field, containing 384 [flowers](flowers.md). The flowers are white, red, and blue, and the only natural size in single.
 

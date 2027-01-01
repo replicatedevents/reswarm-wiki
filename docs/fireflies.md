@@ -88,7 +88,6 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/711716939726323794) Discord message from Onett.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -119,7 +118,7 @@ The fireflies will continue this cycle in one field three times, and afterward, 
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <a href="flying-ant.html">Flying Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

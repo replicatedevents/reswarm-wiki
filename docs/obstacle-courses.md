@@ -78,7 +78,7 @@ The Diamond Room is a room located at the close of the Cloud Obby. The room lead
 
 ## 30 Bee Zone Obby
 
-The 30 Bee Zone obstacle course is located to the right of [Chicken](chicken.md). This is the last obstacle course that players can reach. During the day the moons leading to on top of the bear gate are slightly invisible and not solid, thus making it inaccessible during the day. If it is night and the player has a Moon Amulet, they can parkour up to the Bear Gate. The moon platforms will lead the player up to [Silly Bee](silly-bee.md). There is also a royal serum token in front of Silly Bee and an [catalyst](catalyst.md) token with the [Night Memory Match](memory-match.md) on the other side. There used to be a [present](gift-box.md) where the catalyst are. As of the 2019-12-23 update, Onett added more moons to make the obstacle course easier.
+The 30 Bee Zone obstacle course is located to the right of [Chicken](chicken.md). This is the last obstacle course that players can reach. During the day the moons leading to on top of the bear gate are slightly invisible and not solid, thus making it inaccessible during the day. If it is night and the player has a Moon Amulet, they can parkour up to the Bear Gate. The moon platforms will lead the player up to [Silly Bee](silly-bee.md). There is also a royal serum token in front of Silly Bee and an [catalyst](catalyst.md) token with the [Night Memory Match](memory-match.md) on the other side. There used to be a [present](gift-box.md) where the catalyst are. As of the 2019-12-23 update, more moons were added to make the obstacle course easier.
 
 ## Hive Hub Obby
 

@@ -39,7 +39,7 @@ By default, the storage has 10 slots. However, the player can purchase 90 additi
 
 If both the storage and case are full, the beequips are stored in the Beequip Inbox. The inbox can store the player's 25 most recent beequips, but they have a 48-hour time limit before being discarded automatically. If the player doesn't want a certain beequip in the inbox to be deleted, they can empty a slot in the case, and then they can keep the beequip.
 
-Permanent beequips can be stored in the 'Permanents' section of the Beequip Storage without taking up any space. However, those special beequips will still require a case slot in order to be equipped to a bee. Currently, there are no permanent beequips, since the ones that used to be (the [Reindeer Antlers](reindeer-antlers.md) and [Festive Wreath](festive-wreath.md)) were made normal beequips, with Onett saying that he might get rid of the permanent beequip feature.
+Permanent beequips can be stored in the 'Permanents' section of the Beequip Storage without taking up any space. However, those special beequips will still require a case slot in order to be equipped to a bee. Currently, there are no permanent beequips, since the ones that used to be (the [Reindeer Antlers](reindeer-antlers.md) and [Festive Wreath](festive-wreath.md)) were made normal beequips, with Chicken saying that he might get rid of the permanent beequip feature.
 
 <table class="sortable article-table mw-collapsible mw-collapsed">
 <caption>Extra storage slots

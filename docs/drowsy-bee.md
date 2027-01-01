@@ -353,7 +353,6 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
   * This makes the Drowsy Bee the only non-[Event bee](bees-event.md) that has unlimited energy.
   * If a player dies, any Drowsy Bees in their hive will go to sleep no matter what.
 * Chicken often calls himself an Drowsy Bee because he dedicates a lot of time to [Re://:Swarm](re-swarm.md).
-  * The [code](codes.md), "OnettJelly" (expired) is a reference to Chicken calling himself an Drowsy Bee.
 * Although its description implies that it never sleeps, Drowsy Bee can actually go to sleep because its energy is set to 280,000,000, which is not an unlimited amount. This is because infinity cannot be coded as a number.
 * When gathering in the [Stump Field](stump-field.md), the [Sunflower Field](sunflower-field.md), or the [Dandelion Field](dandelion-field.md), it has an unbelievably rare chance to find a Moai [Sticker](sticker.md).
 * In the in-game stat menu for Drowsy Bee, its movespeed is stated to be 15% less than the normal amount (14). However, it is actually 25% less.

@@ -351,7 +351,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
   * Sapper Bee shares very similar abilities and descriptions to Demolition Bee.
   * Sapper Bee and Demolition Bee like the same [Fields](fields.md), but dislike different fields.
 * In the in-game stat menu for Sapper Bee, its convert amount is stated to be 170 more than the normal amount (80). However, it is actually 250 more.
-  * The reason for this is speculated to be an oversight from the developer of the game, Onett, after buffing its convert amount from 250 to 330.
+  * The reason for this is speculated to be an oversight from the developer of the game after buffing its convert amount from 250 to 330.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

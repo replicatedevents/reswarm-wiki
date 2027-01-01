@@ -264,7 +264,7 @@ The equation is roughly: \(y=4^{\left(-8\sin \left(0.1x-1\right)+x+3.8\right)}\)
 * Hive slots were added in the first update after the game released, with a maximum of 40.
   * Later, in the 2018-05-26 update, the maximum amount of hive slots was increased to 50.
 * SDMittens was the first person to obtain fifty hive slots, which she bought on April 22, 2019.
-* Originally, Onett planned to add five additional hive slots that cost Robux, but this was canceled.
+* Originally, there were plans to add five additional hive slots that cost Robux, but this was canceled.
   * This was also seen in the Test Realm for some time.
 * For a time, in the Test Realm, it was possible to buy 75 hive slots, but was never added to the main game, as it was only intended to test lag.
 

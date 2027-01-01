@@ -128,13 +128,11 @@ They are by far the least threatening of the five ant types, as they are often e
 * The [Bronze, Silver, Gold, and Diamond Ant Amulets](ant-amulet.md) represent an ant.
 * This is the only mob to have the same name as a group of mobs.
 * They have the same health per level as [Fire Ants](fire-ant.md).
-* The ant was the first mob Onett made for the game.[1]
   * It was supposed to be a regular spawning mob, but [Chicken](chicken.md) replaced them with [Ladybugs](ladybug.md) because he wanted the ants to be more "ant-like" (works as a team).[2]
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/451866645237858334) Discord message from Onett.
-2. ↑ [[2]](https://discord.com/channels/427553293862961153/427553293862961155/451866688691109898) Discord message regarding the ant replacement from [Onett](chicken.md).
+2. ↑ [[2]](https://discord.com/channels/427553293862961153/427553293862961155/451866688691109898) Discord message regarding the ant replacement.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -165,7 +163,7 @@ They are by far the least threatening of the five ant types, as they are often e
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><strong class="mw-selflink selflink">Ant</strong> • <a href="army-ant.html">Army Ant</a> • <a href="flying-ant.html">Flying Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><strong class="mw-selflink selflink">Ant</strong> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

@@ -26,7 +26,7 @@ You can get to this by:
 
 
 
-## Onett Statue
+## Chicken Statue
 
 The statue is one of the easiest easter eggs to find and can be found on the top of the rightmost [hive](hive.md) (6th hive). Behind him, there is a [Royal Serum](royal-serum.md). On his backpack you can see the number 38217, which is actually a code that will give you 5 tickets. You can get to him using a few methods.
 

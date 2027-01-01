@@ -1812,11 +1812,11 @@ Additionally, the ball has a small chance to spawn 1 [Gingerbread Cub](gingerbre
 * Stacking 10 marks will give the [Saturn Sticker](sticker.md).
 * Fluff Balls used to be called "Dust Bunnies".[1]
 
-* The description for the Red Blast Sync boost used to be "If Red Blast Sync is active, 🍎 s (apples) to blue flowers too." This was an Easter Egg after Onett accidentally typed "apples" instead of "applies" in Red Blast Sync's description.
+* The description for the Red Blast Sync boost used to be "If Red Blast Sync is active, 🍎 s (apples) to blue flowers too." This was an Easter Egg after the developer accidentally typed "apples" instead of "applies" in Red Blast Sync's description.
   * This was later changed to the apple emoji, and then was changed to the proper word "applies" in the Beesmas 2021 update.
 * The audio for the Jolly Gifts, Jolly Cheer, and Beesmas Cheer make up parts of the Christmas song [Deck the Halls](https://en.wikipedia.org/wiki/Deck_the_Halls), respectively using the melody of the lines "Deck the halls with boughs of holly", "fa-la-la-la-la", and "la-la-la-la".
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/919824274037039134) Discord message from Onett.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/919824274037039134) Discord message.
 

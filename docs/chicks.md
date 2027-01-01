@@ -136,7 +136,7 @@ This was removed from the game.
 </div>
 </aside>
 
-The **Spotted Chicks** were passive mobs that could appear inside of the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Ticket Tent](ticket-tent.md), and the [Blue Maze](mazes.md#blue-maze). Spotted chicks could spawn with a level range of 3–9. A Spotted Chick uses the same model as a normal Chick at 0.81 times the size, and for now it has no spots.
+The **Spotted Chicks** were passive mobs that could appear inside of the [Barnaby's Shop](barnaby-s-shop.md), [Pro Shop](pro-shop.md), [Ticket Tent](ticket-tent.md), and the [Blue Maze](mazes.md#blue-maze). Spotted chicks could spawn with a level range of 3–9. A Spotted Chick uses the same model as a normal Chick at 0.81 times the size, and it has 16 round red spots on its back, top, sides and belly, but none on its face.
 
 Capturing a spotted chick would cause another spotted chick to spawn in a different location. If a spotted chick was captured in the Barnaby's Shop, another spotted chick would spawn in the Ticket Tent, and vice versa. Similarly, if a spotted chick was captured in the Pro Shop, another spotted chick will spawn in the Blue Maze, and vice versa.
 
@@ -294,8 +294,7 @@ When it runs out of time, it flies away out of the field.
 * It is possible for a [Rogue Spiked Bee](rogue-spiked-bee.md) to spawn in the Mountain Top Field and assist in killing the Mondo Chick, as its spikes can deal damage to mobs.
 * If the player already has the Mondo Chick Blessing buff and defeats another Mondo Chick, the new blessing will override the old buff, resetting its timer and possibly degrading or upgrading the buff depending on the time took to defeat the Mondo Chick.
 * Mondo Chick, Stick Nymphs and Festive Nymphs are the only mobs in the game that take passive damage, meaning it takes damage without any players, mobs, or any other entities actively attacking it.
-* Onett has said on discord that he dislikes Mondo Chick "on a personal level".
-* Based on one of Onett's discord messages, the Hostage Chicks may have been cooked for the 2020 [Beesmas Feast](beesmas-feast.md).
+* The Hostage Chicks may have been cooked for the 2020 [Beesmas Feast](beesmas-feast.md).
 * If a bee lands a critical hit on a chick that is hiding inside its egg, it will ignore the damage reduction and do the normal amount of critical damage.
 * If the Mondo Chick falls out of the Mountain Top field and into another field, when defeated, the rewards will spawn in that field it was defeated in. However, if it dies outside of a field, their drops will form in a ring.
 * As of the Beesmas 2020 update, the Mondo Chick no longer drops [Pudding Bees](pudding-bee.md).
@@ -332,7 +331,7 @@ When it runs out of time, it flies away out of the field.
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <a href="flying-ant.html">Flying Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

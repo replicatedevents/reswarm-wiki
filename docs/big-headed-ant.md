@@ -1,14 +1,19 @@
 ---
-title: "Flying Ant"
+title: "Big Headed Ant"
 tags: ["Mobs", "Ant Challenge"]
 ---
 
-# Flying Ant
+# Big Headed Ant
+
+
+*Formerly known as the Army Ant.*
+
+A **Big Headed Ant** is one of five mobs that is part of a family called [Ants](ants.md) that are exclusively found in the [Ant Challenge](ant-challenge.md), past the [Ant Gate](ant-gate.md).
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Flying Ant</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Big Headed Ant</h2>
 <figure class="pi-item pi-image">
-<img alt="Flying Ant" src="img/mobs/Flying_Ant.png"/>
+<img alt="Big Headed Ant" src="img/mobs/Big_Headed_Ant.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -16,24 +21,11 @@ tags: ["Mobs", "Ant Challenge"]
 </div>
 </aside>
 
-**Flying Ants** are one of five mobs that is part of a family called [ants](ants.md) that are exclusively found in the [Ant Challenge](ant-challenge.md), past the [Ant Gate](ant-gate.md).
+This is one of the first Ant Challenge [mobs](mobs.md) that the player will encounter, capable of appearing on the very first wave. Despite being able to appear on the first wave, Big Headed Ants usually start appearing at around the second or third waves.
 
-This is one of the first Ant Challenge [mobs](mobs.md) that the player will encounter, capable of appearing on the very first wave. Despite being able to appear on the first wave, Flying Ants usually start appearing at around the second or third waves.
+Big Headed Ants have a big dark green head and will pursue the player. They have the ability to pounce on the player and have a little more health than most other ants. Less damage is dealt to these ants because of their defense.
 
-Flying Ants are ants with wings and they will pursue the player. They have the ability to pounce on players from quite a distance are the fastest out of the five ant types. However, they also have low health, much lower than any other ant type.
-
-A Flying Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
-
-## Electric Ant
-
-<figure markdown="span">
-  ![Electric Ant](img/mobs/Electric_Ant.png){ width="220" }
-  <figcaption>Electric Ant</figcaption>
-</figure>
-
-The **Electric Ant** is the new version of the Flying Ant and will replace it. Until that change is in the game, the Ant Challenge still has the Flying Ant, as described on this page.
-
-TBD
+A Big Headed Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
 
 ## Health per Level
 
@@ -46,95 +38,94 @@ TBD
 <tr>
 <td>1
 </td>
-<td>20
+<td>50
 </td></tr>
 <tr>
 <td>2
 </td>
-<td>25
+<td>60
 </td></tr>
 <tr>
 <td>3
 </td>
-<td>30
+<td>70
 </td></tr>
 <tr>
 <td>4
 </td>
-<td>45
+<td>100
 </td></tr>
 <tr>
 <td>5
 </td>
-<td>60
+<td>130
 </td></tr>
 <tr>
 <td>6
 </td>
-<td>75
+<td>170
 </td></tr>
 <tr>
 <td>7
 </td>
-<td>90
+<td>210
 </td></tr>
 <tr>
 <td>8
 </td>
-<td>110
+<td>250
 </td></tr>
 <tr>
 <td>9
 </td>
-<td>130
+<td>300
 </td></tr>
 <tr>
 <td>10
 </td>
-<td>155
+<td>350
 </td></tr>
 <tr>
 <td>11
 </td>
-<td>175
+<td>400
 </td></tr>
 <tr>
 <td>12
 </td>
-<td>200
+<td>460
 </td></tr>
 <tr>
 <td>13
 </td>
-<td>225
+<td>520
 </td></tr>
 <tr>
 <td>14
 </td>
-<td>250
+<td>580
 </td></tr>
 <tr>
 <td>15
 </td>
-<td>280
+<td>640
 </td></tr>
 <tr>
 <td>16
 </td>
-<td>310
+<td>710
 </td></tr></tbody></table>
 
 ## Strategies
 
-* Due to their quick speed, the player will need to react more quickly in order to dodge Flying Ants trying to pounce them.
-* Having [bees](bees.md) that can produce [Swiftness tokens](ability-tokens.md#swiftness) can help the player gain more speed needed to maneuver around Flying Ants.
-* Flying Ants occasionally spawn in waves which could overwhelm the player. [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control with their abilities which could greatly help counter the large amounts of Flying Ants landing on the field. [Cyber Bee](cyber-bee.md) can also stun many Flying Ants at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
+* Big Headed Ants are quite slow which gives the player time to react and dodge before they pounce on the player.
+* Jumping past the Big Headed Ant will enable your bees to lock onto the Big Headed Ant while letting the player get around the Big Headed Ant without getting pounced on.
+* If they appear, they occasionally spawn in waves, but not always. [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control with their abilities which could greatly help counter the large amounts of Big Headed Ants landing on the field. [Cyber Bee](cyber-bee.md) can also stun many Big Headed Ants at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
 
 ## Trivia
 
-* The [Supreme Ant Amulet](ant-amulet.md) resembles a Flying Ant.
-* Despite having "flying" in its name, it doesn't actually fly, but it simply jumps.
-  * Flying could mean to move quickly in this context since the Flying Ant moves quite fast.
+* There is a gate dedicated to it, which is the Ant Gate.
+* This mob is depicted on the [Ant Pass](ant-pass.md).
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -165,7 +156,7 @@ TBD
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <strong class="mw-selflink selflink">Flying Ant</strong> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <strong class="mw-selflink selflink">Big Headed Ant</strong> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

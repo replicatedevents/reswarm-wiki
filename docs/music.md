@@ -231,11 +231,11 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 
 * A majority of the songs were made using music programs called "Nanostudio" and "Nanostudio 2".[1]
 * icedtealatte made the StarHall song.[2]
-  * This makes StarHall the only known song in game to be made by someone other than Onett.
-* Onett composed many of the songs between 2013—2016, with an estimated total of 40 in the style of Re://:Swarm.[3]
+  * This makes StarHall the only known song in game to be made by someone other than the game's own composer.
+* Many of the songs were composed between 2013—2016, with an estimated total of 40 in the style of Re://:Swarm.[3]
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/712460291660578837) Discord message from Onett.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/712460291660578837) Discord message.
 2. ↑ [[2]](https://discord.com/channels/427553293862961153/427553293862961155/474440093369630730) Discord message from IcedTeaLatte.
-3. ↑ [[3]](https://discord.com/channels/427553293862961153/427553293862961155/1542323371646390282) Discord message from Onett.
+3. ↑ [[3]](https://discord.com/channels/427553293862961153/427553293862961155/1542323371646390282) Discord message.

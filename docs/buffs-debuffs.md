@@ -1610,7 +1610,7 @@ Buffs that aren't obtained from any other way on this page.
 ## Trivia
 
 * Puffshroom Blessing, Festive Nymph Blessing and Robo Party Blessing are currently broken and stop working after rejoining a server, even if it still displays above. A player has to refresh it after a rejoin to keep it applied.
-  * Onett is aware of this bug and has attempted to fix it, being unsuccessful so far.[1]
+  * The developer is aware of this bug and has attempted to fix it, being unsuccessful so far.[1]
 * The icon for the Frozen debuff is the asset of [Ice Cube](https://battlefordreamisland.fandom.com/wiki/Ice_Cube), a character from the animated web series [Battle for Dream Island](https://en.wikipedia.org/wiki/Battle_for_Dream_Island).
 * The 3YearParty code (now expired) used to reward unlimited fruit drops for an hour, but there was a glitch where if the player left and rejoined the game, the buff would disappear. Chicken later removed the buff from the code.
 * The shortest buff is Coconut Rush Surge (2 seconds) while the longest is the Honeyday event, Launch Code Boost, and Galentine's Blessing (48 hours each).
@@ -1621,5 +1621,5 @@ Buffs that aren't obtained from any other way on this page.
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/1466928359685624015) Discord message from Onett
-2. ↑ [[2]](https://discord.com/channels/427553293862961153/427553293862961155/449627297205583902) Discord message from Onett.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/1466928359685624015) Discord message
+2. ↑ [[2]](https://discord.com/channels/427553293862961153/427553293862961155/449627297205583902) Discord message.

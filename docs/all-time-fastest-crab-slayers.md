@@ -21,7 +21,7 @@ It is located past the [Gale Bee Gate](gale-bee-gate.md) inside the [Coconut Cav
   * This leaderboard, the [Highest Snowbear Level](highest-snowbear-level.md) leaderboard, and the Top Stick Bug Fighters leaderboard are the only three leaderboards to rank "bosses".
   * This is the only leaderboard for the shortest amount of time to accomplish a goal.
 * This leaderboard is currently updated and has been repolished.
-* Onett accidentally put Coconut Crab's Health to only 20 and fixed it later, in the duration of the oversight, many players were able to reach faster times than usual. The leaderboard was later reset in June 2024.
+* The developer accidentally put Coconut Crab's Health to only 20 and fixed it later, in the duration of the oversight, many players were able to reach faster times than usual. The leaderboard was later reset in June 2024.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

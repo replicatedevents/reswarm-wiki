@@ -76,7 +76,7 @@ For the requirements below, *X* represents the number of quests the player has c
 <ul><li>Collect <span class="arithmatex">\(400+5\times (X-1)\)</span> Blast Tokens.</li>
 <li>Defeat 10 <a href="rhino-beetle.html">Rhino Beetles</a>.</li>
 <li>Defeat <span class="arithmatex">\(20+5\times \left\lfloor {\frac {X}{25}}\right\rfloor\)</span> <a href="ants.html">Ants</a>.</li>
-<li>Defeat <span class="arithmatex">\(10+5\times \left\lfloor {\frac {X}{25}}\right\rfloor\)</span> Army Ants.</li></ul>
+<li>Defeat <span class="arithmatex">\(10+5\times \left\lfloor {\frac {X}{25}}\right\rfloor\)</span> Big Headed Ants.</li></ul>
 </td></tr>
 <tr>
 <td>Cobalt Captain Bee: Booster
@@ -145,7 +145,7 @@ For the requirements below, *X* represents the number of quests the player has c
 <li>Collect <span class="arithmatex">\(25+5\times \left\lfloor {\frac {X}{10}}\right\rfloor\)</span> Blueberry Tokens.</li>
 <li>Feed <span class="arithmatex">\(25+5\times \left\lfloor {\frac {X}{50}}\right\rfloor\)</span> Blueberries to your Bees.</li>
 <li>Defeat <span class="arithmatex">\(10+5\times \left\lfloor {\frac {X}{10}}\right\rfloor\)</span> Ants.</li>
-<li>Defeat <span class="arithmatex">\(5+5\times \left\lfloor {\frac {X}{10}}\right\rfloor\)</span> Army Ants.</li></ul>
+<li>Defeat <span class="arithmatex">\(5+5\times \left\lfloor {\frac {X}{10}}\right\rfloor\)</span> Big Headed Ants.</li></ul>
 </td></tr>
 <tr>
 <td>Cobalt Captain Bee: Pine Trees

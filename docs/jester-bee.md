@@ -423,7 +423,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * This bee, [Marshal Bee](marshal-bee.md) and [Glacier Bee](glacier-bee.md) are the only 3 [bees](bees.md) in the game that wear hats.
   * As such, the Jester Bee is the only hat-wearing bee that is not an Epic.
 * This is the only bee to not dislike any field.
-  * Onett stated on Discord that the reason why Jester Bee has no disliked fields is that it's supposed to be a "happy" bee.
+  * The reason why Jester Bee has no disliked fields is that it's supposed to be a "happy" bee.
 * The Jester Bee and the [Lionel Bee](lionel-bee.md) have the most amount of finite [energy](energy.md).
 * The Jester Bee, [Sniper Bee](sniper-bee.md), and [Fluffy Bee](fluffy-bee.md) are the only Mythic bees to be added since the release of the original three [Mythic bees](bees-mythic.md).
 * The Jester Bee and the Sniper Bee are the only two bees to have their own Robux pack in the same update.

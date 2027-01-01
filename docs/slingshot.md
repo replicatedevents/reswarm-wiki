@@ -17,7 +17,7 @@ The **Slingshot** is a transportation device available to the player once they h
 
 
 
-* The cause of the different destinations is described by Onett as "noob scripting". To increase the chance of launching to the Pro Shop (the intended destination), jump onto the pad; to increase the chance of launching to Bambo (the "it's a feature, not a bug" destination), walk onto the pad instead.
+* The cause of the different destinations is described by the developer as "noob scripting". To increase the chance of launching to the Pro Shop (the intended destination), jump onto the pad; to increase the chance of launching to Bambo (the "it's a feature, not a bug" destination), walk onto the pad instead.
 * This is the only non-cannon transport device that launches the player.
 
 <table class="mw-collapsible mw-collapsed NavTable">

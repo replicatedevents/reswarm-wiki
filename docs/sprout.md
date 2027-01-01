@@ -51,7 +51,7 @@ There are ten different variants of sprouts:
 * Jelly Sprout (Translucent pink) (Very Rare)
 * Sticker Sprout (Rainbow, colors shifting) (Spawns only every 3 hours in the [Hub Field](hub-field.md), or an extremely rare chance when planting a wonder bean in the Hub Field)
 * Festive Sprout (White and Red stripes) (Planted by [Jolly Beans](jolly-bean.md) or Chicken)
-* Debug Sprout (Black) (Can only be planted by [Onett](chicken.md))
+* Debug Sprout (Black) (Can only be planted by the developer)
 
 The amount of pollen needed for the sprout for it to be harvested depends on the rarity of the sprout and the field it's in.
 
@@ -344,7 +344,7 @@ Crafting Materials
 
 ## Gallery
 
-Onett is able to plant sprouts server-wide throughout the game. Some of them have been planted under unique names.
+The developer is able to plant sprouts server-wide throughout the game. Some of them have been planted under unique names.
 
 ### Festive
 
@@ -377,7 +377,7 @@ Onett is able to plant sprouts server-wide throughout the game. Some of them hav
 ## Trivia
 
 * If a [Jolly Bean](jolly-bean.md) is planted by a player, the [Jolly Cheer](ability-tokens.md#jolly-cheer) and [Beesmas Cheer](ability-tokens.md#beesmas-cheer) buffs are only obtainable by the player that planted it.
-  * If the sprout is planted by Onett, anyone can collect the tokens.
+  * If the sprout is planted by the developer, anyone can collect the tokens.
 * Jelly Sprouts are the only sprouts that are translucent.
 * Most sprout notifications are displayed in gold, but a few have unique displays:
   * Jelly Sprouts have a light purple notification.
@@ -387,7 +387,7 @@ Onett is able to plant sprouts server-wide throughout the game. Some of them hav
 * Many of the sweet drop statistics are mentioned in Mrs. Petalita's dialogue.
 * Sprouts were originally called "Seedlings" when they were released and then the name got changed in the 2019-12-23 update. Its original message was "🌱A Seedling has sprouted...🌱"
 * The Supreme Sprout previously required half the [pollen](pollen.md) that a Legendary Sprout would need. It now requires 50% more pollen than a Legendary Sprout.
-* Since the 2019-23-12 update, Onett has been able to plant sprouts server-wide throughout the game. They can be planted under unique names.
+* Since the 2019-23-12 update, the developer has been able to plant sprouts server-wide throughout the game. They can be planted under unique names.
 * Supreme Sprouts were formerly named "Mythical Sprouts" before the 2019-12-23 update.
 * If the player turned in [Stick Bug's Egg Hunt 2019 Quest](stick-bug.md), Stick Bug spawned an Epic, Legendary, and a Supreme Sprout.
 * The "[Special Sprout Summoner](special-sprout-summoner.md)" was formerly called "Sprout Summoner", and it would plant any type of sprout randomly except for Debug, Festive and Sticker Sprouts.
@@ -396,7 +396,7 @@ Onett is able to plant sprouts server-wide throughout the game. Some of them hav
 * On mobile, there is a glitch where the sprouts in the server are invisible and can't be popped by the player.
 * Sticker Sprouts are the only sprouts that grow on their own (without clouds). It loses about 1M pollen per second, even if no one is collecting in the Hub Field.
 * If the player who spawned the sprout leaves before the sprout has popped, the sprout will not spawn anything.
-* The Debug Sprout is the only type of sprout that cannot be planted by a player (besides Onett, who can plant them at will).
+* The Debug Sprout is the only type of sprout that cannot be planted by a player (besides the developer, who can plant them at will).
 * Sprouts are mentioned by [Leon](leon.md) to only exist on the Mountain. As he mentions “I've been all around the world, and I've never seen ANYTHING like those before.”
 * If the player is lagging, they may see the pollen number on the sprout become negative for a brief moment when they pop it.
 * Supreme Sprouts and Moon Sprouts are the only sprouts that glow.

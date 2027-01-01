@@ -418,9 +418,9 @@ Can't afford {Item/Bundle}
   * 111,729 [Snowflakes](snowflake.md) and 1,546 [Gingerbread Cubs](gingerbread-cub.md) during Beesmas Summer 2024.
   * 153,857 [Snowflakes](snowflake.md) and 1,619 [Gingerbread Cubs](gingerbread-cub.md) during Beesmas Winter 2024.
   * 188,224 [Snowflakes](snowflake.md) and 1,738 [Gingerbread Cubs](gingerbread-cub.md) during Beesmas 2025.
-* Shortly after Beesmas Summer 2024 released, Onett reduced sticker requirements for some quests and made a few stickers purchasable in the catalog as well as making a few of them more common.
-  * Since Onett didn't update every single server, some servers didn't have the new sticker offers in the catalog.
-  * The next day, Onett updated the Hive Hubs to fix Santa Claws's 15th quest. Because all of these servers were updated to the latest version, you could easily go to the Hive Hubs if you didn't want to keep looking for a server with the updated catalog.
+* Shortly after Beesmas Summer 2024 released, sticker requirements were reduced for some quests and made a few stickers purchasable in the catalog as well as making a few of them more common.
+  * Since not every single server was updated, some servers didn't have the new sticker offers in the catalog.
+  * The next day, the Hive Hubs were updated to fix Santa Claws's 15th quest. Because all of these servers were updated to the latest version, you could easily go to the Hive Hubs if you didn't want to keep looking for a server with the updated catalog.
 * If the player bought something from the catalog, the system would say +[Item Name] (From [Item Name]). This was changed in Beesmas 2022 to simply say +[Item Name].
 * This was the very first limited time shop or catalog in the game to exist.
 * The 2020 Beesmas Pinecone Bundle used to have a scripting error, where it gave 30 [Taffies](taffy.md) instead of 30 [Catalyst](catalyst.md).

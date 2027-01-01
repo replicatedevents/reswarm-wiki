@@ -53,7 +53,7 @@ The **Grand Explorer's Striders** are a pair of boots that were added in the 201
 * They could have been obtained from [Leon](leon.md) by completing his last quest before he left on 2018-10-08.
 * To craft these boots using the [Blender](blender.md), a total of 15,000,000 honey, 110 [royal serums](royal-serum.md), 150 [strawberries](strawberry.md), 150 [blueberries](blueberry.md), and 250 [sunflower seeds](sunflower-seed.md) must be collected. Also, keep in mind that crafting the materials requires a total of 55 minutes of playtime without speeding it up using [tickets](ticket.md).
 * [Chicken](chicken.md) wears a pair of Grand Explorer's Striders. He doesn't wear the [Jelly Sneakers](jelly-sneakers.md) or the [Tropical Sneakers](tropical-sneakers.md) because they were added later in the 2018-11-25 update and 2019-09-28 updates respectively.
-  * Onett didn't wear any boots prior to the 2018-09-10 update, as boots weren't added then. Shortly after the 2018-09-10 update, this was changed to Onett's current gear today.
+  * Chicken didn't wear any boots prior to the 2018-09-10 update, as boots weren't added then. Shortly after the 2018-09-10 update, this was changed to Chicken's current gear today.
 * The version worn by Leon is much bigger than the one the player wears to fit his model.
 * Prior to the 2018-11-25 update, this item, [Novice Field Treads](novice-field-treads.md) and [Trailblazer Striders](trailblazer-striders.md) didn't require any items as there was no crafting then.
 * After Leon left, the Grand Explorer's Striders were transferred over to the Mountain Top Shop for 33,000,000 (33 million) honey.

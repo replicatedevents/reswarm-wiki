@@ -5203,7 +5203,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 ## Trivia
 
-* The Supreme Ant Amulet is the only tier of Ant Amulets that resembles a [Flying Ant](flying-ant.md) rather than a Regular Ant.
+* The Supreme Ant Amulet is the only tier of Ant Amulets that resembles a [Electric Ant](electric-ant.md) rather than a Regular Ant.
 * The higher the tiers get, the more sparkles are emitted from the Ant Amulet.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">

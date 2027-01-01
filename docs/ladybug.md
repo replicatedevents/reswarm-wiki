@@ -124,7 +124,7 @@ A ladybug's level can range from 1–3, depending on the field it is located in.
 * The ladybug's detection range in the Mushroom Field is larger than that of the Field, making it react even when the player is not in the field.
 * Before, ladybugs would completely ignore players, but this was patched on the 2018-05-11 Update.
 * The maximum level of this mob is level 3, which is the lowest maximum level of all mobs.
-* The [King Beetle](king-beetle.md) is a boss mob that shares a similar design to the ladybug, being a hybrid of a ladybug and a [rhino beetle](rhino-beetle.md), as stated by Onett in his Discord server.
+* The [King Beetle](king-beetle.md) is a boss mob that shares a similar design to the ladybug, being a hybrid of a ladybug and a [rhino beetle](rhino-beetle.md).
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -155,7 +155,7 @@ A ladybug's level can range from 1–3, depending on the field it is located in.
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <a href="flying-ant.html">Flying Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

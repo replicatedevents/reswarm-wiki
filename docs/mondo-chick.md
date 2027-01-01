@@ -157,7 +157,6 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 * Mondo Chick, Festive Nymphs, and Party Robots are the three mobs in the game that can drop a “blessing” buff.
   * Out of these three, Mondo Chick is the only one to guarantee a blessing buff after defeating it.
   * Mondo Chick does not drop the blessing buff in token form; instead, it goes directly to the player's active buffs.
-* Onett has said on discord that he dislikes Mondo Chick "on a personal level."
 * If the Mondo Chick falls out of the Mountain Top field and into another field, when defeated, the rewards will spawn in that field it was defeated in. However, if it dies outside of a field, its drops will form in a ring.
 * As of the Beesmas 2020 update, the Mondo Chick no longer drops [Pudding Bees](pudding-bee.md).
 * There is a glitch where the Mondo Chick would fall into other areas outside of the [Mountain Top Field](mountain-top-field.md), such as into the [Bamboo Field](bamboo-field.md), [Blue Flower Field](blue-flower-field.md) or in front of the [Pro Shop](pro-shop.md). Rarely, the fallen Mondo Chick will not be able to move unless it falls into the [Pineapple Patch](pineapple-patch.md). On an even rarer occurrence, the Mondo Chick will get stuck on the tall rocks adjacent to the Lionel Bee Gate.
@@ -191,7 +190,7 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <a href="flying-ant.html">Flying Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

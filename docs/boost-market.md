@@ -222,12 +222,12 @@ x1.25 Convert Rate At Hive
 
 ## Trivia
 
-* This was removed because Onett said that it was a "Failed Experiment," [1] and the prices were also getting excessively high due to exploiters purchasing them.
+* This was removed because it was a "Failed Experiment," [1] and the prices were also getting excessively high due to exploiters purchasing them.
 * The Boost Market, [Evictions](eviction.md), and the [Most Commando Captures Leaderboard](most-commando-captures.md) are the only removed content that weren't exclusive to events.
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/802620979158843442) Discord message from Onett.
+1. ↑ [[1]](https://discord.com/channels/427553293862961153/676148494276362260/802620979158843442) Discord message.
 
 <table class="mw-collapsible mw-collapsed NavTable">
 <tbody><tr>

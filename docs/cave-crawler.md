@@ -34,7 +34,7 @@ It is possible to defeat the cave crawler. However, they move very fast, so some
 
 ## Trivia
 
-* Onett had stated that cave crawlers have a rare drop and can only be obtained by defeating them, but he also said that the drop is not very useful. This was later confirmed to be a Nectar Bee egg. Onett had also jokingly said that "Saving the [honey bee](nectar-bee.md) from the cave crawlers was the ultimate goal of [Re://:Swarm](re-swarm.md)."[1]
+* Cave Crawlers have a rare drop that can only be obtained by defeating them: a Nectar Bee egg.
 * Their noises can be heard throughout the entire map, along with [Mondo Chick](mondo-chick.md), [Commando Chick](commando-chick.md), and a few other things.
 * Cave crawlers were the first mobs that are able to instantly kill the player and one of two mobs that instantly kill the player upon touching them (the other being [Tunnel Bear](tunnel-bear.md)).
   * This makes the cave crawlers the most lethal non-boss mob in the game.
@@ -50,7 +50,6 @@ It is possible to defeat the cave crawler. However, they move very fast, so some
 
 ## References
 
-1. ↑ [[1]](https://discord.com/channels/427553293862961153/427553293862961155/482238499567960074) Discord message from Onett.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -81,7 +80,7 @@ It is possible to defeat the cave crawler. However, they move very fast, so some
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <a href="flying-ant.html">Flying Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
