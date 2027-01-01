@@ -157,7 +157,7 @@ Giant Ants are one of the most threatening of the five ant types, as they are ha
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <a href="flying-ant.html">Flying Ant</a> • <strong class="mw-selflink selflink">Giant Ant</strong> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <strong class="mw-selflink selflink">Giant Ant</strong> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

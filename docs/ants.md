@@ -7,13 +7,13 @@ tags: ["Mobs", "Ant Challenge"]
 
 ![Ants](img/Ants.png){ align=right width=150 }
 
-<figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/Ant_Gate.png" width="320"/><figcaption><p class="caption">A statue of an Army Ant on the Ant Gate.</p></figcaption></figure>
+<figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/Ant_Gate.png" width="320"/><figcaption><p class="caption">A statue of a Big Headed Ant on the Ant Gate.</p></figcaption></figure>
 
 **Ants** are [mobs](mobs.md) exclusively found in the [Ant Field](ant-field.md) during the [Ant Challenge](ant-challenge.md), past the [Ant Gate](ant-gate.md). In the Ant Challenge, the player fights waves of ants before the timer runs out. The level and health of the ants gradually increase as the player completes more rounds in the Ant Challenge.
 
 ## Types
 
-There are 5 types of ants. Giant Ants, Army Ants, and Flying Ants are the only types that give [bond](bond.md) upon defeat. Giant Ants give 3 bond each, while army ants and flying ants give 1 bond to each of the player's bees (not accounting for [Bond From Battle](system-page.md#bond-from-battle), though it is usually too small of a boost to change the amount). The bond from ants don't appear as a notification.
+There are 5 types of ants. Giant Ants, Big Headed Ants, and Electric Ants are the only types that give [bond](bond.md) upon defeat. Giant Ants give 3 bond each, while big headed ants and electric ants give 1 bond to each of the player's bees (not accounting for [Bond From Battle](system-page.md#bond-from-battle), though it is usually too small of a boost to change the amount). The bond from ants don't appear as a notification.
 
 All ants deal 40 damage on contact except the giant ant, which deals 60 damage.
 
@@ -27,25 +27,25 @@ Main article: [Ant](ant.md)
 
 **Ants** move in a predetermined straight line and are the most generic ant. They only have around 25 health at level one and are by far the least threatening of the five ant types, as they are often easily and completely avoidable. They are the most common ant and will always appear in the first few waves.
 
-### Army Ants
+### Big Headed Ants
 
-![Army Ants](img/mobs/Big_Headed_Ant.png){ align=right width=120 }
+![Big Headed Ants](img/mobs/Big_Headed_Ant.png){ align=right width=120 }
 
-Main article: [Army Ant](army-ant.md)
-
-
-
-**Army Ants** have a big dark green head and will pursue the player. They have the ability to pounce, have a higher damage output, and have a little more health than normal and fire ants (about 35 at level one). Less damage is dealt to these ants because of their defense. Army Ants can spawn as early as the first wave, but they usually start appearing at around the second or third waves. If they appear, they occasionally spawn in waves, but not always.
-
-### Flying Ants
-
-![Flying Ants](img/mobs/Electric_Ant.png){ align=right width=120 }
-
-Main article: [Flying Ant](flying-ant.md)
+Main article: [Big Headed Ant](big-headed-ant.md)
 
 
 
-**Flying Ants** are yellow ants with a brown head and a lightning-bolt antenna that track the player. They are the fastest out of the five ant types and have the ability to pounce on players from a considerably farther distance than the army ant. However, the twist is that they also have low health, similar to the amount of an Army Ant or even sometimes a normal one. Flying Ants can spawn as early as the first wave, but they usually start appearing at around the second or third wave. They deal higher damage than a normal ant.
+**Big Headed Ants** have a big dark green head and will pursue the player. They have the ability to pounce, have a higher damage output, and have a little more health than normal and fire ants (about 35 at level one). Less damage is dealt to these ants because of their defense. Big Headed Ants can spawn as early as the first wave, but they usually start appearing at around the second or third waves. If they appear, they occasionally spawn in waves, but not always.
+
+### Electric Ants
+
+![Electric Ants](img/mobs/Electric_Ant.png){ align=right width=120 }
+
+Main article: [Electric Ant](electric-ant.md)
+
+
+
+**Electric Ants** are yellow ants with a brown head and a lightning-bolt antenna that track the player. They are the fastest out of the five ant types and have the ability to pounce on players from a considerably farther distance than the big headed ant. However, the twist is that they also have low health, similar to the amount of a Big Headed Ant or even sometimes a normal one. Electric Ants can spawn as early as the first wave, but they usually start appearing at around the second or third wave. They deal higher damage than a normal ant.
 
 ### Giant Ants
 
@@ -73,13 +73,13 @@ Main article: [Fire Ant](fire-ant.md)
 * Each of [Chicken's](chicken.md) five Star Journey quests requires the player to defeat ants along with several other requirements.
 * In [Leon's](leon.md) second visit, he has some quests that require the player to defeat normal Ants and Giant Ants.
 * [Professor Buck's](professor-buck.md) "Limits of Language" quest requires defeating ants along with several other requirements.
-* [Blessed Cobalt Captain Bee's](blessed-cobalt-captain-bee.md) "Bombard" and "Picnic" quests require the player to defeat Ants and Army Ants.
+* [Blessed Cobalt Captain Bee's](blessed-cobalt-captain-bee.md) "Bombard" and "Picnic" quests require the player to defeat Ants and Big Headed Ants.
 * [Blessed Crimson Captain Bee's](blessed-crimson-captain-bee.md) "Rampage" and "Picnic" quests require the player to defeat Fire Ants.
 * [Jelly Ant Queen's](jelly-ant-queen.md) Beesmas 2020 quest, "Jelly Ant Queen's Goo Years Beacon", requires the player to defeat 75 ants. This quest is no longer obtainable.
 
 ## Tips
 
-* Jumping usually helps get away from Army Ants, Flying Ants, and Giant Ants (a [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) helps in this strategy).
+* Jumping usually helps get away from Big Headed Ants, Electric Ants, and Giant Ants (a [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) helps in this strategy).
 * Bees will focus on one ant at a time. If the player wants a specific ant defeated, they just have to get closer to it than any other ant, which will cause the bees to attack it.
   * In this regard, prioritizing defeating Fire Ants is a good choice, since their flames can easily become extremely disruptive.
 * Getting higher level bees will make sure that the bees will land their hits.
@@ -96,7 +96,7 @@ Main article: [Fire Ant](fire-ant.md)
 * The amount and types of ants vary for each round, and it's possible to get a different score each time.
 * Ants, [aphids](aphid.md), [chicks](chicks.md), [Stick Nymphs](stick-nymph.md) ([Festive Nymphs](festive-nymph.md)), [Buzzkills](buzzkill.md), [Cogbeetles](cogbeetle.md), [Bugapults](bugapult.md), and [Mega Buzzkills](mega-buzzkill.md) are the only mobs that come in different varieties.
 * All types of ants, Buzzkills, Cogbeetles, Bugapults, and Mega Buzzkills are the only mobs to not drop any loot upon defeat.
-* The Supreme Ant Amulet is the only Ant Amulet that resembles a Flying Ant while the others are normal Ants.
+* The Supreme Ant Amulet is the only Ant Amulet that resembles an Electric Ant while the others are normal Ants.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -127,7 +127,7 @@ Main article: [Fire Ant](fire-ant.md)
 </th>
 <th class="NavCategory"><strong class="mw-selflink selflink">Ants</strong>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <a href="flying-ant.html">Flying Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

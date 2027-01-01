@@ -252,11 +252,11 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 </p>
 </td></tr>
 <tr>
-<td>Winged Wack Attack
+<td>Wired Wack Attack
 </td>
 <td>
 <ul><li>Defeat 15 Ants.</li>
-<li>Defeat 10 <a href="flying-ant.html">Flying Ants</a>.</li></ul>
+<li>Defeat 10 <a href="electric-ant.html">Electric Ants</a>.</li></ul>
 </td>
 <td>75,000 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <img alt="Ticket" height="35" src="img/Ticket.png" width="35"/><a href="ticket.html"><span class="color-template color-template-ticket color-template-background-clip">Tickets</span></a><br/>
@@ -276,11 +276,11 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 </p>
 </td></tr>
 <tr>
-<td>Army Ant Assault
+<td>Big Headed Ant Assault
 </td>
 <td>
 <ul><li>Defeat 25 Ants.</li>
-<li>Defeat 15 <a href="army-ant.html">Army Ants</a>.</li></ul>
+<li>Defeat 15 <a href="big-headed-ant.html">Big Headed Ants</a>.</li></ul>
 </td>
 <td>200,000 <img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p>1x <img alt="Royal Serum" height="35" src="img/Royal_Jelly.png" width="35"/><a href="royal-serum.html"><span class="color-template color-template-royal-jelly color-template-background-clip">Royal Serums</span></a><br/>
@@ -320,7 +320,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 <td>Leaper Lickin'
 </td>
 <td>
-<ul><li>Defeat 30 Flying Ants.</li>
+<ul><li>Defeat 30 Electric Ants.</li>
 <li>Defeat 15 Mantises.</li>
 <li>Defeat 3 Werewolves.</li></ul>
 </td>
@@ -350,7 +350,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 </td>
 <td>
 <ul><li>Defeat 100 Ants.</li>
-<li>Defeat 50 Army Ants.</li>
+<li>Defeat 50 Big Headed Ants.</li>
 <li>Defeat 30 Ladybugs.</li>
 <li>Defeat 20 Mantises.</li>
 <li>Defeat 5 Werewolves.</li></ul>
@@ -396,7 +396,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 </td>
 <td>
 <ul><li>Defeat 250 Ants.</li>
-<li>Defeat 150 Flying Ants.</li>
+<li>Defeat 150 Electric Ants.</li>
 <li>Defeat 50 Scorpions.</li>
 <li>Defeat 1 King Beetle.</li></ul>
 </td>
@@ -411,7 +411,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 </td>
 <td>
 <ul><li>Defeat 500 Ants.</li>
-<li>Defeat 150 Army Ants.</li>
+<li>Defeat 150 Big Headed Ants.</li>
 <li>Defeat 75 Mantises.</li>
 <li>Defeat 1 King Beetle.</li></ul>
 </td>
@@ -426,7 +426,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 </td>
 <td>
 <ul><li>Defeat 500 Fire Ants.</li>
-<li>Defeat 250 Flying Ants.</li>
+<li>Defeat 250 Electric Ants.</li>
 <li>Defeat 250 Ladybugs.</li>
 <li>Defeat 250 Rhino Beetles.</li>
 <li>Defeat 1 King Beetle.</li></ul>
@@ -442,7 +442,7 @@ Bambo can be reached through many methods. One option is to climb the ladder on 
 </td>
 <td>
 <ul><li>Defeat 1,000 Ants.</li>
-<li>Defeat 500 Army Ants.</li>
+<li>Defeat 500 Big Headed Ants.</li>
 <li>Defeat 100 Giant Ants.</li>
 <li>Defeat 3 King Beetles.</li>
 <li>Defeat 1 <a href="tunnel-bear.html">Tunnel Bear</a>.</li>
@@ -626,11 +626,11 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 </p>
 </td></tr>
 <tr>
-<td>Winged Wack Attack
+<td>Wired Wack Attack
 </td>
-<td>Ants... they're weak and small, but tricky and crafty... Just like bees, they come in many forms, and work as a team to overwhelm their enemies. Flying Ants are FAST and use their wings to leap-attack from far away! Think you can out-maneuver them? Defeat 15 Ants and 10 Flying Ants.
+<td>Ants... they're weak and small, but tricky and crafty... Just like bees, they come in many forms, and work as a team to overwhelm their enemies. Electric Ants are FAST and use their wings to leap-attack from far away! Think you can out-maneuver them? Defeat 15 Ants and 10 Electric Ants.
 <p><i>-During-</i>
-</p><p>The ants are highly unpredictable. They switch up their tactics, and send out different types of ants all the time. You will need to be adaptable. Defeat 15 Ants and 10 Flying Ants.
+</p><p>The ants are highly unpredictable. They switch up their tactics, and send out different types of ants all the time. You will need to be adaptable. Defeat 15 Ants and 10 Electric Ants.
 </p><p><i>-Completion-</i>
 </p><p>Every time you attempt an Ant Challenge, you steal back some stuff the ants have taken from the mountain. This always include an [Ant Amulet]! Amulets are special items that which offer different types of boosts. You never know exactly what boosts you're going to get. The more ants you defeat, the better your [Ant Amulet] will tend to be. One day you may even earn yourself a top-of-the-line [Diamond Ant Amulet]! Take this for now. Come back when you're ready for more.
 </p>
@@ -646,11 +646,11 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 </p>
 </td></tr>
 <tr>
-<td>Army Ant Assault
+<td>Big Headed Ant Assault
 </td>
-<td>HUT, 2, 3, 4, HUT, 2, 3, 4... That's the marching song of the Ant Army! If you spot an ant wearing a helmet... you better pay attention. Those are Army Ants! Their thick helmets reduce all incoming damage. To break through them, you'll need to hit extra hard. Defeat 25 Ants and 15 Army Ants, then report back.
+<td>HUT, 2, 3, 4, HUT, 2, 3, 4... That's the marching song of the Ant Army! If you spot an ant wearing a helmet... you better pay attention. Those are Big Headed Ants! Their thick helmets reduce all incoming damage. To break through them, you'll need to hit extra hard. Defeat 25 Ants and 15 Big Headed Ants, then report back.
 <p><i>-During-</i>
-</p><p>Although they switch things up, there's a pattern to the ants' tactics. They tend to send similar ants out in waves. Keep track of the pattern to help you determine how far you need to go to reach certain ants. Come back when you've defeat 25 Ants and 15 Army Ants.
+</p><p>Although they switch things up, there's a pattern to the ants' tactics. They tend to send similar ants out in waves. Keep track of the pattern to help you determine how far you need to go to reach certain ants. Come back when you've defeat 25 Ants and 15 Big Headed Ants.
 </p><p><i>-Completion-</i>
 </p><p>Don't get cocky, this is just the beginning! The ants increase in level as you get further in the challenge. You'll need to make sure your bees are leveled up too if you want to really get far. Take this for now. Come back when you're ready for more.
 </p>
@@ -678,9 +678,9 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 <tr>
 <td>Leaper Lickin'
 </td>
-<td>The most agile foes are the deadliest. If you let your guard down for just a moment... sRAAAAAHHH! They've leapt from a far <i>[sic]</i>- You are already dead. This next quest will put your reaction time to the test. Defeat 30 Flying Ants, 15 Mantises, and 3 Werewolves.
+<td>The most agile foes are the deadliest. If you let your guard down for just a moment... sRAAAAAHHH! They've leapt from a far <i>[sic]</i>- You are already dead. This next quest will put your reaction time to the test. Defeat 30 Electric Ants, 15 Mantises, and 3 Werewolves.
 <p><i>-During-</i>
-</p><p>I can leap farther than any Werewolf or Mantis. When my adrenaline is flowing, I can even jump from here past the 25 Bee Gate. Come back when you've defeated 30 Flying Ants, 15 Mantises, and 3 Werewolves.
+</p><p>I can leap farther than any Werewolf or Mantis. When my adrenaline is flowing, I can even jump from here past the 25 Bee Gate. Come back when you've defeated 30 Electric Ants, 15 Mantises, and 3 Werewolves.
 </p><p><i>-Completion-</i>
 </p><p>Looks like you came back relatively unscathed. Take this for now. Complete 3 more quests to earn yourself the [Blessed Egg].
 </p>
@@ -698,9 +698,9 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 <tr>
 <td>Outrageous Onslaught
 </td>
-<td>Listen up! Here are some insider tips that'll take your bug bonking to the next level: First, you'll need to obtain a Blessed Brave and a Blessed Fury bee. What makes them so special? They rally your entire swarm, permanently increases the attack of ALL your bees by 1! Second, you should hunt for amulets that increase bee attack. {Diamond Ant Amulets] and [King Beetle Amulets] both have a chance to boost bee attack. I'll talk more about those later... Now get back out there! Defeat 100 Ants, 50 Army Ants,30 Ladybugs, 20 Mantises, 5 Werewolves.
+<td>Listen up! Here are some insider tips that'll take your bug bonking to the next level: First, you'll need to obtain a Blessed Brave and a Blessed Fury bee. What makes them so special? They rally your entire swarm, permanently increases the attack of ALL your bees by 1! Second, you should hunt for amulets that increase bee attack. {Diamond Ant Amulets] and [King Beetle Amulets] both have a chance to boost bee attack. I'll talk more about those later... Now get back out there! Defeat 100 Ants, 50 Big Headed Ants,30 Ladybugs, 20 Mantises, 5 Werewolves.
 <p><i>-During-</i>
-</p><p>Some bonuses from amulets are rarer than others. You'll need to hunt for many amulets to obtain the best ones. Defeat 100 Ants, 50 Army Ants,30 Ladybugs, 20 Mantises, 5 Werewolves.
+</p><p>Some bonuses from amulets are rarer than others. You'll need to hunt for many amulets to obtain the best ones. Defeat 100 Ants, 50 Big Headed Ants,30 Ladybugs, 20 Mantises, 5 Werewolves.
 </p><p><i>-Completion-</i>
 </p><p>Good work. Here's another tip: The Fury Bee's ability can stack up to 3 times. To progress farther in the Ant Challenge, you'll need to keep Fury consistently stacked. Keeping a few Fury Bees in your hive will help you with the challenges to come. Take this for now. 1 more quest and the [Blessed Egg] is yours.
 </p>
@@ -728,9 +728,9 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 <tr>
 <td>Ultimate Ant Annihilation 2
 </td>
-<td>Every time you defeat a King Beetle, you have a small chance of obtaining a [King Beetle Amulet]. And each King Beetle you defeat increases the average quality of the next amulet you obtain. You'll need to hunt down many King Beetles to get an optimal one! Now prepare for ROUND 2: Defeat 250 Ants, 150 Flying Ants, 50 Scorpions, and 1 King Beetle!
+<td>Every time you defeat a King Beetle, you have a small chance of obtaining a [King Beetle Amulet]. And each King Beetle you defeat increases the average quality of the next amulet you obtain. You'll need to hunt down many King Beetles to get an optimal one! Now prepare for ROUND 2: Defeat 250 Ants, 150 Electric Ants, 50 Scorpions, and 1 King Beetle!
 <p><i>-During-</i>
-</p><p>All monsters have a variety of items they can drop on defeat. For example, Scorpions can drop [Pineapples] and [Strawberries]... And they even have a tiny chance of dropping [Gold Eggs]! Defeating monsters is how I obtained the eggs I gave to you. Go test your luck: Defeat 250 Ants, 150 Flying Ants, 50 Scorpions, and 1 King Beetle!
+</p><p>All monsters have a variety of items they can drop on defeat. For example, Scorpions can drop [Pineapples] and [Strawberries]... And they even have a tiny chance of dropping [Gold Eggs]! Defeating monsters is how I obtained the eggs I gave to you. Go test your luck: Defeat 250 Ants, 150 Electric Ants, 50 Scorpions, and 1 King Beetle!
 </p><p><i>-Completion-</i>
 </p><p>FEEL THE BONK!!!! Just 3 more quests and I'll give you my [Blessing Sweet].
 </p>
@@ -738,9 +738,9 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 <tr>
 <td>Ultimate Ant Annihilation 3
 </td>
-<td>What? Getting tired? It isn't going to get any easier! Tough it up and get ready for the main event... WE'RE IN THE END GAME NOW! Defeat 500 Ants, 150 Army Ants, 75 Mantises, and 1 King Beetle.
+<td>What? Getting tired? It isn't going to get any easier! Tough it up and get ready for the main event... WE'RE IN THE END GAME NOW! Defeat 500 Ants, 150 Big Headed Ants, 75 Mantises, and 1 King Beetle.
 <p><i>-During-</i>
-</p><p>Defending the mountain isn't easy, but someone has to do it. Can't make honey if the ANTS take over! Go out there and defeat 500 Ants, 150 Flying Ants, 75 Mantises and 1 King Beetle.
+</p><p>Defending the mountain isn't easy, but someone has to do it. Can't make honey if the ANTS take over! Go out there and defeat 500 Ants, 150 Electric Ants, 75 Mantises and 1 King Beetle.
 </p><p><i>-Completion-</i>
 </p><p>Looks like my lessons are starting to pay off. You're a force to be reckoned with! Let's stay focused and close it out! Just 2 more quests and I'll give you my [Blessing Sweet].
 </p>
@@ -748,9 +748,9 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 <tr>
 <td>Ultimate Ant Annihilation 4
 </td>
-<td>They're panicing <i>[sic]</i> now... They're throwing out everything they've got, trying to get us to back down. Call their bluff! Let's end the ants once and for all! And let's not neglect our duty to protect the fields... The Ladybugs and Rhino Beetles are weak but SNEAKY - they'll strike while you're distracted. Defeat 500 Fire Ants, 250 Flying Ants, 250 Ladybugs, 250 Rhino Beetles, and 1 King Beetle.
+<td>They're panicing <i>[sic]</i> now... They're throwing out everything they've got, trying to get us to back down. Call their bluff! Let's end the ants once and for all! And let's not neglect our duty to protect the fields... The Ladybugs and Rhino Beetles are weak but SNEAKY - they'll strike while you're distracted. Defeat 500 Fire Ants, 250 Electric Ants, 250 Ladybugs, 250 Rhino Beetles, and 1 King Beetle.
 <p><i>-During-</i>
-</p><p>While you're busy taking down the ants, I'm fighting to keep other threats at bay... The mountain is constantly under threat by enemies you could never even DREAM of. You do your part, I'll do mine. Defeat 500 Fire Ants, 250 Flying Ants, 250 Ladybugs, 250 Rhino Beetles, and 1 King Beetle.
+</p><p>While you're busy taking down the ants, I'm fighting to keep other threats at bay... The mountain is constantly under threat by enemies you could never even DREAM of. You do your part, I'll do mine. Defeat 500 Fire Ants, 250 Electric Ants, 250 Ladybugs, 250 Rhino Beetles, and 1 King Beetle.
 </p><p><i>-Completion-</i>
 </p><p>You're doing me proud out there. But the biggest challenge is yet to come... Complete it, and the [Blessing Sweet] is yours.
 </p>
@@ -760,7 +760,7 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 </td>
 <td>When you first got here, you looked like a chump. You had a handful of bees, a tiny backpack... You could hardly hold your own with the beetles! But I saw the potential in you and your swarm. Here we are, after all your training... And the potential I saw has become a reality! I taught you how to FIGHT! Now I need something in return: BONK THOSE BUGS SO HARD THEY STAY OFF OUR OF OUR MOUNTAIN FOR 1,000 YEARS! And one more thing... Help me defeat another threat that's been lurking beneath the ground this whole time. Take down the Tunnel Bear! Prepare your swarm and dive into the top of the Instant Converter near Professor Buck. Come back when you've finished this final quest and the [Blessing Sweet] is yours.
 <p><i>-During-</i>
-</p><p>We're under attack from all sides. This is no time to chat. Defeat 1000 Ants, 500 Army Ants, 100 Giant Ants... 3 King Beetles, and 1 Tunnel Bear.
+</p><p>We're under attack from all sides. This is no time to chat. Defeat 1000 Ants, 500 Big Headed Ants, 100 Giant Ants... 3 King Beetles, and 1 Tunnel Bear.
 </p><p><i>-Completion-</i>
 </p><p>A natural born FIGHTER just like myself! The mountain is safe for now thanks to you and your bees. I'm proud to have you as a partner in defending out home.
 </p><p>Here it is: your [Blessing Sweet]! Feed it to any bee and it will immediately become Blessed. Keep training and working to grow your swarm... We're safe for now, but a new threat could surface at any time.
@@ -876,10 +876,10 @@ Access to summoning <a href="snowbear.html">Snowbear</a>
 * In the quest 'Outrageous Onslaught', Bambo once said that [Fury](ability-tokens.md#fury) could stack up to 5 times, which was inaccurate since the latter can only stack up to 3 times since an update lowered the cap.
   * His dialogue later got updated and he now says that it can stack up to 3 times.
   * Which is also inaccurate as an update raised the cap to 4.
-* He says that the Diamond Ant Amulet is the best Ant Amulet in the quest 'Winged Wack Attack'. However, the current highest Ant Amulet tier is the Supreme Ant Amulet.
+* He says that the Diamond Ant Amulet is the best Ant Amulet in the quest 'Wired Wack Attack'. However, the current highest Ant Amulet tier is the Supreme Ant Amulet.
 * Bambo is one of the three quest givers who rewards a [Blessing Sweet](blessing-sweet.md) on one of his quests. (The others being Miss Buttercup and Chicken.)
 * In total, he gives 131,730,750 honey.
-* In total, he requires you to defeat 2,750 Ants, 440 Flying Ants, 115 Fire Ants, 715 Army Ants, 160 Giant Ants, 345 Rhino Beetles, 344 Ladybugs, 140 Mantises, 95 Scorpions, 41 Spiders, 20 Werewolves, 7 King Beetles, and 1 Tunnel Bear.
+* In total, he requires you to defeat 2,750 Ants, 440 Electric Ants, 115 Fire Ants, 715 Big Headed Ants, 160 Giant Ants, 345 Rhino Beetles, 344 Ladybugs, 140 Mantises, 95 Scorpions, 41 Spiders, 20 Werewolves, 7 King Beetles, and 1 Tunnel Bear.
   * This is a total of 5173 mobs to defeat.
 * If you were to defeat every mob, you would have to wait a total of 1412100 seconds, which is 16 days, 8 hours and 15 minutes for the mobs to respawn.
   * However, if you have the Blessed Spiked Bee, this would take 1200285 seconds, which is 13 days, 21 hours, 24 minutes, and 45 seconds.

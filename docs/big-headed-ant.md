@@ -1,17 +1,19 @@
 ---
-title: "Army Ant"
+title: "Big Headed Ant"
 tags: ["Mobs", "Ant Challenge"]
 ---
 
-# Army Ant
+# Big Headed Ant
 
 
-An **Army Ant** is one of five mobs that is part of a family called [Ants](ants.md) that are exclusively found in the [Ant Challenge](ant-challenge.md), past the [Ant Gate](ant-gate.md).
+*Formerly known as the Army Ant.*
+
+A **Big Headed Ant** is one of five mobs that is part of a family called [Ants](ants.md) that are exclusively found in the [Ant Challenge](ant-challenge.md), past the [Ant Gate](ant-gate.md).
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Army Ant</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Big Headed Ant</h2>
 <figure class="pi-item pi-image">
-<img alt="Army Ant" src="img/mobs/Big_Headed_Ant.png"/>
+<img alt="Big Headed Ant" src="img/mobs/Big_Headed_Ant.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -19,22 +21,11 @@ An **Army Ant** is one of five mobs that is part of a family called [Ants](ants.
 </div>
 </aside>
 
-This is one of the first Ant Challenge [mobs](mobs.md) that the player will encounter, capable of appearing on the very first wave. Despite being able to appear on the first wave, Army Ants usually start appearing at around the second or third waves.
+This is one of the first Ant Challenge [mobs](mobs.md) that the player will encounter, capable of appearing on the very first wave. Despite being able to appear on the first wave, Big Headed Ants usually start appearing at around the second or third waves.
 
-Army Ants have a big dark green head and will pursue the player. They have the ability to pounce on the player and have a little more health than most other ants. Less damage is dealt to these ants because of their defense.
+Big Headed Ants have a big dark green head and will pursue the player. They have the ability to pounce on the player and have a little more health than most other ants. Less damage is dealt to these ants because of their defense.
 
-An Army Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
-
-## Big Headed Ant
-
-<figure markdown="span">
-  ![Big Headed Ant](img/mobs/Big_Headed_Ant.png){ width="220" }
-  <figcaption>Big Headed Ant</figcaption>
-</figure>
-
-The **Big Headed Ant** is the new version of the Army Ant and will replace it. Until that change is in the game, the Ant Challenge still has the Army Ant, as described on this page.
-
-TBD
+A Big Headed Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
 
 ## Health per Level
 
@@ -127,9 +118,9 @@ TBD
 
 ## Strategies
 
-* Army Ants are quite slow which gives the player time to react and dodge before they pounce on the player.
-* Jumping past the Army Ant will enable your bees to lock onto the Army Ant while letting the player get around the Army Ant without getting pounced on.
-* If they appear, they occasionally spawn in waves, but not always. [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control with their abilities which could greatly help counter the large amounts of Army Ants landing on the field. [Cyber Bee](cyber-bee.md) can also stun many Army Ants at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
+* Big Headed Ants are quite slow which gives the player time to react and dodge before they pounce on the player.
+* Jumping past the Big Headed Ant will enable your bees to lock onto the Big Headed Ant while letting the player get around the Big Headed Ant without getting pounced on.
+* If they appear, they occasionally spawn in waves, but not always. [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control with their abilities which could greatly help counter the large amounts of Big Headed Ants landing on the field. [Cyber Bee](cyber-bee.md) can also stun many Big Headed Ants at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
 
 ## Trivia
 
@@ -165,7 +156,7 @@ TBD
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <strong class="mw-selflink selflink">Army Ant</strong> • <a href="flying-ant.html">Flying Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <strong class="mw-selflink selflink">Big Headed Ant</strong> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

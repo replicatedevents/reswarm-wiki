@@ -54,8 +54,8 @@ Big mobs with long respawn timers, in zone order.
 <a class="wiki-card" href="ants.html"><img src="img/Ants.png" alt="" loading="lazy"><span>Ants</span></a>
 <a class="wiki-card" href="ant.html"><img src="img/mobs/Ant.png" alt="" loading="lazy"><span>Ant</span></a>
 <a class="wiki-card" href="fire-ant.html"><img src="img/mobs/Fire_Ant.png" alt="" loading="lazy"><span>Fire Ant</span></a>
-<a class="wiki-card" href="flying-ant.html"><img src="img/mobs/Electric_Ant.png" alt="" loading="lazy"><span>Flying Ant</span></a>
-<a class="wiki-card" href="army-ant.html"><img src="img/mobs/Big_Headed_Ant.png" alt="" loading="lazy"><span>Army Ant</span></a>
+<a class="wiki-card" href="electric-ant.html"><img src="img/mobs/Electric_Ant.png" alt="" loading="lazy"><span>Electric Ant</span></a>
+<a class="wiki-card" href="big-headed-ant.html"><img src="img/mobs/Big_Headed_Ant.png" alt="" loading="lazy"><span>Big Headed Ant</span></a>
 <a class="wiki-card" href="giant-ant.html"><img src="img/mobs/Giant_Ant.png" alt="" loading="lazy"><span>Giant Ant</span></a>
 </div>
 

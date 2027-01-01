@@ -103,7 +103,7 @@ Chicken currently has 5 quests.
 <li>Collect 7,500 Blue Bloom Tokens.</li>
 <li>Collect 250 <a href="blueberry.html">Blueberry</a> Tokens.</li>
 <li>Collect 1,000 Honey Tokens.</li>
-<li>Defeat 200 <a href="ants.html#flying-ants">Flying Ants</a>.</li>
+<li>Defeat 200 <a href="ants.html#electric-ants">Electric Ants</a>.</li>
 <li>Defeat 200 <a href="rhino-beetle.html">Rhino Beetles</a>.</li>
 <li>Defeat 1 <a href="king-beetle.html">King Beetle</a>.</li>
 <li>Use the <a href="blue-teleporter.html">Blue Portal</a> 20 Times.</li>
@@ -126,7 +126,7 @@ Chicken currently has 5 quests.
 <li>Collect 5,000 Keen Eye Tokens.</li>
 <li>Collect 5,000 Token Magnets.</li>
 <li>Collect 5,000 Honey Tokens.</li>
-<li>Defeat 150 <a href="ants.html#army-ants">Army Ants</a>.</li>
+<li>Defeat 150 <a href="ants.html#big-headed-ants">Big Headed Ants</a>.</li>
 <li>Defeat 30 <a href="mantis.html">Mantises</a>.</li>
 <li>Defeat 30 <a href="scorpion.html">Scorpions</a>.</li>
 <li>Defeat 3 <a href="king-beetle.html">King Beetles</a>.</li>

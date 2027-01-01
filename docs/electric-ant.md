@@ -1,14 +1,14 @@
 ---
-title: "Flying Ant"
+title: "Electric Ant"
 tags: ["Mobs", "Ant Challenge"]
 ---
 
-# Flying Ant
+# Electric Ant
 
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
-<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Flying Ant</h2>
+<h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Electric Ant</h2>
 <figure class="pi-item pi-image">
-<img alt="Flying Ant" src="img/mobs/Electric_Ant.png"/>
+<img alt="Electric Ant" src="img/mobs/Electric_Ant.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>
@@ -16,24 +16,15 @@ tags: ["Mobs", "Ant Challenge"]
 </div>
 </aside>
 
-**Flying Ants** are one of five mobs that is part of a family called [ants](ants.md) that are exclusively found in the [Ant Challenge](ant-challenge.md), past the [Ant Gate](ant-gate.md).
+*Formerly known as the Flying Ant.*
 
-This is one of the first Ant Challenge [mobs](mobs.md) that the player will encounter, capable of appearing on the very first wave. Despite being able to appear on the first wave, Flying Ants usually start appearing at around the second or third waves.
+**Electric Ants** are one of five mobs that is part of a family called [ants](ants.md) that are exclusively found in the [Ant Challenge](ant-challenge.md), past the [Ant Gate](ant-gate.md).
 
-Flying Ants are yellow ants with a brown head and a lightning-bolt antenna, and they will pursue the player. They have the ability to pounce on players from quite a distance are the fastest out of the five ant types. However, they also have low health, much lower than any other ant type.
+This is one of the first Ant Challenge [mobs](mobs.md) that the player will encounter, capable of appearing on the very first wave. Despite being able to appear on the first wave, Electric Ants usually start appearing at around the second or third waves.
 
-A Flying Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
+Electric Ants are yellow ants with a brown head and a lightning-bolt antenna, and they will pursue the player. They have the ability to pounce on players from quite a distance are the fastest out of the five ant types. However, they also have low health, much lower than any other ant type.
 
-## Electric Ant
-
-<figure markdown="span">
-  ![Electric Ant](img/mobs/Electric_Ant.png){ width="220" }
-  <figcaption>Electric Ant</figcaption>
-</figure>
-
-The **Electric Ant** is the new version of the Flying Ant and will replace it. Until that change is in the game, the Ant Challenge still has the Flying Ant, as described on this page.
-
-TBD
+An Electric Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
 
 ## Health per Level
 
@@ -126,15 +117,13 @@ TBD
 
 ## Strategies
 
-* Due to their quick speed, the player will need to react more quickly in order to dodge Flying Ants trying to pounce them.
-* Having [bees](bees.md) that can produce [Swiftness tokens](ability-tokens.md#swiftness) can help the player gain more speed needed to maneuver around Flying Ants.
-* Flying Ants occasionally spawn in waves which could overwhelm the player. [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control with their abilities which could greatly help counter the large amounts of Flying Ants landing on the field. [Cyber Bee](cyber-bee.md) can also stun many Flying Ants at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
+* Due to their quick speed, the player will need to react more quickly in order to dodge Electric Ants trying to pounce them.
+* Having [bees](bees.md) that can produce [Swiftness tokens](ability-tokens.md#swiftness) can help the player gain more speed needed to maneuver around Electric Ants.
+* Electric Ants occasionally spawn in waves which could overwhelm the player. [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) provide excellent crowd control with their abilities which could greatly help counter the large amounts of Electric Ants landing on the field. [Cyber Bee](cyber-bee.md) can also stun many Electric Ants at once and allow them to take extra damage via [Overload](ability-tokens.md#overload).
 
 ## Trivia
 
-* The [Supreme Ant Amulet](ant-amulet.md) resembles the Flying Ant's old look, with wings.
-* Despite having "flying" in its name, it doesn't actually fly, but it simply jumps.
-  * Flying could mean to move quickly in this context since the Flying Ant moves quite fast.
+* The [Supreme Ant Amulet](ant-amulet.md) resembles the Electric Ant's old look, when it was the winged Flying Ant.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -165,7 +154,7 @@ TBD
 </th>
 <th class="NavCategory"><a href="ants.html">Ants</a>
 </th>
-<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="army-ant.html">Army Ant</a> • <strong class="mw-selflink selflink">Flying Ant</strong> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
+<td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <strong class="mw-selflink selflink">Electric Ant</strong> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>

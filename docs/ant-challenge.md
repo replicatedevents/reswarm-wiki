@@ -21,7 +21,7 @@ The player needs 20 [bees](bees.md) in order to pass the Ant Gate and play the A
 
 ## Gameplay
 
-Upon entering, the remaining [pollen](pollen.md) in a player's bag is instantly converted. The player has 5 minutes to defeat as many ants as they can. The timer on the right side of the anthill shows the time remaining for the challenge. The ants come in waves, starting with level 1 and 2 ants, and they increase in level with each wave. Each wave launches an assortment of ants that contain Regular Ants, [Fire Ants](fire-ant.md), [Army Ants](army-ant.md), and/or [Flying Ants](flying-ant.md). Every 5th wave always contains a [Giant Ant](giant-ant.md), with the exception of every 40th wave, which contains 2 giant ants. Each ant defeated grants 1 point.
+Upon entering, the remaining [pollen](pollen.md) in a player's bag is instantly converted. The player has 5 minutes to defeat as many ants as they can. The timer on the right side of the anthill shows the time remaining for the challenge. The ants come in waves, starting with level 1 and 2 ants, and they increase in level with each wave. Each wave launches an assortment of ants that contain Regular Ants, [Fire Ants](fire-ant.md), [Big Headed Ants](big-headed-ant.md), and/or [Electric Ants](electric-ant.md). Every 5th wave always contains a [Giant Ant](giant-ant.md), with the exception of every 40th wave, which contains 2 giant ants. Each ant defeated grants 1 point.
 
 To progress, fill the meter on the anthill by gathering pollen. The amount of pollen needed to progress to the next wave starts at 4,000 and increases by at least 2,000 more than the previous requirement for each wave.
 
@@ -141,7 +141,7 @@ If the player already has an existing Ant Amulet, they may choose to keep their 
 * While the [Coconut Delight Canister](coconut-delight-canister.md)’s ability, Coconut Guard, is active, getting hit by the lawnmowers will heal the player instead of damaging them.
 * Wear the Jelly Royal Helm and intentionally activate [Jelly Bear Form](passive-abilities.md#jelly-bear-form) during harder stages of the challenge, as this grants +300 attack to Jelly Bee.
 * Intentionally activate the Coconut Guard 2–4 minutes before starting the challenge to avoid wasting it in early levels.
-* Though the ants spawned during the challenge are random, it is possible to predict what ants might spawn. During the first 15 rounds, flying ants are generally more common than army ants. After 15 rounds, army ants become much more common. Giants ants spawn every 5 waves, and always come with either fire ants or regular ants. This information can be helpful when dealing with quests that require defeating specific types of ants.
+* Though the ants spawned during the challenge are random, it is possible to predict what ants might spawn. During the first 15 rounds, electric ants are generally more common than big headed ants. After 15 rounds, big headed ants become much more common. Giants ants spawn every 5 waves, and always come with either fire ants or regular ants. This information can be helpful when dealing with quests that require defeating specific types of ants.
 * Having <img alt="Invigorating Nectar" height="25" src="img/Invigorating_Nectar_Icon.png" width="25"/> [Invigorating Nectar](nectar.md) can help buff bee attack.
 
 ## Trivia

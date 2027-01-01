@@ -334,7 +334,7 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </p>
 </td></tr>
 <tr>
-<td><a href="army-ant.html">Army Ant</a>
+<td><a href="big-headed-ant.html">Big Headed Ant</a>
 </td>
 <td>In the <a href="ant-field.html">Ant Field</a> while an <a href="ant-challenge.html">Ant Challenge</a> is active.
 </td>
@@ -453,7 +453,7 @@ In groups of eight.
 </p>
 </td></tr>
 <tr>
-<td><a href="flying-ant.html">Flying Ant</a>
+<td><a href="electric-ant.html">Electric Ant</a>
 </td>
 <td>In the <a href="ant-challenge.html">Ant Field</a> during an while an <a href="ant-challenge.html">Ant Challenge</a> is active.
 </td>
