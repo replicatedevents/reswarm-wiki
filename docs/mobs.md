@@ -335,6 +335,7 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </td></tr>
 <tr>
 <td><a href="army-ant.html">Army Ant</a>
+<br/><small>Being replaced by the <a href="army-ant.html#big-headed-ant">Big Headed Ant</a> (TBD)</small>
 </td>
 <td>In the <a href="ant-field.html">Ant Field</a> while an <a href="ant-challenge.html">Ant Challenge</a> is active.
 </td>
@@ -454,6 +455,7 @@ In groups of eight.
 </td></tr>
 <tr>
 <td><a href="flying-ant.html">Flying Ant</a>
+<br/><small>Being replaced by the <a href="flying-ant.html#electric-ant">Electric Ant</a> (TBD)</small>
 </td>
 <td>In the <a href="ant-challenge.html">Ant Field</a> during an while an <a href="ant-challenge.html">Ant Challenge</a> is active.
 </td>
@@ -496,28 +498,6 @@ Has a stronger blessed version.
 <td>Large health and damage.<br/>
 <p>Targets the player. 
 </p>
-</td></tr>
-<tr>
-<td><a href="big-headed-ant.html">Big Headed Ant</a>
-</td>
-<td>TBD
-</td>
-<td>TBD
-</td>
-<td>TBD
-</td>
-<td>TBD
-</td></tr>
-<tr>
-<td><a href="electric-ant.html">Electric Ant</a>
-</td>
-<td>TBD
-</td>
-<td>TBD
-</td>
-<td>TBD
-</td>
-<td>TBD
 </td></tr>
 <tr>
 <td><a href="golden-cogbeetle.html">Golden Cogbeetle</a>

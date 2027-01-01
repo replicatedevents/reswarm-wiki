@@ -24,6 +24,17 @@ Flying Ants are ants with wings and they will pursue the player. They have the a
 
 A Flying Ant's level can increase depending on what wave of the Ant Challenge the player is on. They can range from level 1 up to level 16.
 
+## Electric Ant
+
+<figure markdown="span">
+  ![Electric Ant](img/mobs/Electric_Ant.png){ width="220" }
+  <figcaption>Electric Ant</figcaption>
+</figure>
+
+The **Electric Ant** is the new version of the Flying Ant and will replace it. Until that change is in the game, the Ant Challenge still has the Flying Ant, as described on this page.
+
+TBD
+
 ## Health per Level
 
 <table class="mw-collapsible mw-collapsed fandom-table">
