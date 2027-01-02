@@ -176,7 +176,7 @@ This was removed from the game.
 <ul><li>Deliver <a href="gift-box.html">10 Gift Boxes.</a></li>
 <li>Complete 5 <a href="blessed-crimson-captain-bee.html">Crimson Captain Bee</a> Quests.</li>
 <li>Complete 5 <a href="blessed-cobalt-captain-bee.html">Cobalt Captain Bee</a> Quests.</li>
-<li>Collect 250 Tokens from <a href="stick-bug.html">Stick Bug</a>.</li>
+<li>Collect 250 Tokens from <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>.</li>
 <li>Defeat 1 <a href="mossback-turtle.html">Mossback Turtle</a>.</li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span> Mondo Silly Bee hat<br/>
@@ -236,8 +236,8 @@ Nice. You did it, nice. That was sorta hard. Well... uhh... Ok I guess this is i
 * Silly Bee is actually a [Roblox Hat](https://www.roblox.com/catalog/17735318/Bubble-Bee-Man).
   * Strangely, as the Roblox hat, both the texture and the model have the name: Silly Bee.
 * Silly Bee is the only NPC whose dialogue contains references to other Roblox games.
-* Silly Bee is one of the six [Quest Givers](quest-givers.md) that are not bears, along with [Chicken](chicken.md), [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), Nectar Bee, and Stick Bug.
-* Silly Bee is one of the three quest givers that require the player to defeat the Mossback Turtle, the others being Stick Bug and Chicken.
+* Silly Bee is one of the six [Quest Givers](quest-givers.md) that are not bears, along with [Chicken](chicken.md), [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), Nectar Bee, and Granddaddy Longlegs.
+* Silly Bee is one of the three quest givers that require the player to defeat the Mossback Turtle, the others being Granddaddy Longlegs and Chicken.
 * In old servers, you can still see Silly Bee giving his dialogue even if you did not complete his quest.
 * After the 2019-02-01 Update, there is a royal serum token in front of Silly Bee and an enzyme token on the other side of the platform where one of the [present](gift-box.md) tokens was previously located.
 * Regarding the quests needed to get completed, including Santa Claws's quests, the five Blessed Crimson Captain Bee quests, the five Blessed Cobalt Captain Bee quests, and [Professor Buck's](professor-buck.md) quests to get the translators for delivering the presents, you needed to complete at least 100 quests in total in order to complete Silly Bee’s Beesmas 2018 quest (B.B.M. Mission).
@@ -247,7 +247,7 @@ Nice. You did it, nice. That was sorta hard. Well... uhh... Ok I guess this is i
 * When finishing his Beesmas 2020 quest, he says that you can use the Naughty List every 22 hours, but you can actually use it every 8 hours.
 * He is the NPC that gives the least and most amount of Honey when finishing a quest (14 and 40,023,627,477,283 respectively).
 * All of Silly Bee's quests contain his initials B.B.M. or Silly Bee.
-* During Beesmas 2020, Silly Bee stayed a week after the end of the event so some people could finish his quest (Snowbears, snowflakes, and Festive Nymphs stayed too as they were part of his Quest).
+* During Beesmas 2020, Silly Bee stayed a week after the end of the event so some people could finish his quest (Snowbears, snowflakes, and Festive Grandkids stayed too as they were part of his Quest).
 * Before they were removed, Silly Bee was the only quest-giver to reward [Evictions](eviction.md).
 * This NPC is commonly abbreviated as "Silly Bee".
 * During Winter 2024, if you've claimed Silly Bee's quest in a server on version 563+, but then joined a server which is on a version before 563, it will show only one requirement for B.B.M's Naughty List, that being "Make nf Honey." This, of course, is impossible to complete.

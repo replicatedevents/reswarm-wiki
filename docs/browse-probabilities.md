@@ -17,7 +17,7 @@ All 50 probability pages, grouped by item type.
 <a class="wiki-card" href="moon-amulet-probability.html"><img src="img/Moon_Amulet.png" alt="" loading="lazy"><span>Moon Amulet</span></a>
 <a class="wiki-card" href="shell-amulet-probability.html"><img src="img/Shell_Amulet.png" alt="" loading="lazy"><span>Shell Amulet</span></a>
 <a class="wiki-card" href="star-amulet-probability.html"><img src="img/Star_Amulet.png" alt="" loading="lazy"><span>Star Amulet</span></a>
-<a class="wiki-card" href="stick-bug-amulet-probability.html"><img src="img/Stick_Bug_Amulet.png" alt="" loading="lazy"><span>Stick Bug Amulet</span></a>
+<a class="wiki-card" href="longlegs-amulet-probability.html"><img src="img/Stick_Bug_Amulet.png" alt="" loading="lazy"><span>Longlegs Amulet</span></a>
 </div>
 
 ## Beequips

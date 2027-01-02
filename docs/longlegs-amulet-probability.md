@@ -1,13 +1,13 @@
 ---
-title: "Stick Bug Amulet/Probability"
+title: "Longlegs Amulet/Probability"
 tags: []
 ---
 
-# Stick Bug Amulet/Probability
+# Longlegs Amulet/Probability
 
 The tables below give the percentage of a certain stat having a specific strength value, at as many quality milestones as possible. Due to the size of the tables affecting readability, it has been moved to a separate subpage.
 
-/// tab | Bronze <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Bronze <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 **What it can roll**
 
@@ -2280,7 +2280,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 
 ///
 
-/// tab | Silver <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Silver <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 **What it can roll**
 
@@ -6026,7 +6026,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 
 ///
 
-/// tab | Gold <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Gold <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 **What it can roll**
 
@@ -14865,7 +14865,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 
 ///
 
-/// tab | Diamond <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Diamond <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 **What it can roll**
 
@@ -53747,7 +53747,7 @@ The tables below give the percentage of a certain stat having a specific strengt
 
 ///
 
-/// tab | Supreme <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Supreme <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 **What it can roll**
 

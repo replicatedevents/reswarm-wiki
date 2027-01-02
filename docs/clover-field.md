@@ -42,7 +42,7 @@ The **Clover Field** is one of the five [starting](starter-zone.md) [fields](fie
 * A [Puffshroom](puffshroom.md) may naturally spawn here between the 15th minute (xx:15) and 45th minute (xx:45) of the hour.
 * A level 1-3 [Rogue Spiked Bee](rogue-spiked-bee.md) may spawn here.
 * An active [Wild Gale Bee](wild-gale-bee.md) may move to this field.
-* During a [Stick Bug Challenge](stick-bug-challenge.md), if [Stick Bug](stick-bug.md) is in [Sunflower Field](sunflower-field.md) or [Bamboo Field](bamboo-field.md), he will move to this field.
+* During a [Beat the Clock](beat-the-clock.md), if [Granddaddy Longlegs](granddaddy-longlegs.md) is in [Sunflower Field](sunflower-field.md) or [Bamboo Field](bamboo-field.md), he will move to this field.
 
 This field is a 26x29 field, containing 754 [flowers](flowers.md). The flowers are white, red, and blue, in sizes of single and double.
 
@@ -200,7 +200,7 @@ This field can spawn [sweet](sweet.md), [red bloom](ability-tokens.md#boost), bl
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Clock Beaters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places

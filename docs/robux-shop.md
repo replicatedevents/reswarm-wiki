@@ -68,7 +68,7 @@ This shop sells gamepasses, limited-time packs, [Eggs](egg.md), [Wonder Beans](w
 | Icon | Item | Robux | Description |
 |---|---|---|---|
 |  | Max [Puffshroom](puffshroom.md) Blessing | 5 | Max Puffshroom Blessing stacks for the full 3 hours. |
-| ![](img/Festive_Nymph_Blessing.png){ width=50 } | Max [Festive Nymph](festive-nymph.md) Blessing | 7 | Max Festive Nymph Blessing stacks for the full 8 hours. |
+| ![](img/Festive_Nymph_Blessing.png){ width=50 } | Max [Festive Grandkid](festive-grandkid.md) Blessing | 7 | Max Festive Grandkid Blessing stacks for the full 8 hours. |
 | ![](img/Robo_Party_Blessing.png){ width=50 } | Max [Robo Party](robo-party-cake.md) Blessing | 9 | Max Robo Party Blessing stacks for the full 1 hour. |
 
 ### Expired Packs (2026)
@@ -117,7 +117,7 @@ This shop sells gamepasses, limited-time packs, [Eggs](egg.md), [Wonder Beans](w
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Clock Beaters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places

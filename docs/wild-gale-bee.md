@@ -41,9 +41,9 @@ Wild Gale Bee uses 2 different attacks. Its first attack is summoning 3 tornadoe
 
 Wild Gale Bee's second attack is forming a gust of wind that blows players away with great force in a rectangular area. It will deal no damage, but the player(s) will be flung away if caught in the rectangular area, unable to deal damage for some time. A red attack indicator is shown for about one second to show where Wild Gale Bee is about to attack. The direction of attack depends on Wild Gale Bee's current position and the position of a randomly targeted player on the field. The size of the attack is based on how far the edge of the field is from where Wild Gale Bee is looking. If Wild Gale Bee cannot detect any players on the field, it will attack in a random direction. This attack is cycled in after Wild Gale Bee finishes the tornado attack.
 
-Upon defeat, Wild Gale Bee leaves behind a cloud in the middle of the field that regrows flowers and gives +25% pollen for 10 seconds (+50% pollen if you have a Blessed Gale bee) for 10 seconds if you stand under the cloud(s) and gets refreshed while under the clouds. Its also grants +10% Unique Instant Conversion. A ring of tokens then appears underneath Gale Bee like [Stick Bug](stick-bug.md), and each player gets their own loot ring proportional to the amount of damage dealt. Afterward, Gale Bee flies off to a different field. Wild Gale Bee will continue doing this for 5 minutes before fleeing.
+Upon defeat, Wild Gale Bee leaves behind a cloud in the middle of the field that regrows flowers and gives +25% pollen for 10 seconds (+50% pollen if you have a Blessed Gale bee) for 10 seconds if you stand under the cloud(s) and gets refreshed while under the clouds. Its also grants +10% Unique Instant Conversion. A ring of tokens then appears underneath Gale Bee like [Granddaddy Longlegs](granddaddy-longlegs.md), and each player gets their own loot ring proportional to the amount of damage dealt. Afterward, Gale Bee flies off to a different field. Wild Gale Bee will continue doing this for 5 minutes before fleeing.
 
-Every time Wild Gale Bee is defeated, it levels up with more health, similar to Stick Bug. It also has a higher chance of dropping Cloud Jars and rarer items.
+Every time Wild Gale Bee is defeated, it levels up with more health, similar to Granddaddy Longlegs. It also has a higher chance of dropping Cloud Jars and rarer items.
 
 ## Health per Level
 
@@ -380,7 +380,7 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
   * On 2025-06-06, he summoned six level one Wild Gale Bees in Sunflower Field.
 * [Honey Bear](honey-bear.md) mentioned this bee in one of his dialogues before it was added to the game, where he said "A powerful bee destroyed fields with gusts of wind."
 * This is the only mob/enemy that can knock players back.
-* This is the fifth [mob](mobs.md) to have non-fixed levels, the first four being [Ants](ants.md), [Stick Bug](stick-bug.md), [Stick Nymphs](stick-nymph.md) and [Festive Nymphs](festive-nymph.md). and the sixth being [Snow Bear](snowbear.md).
+* This is the fifth [mob](mobs.md) to have non-fixed levels, the first four being [Ants](ants.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [Grandkids](grandkid.md) and [Festive Grandkids](festive-grandkid.md). and the sixth being [Snow Bear](snowbear.md).
 * It is possible to damage a Wild Gale Bee while it is summoning rewards, by using flames.
 * This, along with the [Commando Chick](commando-chick.md) and [Snowbear](snowbear.md) are the only Mini-bosses that drop loot in a circle.
 * This, [King beetle](king-beetle.md) and [Commando Chick](commando-chick.md) are the only mobs that drop loot only in the center of the location they are in, even when they are not close to the center.
@@ -420,9 +420,9 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

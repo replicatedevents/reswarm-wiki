@@ -97,7 +97,7 @@ If you fall off the stump he waits 10 seconds, so you can climb back and carry o
 ## Trivia
 
 * It is one of two mobs where the damage dealt to it is saved over multiple sessions, the other being [Commando Chick](chicks.md#commando-chick).
-* Mossback Turtle, [King Beetle](king-beetle.md), and [Stick Bug](stick-bug.md) are the only mobs that can drop [amulets](amulet.md).
+* Mossback Turtle, [King Beetle](king-beetle.md), and [Granddaddy Longlegs](granddaddy-longlegs.md) are the only mobs that can drop [amulets](amulet.md).
   * Mossback Turtle is the only mob that is guaranteed to drop an amulet.
 * This is the only mob that guarantees to drop [glue](taffy.md) upon defeat.
 * As of the 2019-01-02 update, the Mossback Turtle, [Rogue Spiked Bee](rogue-spiked-bee.md), King Beetle (only if it drops a [King Beetle Amulet](king-beetle-amulet.md)), and [ants](ants.md) are the only mobs that do not drop tokens when defeat; instead the loot directly goes to the player's inventory.
@@ -145,9 +145,9 @@ If you fall off the stump he waits 10 seconds, so you can climb back and carry o
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

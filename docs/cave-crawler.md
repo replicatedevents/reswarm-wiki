@@ -39,7 +39,7 @@ It is possible to defeat the cave crawler. However, they move very fast, so some
 * Cave crawlers were the first mobs that are able to instantly kill the player and one of two mobs that instantly kill the player upon touching them (the other being [Tunnel Bear](tunnel-bear.md)).
   * This makes the cave crawlers the most lethal non-boss mob in the game.
 * Cave crawlers have the second highest base level of any mob in-game, with the [Coconut Crab](coconut-crab.md) having the highest.
-* Cave crawlers, [King Beetle](king-beetle.md), Tunnel Bear, [Rogue Spiked Bee](rogue-spiked-bee.md), [Stick Bug](stick-bug.md), [RBC mobs](m0u23-challenge.md), [Wild Gale Bee](wild-gale-bee.md), [aphids](aphid.md) and [Commando Chick](commando-chick.md) are the mobs who don't belong to any particular fields.
+* Cave crawlers, [King Beetle](king-beetle.md), Tunnel Bear, [Rogue Spiked Bee](rogue-spiked-bee.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [RBC mobs](m0u23-challenge.md), [Wild Gale Bee](wild-gale-bee.md), [aphids](aphid.md) and [Commando Chick](commando-chick.md) are the mobs who don't belong to any particular fields.
 * There used to be 4 cave crawlers because the gold egg was once the rarest [item](items.md) in the game.
 * Cave crawlers have one of the fewest possible amounts of drops in the game, only behind [ants](ants.md), and [RBC mobs](m0u23-challenge.md), which have none.
   * Cave crawlers, Coconut Crab, [RBC Mobs](m0u23-challenge.md), [Snowbear](snowbear.md), and ants are the only mobs that don't drop honey upon death.
@@ -83,9 +83,9 @@ It is possible to defeat the cave crawler. However, they move very fast, so some
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

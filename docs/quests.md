@@ -2927,8 +2927,8 @@ x3 Catalyst
 <ul><li>Discover 34 Bee Types.</li>
 <li>Collect 50,000,000 Goo from the Clover Field.</li>
 <li>Collect 500 Sprout Tokens.</li>
-<li>Collect 50 Tokens from Stick Bug Defense Totems.</li>
-<li>Collect 500 Tokens from Stick Nymphs.</li>
+<li>Collect 50 Tokens from Grandfather Clocks.</li>
+<li>Collect 500 Tokens from Grandkids.</li>
 <li>Collect 500 Tokens from Festive Gifts.</li></ul>
 </td>
 <td>132,471,795 Honey<br/>
@@ -3869,7 +3869,7 @@ Summons Wild Gale Bee
 </p>
 </td></tr>
 <tr>
-<td>Dancing With Stick Bug
+<td>Dancing With Granddaddy Longlegs
 </td>
 <td>
 <ul><li>Earn 1 Grandmaster Badge.</li>
@@ -3878,7 +3878,7 @@ Summons Wild Gale Bee
 <li>Collect 1,300,000,000 Pollen from the Cactus Field.</li>
 <li>Collect 1,000,000,000 Pollen from the Spider Field.</li>
 <li>Collect 300,000,000 Goo from Blue Flowers.</li>
-<li>Collect 2,000 Tokens from Stick Nymphs.</li>
+<li>Collect 2,000 Tokens from Grandkids.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>3,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens .</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>1,000 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li>
 <li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
@@ -3893,7 +3893,7 @@ Summons Wild Gale Bee
 <p><br/>
 </p><p><br/>
 </p><p><br/>
-</p><p>Start Stick Bug Challenge (upon receiving quest)
+</p><p>Start Beat the Clock (upon receiving quest)
 </p>
 <hr/>
 <p><br/>
@@ -6239,7 +6239,7 @@ This was removed from the game.
 <ul><li>Deliver <a href="gift-box.html">10 Gift Boxes.</a></li>
 <li>Complete 5 <a href="blessed-crimson-captain-bee.html">Crimson Captain Bee</a> Quests.</li>
 <li>Complete 5 <a href="blessed-cobalt-captain-bee.html">Cobalt Captain Bee</a> Quests.</li>
-<li>Collect 250 Tokens from <a href="stick-bug.html">Stick Bug</a>.</li>
+<li>Collect 250 Tokens from <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>.</li>
 <li>Defeat 1 <a href="mossback-turtle.html">Mossback Turtle</a>.</li></ul>
 </td>
 <td>

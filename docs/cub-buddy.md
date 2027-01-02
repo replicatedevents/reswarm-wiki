@@ -36,7 +36,7 @@ Cub Buddies age depending on how long it has been equipped while the player is i
 
 * Obtainable by completing 300 [Ted](ted.md) quests (gives the Brown Bear Cub skin).
 * Obtainable by collecting 250,000 [Gears](gear.md), beating Round 25 in [M0U23 Challenge](m0u23-challenge.md), or placing Top 10 on the [Daily Top M0U23 Challenge Scores](daily-top-m0u23-challenge-scores.md) (gives the Robo Cub skin).
-* Obtainable by placing Top 50 on the Daily Stick Bug score leaderboard or as a drop from [Stick Bug](stick-bug.md) (Unbelievably Rare) (gives the Stick Cub skin).
+* Obtainable by placing Top 50 on the Daily Granddaddy Longlegs score leaderboard or as a drop from [Granddaddy Longlegs](granddaddy-longlegs.md) (Unbelievably Rare) (gives the Stick Cub skin).
   * For the end of challenge reward, the odds vary from around 1 in 25,000 (10 million score) to around 1 in 670 (over 1,000,000,000 score) [1]
 * Obtainable by sticking all 12 Star Signs to the [Sticker Stack](sticker-stack.md), rolling it from the [Sticker Printer](sticker-printer.md), or from purchasing a [Diamond Star Amulet](star-amulet.md) (1 in 1,000,000 chance) (gives the Star Cub skin).
 
@@ -91,7 +91,7 @@ Rewarded after beating round 25 of <a href="m0u23-challenge.html">M0U23's Challe
 </td>
 <td>
 <p>This stick nymph evolved to camouflage itself as a bear.
-Awarded to the top 5 Daily Stick Bug scores. Dropped by <a href="stick-bug.html">Stick Bug</a> (Unbelievably Rare) 
+Awarded to the top 5 Daily Granddaddy Longlegs scores. Dropped by <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> (Unbelievably Rare) 
 </p>
 </td></tr>
 <tr>

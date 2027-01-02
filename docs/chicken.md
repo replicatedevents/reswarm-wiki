@@ -355,7 +355,7 @@ Access to <a href="chicken-s-lid-art.html">Chicken's Lid Art</a>
 * He and [Bambo](bambo.md) were the first quest givers to give quests that required defeating [Tunnel Bear](tunnel-bear.md), with Professor Buck being the last.
 * On the statue's backpack, it says that its capacity is the equivalent to 500k. However, considering the [items](items.md) he wears, it should be about at least 900k of total capacity.
 * Chicken gives 8 quests (including limited quests), the least of all non-event quest givers in the game.
-  * If counting event quests, he is surpassed by [Silly Bee](silly-bee.md), who gives 4 of them and [Stick Bug](stick-bug.md), who gives only 3.
+  * If counting event quests, he is surpassed by [Silly Bee](silly-bee.md), who gives 4 of them and [Granddaddy Longlegs](granddaddy-longlegs.md), who gives only 3.
 * Chicken is currently the fourth to last quest giver to be accessed in the game, the third to last being Silly Bee, the second to last being Mrs. Petalita, and the last being [Madame Velvet](madame-velvet.md).
 * During the Beesmas events 2018-2021, Chicken wore a wreath around his head.
 * During Beesmas 2022, Chicken wore a robot mask and a gear on his belt.

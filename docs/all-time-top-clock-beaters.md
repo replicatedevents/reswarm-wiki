@@ -1,16 +1,18 @@
 ---
-title: "All-Time Top Stick Bug Fighters"
-tags: ["Locations", "Leaderboards", "Stick Bug Challenge", "Starter Zone"]
+title: "All-Time Top Clock Beaters"
+tags: ["Locations", "Leaderboards", "Beat the Clock", "Starter Zone"]
 ---
 
-# All-Time Top Stick Bug Fighters
+# All-Time Top Clock Beaters
 
-![All-Time Top Stick Bug Fighters](img/All-Time_Top_Stick_Bug_Fighters.png){ align=right width=150 }
+*Formerly known as All-Time Top Stick Bug Fighters.*
 
-The **Global Top Stick Bug Fighters** is one of the 64 [leaderboards](leaderboards.md) in the game. It can display 10 leaderboard positions at a time
-If the player stands on the white pad in front of the leaderboard, "Your highscore: "..ScoreVariable.."" "ScoreVariable" being the score obtained from the [Stick Bug Challenge](stick-bug-challenge.md) This allows for players to view their current Highscore for the Stick Bug Challenge. This leaderboard tracks the top 100 scores from fighting [Stick Bug](stick-bug.md) in the Stick Bug Challenge. The player can scroll down the leaderboard to see more players, all the way to the 100th place.
+![All-Time Top Clock Beaters](img/All-Time_Top_Stick_Bug_Fighters.png){ align=right width=150 }
 
-The Top Stick Bug Fighters leaderboard was reset at one point due to glitches with the fight. The glitches were fixed on 2019-09-27.
+The **Global Top Clock Beaters** is one of the 64 [leaderboards](leaderboards.md) in the game. It can display 10 leaderboard positions at a time
+If the player stands on the white pad in front of the leaderboard, "Your Highscore: {Score}" will appear, {Score} being the score obtained from [Beat the Clock](beat-the-clock.md) This allows for players to view their current Highscore for Beat the Clock. This leaderboard tracks the top 100 scores from fighting [Granddaddy Longlegs](granddaddy-longlegs.md) in Beat the Clock. The player can scroll down the leaderboard to see more players, all the way to the 100th place.
+
+The Top Clock Beaters leaderboard was reset at one point due to glitches with the fight. The glitches were fixed on 2019-09-27.
 
 It was later reset again on 2022-12-26.
 
@@ -18,11 +20,11 @@ It was later reset again on 2022-12-26.
 
 The leaderboard was recently reset once more in 2024-01-12 due to the technique of using attack buffs in M0U23's Challenge to increase damage drastically.
 
-<figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/All-Time_Top_Stick_Bug_Fighters.png" width="480"/><figcaption>The Top Stick Bug Fighters leaderboard.</figcaption></figure>
+<figure class="mw-halign-center" style="text-align:center"><img alt="" src="img/places/All-Time_Top_Stick_Bug_Fighters.png" width="480"/><figcaption>The Top Clock Beaters leaderboard.</figcaption></figure>
 
 ## Location
 
-It is located right behind Stick Bug, on top of the biggest mushroom in the [Mushroom Field](mushroom-field.md). One method to get there is to use the [Red](red-cannon.md), [Blue](blue-cannon.md), or [Yellow Cannons](yellow-cannon.md) paired with either the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md). Another way to get there is to parachute or glide from a tall place, like near the [Lionel Bee Gate](lionel-bee-gate.md). Doing the [Mushroom Field Obby](obstacle-courses.md#mushroom-field-obby) and jumping and gliding to the tallest mushroom is also a viable solution.
+It is located right behind Granddaddy Longlegs, on top of the biggest mushroom in the [Mushroom Field](mushroom-field.md). One method to get there is to use the [Red](red-cannon.md), [Blue](blue-cannon.md), or [Yellow Cannons](yellow-cannon.md) paired with either the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md). Another way to get there is to parachute or glide from a tall place, like near the [Lionel Bee Gate](lionel-bee-gate.md). Doing the [Mushroom Field Obby](obstacle-courses.md#mushroom-field-obby) and jumping and gliding to the tallest mushroom is also a viable solution.
 
 ## Trivia
 
@@ -61,7 +63,7 @@ It is located right behind Stick Bug, on top of the biggest mushroom in the [Mus
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Clock Beaters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places

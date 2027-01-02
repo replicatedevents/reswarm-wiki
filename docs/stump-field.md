@@ -135,7 +135,7 @@ This field contains 563 [flowers](flowers.md). The flowers are white, red, and b
 ## Possible Events
 
 * [Mossback Turtle](mossback-turtle.md) protects the field by circling around the circumference of the tree stump but never attacks you directly. While the Mossback Turtle is still alive, your Bees will prioritise damaging it rather than collecting pollen/spawning tokens which collect pollen (bombs, boosts, etc.).
-* When there is a [Stick Bug Challenge](stick-bug-challenge.md) active, if [Stick Bug](stick-bug.md) is in Mountain Top Field, Bamboo Field or Pineapple Patch, he may summon a defense totem.
+* When there is a [Beat the Clock](beat-the-clock.md) active, if [Granddaddy Longlegs](granddaddy-longlegs.md) is in Mountain Top Field, Bamboo Field or Pineapple Patch, he may summon a Grandfather Clock.
 
 ## Obtaining Boosts
 
@@ -221,7 +221,7 @@ This field contains 563 [flowers](flowers.md). The flowers are white, red, and b
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Clock Beaters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places

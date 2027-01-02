@@ -31,8 +31,8 @@ A **Sunflower Seed** is a type of [sweet](sweets.md) that can be fed to a [Bee](
 * As a drop from certain [Mobs](mobs.md):
   * [Werewolf](werewolf.md)
   * [Spider](spider.md)
-  * [Stick Bug](stick-bug.md)
-  * [Stick Nymph](stick-nymph.md)
+  * [Granddaddy Longlegs](granddaddy-longlegs.md)
+  * [Grandkid](grandkid.md)
   * [Wild Gale Bee](wild-gale-bee.md)
   * [King Beetle](king-beetle.md)
   * [Commando Chick](commando-chick.md)

@@ -1,21 +1,23 @@
 ---
-title: "Stick Nymph"
-tags: ["Mobs", "Stick Bug Challenge"]
+title: "Grandkid"
+tags: ["Mobs", "Beat the Clock"]
 ---
 
-# Stick Nymph
+# Grandkid
 
-![Stick Nymph](img/mobs/Stick_Nymph.png){ align=right width=180 }
+*Formerly known as the Stick Nymph.*
+
+![Grandkid](img/mobs/Grandkid.png){ align=right width=180 }
 
 
 
 
 
-*Not to be confused with [Festive Nymphs](festive-nymph.md), a version of this mob that only appears in Beesmas.*
+*Not to be confused with [Festive Grandkids](festive-grandkid.md), a version of this mob that only appears in Beesmas.*
 
-The **Stick Nymph** is a [mob](mobs.md) that is summoned by [Stick Bug](stick-bug.md) during the [Stick Bug Challenge](stick-bug-challenge.md).
+The **Grandkid** is a [mob](mobs.md) that is summoned by [Granddaddy Longlegs](granddaddy-longlegs.md) during [Beat the Clock](beat-the-clock.md).
 
-Stick Nymphs will follow the player closest to them and will deal damage if they touch a player. Despite their low stats, Stick Nymphs are almost always in large groups, often overpowering weaker players.
+Grandkids will follow the player closest to them and will deal damage if they touch a player. Despite their low stats, Grandkids are almost always in large groups, often overpowering weaker players.
 
 ## Health per Level
 
@@ -158,10 +160,10 @@ Stick Nymphs will follow the player closest to them and will deal damage if they
 
 ## Drops
 
-Stick Nymphs will drop 5 random tokens in a pentagonal formation when defeated.  
+Grandkids will drop 5 random tokens in a pentagonal formation when defeated.  
 Rewards can include:
 
-* [Honey](honey.md) calculated by the formula \(200x\), with *x* being the stick nymph's level.
+* [Honey](honey.md) calculated by the formula \(200x\), with *x* being the Grandkid's level.
 * [Fruit Drops](fruit-drops.md).
 * [Pineapples](pineapple.md).
 * [Sunflower Seeds](sunflower-seed.md).
@@ -175,15 +177,15 @@ Rewards can include:
 
 ## Trivia
 
-* Stick Nymphs can follow the player out of the [Field](fields.md) and can either go through some objects, be obstructed by them, or go into certain locations, such as the King Beetle's Lair, which is not always the same as what the player cannot go through. This can allow the player to exploit them and deal damage from afar.
-* Stick Nymphs, just like [Mondo Chick](chicks.md#mondo-chick) and the [Festive Nymphs](festive-nymph.md), lose health every second, Mondo Chick always loses 333 health per second, but Stick Nymphs and Festive Nymph's health devours faster when their level is higher, and is possible to be defeated naturally unlike Mondo Chick who only has 300 health left when reaching 15 minutes. If their health drains to 0 without the players, they still will drop rewards.
-* Stick Nymphs can jump, but if you get on a platform higher enough where they couldn't reach you and away enough from them, they cannot jump into you.
-* Stick Nymphs and Festive Nymph are the only mobs that can be summoned by another mob.
-  * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Stick Bug, the five [M0U23 Challenge](m0u23-challenge.md) Mobs, and the four Robo Party mobs.
-* Stick Nymphs were the first mob to drop tokens upon defeat. Stick Bug doesn't count because Stick Bug is impossible to defeat, as knocking Stick Bug down to 0 health will only raise its level by 1 point and reset its health to full in the process.
-* Whenever Stick Nymphs spawn in the [Strawberry Field](strawberry-field.md), there is a glitch where they can go up the ramp.
-* Stick Nymphs may take away some health upon respawning after the player's death if there are large amounts of them on your body.
-* There is no grace period when taking hits from a stick nymph, therefore a cluster of them can be very lethal.
+* Grandkids can follow the player out of the [Field](fields.md) and can either go through some objects, be obstructed by them, or go into certain locations, such as the King Beetle's Lair, which is not always the same as what the player cannot go through. This can allow the player to exploit them and deal damage from afar.
+* Grandkids, just like [Mondo Chick](chicks.md#mondo-chick) and the [Festive Grandkids](festive-grandkid.md), lose health every second, Mondo Chick always loses 333 health per second, but Grandkids and Festive Grandkid's health devours faster when their level is higher, and is possible to be defeated naturally unlike Mondo Chick who only has 300 health left when reaching 15 minutes. If their health drains to 0 without the players, they still will drop rewards.
+* Grandkids can jump, but if you get on a platform higher enough where they couldn't reach you and away enough from them, they cannot jump into you.
+* Grandkids and Festive Grandkid are the only mobs that can be summoned by another mob.
+  * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Granddaddy Longlegs, the five [M0U23 Challenge](m0u23-challenge.md) Mobs, and the four Robo Party mobs.
+* Grandkids were the first mob to drop tokens upon defeat. Granddaddy Longlegs doesn't count because Granddaddy Longlegs is impossible to defeat, as knocking Granddaddy Longlegs down to 0 health will only raise its level by 1 point and reset its health to full in the process.
+* Whenever Grandkids spawn in the [Strawberry Field](strawberry-field.md), there is a glitch where they can go up the ramp.
+* Grandkids may take away some health upon respawning after the player's death if there are large amounts of them on your body.
+* There is no grace period when taking hits from a Grandkid, therefore a cluster of them can be very lethal.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -217,9 +219,9 @@ Rewards can include:
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <strong class="mw-selflink selflink">Stick Nymph</strong> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <strong class="mw-selflink selflink">Grandkid</strong> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

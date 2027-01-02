@@ -29,7 +29,7 @@ CAP
 * As an extremely rare drop from an Epic [Puffshroom](puffshroom.md), a very rare drop from a Legendary Puffshroom and an uncommon drop from a Mythic Puffshroom.
 * As a very rare drop from any [planter](planter.md).
 * As an extremely rare reward from the [M0U23 Challenge](m0u23-challenge.md).
-* As a reward from completing [Stick Bug's](stick-bug.md) Beesmas quest.
+* As a reward from completing [Granddaddy Longlegs'](granddaddy-longlegs.md) Beesmas quest.
 * Purchasing the Purple-Turple Mega Pack from [Santa Claws's Catalog](santa-claws-s-catalog.md) gives 1 Turpentine + other items.
 * By purchasing certain packs from the Robux Shop.
   * Purchasing the Merry Mythic Mondo-Haul Bundle for 4,500 Robux gives 1 Turpentine + other items.
@@ -276,7 +276,7 @@ Total required for all single-purchase items: 35 **Turpentines**
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

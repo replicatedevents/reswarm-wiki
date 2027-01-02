@@ -1,11 +1,13 @@
 ---
-title: "Stick Bug Amulet"
-tags: ["Amulet", "Stick Bug Challenge", "Accessories"]
+title: "Longlegs Amulet"
+tags: ["Amulet", "Beat the Clock", "Accessories"]
 ---
 
-# Stick Bug Amulet
+# Longlegs Amulet
 
-The **Stick Bug Amulet** is an [amulet](amulet.md) that can be obtained from the [Stick Bug Challenge](stick-bug-challenge.md). In order to obtain these amulets, the player will need to get [Stick Bug](stick-bug.md) to a certain level as well as reach a certain score during the Stick Bug Challenge.
+*Formerly known as the Stick Bug Amulet.*
+
+The **Longlegs Amulet** is an [amulet](amulet.md) that can be obtained from [Beat the Clock](beat-the-clock.md). In order to obtain these amulets, the player will need to get [Granddaddy Longlegs](granddaddy-longlegs.md) to a certain level as well as reach a certain score during Beat the Clock.
 
 The amulets grant buffs to the owner and always increase [capacity](capacity.md), [convert rate](system-page.md#convert-rate) and [Tool Pollen](system-page.md#tool-pollen) as they go up a tier. Higher tier amulets grant more and better buffs.
 
@@ -13,7 +15,7 @@ The amulet's quality is worked out per tier. It rises linearly from that tier's 
 
 ## Requirement(s)
 
-The requirements are based on your score and Stick Bug's level on a challenge.
+The requirements are based on your score and Granddaddy Longlegs' level on a challenge.
 
 <table class="sortable fandom-table">
 <tbody><tr>
@@ -22,29 +24,29 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 <th>Amulet
 </th></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="1,000,000">1M</span> score, must be at least a level 5 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="1,000,000">1M</span> score, must be at least a level 5 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><img alt="Bronze Stick Bug Amulet" src="img/Bronze_Stick_Bug_Amulet.png" width="30" height="30"/> Bronze Stick Bug Amulet
+<td><img alt="Bronze Longlegs Amulet" src="img/Bronze_Stick_Bug_Amulet.png" width="30" height="30"/> Bronze Longlegs Amulet
 </td></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="8,000,000">8M</span> score, must be at least a level 8 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="8,000,000">8M</span> score, must be at least a level 8 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><img alt="Silver Stick Bug Amulet" src="img/Silver_Stick_Bug_Amulet.png" width="30" height="30"/> Silver Stick Bug Amulet
+<td><img alt="Silver Longlegs Amulet" src="img/Silver_Stick_Bug_Amulet.png" width="30" height="30"/> Silver Longlegs Amulet
 </td></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="20,000,000">20M</span> score, must be at least a level 11 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="20,000,000">20M</span> score, must be at least a level 11 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><img alt="Gold Stick Bug Amulet" src="img/Gold_Stick_Bug_Amulet.png" width="30" height="30"/> Gold Stick Bug Amulet
+<td><img alt="Gold Longlegs Amulet" src="img/Gold_Stick_Bug_Amulet.png" width="30" height="30"/> Gold Longlegs Amulet
 </td></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> score, must be at least a level 13 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> score, must be at least a level 13 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><img alt="Diamond Stick Bug Amulet" src="img/Diamond_Stick_Bug_Amulet.png" width="30" height="30"/> Diamond Stick Bug Amulet
+<td><img alt="Diamond Longlegs Amulet" src="img/Diamond_Stick_Bug_Amulet.png" width="30" height="30"/> Diamond Longlegs Amulet
 </td></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="1,000,000,000">1B</span> score, must reach and defeat a level 18 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="1,000,000,000">1B</span> score, must reach and defeat a level 18 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><img alt="Supreme Stick Bug Amulet" src="img/Supreme_Stick_Bug_Amulet.png" width="30" height="30"/> Supreme Stick Bug Amulet
+<td><img alt="Supreme Longlegs Amulet" src="img/Supreme_Stick_Bug_Amulet.png" width="30" height="30"/> Supreme Longlegs Amulet
 </td></tr></tbody></table>
 
 ## Possible Buffs
@@ -53,12 +55,12 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 
 *Stats in a "Select N" group are drawn evenly without repeats, so each one has an N in M chance. "Separate chance roll" means the stat only appears if an extra chance roll succeeds. "Low values more likely" means high values of that stat are rarer.*
 
-/// tab | Bronze <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Bronze <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 
-<figure class="amulet-tier-icon"><img alt="Bronze Stick Bug Amulet" src="img/Bronze_Stick_Bug_Amulet.png"/><figcaption>The icon for the Bronze Stick Bug Amulet.</figcaption></figure>
+<figure class="amulet-tier-icon"><img alt="Bronze Longlegs Amulet" src="img/Bronze_Stick_Bug_Amulet.png"/><figcaption>The icon for the Bronze Longlegs Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="1,000,000">1M</span> score, must be at least a level 5 <a href="stick-bug.html">Stick Bug</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="1,000,000">1M</span> score, must be at least a level 5 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -188,7 +190,7 @@ The requirements are based on your score and Stick Bug's level on a challenge.
 <td>16.6667%
 </td></tr></tbody></table>
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md).
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](longlegs-amulet-probability.md).
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -2040,12 +2042,12 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 ///
 
-/// tab | Silver <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Silver <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 
-<figure class="amulet-tier-icon"><img alt="Silver Stick Bug Amulet" src="img/Silver_Stick_Bug_Amulet.png"/><figcaption>The icon for the Silver Stick Bug Amulet.</figcaption></figure>
+<figure class="amulet-tier-icon"><img alt="Silver Longlegs Amulet" src="img/Silver_Stick_Bug_Amulet.png"/><figcaption>The icon for the Silver Longlegs Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="8,000,000">8M</span> score, must be at least a level 8 <a href="stick-bug.html">Stick Bug</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="8,000,000">8M</span> score, must be at least a level 8 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -2191,7 +2193,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>16.6667%
 </td></tr></tbody></table>
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md).
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](longlegs-amulet-probability.md).
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -4086,12 +4088,12 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 ///
 
-/// tab | Gold <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Gold <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 
-<figure class="amulet-tier-icon"><img alt="Gold Stick Bug Amulet" src="img/Gold_Stick_Bug_Amulet.png"/><figcaption>The icon for the Gold Stick Bug Amulet.</figcaption></figure>
+<figure class="amulet-tier-icon"><img alt="Gold Longlegs Amulet" src="img/Gold_Stick_Bug_Amulet.png"/><figcaption>The icon for the Gold Longlegs Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="20,000,000">20M</span> score, must be at least a level 11 <a href="stick-bug.html">Stick Bug</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="20,000,000">20M</span> score, must be at least a level 11 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -4258,7 +4260,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>16.6667%
 </td></tr></tbody></table>
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md).
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](longlegs-amulet-probability.md).
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -7275,12 +7277,12 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 ///
 
-/// tab | Diamond <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Diamond <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
 
-<figure class="amulet-tier-icon"><img alt="Diamond Stick Bug Amulet" src="img/Diamond_Stick_Bug_Amulet.png"/><figcaption>The icon for the Diamond Stick Bug Amulet.</figcaption></figure>
+<figure class="amulet-tier-icon"><img alt="Diamond Longlegs Amulet" src="img/Diamond_Stick_Bug_Amulet.png"/><figcaption>The icon for the Diamond Longlegs Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> score, must be at least a level 13 <a href="stick-bug.html">Stick Bug</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> score, must be at least a level 13 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -7447,7 +7449,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <td>16.6667%
 </td></tr></tbody></table>
 
-The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](stick-bug-amulet-probability.md).
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [the designated subpage](longlegs-amulet-probability.md).
 
 *Note that the precise percentages may be off due to floating point errors.*  
 
@@ -10287,11 +10289,11 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 ///
 
-/// tab | Supreme <span class="tier-suffix tier-suffix--long">Stick Bug Amulet</span>
+/// tab | Supreme <span class="tier-suffix tier-suffix--long">Longlegs Amulet</span>
 
-<figure class="amulet-tier-icon"><img alt="Supreme Stick Bug Amulet" src="img/Supreme_Stick_Bug_Amulet.png"/><figcaption>The icon for the Supreme Stick Bug Amulet.</figcaption></figure>
+<figure class="amulet-tier-icon"><img alt="Supreme Longlegs Amulet" src="img/Supreme_Stick_Bug_Amulet.png"/><figcaption>The icon for the Supreme Longlegs Amulet.</figcaption></figure>
 
-<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="1,000,000,000">1B</span> score, must reach and defeat a level 18 <a href="stick-bug.html">Stick Bug</a></p>
+<p class="amulet-tier-obtain"><b>How to get:</b> At least <span style="border-bottom:1px dotted;" title="1,000,000,000">1B</span> score, must reach and defeat a level 18 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a></p>
 
 <table class="article-table">
 <tbody><tr>
@@ -10452,7 +10454,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 
 * This is the only amulet that can give monster respawn time as a stat.
   * This, the [Spiked Bee](spiked-bee.md)'s blessed bonus, and the [Icicles](icicles.md) Beequip and the are the only sources of the -% Mob Respawn Time stats.
-* Unlike in Bee Swarm Simulator, the game has a Supreme Stick Bug Amulet.
+* Unlike in Bee Swarm Simulator, the game has a Supreme Longlegs Amulet.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>
@@ -10601,7 +10603,7 @@ The tables below give the percentage of a certain stat on the amulet having stre
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <strong class="mw-selflink selflink">Stick Bug Amulet</strong> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <strong class="mw-selflink selflink">Longlegs Amulet</strong> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

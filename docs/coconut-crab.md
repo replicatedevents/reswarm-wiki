@@ -122,9 +122,9 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 * The Coconut Crab has the highest base level of any mob in the game, even surpassing [Cave Crawlers](cave-crawler.md), which are level 11.
 * The Coconut Crab has the third-highest base health out of all mobs, behind the [Web Crawler](web-crawler.md) at 455,000 health and the [Mondo Chick](mondo-chick.md) at 300,000 health.
 * The Coconut Crab is the only boss mob that spawns in a cave (not including the Mossback Turtle as it is considered a mini-boss).
-* The Coconut Crab is the only mob to deal enough damage instantly kill the player upon getting hit by its falling coconut or touching it. [Stick Bug](stick-bug.md) is the only one to rival this with its flailing sticks attack at higher levels.
+* The Coconut Crab is the only mob to deal enough damage instantly kill the player upon getting hit by its falling coconut or touching it. [Granddaddy Longlegs](granddaddy-longlegs.md) is the only one to rival this with its Crunch Time attack at higher levels.
 * The Coconut Crab is based on the real-life equivalent *["Birgus latro"](https://en.wikipedia.org/wiki/Coconut_Crab)*, more commonly known as the "Coconut Crab".
-* The Coconut Crab is one of the fastest mobs in the game, second to Stick Bug in the later levels of its [Stick Bug Challenge](stick-bug-challenge.md).
+* The Coconut Crab is one of the fastest mobs in the game, second to Granddaddy Longlegs in the later levels of its [Beat the Clock](beat-the-clock.md).
 * The Coconut Crab is the largest mob in the game. The only thing to rival this mob would be a high-level [Snowbear](snowbear.md).
 * The Coconut Crab is similar to the Mossback Turtle in the sense that it stops the player from easily grinding in their guarded fields without defeating the "guardian" of the said fields.
   * The Coconut Crab is also the only mob that is protecting a [shop](shops.md). Defeating the Coconut Crab will allow the player to gain access to the [Coconut Cave](coconut-cave.md) and will allow the player to farm in the Coconut Field with ease.
@@ -171,9 +171,9 @@ Note: Some of the quantity and the quality of rewards dropped depends on how fas
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

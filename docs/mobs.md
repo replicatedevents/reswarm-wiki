@@ -11,7 +11,7 @@ There are many different kinds of **enemies/creatures/monsters** (colloquially c
 
 The most abundant mob in terms of spawn points is the [rhino beetle](rhino-beetle.md), as there are five spawn points for them in the game, with [Ladybugs](ladybug.md) being the second, with four spawn points. The mob with the longest spawn time is the [Mossback Turtle](mossback-turtle.md), respawning in 96 hours.
 
-The 8 entities that can attack other mobs are [bees](bees.md), [flames](flame.md), [frogs](frog.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Wild Gale Bee](wild-gale-bee.md), [abilities](ability-tokens.md), [passives](passive-abilities.md), [coconuts](coconut.md), and the coal summoned from the [Naughty List](naughty-list.md) during Beesmas. One method for defeating mobs that reliably works for any mob that defends a field (everything other than the [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), [cave crawlers](cave-crawler.md), [Stick Bug](stick-bug.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Wild Gale Bee](wild-gale-bee.md), and the [Commando Chick](chicks.md#commando-chick)), with the exception of the [Coconut Crab](coconut-crab.md) and [Mondo Chick](chicks.md#mondo-chick), is to jump continuously. It is one of the glitches where when jumping, mobs will freeze and not attack which leads to the player's bees thinking the mob isn't a threat and not attack it. Players would have to make sure their bees "know" to attack a mob before starting to jump - if the mob has not started attacking them - by waiting for their bees to begin attacking the mob before jumping.
+The 8 entities that can attack other mobs are [bees](bees.md), [flames](flame.md), [frogs](frog.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Wild Gale Bee](wild-gale-bee.md), [abilities](ability-tokens.md), [passives](passive-abilities.md), [coconuts](coconut.md), and the coal summoned from the [Naughty List](naughty-list.md) during Beesmas. One method for defeating mobs that reliably works for any mob that defends a field (everything other than the [King Beetle](king-beetle.md), [Tunnel Bear](tunnel-bear.md), [cave crawlers](cave-crawler.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Wild Gale Bee](wild-gale-bee.md), and the [Commando Chick](chicks.md#commando-chick)), with the exception of the [Coconut Crab](coconut-crab.md) and [Mondo Chick](chicks.md#mondo-chick), is to jump continuously. It is one of the glitches where when jumping, mobs will freeze and not attack which leads to the player's bees thinking the mob isn't a threat and not attack it. Players would have to make sure their bees "know" to attack a mob before starting to jump - if the mob has not started attacking them - by waiting for their bees to begin attacking the mob before jumping.
 
 Before the 2019-02-01 update, rewards from defeating any mob were sent to the player's inventory right after the mob was defeated. After the update, the mobs were altered to drop a ring of tokens around it instead ([battle points](battle-points.md) do not spawn as tokens). Other players cannot collect tokens dropped by the mob if the mob was not spawned by them. The tokens can be collected by a [token magnet](ability-tokens.md#token-magnet), unless the rewards are from public mobs, meaning other players can collect the drops regardless of whether they attacked it or not.
 
@@ -278,7 +278,7 @@ Loses health over time. (333 per second.)
 <td>1 day and 12 hours
 </td></tr>
 <tr>
-<td><a href="stick-bug-challenge.html">Stick Bug</a>
+<td><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </td>
 <td>1-25+
 </td>
@@ -292,13 +292,13 @@ Loses health over time. (333 per second.)
 <a href="mountain-top-field.html">Mountain Top Field</a>
 </p>
 </td>
-<td>Two physical attacks. (Flailing Sticks, Splinter Trap.)<br/>
-<p>Two summoning attacks. (Stick Nymphs, Spinners.)<br/>
-Two defensive moves. (Flower Hiding, Defense Totem Building.)<br/>
+<td>Two physical attacks. (Crunch Time, Wake-Up Call.)<br/>
+<p>Two summoning attacks. (Grandkids, Watch Outs.)<br/>
+Two defensive moves. (Flower Hiding, Grandfather Clock Building.)<br/>
 Level and health scales.
 </p>
 </td>
-<td>Spawns when Stick Bug Challenge is started
+<td>Spawns when Beat the Clock is started
 </td></tr></tbody></table>
 
 ## Miscellaneous Mobs
@@ -395,7 +395,7 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </p>
 </td></tr>
 <tr>
-<td><a href="festive-nymph.html">Festive Nymph</a>
+<td><a href="festive-grandkid.html">Festive Grandkid</a>
 </td>
 <td><a href="sunflower-field.html">Sunflower Field</a><br/>
 <p><a href="clover-field.html">Clover Field</a><br/>
@@ -411,10 +411,10 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </td>
 <td>No
 </td>
-<td>A special variant of the Stick Nymph summoned by <a href="stick-bug.html">Stick Bug</a><br/>
-<p>Festive Nymphs are only available after finishing Stick Bug's Beesmas <a href="quests.html">Quests</a>.<br/>
-The player who started the challenge must complete Stick Bug's quest first.<br/>
-Other players could attack and collect rewards from Festive Nymphs.<br/>
+<td>A special variant of the Grandkid summoned by <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a><br/>
+<p>Festive Grandkids are only available after finishing Granddaddy Longlegs' Beesmas <a href="quests.html">Quests</a>.<br/>
+The player who started the challenge must complete Granddaddy Longlegs' quest first.<br/>
+Other players could attack and collect rewards from Festive Grandkids.<br/>
 Loses health over time.
 </p>
 </td></tr>
@@ -639,7 +639,7 @@ Rewards and pollen scale up by level and rarity.
 <td>Doesn't target the player.
 </td></tr>
 <tr>
-<td><a href="stick-nymph.html">Stick Nymph</a>
+<td><a href="grandkid.html">Grandkid</a>
 </td>
 <td><a href="sunflower-field.html">Sunflower Field</a><br/>
 <p><a href="clover-field.html">Clover Field</a><br/>
@@ -655,8 +655,8 @@ Rewards and pollen scale up by level and rarity.
 </td>
 <td>No
 </td>
-<td>Only summoned by <a href="stick-bug.html">Stick Bug</a>.<br/>
-<p>Health scales as Stick Bug levels up.<br/>
+<td>Only summoned by <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>.<br/>
+<p>Health scales as Granddaddy Longlegs levels up.<br/>
 Loses health over time.
 </p>
 </td></tr>

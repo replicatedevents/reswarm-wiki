@@ -187,8 +187,8 @@ This is a 32x23 field made up of 736 [flowers](flowers.md). The flowers are red 
 
 * There is a small [parkour course](obstacle-courses.md#mushroom-field-obby) in the Mushroom Field that can be done to obtain a royal serum.
 * The [Triple Bubble Blower](triple-bubble-blower.md) model on top of the [Blue HQ](blue-hq.md) can occasionally grow a face and blow [sparkles](sparkles.md) onto this field, along with the [Blue Flower](blue-flower-field.md), [Clover](clover-field.md), and [Dandelion Field](dandelion-field.md).
-* [Stick Bug](stick-bug.md) is found on the tallest mushroom, along with the Top Stick Bug Fighters leaderboard. This is where the player can start the [Stick Bug Challenge](stick-bug-challenge.md) if they have given Stick Bug a [translator](translator.md).
-* After the 2018-11-25 update was released, Stick Bug would sometimes fall off the tallest mushroom and land in or near the [Dandelion Field](dandelion-field.md). This was a visual glitch and didn't affect gameplay. This glitch was patched a few days after the update.
+* [Granddaddy Longlegs](granddaddy-longlegs.md) is found on the tallest mushroom, along with the Top Clock Beaters leaderboard. This is where the player can start [Beat the Clock](beat-the-clock.md) if they have given Granddaddy Longlegs a [translator](translator.md).
+* After the 2018-11-25 update was released, Granddaddy Longlegs would sometimes fall off the tallest mushroom and land in or near the [Dandelion Field](dandelion-field.md). This was a visual glitch and didn't affect gameplay. This glitch was patched a few days after the update.
 * This is one of the two fields in the Starter Zone with a Ladybug in it, the other being the Clover Field.
 * The [Yellow Walking Wiggly Person sticker](sticker.md) cannot spawn in this field.
 
@@ -224,7 +224,7 @@ This is a 32x23 field made up of 736 [flowers](flowers.md). The flowers are red 
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Clock Beaters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places

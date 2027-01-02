@@ -236,7 +236,7 @@ Buzz buzz!
 
 ## Tips
 
-* Fighting [Stick Bug](stick-bug.md) and [Stick Nymphs](stick-nymph.md) and/or the [Mondo Chick](mondo-chick.md) are very effective for completing its quests, as they spawn many honey tokens. Defeating normal [mobs](mobs.md) for their token rewards can also help with Nectar Bee's quests.
+* Fighting [Granddaddy Longlegs](granddaddy-longlegs.md) and [Grandkids](grandkid.md) and/or the [Mondo Chick](mondo-chick.md) are very effective for completing its quests, as they spawn many honey tokens. Defeating normal [mobs](mobs.md) for their token rewards can also help with Nectar Bee's quests.
 * Defeating many [Wild Gale Bees](wild-gale-bee.md) is another way of completing this quest faster.
 * Farming [sprouts](sprout.md) is a viable way, as they spawn many honey tokens.
 * [Honey Spill](passive-abilities.md#honey-spill) is also an effective way of collecting honey tokens quickly.
@@ -254,7 +254,7 @@ Buzz buzz!
 * This is the third bee-based NPC in the game. It is also first bee-based NPC that isn't in its blessed form, the second being the Cyber Bee NPC.
 * Nectar Bee is the only Bee Quest giver that you don't need a translator to talk to.
 * Nectar Bee, [Professor Buck](professor-buck.md), and [Chef Penny](chef-penny.md) are the only quest givers to give a buff as a reward for finishing a quest.
-* Nectar Bee, along with [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), [Chicken](chicken.md), [Stick Bug](stick-bug.md), and [Silly Bee](silly-bee.md) are the only non-bear quest givers.
+* Nectar Bee, along with [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), [Chicken](chicken.md), [Granddaddy Longlegs](granddaddy-longlegs.md), and [Silly Bee](silly-bee.md) are the only non-bear quest givers.
 * In the Egg Hunt 2019 update, there was a Plastic Egg token hidden behind it.
   * It has been replaced by a ticket token granting 3 [Tickets](ticket.md).
   * Nectar Bee was one of the three quest givers that did not give an Egg Hunt quest, the others being Chicken and [Mrs. Petalita](mrs-petalita.md).

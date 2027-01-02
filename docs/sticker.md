@@ -210,9 +210,9 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td>10 Tickets
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Reward from finishing in the top 25 of the Daily Stick Bug Challenge Leaderboard</li>
-<li>Dropped by Stick Bug (Unbelievably Rare)</li>
-<li>Stick Bug Challenge Reward (Unbelievably Rare)</li></ul>
+<ul><li>Reward from finishing in the top 25 of the Daily Beat the Clock Leaderboard</li>
+<li>Dropped by Granddaddy Longlegs (Unbelievably Rare)</li>
+<li>Beat the Clock Reward (Unbelievably Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Star Cub Skin" src="img/Star_Cub_Skin.png" width="70"/>
@@ -655,7 +655,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <td><div style="max-height:100px;overflow-y:auto">
 <ul><li>Included in the Seasonal Slumber Special</li>
 <li>Included in the Restful Gift Box</li>
-<li>Reward from Stick Bug Challenge (Unfathomably Rare)</li>
+<li>Reward from Beat the Clock (Unfathomably Rare)</li>
 <li>Reward from M0U23 Challenge (Unfathomably Rare)</li>
 <li>Sticker Stash (Unfathomably Rare)</li></ul>
 </div></td></tr>
@@ -674,7 +674,7 @@ Main article: [Cub Buddy](cub-buddy.md)
 <ul><li>Purchased for 400 Robux</li>
 <li>Included in various Beemsas bundles and quest rewards</li>
 <li>Reward for completing 250 Sticker-Seeker quests</li>
-<li>Reward for finishing in the top 100 of the following Daily Leaderboards: Ant Challenge, Stick Bug Challenge, M0U23 Challenge, Damage to a Single Puffshroom</li>
+<li>Reward for finishing in the top 100 of the following Daily Leaderboards: Ant Challenge, Beat the Clock, M0U23 Challenge, Damage to a Single Puffshroom</li>
 <li>Ticket Tumbler (Unfathomably Rare)</li></ul>
 </div></td></tr></tbody></table>
 
@@ -1283,7 +1283,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Stingers
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Dropped by Stick Nymphs (Extremely Rare)</li></ul>
+<ul><li>Dropped by Grandkids (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Forward Facing Spider" src="img/Forward_Facing_Spider.png" width="70"/>

@@ -71,11 +71,11 @@ Big mobs with long respawn timers, in zone order.
 <a class="wiki-card" href="web-crawler.html"><img src="img/mobs/Web_Crawler.png" alt="" loading="lazy"><span>Web Crawler</span></a>
 </div>
 
-## Stick Bug Challenge
+## Beat the Clock
 
 <div class="wiki-cards">
-<a class="wiki-card" href="stick-bug.html"><img src="img/mobs/Stick_Bug.png" alt="" loading="lazy"><span>Stick Bug</span></a>
-<a class="wiki-card" href="stick-nymph.html"><img src="img/mobs/Stick_Nymph.png" alt="" loading="lazy"><span>Stick Nymph</span></a>
+<a class="wiki-card" href="granddaddy-longlegs.html"><img src="img/mobs/Granddaddy_Longlegs.png" alt="" loading="lazy"><span>Granddaddy Longlegs</span></a>
+<a class="wiki-card" href="grandkid.html"><img src="img/mobs/Grandkid.png" alt="" loading="lazy"><span>Grandkid</span></a>
 </div>
 
 ## Event and party mobs
@@ -89,7 +89,7 @@ Big mobs with long respawn timers, in zone order.
 <a class="wiki-card" href="wild-gale-bee.html"><img src="img/mobs/Wild_Windy_Bee.png" alt="" loading="lazy"><span>Wild Gale Bee</span></a>
 <a class="wiki-card" href="chicks.html"><img src="img/mobs/Chick.png" alt="" loading="lazy"><span>Chicks</span></a>
 <a class="wiki-card" href="snowbear.html"><img src="img/mobs/Snowbear.png" alt="" loading="lazy"><span>Snowbear</span></a>
-<a class="wiki-card" href="festive-nymph.html"><img src="img/mobs/Festive_Nymph.png" alt="" loading="lazy"><span>Festive Nymph</span></a>
+<a class="wiki-card" href="festive-grandkid.html"><img src="img/mobs/Festive_Grandkid.png" alt="" loading="lazy"><span>Festive Grandkid</span></a>
 </div>
 
 ## Field critters

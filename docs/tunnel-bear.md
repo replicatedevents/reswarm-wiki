@@ -153,7 +153,7 @@ Note: Players can possibly get more than one of a single type of drop (for examp
 * Tunnel Bear despawns at the end of the [White Tunnel](white-tunnel.md).
 * Sometimes, a glitch can happen where Tunnel Bear can spawn on top of the tunnel.
 * Tunnel Bear is occasionally able to be seen leaping into the tunnel from outside of the map.
-* Tunnel Bear is 1 of the 5 bosses in the game, the others being King Beetle, [Stick Bug](stick-bug.md), [Coconut Crab](coconut-crab.md), and the [Mondo Chick](chicks.md#mondo-chick).
+* Tunnel Bear is 1 of the 5 bosses in the game, the others being King Beetle, [Granddaddy Longlegs](granddaddy-longlegs.md), [Coconut Crab](coconut-crab.md), and the [Mondo Chick](chicks.md#mondo-chick).
 * Tunnel Bear got added as the first of three bears in the game that acts hostile to players, with [Jelly Ant Queen](jelly-ant-queen.md) as the second and [Snowbear](snowbear.md) as the third. [Shadow Bear](shadow-bear.md) does not count because it does not kill players, the floor does.
 * Tunnel Bear serves as the second boss added to the game.
 * Tunnel Bear (1,000 damage) and [cave crawlers](cave-crawler.md) (10,000 damage) are the most powerful [mobs](mobs.md) in the game in terms of damage, as they can instantly kill players upon contact, the only exception being if the [Coconut Guard](passive-abilities.md#coconut-guard) is active.
@@ -201,9 +201,9 @@ Note: Players can possibly get more than one of a single type of drop (for examp
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

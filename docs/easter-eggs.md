@@ -70,7 +70,7 @@ Something interesting is that bees also appear to freeze or go under hibernation
 
 <figure class="mw-halign-right" typeof="mw:Error mw:File"><figcaption></figcaption></figure>
 
-Inside the Honey Void, there is a drawing of the game. It sits roughly in the middle of this area. It is completely two dimensional; therefore, it can only be viewed from the front. It depicts a Bear, [Gale Bee](gale-bee.md), [Spiked Bee](spiked-bee.md), [Coconut Crab](coconut-crab.md), [Chicken](chicken.md) with a [Petal Parasol](petal-parasol.md) and [Blossom Weaver's Sash](blossom-weaver-s-sash.md) and [Apiarist's Veil](apiarist-s-veil.md), [Starter Bee](starter-bee.md), [King Beetle](king-beetle.md) and [Stick Bug](stick-bug.md).
+Inside the Honey Void, there is a drawing of the game. It sits roughly in the middle of this area. It is completely two dimensional; therefore, it can only be viewed from the front. It depicts a Bear, [Gale Bee](gale-bee.md), [Spiked Bee](spiked-bee.md), [Coconut Crab](coconut-crab.md), [Chicken](chicken.md) with a [Petal Parasol](petal-parasol.md) and [Blossom Weaver's Sash](blossom-weaver-s-sash.md) and [Apiarist's Veil](apiarist-s-veil.md), [Starter Bee](starter-bee.md), [King Beetle](king-beetle.md) and [Granddaddy Longlegs](granddaddy-longlegs.md).
 
 ### Prism Bee and Polliwog Bee Statues (Level 2)
 

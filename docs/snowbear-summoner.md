@@ -22,6 +22,6 @@ The Snowbear Summoner summons a snowbear onto the Spider Field, which at first u
 ## Trivia
 
 * This is the first machine that can summon a bear manually by the player.
-  * However, this was the second feature mechanic to summon a mob manually. The first one being summoning [Stick Bug](stick-bug-challenge.md).
+  * However, this was the second feature mechanic to summon a mob manually. The first one being summoning [Granddaddy Longlegs](beat-the-clock.md).
 * It is the first mechanic to summon a [mob](mobs.md) that has a defined level into a specific field, which is the Spider Field.
 * The cooldown of the Snowbear Summoner is not affected by owning a [Blessed Spiked Bee](spiked-bee.md) because the player had to summon it, unlike regular mobs who automatically respawn.

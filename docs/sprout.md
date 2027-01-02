@@ -389,7 +389,7 @@ The developer is able to plant sprouts server-wide throughout the game. Some of 
 * The Supreme Sprout previously required half the [pollen](pollen.md) that a Legendary Sprout would need. It now requires 50% more pollen than a Legendary Sprout.
 * Since the 2019-23-12 update, the developer has been able to plant sprouts server-wide throughout the game. They can be planted under unique names.
 * Supreme Sprouts were formerly named "Mythical Sprouts" before the 2019-12-23 update.
-* If the player turned in [Stick Bug's Egg Hunt 2019 Quest](stick-bug.md), Stick Bug spawned an Epic, Legendary, and a Supreme Sprout.
+* If the player turned in [Granddaddy Longlegs' Egg Hunt 2019 Quest](granddaddy-longlegs.md), Granddaddy Longlegs spawned an Epic, Legendary, and a Supreme Sprout.
 * The "[Special Sprout Summoner](special-sprout-summoner.md)" was formerly called "Sprout Summoner", and it would plant any type of sprout randomly except for Debug, Festive and Sticker Sprouts.
 * The Debug Sprout is the only sprout that does not drop honey tokens.
 * If a sprout spawns before a player joins the server, the sprout and the sprout's pollen counter will be invisible to that player, however it can still be popped by the player.

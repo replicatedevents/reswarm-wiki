@@ -23,9 +23,9 @@ If a player attempts to use the Lid Art before completing Chicken's quest, it di
 
 ## Appearance
 
-The Lid Art consists of (left to right) [Mrs. Petalita](mrs-petalita.md) on [King Beetle](king-beetle.md), [Honey Bear](honey-bear.md), [Miss Buttercup](miss-buttercup.md), [Buzzy Bee](buzzy-bee.md) and [Stick Bug](stick-bug.md), and a [Starter Bee](starter-bee.md) fence gate.
+The Lid Art consists of (left to right) [Mrs. Petalita](mrs-petalita.md) on [King Beetle](king-beetle.md), [Honey Bear](honey-bear.md), [Miss Buttercup](miss-buttercup.md), [Buzzy Bee](buzzy-bee.md) and [Granddaddy Longlegs](granddaddy-longlegs.md), and a [Starter Bee](starter-bee.md) fence gate.
 
-The names confirmed so far are: Queen Mrs. Petalita (Mrs. Petalita), King Stick Bug (Stick Bug), and King Buzzy Bee (Buzzy Bee).
+The names confirmed so far are: Queen Mrs. Petalita (Mrs. Petalita), King Granddaddy Longlegs (Granddaddy Longlegs), and King Buzzy Bee (Buzzy Bee).
 
 
 

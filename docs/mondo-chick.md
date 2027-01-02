@@ -153,8 +153,8 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 * The Mondo Chick is the only mob that has a fixed spawn point in the Mountain Top Field.
 * During the soft launch of the Egg Hunt 2020 update, the Mondo Chick only had 250,000 health. It was later changed to 300,000 the following day.
 * If the player already has the Mondo Chick Blessing buff and defeats another Mondo Chick, the new blessing will override the old buff, resetting its timer and possibly degrading or upgrading the buff depending on the time taken to defeat the Mondo Chick.
-* Mondo Chick, [Stick Nymphs](stick-nymph.md), and Festive Nymphs are the only mobs in the game that take damage without anything attacking them.
-* Mondo Chick, Festive Nymphs, and Party Robots are the three mobs in the game that can drop a “blessing” buff.
+* Mondo Chick, [Grandkids](grandkid.md), and Festive Grandkids are the only mobs in the game that take damage without anything attacking them.
+* Mondo Chick, Festive Grandkids, and Party Robots are the three mobs in the game that can drop a “blessing” buff.
   * Out of these three, Mondo Chick is the only one to guarantee a blessing buff after defeating it.
   * Mondo Chick does not drop the blessing buff in token form; instead, it goes directly to the player's active buffs.
 * If the Mondo Chick falls out of the Mountain Top field and into another field, when defeated, the rewards will spawn in that field it was defeated in. However, if it dies outside of a field, its drops will form in a ring.
@@ -193,9 +193,9 @@ Strangely, for some players, the message that appears when Mondo Chick is captur
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

@@ -28,7 +28,7 @@ All 22 pages in Quests.
 <a class="wiki-card" href="m0u23.html"><img src="img/bears/idle/M0U23.png" alt="" loading="lazy"><span>M0U23</span></a>
 <a class="wiki-card" href="professor-buck.html"><img src="img/bears/idle/Professor_Buck.png" alt="" loading="lazy"><span>Professor Buck</span></a>
 <a class="wiki-card" href="mrs-petalita.html"><img src="img/bears/idle/Mrs_Petalita.png" alt="" loading="lazy"><span>Mrs. Petalita</span></a>
-<a class="wiki-card" href="stick-bug.html"><img src="img/mobs/Stick_Bug.png" alt="" loading="lazy"><span>Stick Bug</span></a>
+<a class="wiki-card" href="granddaddy-longlegs.html"><img src="img/npcs/Granddaddy_Longlegs.png" alt="" loading="lazy"><span>Granddaddy Longlegs</span></a>
 <a class="wiki-card" href="sticker-seeker-quest-machine.html"><img src="img/Sticker-Seeker.png" alt="" loading="lazy"><span>Sticker-Seeker Quest Machine</span></a>
 <a class="wiki-card" href="leon.html"><img src="img/bears/idle/Leon.png" alt="" loading="lazy"><span>Leon</span></a>
 </div>

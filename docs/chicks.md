@@ -293,13 +293,13 @@ When it runs out of time, it flies away out of the field.
 * During the soft launch of the Egg Hunt 2020 update, the Mondo Chick only had 250,000 health. It was later changed to 300,000 the following day.
 * It is possible for a [Rogue Spiked Bee](rogue-spiked-bee.md) to spawn in the Mountain Top Field and assist in killing the Mondo Chick, as its spikes can deal damage to mobs.
 * If the player already has the Mondo Chick Blessing buff and defeats another Mondo Chick, the new blessing will override the old buff, resetting its timer and possibly degrading or upgrading the buff depending on the time took to defeat the Mondo Chick.
-* Mondo Chick, Stick Nymphs and Festive Nymphs are the only mobs in the game that take passive damage, meaning it takes damage without any players, mobs, or any other entities actively attacking it.
+* Mondo Chick, Grandkids and Festive Grandkids are the only mobs in the game that take passive damage, meaning it takes damage without any players, mobs, or any other entities actively attacking it.
 * The Hostage Chicks may have been cooked for the 2020 [Beesmas Feast](beesmas-feast.md).
 * If a bee lands a critical hit on a chick that is hiding inside its egg, it will ignore the damage reduction and do the normal amount of critical damage.
 * If the Mondo Chick falls out of the Mountain Top field and into another field, when defeated, the rewards will spawn in that field it was defeated in. However, if it dies outside of a field, their drops will form in a ring.
 * As of the Beesmas 2020 update, the Mondo Chick no longer drops [Pudding Bees](pudding-bee.md).
 * There was a glitch where Commando Chick would stay in its egg and would not go out of its egg, even when it is moving. This can also make some player's bees keep on missing their shots. The easiest way to fix this glitch was to exit Commando Chick's Hideout and re-enter it.
-* Chicks, [Ants](ants.md), [Aphids](aphid.md), [Stick Nymphs](stick-nymph.md), [Buzzkills](buzzkill.md), [Cogbeetles](cogbeetle.md) and [Bugapults](bugapult.md) are the only mobs that come in different varieties.
+* Chicks, [Ants](ants.md), [Aphids](aphid.md), [Grandkids](grandkid.md), [Buzzkills](buzzkill.md), [Cogbeetles](cogbeetle.md) and [Bugapults](bugapult.md) are the only mobs that come in different varieties.
 * Commando Chick is the only chick with red eyes; all other chicks have black eyes.
 
 <table class="mw-collapsible NavTable">
@@ -334,9 +334,9 @@ When it runs out of time, it flies away out of the field.
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

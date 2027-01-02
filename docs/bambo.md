@@ -472,7 +472,7 @@ You need to complete [Professor Buck](professor-buck.md)'s "Repairing The White 
 <td>
 <ul><li>Reach 500,000,000 Total Red Pollen Collected.</li>
 <li>Earn a Diamond Amulet in the <a href="ant-challenge.html">Ant Challenge</a>.</li>
-<li>Earn a Bronze Amulet in the <a href="stick-bug-challenge.html">Stick Bug Challenge</a>.</li>
+<li>Earn a Bronze Amulet in <a href="beat-the-clock.html">Beat the Clock</a>.</li>
 <li>Get Blown Away by <a href="wild-gale-bee.html">Gale Bee</a> 50 times.</li>
 <li>Defeat 1 <a href="king-beetle.html">King Beetle</a>.</li></ul>
 </td>
@@ -793,7 +793,7 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 <tr>
 <td>Ready For The Red Chip?
 </td>
-<td>Hold on a second, what's that you've got? Is that a [White Chip]!? Hmm, so I was right... Yesterday while I was putting some Scorpions in their place [sic] I found a [Red Chip] just like yours in the Rose Field. These must be the key to activating that M0U23. But I don't trust that thing, not one bit... My panda-senses are telling me it'll be our TOUGHEST foe yet. Before we power it on, I'll need to TEST your MIGHT. Can you bonk over 100 ants in 5 minutes? Can you whoop the Stick Bug for over 1,000,000 points?? Are you hard enough to survive getting flung by the Gale Bee??? If not, you aren't ready for this [Red Chip].
+<td>Hold on a second, what's that you've got? Is that a [White Chip]!? Hmm, so I was right... Yesterday while I was putting some Scorpions in their place [sic] I found a [Red Chip] just like yours in the Rose Field. These must be the key to activating that M0U23. But I don't trust that thing, not one bit... My panda-senses are telling me it'll be our TOUGHEST foe yet. Before we power it on, I'll need to TEST your MIGHT. Can you bonk over 100 ants in 5 minutes? Can you whoop Granddaddy Longlegs for over 1,000,000 points?? Are you hard enough to survive getting flung by the Gale Bee??? If not, you aren't ready for this [Red Chip].
 <p><i>-During-</i>
 </p><p>N/A
 </p><p><i>-Completion-</i>
@@ -884,7 +884,7 @@ Access to summoning <a href="snowbear.html">Snowbear</a>
 * If you were to defeat every mob, you would have to wait a total of 1412100 seconds, which is 16 days, 8 hours and 15 minutes for the mobs to respawn.
   * However, if you have the Blessed Spiked Bee, this would take 1200285 seconds, which is 13 days, 21 hours, 24 minutes, and 45 seconds.
   * With the lowest possible Monster Respawn Time of -40%, this would take 847260 seconds, which is 9 days, 19 hours and 21 minutes.
-    * This is achievable with Blessed Spiked Bee, a Diamond Stick Bug amulet giving -10%, and 3 [Icicles](icicles.md) [Beequips](beequip.md) giving -5% each for a total of -15%.
+    * This is achievable with Blessed Spiked Bee, a Diamond Longlegs Amulet giving -10%, and 3 [Icicles](icicles.md) [Beequips](beequip.md) giving -5% each for a total of -15%.
 * Bambo's last Ant Annihilation quest, 'Ultimate Ant Annihilation 5', contains a typo. Instead of "Get a Score of 100 in the Ant Challenge," it says "Get a Score of 100 in the AntChallenge Challenge."
 * Bambo's dialouge in the last Ant Annihilation quest, 'Ultimate Ant Annihilation 5', contains a typo. Instead of "BONK THOSE BUGS SO HARD THEY STAY OFF OF OUR MOUNTAIN FOR 1,000 YEARS!", it says "BONK THOSE BUGS SO HARD THEY STAY OFF OUR OF OUR MOUNTAIN FOR 1,000 YEARS!"
 * In his Beesmas quest dialogue, Panda is revealed to dislike [M0U23](m0u23.md).

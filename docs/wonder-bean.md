@@ -24,7 +24,7 @@ A **Wonder Bean** is an inventory item that was added in the 2018-11-25 update. 
 
 * Purchasing for 20 [Tickets](ticket.md) each in the [Wonder Bean Shop](wonder-bean-shop.md) on the right side of [Stump Field](stump-field.md).
 * Purchasing for 30 Robux for 1 Magic bean or 200 Robux for 10 Magic beans in the [Robux Shop](robux-shop.md).
-* As a reward from the [Stick Bug Challenge](stick-bug-challenge.md).
+* As a reward from [Beat the Clock](beat-the-clock.md).
 * As a reward from donating to the [Wind Shrine](wind-shrine.md).
 * As a reward from [Memory Match](memory-match.md) games.
 * As a stack reward for adding certain [Stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):
@@ -45,7 +45,7 @@ A **Wonder Bean** is an inventory item that was added in the 2018-11-25 update. 
 * Unknown chance of dropping when collecting [pollen](pollen.md) in [fields](fields.md).
 * As an unknown chance from [Leaves](leaves.md).
 * As a drop from [all aphids](aphid.md) and the [Coconut Crab](coconut-crab.md).
-* As a rare drop from a [rhino beetle](rhino-beetle.md), [ladybug](ladybug.md), [spider](spider.md), [Stick Nymphs](stick-nymph.md), [Stick Bug](stick-bug.md), [King Beetle](king-beetle.md), [Wild Gale Bee](wild-gale-bee.md), [Tunnel Bear](tunnel-bear.md), [Mossback Turtle](mossback-turtle.md), and the [Mondo Chick](mondo-chick.md).
+* As a rare drop from a [rhino beetle](rhino-beetle.md), [ladybug](ladybug.md), [spider](spider.md), [Grandkids](grandkid.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [King Beetle](king-beetle.md), [Wild Gale Bee](wild-gale-bee.md), [Tunnel Bear](tunnel-bear.md), [Mossback Turtle](mossback-turtle.md), and the [Mondo Chick](mondo-chick.md).
 * As a rare drop from [Jolly Gifts](ability-tokens.md#jolly-gifts) and [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a rare gift from a [cub buddy](cub-buddy.md).
 * A chance of dropping from any [sprout](sprout.md) except for Moon, Jelly, and Debug sprouts.
@@ -365,7 +365,7 @@ Total required for all single-purchase items: 801 **Wonder Beans**
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

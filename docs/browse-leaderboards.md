@@ -25,7 +25,7 @@ All 66 pages in Leaderboards.
 <a class="wiki-card" href="all-time-top-red-pollen-collectors.html"><img src="img/All-Time_Top_Red_Pollen_Collectors.png" alt="" loading="lazy"><span>All-Time Top Red Pollen Collectors</span></a>
 <a class="wiki-card" href="all-time-top-crimson-captain-bee-helpers.html"><img src="img/All-Time_Top_Riley_Bee_Helpers.png" alt="" loading="lazy"><span>All-Time Top Crimson Captain Bee Helpers</span></a>
 <a class="wiki-card" href="all-time-top-m0u23-challenge-scores.html"><img src="img/All-Time_Top_Robo_Bear_Challenge_Scores.png" alt="" loading="lazy"><span>All-Time Top M0U23 Challenge Scores</span></a>
-<a class="wiki-card" href="all-time-top-stick-bug-fighters.html"><img src="img/All-Time_Top_Stick_Bug_Fighters.png" alt="" loading="lazy"><span>All-Time Top Stick Bug Fighters</span></a>
+<a class="wiki-card" href="all-time-top-clock-beaters.html"><img src="img/All-Time_Top_Stick_Bug_Fighters.png" alt="" loading="lazy"><span>All-Time Top Clock Beaters</span></a>
 <a class="wiki-card" href="all-time-top-sticker-seekers.html"><img src="img/All-Time_Top_Sticker-Seekers.png" alt="" loading="lazy"><span>All-Time Top Sticker-Seekers</span></a>
 <a class="wiki-card" href="all-time-top-white-pollen-collectors.html"><img src="img/All-Time_Top_White_Pollen_Collectors.png" alt="" loading="lazy"><span>All-Time Top White Pollen Collectors</span></a>
 <a class="wiki-card" href="daily-fastest-crab-slayers.html"><img src="img/Cyan_Hilted_Sword.png" alt="" loading="lazy"><span>Daily Fastest Crab Slayers</span></a>
@@ -64,7 +64,7 @@ All 66 pages in Leaderboards.
 <a class="wiki-card" href="daily-top-rose-field-collectors.html"><img src="img/Rose_Field_Stamp.png" alt="" loading="lazy"><span>Daily Top Rose Field Collectors</span></a>
 <a class="wiki-card" href="daily-top-spider-field-collectors.html"><img src="img/Spider_Field_Stamp.png" alt="" loading="lazy"><span>Daily Top Spider Field Collectors</span></a>
 <a class="wiki-card" href="daily-top-sprout-token-collectors.html"><img src="img/Basic_Green_Hive_Skin.png" alt="" loading="lazy"><span>Daily Top Sprout Token Collectors</span></a>
-<a class="wiki-card" href="daily-top-stick-bug-fighters.html"><img src="img/Stick_Cub_Skin.png" alt="" loading="lazy"><span>Daily Top Stick Bug Fighters</span></a>
+<a class="wiki-card" href="daily-top-clock-beaters.html"><img src="img/Stick_Cub_Skin.png" alt="" loading="lazy"><span>Daily Top Clock Beaters</span></a>
 <a class="wiki-card" href="daily-top-strawberry-field-collectors.html"><img src="img/Strawberry_Field_Stamp.png" alt="" loading="lazy"><span>Daily Top Strawberry Field Collectors</span></a>
 <a class="wiki-card" href="daily-top-stump-field-collectors.html"><img src="img/Stump_Field_Stamp.png" alt="" loading="lazy"><span>Daily Top Stump Field Collectors</span></a>
 <a class="wiki-card" href="daily-top-sunflower-field-collectors.html"><img src="img/Sunflower_Field_Stamp.png" alt="" loading="lazy"><span>Daily Top Sunflower Field Collectors</span></a>

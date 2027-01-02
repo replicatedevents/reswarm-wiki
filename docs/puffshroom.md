@@ -745,7 +745,7 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 * All rarities of Puffshrooms have their own specific spawn sounds. For example, a Epic Puffshroom's spawn sound is lower pitched than the sound of a Rare Puffshroom.
 * Puffshrooms are unable to be damaged during a [M0U23 Challenge](m0u23-challenge.md).
 * Chicken can spawn Puffshrooms of any rarity and level globally, just like how he can control [Mythic Meteor Showers](mythic-meteor-shower.md), [Snow Storms](snow-storm.md), [Dusk Bells](dusk-bell.md) and more.
-  * On 2021-12-28, Chicken spawned a global Level 30 Epic Puffshroom in the [Sunflower Field](sunflower-field.md) with 2.68 trillion HP to troll people who complained that [Stick Bug's](stick-bug.md) Beesmas quest was too hard.
+  * On 2021-12-28, Chicken spawned a global Level 30 Epic Puffshroom in the [Sunflower Field](sunflower-field.md) with 2.68 trillion HP to troll people who complained that [Granddaddy Longlegs'](granddaddy-longlegs.md) Beesmas quest was too hard.
   * On 2022-03-31, Chicken spawned a global Level 4 Legendary Puffshroom in the [Dandelion Field](dandelion-field.md) while also summoning nighttime with a message in chat reading; "The Legendary Puffshroom *[sic]* in the Dandelion Field has summoned nighttime..." This was most likely done to help players that were still stuck on Santa Claws's final quest which required a Legendary Puffshroom to be defeated.
     * Later that same day, he spawned multiple Legendary Puffshrooms in the Sunflower Field. According to a Discord message, the Puffshrooms were supposed to be Common, but he accidentally spawned Legendary ones instead.
 
@@ -781,9 +781,9 @@ Puffshroom Blessing grants +1~10% of the following buffs for 3 hours depending o
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>
