@@ -323,7 +323,7 @@ The token lasts for 8 seconds before despawning, without any Ability Token Lifes
 
 **Rally** is an ability exclusive to [Blessed Bees](blessed-bee.md).
 
-When collected, it gives the player the [Rally](buffs-debuffs.md#Inspire) buff, which grants extra pollen. A small glowing star appears, floating up from the token while fading away.
+When collected, it gives the player the [Rally](buffs-debuffs.md#Inspire) buff, which grants extra pollen. A small, smooth yellow star appears, floating up from the token while fading away.
 
 The buff granted by the Rally token can be found in other sources. For more information, [see the relevant article](buffs-debuffs.md).
 

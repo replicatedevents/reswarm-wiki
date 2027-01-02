@@ -241,7 +241,7 @@ Wander Star can also be summoned if a player used [Chicken's Lid Art](chicken-s-
 
 **Meteor Shower** activates every 40th [Boost](ability-tokens.md#boost) or [Mark](ability-tokens.md#mark) token collected, with a 30-second cooldown. Additionally, it permanently grants 1.25x capacity.
 
-When activated, 10 shooting stars will fall onto the field the player is standing on, which collect and instantly convert 30 pollen (+50% per Blessed Bee Type) from 5 flowers. Catching a shooting star grants a stack of [Rally](buffs-debuffs.md#from-ability-tokens) and instantly converts 1,000,000 pollen, added by 200% of the player's [total conversion amount](system-page.md#convert-total).
+When activated, 10 smooth yellow shooting stars will fall onto the field the player is standing on, which collect and instantly convert 30 pollen (+50% per Blessed Bee Type) from 5 flowers. Catching a shooting star grants a stack of [Rally](buffs-debuffs.md#from-ability-tokens) and instantly converts 1,000,000 pollen, added by 200% of the player's [total conversion amount](system-page.md#convert-total).
 
 Meteor Shower is granted by having a Diamond or Supreme Star Amulet with the Meteor Shower passive.
 
