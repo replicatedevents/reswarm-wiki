@@ -149,9 +149,9 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 <td><b>Plays inside the <a href="barnaby-s-shop.html">Barnaby's Shop</a>, <a href="pro-shop.html">Pro Shop</a>, <a href="mountain-top-shop.html">Mountain Top Shop</a>, <a href="badge-bearer-s-guild.html">Badge Bearer's Guild</a>, <a href="blue-hq.html">Blue HQ</a>, <a href="red-hq.html">Red HQ</a>, <a href="petal-shop.html">Petal Shop</a>, <a href="hive-hub.html">Hive Hub</a>, and in the <a href="mazes.html#blue-maze">Blue Maze</a>.</b>
 </td></tr>
 <tr>
-<td>Stickbug
+<td>Granddaddy Longlegs
 </td>
-<td>stickbug
+<td>Granddaddy Longlegs
 </td>
 <td>1:29
 </td>
@@ -159,7 +159,7 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td><b>Plays during the <a href="stick-bug-challenge.html">Stick Bug Challenge</a>.</b>
+<td><b>Plays during the <a href="beat-the-clock.html">Beat the Clock</a>.</b>
 </td></tr>
 <tr>
 <td>Drone

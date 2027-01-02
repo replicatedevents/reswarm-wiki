@@ -40,7 +40,7 @@ The formula of turning a bee blessed: \((1-0.99^{x})\times 100\%\) (𝑥 is the 
 * As a drop from a [Gingerbread Garden](gingerbread-garden.md).
 * As a drop from [Chicken's Lid Art](chicken-s-lid-art.md) (Can be used every 8 hours).
 * As a common drop from [Aphids](aphid.md) (except for diamond aphid), [Mossback Turtle](mossback-turtle.md), [Coconut Crab](coconut-crab.md), [King Beetle](king-beetle.md), and [Tunnel Bear](tunnel-bear.md).
-* As a rare drop from [Scorpions](scorpion.md), [Ladybugs](ladybug.md), [Werewolves](werewolf.md), and [Festive Nymphs](festive-nymph.md).
+* As a rare drop from [Scorpions](scorpion.md), [Ladybugs](ladybug.md), [Werewolves](werewolf.md), and [Festive Secondhands](festive-secondhand.md).
 
 ## Trivia
 

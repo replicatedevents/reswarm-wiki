@@ -1,13 +1,15 @@
 ---
-title: "Daily Top Stick Bug Fighters"
+title: "Daily Top Clock Beaters"
 tags: ["Leaderboards"]
 ---
 
-# Daily Top Stick Bug Fighters
+# Daily Top Clock Beaters
 
-![Daily Top Stick Bug Fighters](img/Stick_Cub_Skin.png){ align=right width=150 }
+*Formerly known as Daily Top Stick Bug Fighters.*
 
-The **Daily Top Stick Bug Fighters** is one of the 64 [leaderboards](leaderboards.md) in the game, and is only viewable via the Global Leaderboards menu in the [System Page](system-page.md). This leaderboard shows the highest [Stick Bug Challenge](stick-bug-challenge.md) scores players have reached on that day. It shows 10 leaderboard positions at a time. The player can scroll down the leaderboard to see more players, all the way to the 100th place. It resets every day at 12:00 AM CST.
+![Daily Top Clock Beaters](img/Stick_Cub_Skin.png){ align=right width=150 }
+
+The **Daily Top Clock Beaters** is one of the 64 [leaderboards](leaderboards.md) in the game, and is only viewable via the Global Leaderboards menu in the [System Page](system-page.md). This leaderboard shows the highest [Beat the Clock](beat-the-clock.md) scores players have reached on that day. It shows 10 leaderboard positions at a time. The player can scroll down the leaderboard to see more players, all the way to the 100th place. It resets every day at 12:00 AM CST.
 
 ## Prizes
 
@@ -51,7 +53,7 @@ If the player has reached the top 100 by the end of the day, they will be awarde
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Clock Beaters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places

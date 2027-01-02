@@ -414,7 +414,7 @@ If player already had the [Beequip Case](beequip.md) Slot that the quest was sup
 <li>Feed <img alt="Sunflower Seed" height="25" src="img/Sunflower_Seed.png" width="25"/>1,000 <a href="sunflower-seed.html"><span class="color-template color-template-sunflower-seed color-template-background-clip">Sunflower Seeds</span></a> to your Bees.</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>1,000 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li>
 <li>Collect <img alt="Glowberry" height="25" src="img/Neonberry.png" width="25"/>100 <a href="glowberry.html"><span class="color-template color-template-neonberry color-template-background-clip">Glowberries</span></a>.</li>
-<li>Collect 250 Tokens from <a href="stick-bug.html">Stick Bug</a>.</li>
+<li>Collect 250 Tokens from <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>.</li>
 <li>Purchase 5 <a href="beequip.html">Beequips</a> from <a href="madame-velvet-s-shop.html">Madame Velvet's Shop</a>.</li>
 <li>Pop 5 Epic <a href="puffshroom.html">Puffshrooms</a>.</li></ul>
 </td>
@@ -704,7 +704,7 @@ Currently, Madame Velvet has 15 quests that were added in Beesmas 2022, and 1 mo
 <p><i>-During-</i>
 </p><p>There isn't anything very tricky about this quest. It just takes time. A practice in that steadfastness we were talking about, huh. The Epic Puffshrooms are probably the hardest part. There are strategies, though, that make getting them easier. Consider farming Puffshrooms in the 15 bee zone, with a few friends. One of you standing on each field. Those fields are close to each other. That reduces the time it takes for the spores to hop fields, increasing the number of Puffshrooms. But ultimately, it all comes down to chance.
 </p><p><i>-Completion-</i>
-</p><p>Nice job out there. Stick Bug is pretty cool too, huh? Say, have you noticed with Puffshrooms that the loot seems to decrease the more your <i>[sic]</i> do them? That's because there are daily cooldowns to their rewards. Basically, the more loot you get in a day, the less likely that same loot becomes. But it all resets around midnight CST. Just something to keep in mind. Thanks for the help. With all that complete, I've got another [Beequip Case Slot] for you. And after the next quest that [Mythic Egg] should be ready too.
+</p><p>Nice job out there. Granddaddy Longlegs is pretty cool too, huh? Say, have you noticed with Puffshrooms that the loot seems to decrease the more your <i>[sic]</i> do them? That's because there are daily cooldowns to their rewards. Basically, the more loot you get in a day, the less likely that same loot becomes. But it all resets around midnight CST. Just something to keep in mind. Thanks for the help. With all that complete, I've got another [Beequip Case Slot] for you. And after the next quest that [Mythic Egg] should be ready too.
 </p>
 </td></tr>
 <tr>

@@ -275,14 +275,14 @@ It is also recommended to have another player have their bees attack a high-leve
 
 * Snowbear uses the Cartoony Animation Pack.
 * The icon for the Frozen debuff is the asset for [Ice Cube](https://battlefordreamisland.fandom.com/wiki/Ice_Cube) from the animated show [Battle for Dream Island](https://en.wikipedia.org/wiki/Battle_for_Dream_Island).
-* Snowbear and [Stick Bug](stick-bug.md) are the only hostile mobs that can be directly summoned by players. They are also the only mobs whose cooldowns are not affected by [Blessed Spiked Bee's](spiked-bee.md) Blessed Hive Bonus.
+* Snowbear and [Granddaddy Longlegs](granddaddy-longlegs.md) are the only hostile mobs that can be directly summoned by players. They are also the only mobs whose cooldowns are not affected by [Blessed Spiked Bee's](spiked-bee.md) Blessed Hive Bonus.
   * It's also the only mob to return after being removed.
-* Snowbear's leveling up mechanic work similarly to Stick Bug and [Wild Gale Bee](wild-gale-bee.md).
+* Snowbear's leveling up mechanic work similarly to Granddaddy Longlegs and [Wild Gale Bee](wild-gale-bee.md).
   * It's also the only mob that has a changing size, which also increases by leveling. This can make it the largest mob in the game.
 * Snowbear is the first and only mob able to freeze a player.
 * Snowbear and [Tunnel Bear](tunnel-bear.md) are the only hostile mobs that are bears.
 * This is the fourth mob to not drop [Honey Tokens,](ability-tokens.md#honey-stash) with the first three being the [Coconut Crab](coconut-crab.md), [ants](ants.md) and the [cave crawlers](cave-crawler.md).
-* This, the [Naughty List](naughty-list.md) (plus the quest related with it), [Festive Nymphs](festive-nymph.md), and [Snowflakes](snowflake.md) were the only Beesmas 2020 content that was extended.
+* This, the [Naughty List](naughty-list.md) (plus the quest related with it), [Festive Secondhands](festive-secondhand.md), and [Snowflakes](snowflake.md) were the only Beesmas 2020 content that was extended.
 * Although a majority of the game refers to this mob as **Snowbear**, the message the player gets when they fail to defeat Snowbear says "**Snow Bear**".
 * This, [Tunnel Bear](tunnel-bear.md) and [Shadow Bear](shadow-bear.md) are the only faceless bears.
 * There was a glitch which causes the Snowbear to go idle, and it does not move around or attack the player. The cause of this glitch is unknown.

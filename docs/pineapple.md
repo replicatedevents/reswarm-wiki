@@ -29,7 +29,7 @@ A **Pineapple** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.
 
 * Farming in the [Pineapple Patch](pineapple-patch.md) and in the [Hub Field](hub-field.md).
   * Harvesting [leaves](leaves.md) in [Pineapple Patch](pineapple-patch.md) may also yield **Pineapples**.
-* As a drop from [mantises](mantis.md), [scorpions](scorpion.md), [spiders](spider.md), [werewolves](werewolf.md), [Commando Chick](commando-chick.md), [Stick Nymphs](stick-nymph.md), [Stick Bug](stick-bug.md), [King Beetle](king-beetle.md), and [Tunnel Bear](tunnel-bear.md).
+* As a drop from [mantises](mantis.md), [scorpions](scorpion.md), [spiders](spider.md), [werewolves](werewolf.md), [Commando Chick](commando-chick.md), [Secondhands](secondhand.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [King Beetle](king-beetle.md), and [Tunnel Bear](tunnel-bear.md).
 * As a drop from a [Jolly Gifts](ability-tokens.md#jolly-gifts) or [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a gift from a [cub buddy](cub-buddy.md).
 * As a reward for completely growing any kind of [sprout](sprout.md) except for Moon, Jelly, and Debug sprouts.

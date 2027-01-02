@@ -182,9 +182,9 @@ A Golden Cogbeetle's level can range from 6-22, depending on what round of M0U23
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="secondhand.html">Secondhand</a> • <a href="festive-secondhand.html">Festive Secondhand</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

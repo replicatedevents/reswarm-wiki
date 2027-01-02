@@ -81,11 +81,11 @@ There are several amulets that add a static amount of Capacity for the player. S
   * The Diamond Star Amulet gives a x2 Capacity Multiplier.
   * The Supreme Star Amulet gives a x2.5 Capacity Multiplier.
 * The [Moon Amulet](moon-amulet.md) gives +25,000 Capacity which can be upgraded to +250,000 Capacity.
-* The [Stick Bug Amulet](stick-bug-amulet.md) can give up to +300,000 Capacity depending on the tier.
-  * The Bronze Stick Bug Amulet gives from +25,000 Capacity up to +100,000 Capacity.
-  * The Silver Stick Bug Amulet gives from +100,000 Capacity up to +150,000 Capacity.
-  * The Gold Stick Bug Amulet gives from +150,000 Capacity up to +200,000 Capacity.
-  * The Diamond Stick Bug Amulet gives from +200,000 Capacity up to +300,000 Capacity.
+* The [Longlegs Amulet](longlegs-amulet.md) can give up to +300,000 Capacity depending on the tier.
+  * The Bronze Longlegs Amulet gives from +25,000 Capacity up to +100,000 Capacity.
+  * The Silver Longlegs Amulet gives from +100,000 Capacity up to +150,000 Capacity.
+  * The Gold Longlegs Amulet gives from +150,000 Capacity up to +200,000 Capacity.
+  * The Diamond Longlegs Amulet gives from +200,000 Capacity up to +300,000 Capacity.
 * The [Gear Amulet](gear-amulet.md) can give up to +250,000 Capacity depending on the tier.
   * The Bronze Gear Amulet gives from +22,500 Capacity up to +26,500 Capacity.
   * The Silver Gear Amulet gives from +45,000 Capacity up to +51,500 Capacity.
@@ -133,7 +133,7 @@ There are several ways to get a buff to capacity such as inventory items, [abili
 * Balloon Boon can give from a x1.03 capacity multiplier up to a x4 Capacity Multiplier.
 * Galentine's Blessing (Beesmas only) gives +50% Capacity.
 * Beesmas Repentance (Beesmas only) gives a x1.05 Capacity Multiplier.
-* Defeating [Festive Nymphs](festive-nymph.md) during Beesmas will guarantee a Festive Nymph Blessing token drop which can stack up to give from +1,000 Capacity up to +250,000 Capacity. The buff can also be given from certain codes.
+* Defeating [Festive Secondhands](festive-secondhand.md) during Beesmas will guarantee a Festive Secondhand Blessing token drop which can stack up to give from +1,000 Capacity up to +250,000 Capacity. The buff can also be given from certain codes.
 * Defeating Party Robots or completing a Robo Party during Beesmas can give Robo Party Blessing which can stack up to give from +1,000 Capacity up to +100,000 Capacity. The buff can also be given from certain codes.
 * The Wander Star Aura gives x2.5 Capacity to the player who summoned the star and x1.25 Capacity to other players.
 * The Capacity Code buff, which is given by certain codes, gives a x2 Capacity Multiplier.
@@ -220,13 +220,13 @@ There are certain upgrades that can be bought with gears during the M0U23 Challe
   * Supreme Azure Pauldron (+250K)
   * Tropic Husk Girdle (+350K)
   * Moon Amulet (+250K)
-  * Stick Bug Amulet (+300K)
+  * Longlegs Amulet (+300K)
   * Gear Amulet (+250K)
   * Two Berets (+27K)
   * Three Single Mittens (+45K)
   * Three Beesmas Tree Hats (+105K)
   * Festive Wreath (+110K)
-  * Festive Nymph Blessing (+250K)
+  * Festive Secondhand Blessing (+250K)
   * Robo Party Blessing (+100K)
   * RAM upgrade maxed (+750K)
   * Grandmaster Ability Badge (+250K).

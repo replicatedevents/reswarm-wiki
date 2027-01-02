@@ -123,7 +123,7 @@ Tools collect pollen from flowers. Listed from cheapest to best.
 <a class="wiki-card" href="moon-amulet.html"><img src="img/Moon_Amulet.png" alt="" loading="lazy"><span>Moon Amulet</span></a>
 <a class="wiki-card" href="shell-amulet.html"><img src="img/Shell_Amulet.png" alt="" loading="lazy"><span>Shell Amulet</span></a>
 <a class="wiki-card" href="star-amulet.html"><img src="img/Star_Amulet.png" alt="" loading="lazy"><span>Star Amulet</span></a>
-<a class="wiki-card" href="stick-bug-amulet.html"><img src="img/Stick_Bug_Amulet.png" alt="" loading="lazy"><span>Stick Bug Amulet</span></a>
+<a class="wiki-card" href="longlegs-amulet.html"><img src="img/Stick_Bug_Amulet.png" alt="" loading="lazy"><span>Longlegs Amulet</span></a>
 <a class="wiki-card" href="king-beetle-amulet.html"><img src="img/King_Beetle_Amulet.png" alt="" loading="lazy"><span>King Beetle Amulet</span></a>
 </div>
 

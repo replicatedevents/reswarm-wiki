@@ -116,7 +116,7 @@ When the player hands in a quest to a quest giver, a message will appear stating
 <td>4 Blue Bee Types Discovered + <a href="translator.html">Translator</a>
 </td></tr>
 <tr>
-<td><a href="stick-bug.html">Stick Bug</a>
+<td><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
 <td>On top of the largest mushroom in the <a href="mushroom-field.html">Mushroom Field</a>.
 </td>

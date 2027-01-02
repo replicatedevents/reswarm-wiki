@@ -63,7 +63,7 @@ The **Coconut Delight Canister** is a [bag](bags.md) that can be purchased in th
 * The red and blue "buttons" on each side of the canister repeatedly glow, alternating to represent the lights on ambulances. This was likely added to fit with the passive Coconut Guard, which also gives off a siren sound upon activation.
   * The buttons' flashing alternation is synced with every player who has the item equipped.
 * Note that the player must take damage directly from a mob to activate the Coconut Guard. For example, taking damage from the fire trail of [Fire Ants](fire-ant.md), from the lawn mower or dying from an [Obby](obstacle-courses.md) does not activate this ability.
-  * When the Coconut Guard is activated, it does not protect you from the 'Twigs' ability from [Stick Bug](stick-bug.md).
+  * When the Coconut Guard is activated, it does not protect you from the 'Twigs' ability from [Granddaddy Longlegs](granddaddy-longlegs.md).
   * There is a rare bug that makes it when the Coconut Guard is activated when you should've died, you will have a very small amount of health instead.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
@@ -213,7 +213,7 @@ The **Coconut Delight Canister** is a [bag](bags.md) that can be purchased in th
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

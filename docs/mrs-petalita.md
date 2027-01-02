@@ -663,7 +663,7 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 </p>
 </td></tr>
 <tr>
-<td>Dancing With Stick Bug (26)
+<td>Dancing With Granddaddy Longlegs (26)
 </td>
 <td>
 <ul><li>Earn 1 Grandmaster Badge.</li>
@@ -672,14 +672,14 @@ Summons a level 9 <a href="wild-gale-bee.html">Wild Gale Bee</a> at Pineapple Pa
 <li>Collect 1,300,000,000 Pollen from the Cactus Field.</li>
 <li>Collect 1,000,000,000 Pollen from the Spider Field.</li>
 <li>Collect 300,000,000 Goo from Blue Flowers.</li>
-<li>Collect 2,000 Tokens from Stick Nymphs.</li>
+<li>Collect 2,000 Tokens from Secondhands.</li>
 <li>Collect 3,000 Honey Tokens .</li>
 <li>Feed 1,000 Pineapples to your Bees.</li>
 <li>Donate 25 Sunflower Oils to the Wind Shrine.</li>
 <li>Match 25 Pairs in Memory Match Games.</li></ul>
 </td>
 <td><a href="memory-match.html#Spirit_Bear's_Quest_Memory_Match">Play Memory Match</a> (Upon receiving quest)<br/>
-<p>Start Stick Bug Challenge (upon receiving quest)<br/>
+<p>Start Beat the Clock (upon receiving quest)<br/>
 </p>
 <hr/>
 <p><img alt="Honey" height="25" src="img/Honey.png" width="25"/>2,500,000,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -876,7 +876,7 @@ Mrs. Petalita gives plenty of information in her dialogues. Some of the informat
 </p><p><i>-During-</i>
 </p><p>(Somehow she's standing in her sleep) ...too...loud... ...people...staring... (Why not let her rest while you complete her quest?)
 </p><p><i>-Completion-</i>
-</p><p>(Yawn) Shush up Stick Bug! Shush!! Oh, it's you dear. The Wind Shrine... Ah, you offered it a Cloud Jar... Gale Bee didn't respond - of course not. You haven't offered a [Spirit Petal]. You'll need to do that before Gale Bee will even think about calling back to you. Still, your favor with Gale Bee has gone up. In time, it'll come. My apologies, dear. I'm so forgetful. Anyways, well done! Yes yes. Easy stuff for you! Easy stuff for many. Still easy for you! That's right - don't worry about the others. The Leaderboards - pretend they don't exist. Your first [Spirit Petal] will arrive after you complete 8 more quests.
+</p><p>(Yawn) Shush up Granddaddy Longlegs! Shush!! Oh, it's you dear. The Wind Shrine... Ah, you offered it a Cloud Jar... Gale Bee didn't respond - of course not. You haven't offered a [Spirit Petal]. You'll need to do that before Gale Bee will even think about calling back to you. Still, your favor with Gale Bee has gone up. In time, it'll come. My apologies, dear. I'm so forgetful. Anyways, well done! Yes yes. Easy stuff for you! Easy stuff for many. Still easy for you! That's right - don't worry about the others. The Leaderboards - pretend they don't exist. Your first [Spirit Petal] will arrive after you complete 8 more quests.
 </p>
 </td></tr>
 <tr>
@@ -898,7 +898,7 @@ Mrs. Petalita gives plenty of information in her dialogues. Some of the informat
 </p><p><i>-During-</i>
 </p><p>(Somehow she's standing in her sleep) ...daily...specials... (Why not let her rest while you complete her quest?)
 </p><p><i>-Completion-</i>
-</p><p>(Yawn) You call yourself a "Blessed" Bee and you can't even read? Oh! There you are, dear. Sorry, just catching up on sleep. Let me tell you, I just had the strangest dream. Stick Bug and I were having a picnic in the Bamboo Field, as we do. Well, we used to, it's been ages, anyhow: I opened our picnic basket, and out flew a Glacier Bee. I figured Stick Bug put it there to keep our food cool. But when I reached inside, there was no food! I said, "Stick Bug, didn't you pack something for us to eat?" He said to me "Bambo is bringing the food." I thought, well OK, but then why did we bring this basket? Before long, Bambo arrived. But it was strange. He brought us menus and asked to take our order. The Glacier Bee buzzed into my ear: "Can you tell me if they've got [Blueberries]?" And I woke up! Hmm... when I say it out loud, it doesn't sound so strange. Anyhow dear, let me give you your rewards. ... Let me just look up again what they are. Give me a moment. (She loads her website on her Quest Menu) You know, this website, it wasn't my idea - I didn't set it up. I still hardly understand it, it works though... ... Let me just sign in now. I have to sign in to see the quest rewards. What was my password... give me a second, dear. I always forget... I don't - wait. I think I have it written down. I know it has to do with "bees". It is something like, "BeesBuzz123". ... Yes, yes that's it. Here we are, take these. Complete 6 more quests and I'll give you the first [Spirit Petal]!
+</p><p>(Yawn) You call yourself a "Blessed" Bee and you can't even read? Oh! There you are, dear. Sorry, just catching up on sleep. Let me tell you, I just had the strangest dream. Granddaddy Longlegs and I were having a picnic in the Bamboo Field, as we do. Well, we used to, it's been ages, anyhow: I opened our picnic basket, and out flew a Glacier Bee. I figured Granddaddy Longlegs put it there to keep our food cool. But when I reached inside, there was no food! I said, "Granddaddy Longlegs, didn't you pack something for us to eat?" He said to me "Bambo is bringing the food." I thought, well OK, but then why did we bring this basket? Before long, Bambo arrived. But it was strange. He brought us menus and asked to take our order. The Glacier Bee buzzed into my ear: "Can you tell me if they've got [Blueberries]?" And I woke up! Hmm... when I say it out loud, it doesn't sound so strange. Anyhow dear, let me give you your rewards. ... Let me just look up again what they are. Give me a moment. (She loads her website on her Quest Menu) You know, this website, it wasn't my idea - I didn't set it up. I still hardly understand it, it works though... ... Let me just sign in now. I have to sign in to see the quest rewards. What was my password... give me a second, dear. I always forget... I don't - wait. I think I have it written down. I know it has to do with "bees". It is something like, "BeesBuzz123". ... Yes, yes that's it. Here we are, take these. Complete 6 more quests and I'll give you the first [Spirit Petal]!
 </p>
 </td></tr>
 <tr>
@@ -1081,7 +1081,7 @@ Mrs. Petalita gives plenty of information in her dialogues. Some of the informat
 <td>Rhubarb That Could Have Been
 </td>
 <td>
-<p>Oh, you. You startled me. ... Say, have I ever told you about the Pineapple Patch? About why we've got [Pineapples] over there, instead of something else. Yes, well, it wasn't my idea to plant [Pineapples] over there. Surprising, I know - I wasn't the gardener mastermind for once, well It was actually Stick Bug. Yes, yes. You know Stick Bug. Over there, on that mushroom, dancing. He likes the tang. His nymphs, they eat the leaves. That's right little bees, those [Pineapples] aren't for you! Leave those for Stick Bug and his nymphs, you hear me? (She gives a firm look at your bees) You can eat the [Blueberries], ask your keeper to feed you some of those. But Stick Bug needs those [Pineapples]! ... No, no. Hah. There's plenty to go around. Hmm... so many [Pineapples]... (Cough) When Stick Bug first suggested them I was not sure how to react. I was quite stubborn back then, you see, and when it came to the plants Well, I wanted to call the shots. Everyyybody thought it was a great idea. My sister begged for [Pineapples]. I had my mind set on rhubarb, you see. Rhubarb. You don't know rhubarb? It looks a bit like, hmm. It looks a bit like purple celery. For pies, yes. I wanted to bake some rhubarb pies. That field would have been perfect for them, still would. My sister hates rhubarb, and Stick Bug won't eat something that's so, Well it looks a stick, basically. It would be weird. So I gave in. I let Stick Bug call the shots. And guess what? I'm happy I did. I like [Pineapples]. Everything turned out OK. Hmm... really though, I still feel like we have a severe lack of rhubarb. Rhubarb deserve a place on this mountain. When I really get to thinking about it, probably more than [Pineapples]. Hm.. But what's done is done. Or is it? ...
+<p>Oh, you. You startled me. ... Say, have I ever told you about the Pineapple Patch? About why we've got [Pineapples] over there, instead of something else. Yes, well, it wasn't my idea to plant [Pineapples] over there. Surprising, I know - I wasn't the gardener mastermind for once, well It was actually Granddaddy Longlegs. Yes, yes. You know Granddaddy Longlegs. Over there, on that mushroom, dancing. He likes the tang. His nymphs, they eat the leaves. That's right little bees, those [Pineapples] aren't for you! Leave those for Granddaddy Longlegs and his nymphs, you hear me? (She gives a firm look at your bees) You can eat the [Blueberries], ask your keeper to feed you some of those. But Granddaddy Longlegs needs those [Pineapples]! ... No, no. Hah. There's plenty to go around. Hmm... so many [Pineapples]... (Cough) When Granddaddy Longlegs first suggested them I was not sure how to react. I was quite stubborn back then, you see, and when it came to the plants Well, I wanted to call the shots. Everyyybody thought it was a great idea. My sister begged for [Pineapples]. I had my mind set on rhubarb, you see. Rhubarb. You don't know rhubarb? It looks a bit like, hmm. It looks a bit like purple celery. For pies, yes. I wanted to bake some rhubarb pies. That field would have been perfect for them, still would. My sister hates rhubarb, and Granddaddy Longlegs won't eat something that's so, Well it looks a stick, basically. It would be weird. So I gave in. I let Granddaddy Longlegs call the shots. And guess what? I'm happy I did. I like [Pineapples]. Everything turned out OK. Hmm... really though, I still feel like we have a severe lack of rhubarb. Rhubarb deserve a place on this mountain. When I really get to thinking about it, probably more than [Pineapples]. Hm.. But what's done is done. Or is it? ...
 </p><p><i>-During-</i>
 </p><p>(Somehow she's standing in her sleep) ...rhubarb... (Why not let her rest while you complete her quest?)
 </p><p><i>-Completion-</i>
@@ -1132,10 +1132,10 @@ Mrs. Petalita gives plenty of information in her dialogues. Some of the informat
 </p>
 </td></tr>
 <tr>
-<td>Dancing With Stick Bug
+<td>Dancing With Granddaddy Longlegs
 </td>
 <td>
-<p>This spot, I quite like it. You can see everything from here, without being too exposed yourself. People seem to forget about this corner of the mountain. They forget that I'm here, watching them. Heheh. Look, look at Stick Bug. ... Look at him dance! ... I think he knows we're watching. He just doesn't care. He'd dance even if the entire world were watching. No pressure ever, no sweat. He doesn't care what anyone thinks! And at his age, I wouldn't blame him. ... You, you know you really do look familiar. It's not just something I'm saying... I'm not just making it up.. There's something about you... ... Have you done any modeling? Been on television? Hmm? Well, I don't know, you could have. Why not? Anyways, look at him go. (She smiles and watches Stick Bug) Where did he get those moves? I, I'm a bit of a dancer myself but Stick Bug - now he's the real deal on the dance floor. We've always had that in common. Stick Bug and I. Our love of dancing. Quite similar styles too But who’s to say who rubbed off on who... well. ... As a cub, I couldn't stand the sight of Stick Bug! Scared me to death! So tall and lanky, unlike any other creature here. I didn't know what to make of it. And his challenge, well, as adults we understand it's all a game. But back then, it was pure terror, chaos in my mind. An invasion! Yes, one look at him as a cub and I'd cry. Unless... Unless he was dancing. I loved to see him dance! It was like he was a whole other person. And I wouldn't cry - I'd laugh. Now, Stick Bug always danced. And always will. But I do like to think that he started dancing a little more back then, just for me. ... ...(She tries to copy Stick Bug's dances)... That's right, I know how to do it too. I've put my own spin on it, really made it my own thing. Stick Bug, he's even complimented my dancing innovations. (She sways her arms in a wave like motion) He promised me he'll keep my moves alive long after I'm gone. Hmm... Looks like Stick Bugs headed off somewhere. I really ought to be going as well. (Yawn) To sleep, that is... Here, how about a game of Memory Match before you head off on your quest? Oh! Look! Better make it fast!
+<p>This spot, I quite like it. You can see everything from here, without being too exposed yourself. People seem to forget about this corner of the mountain. They forget that I'm here, watching them. Heheh. Look, look at Granddaddy Longlegs. ... Look at him dance! ... I think he knows we're watching. He just doesn't care. He'd dance even if the entire world were watching. No pressure ever, no sweat. He doesn't care what anyone thinks! And at his age, I wouldn't blame him. ... You, you know you really do look familiar. It's not just something I'm saying... I'm not just making it up.. There's something about you... ... Have you done any modeling? Been on television? Hmm? Well, I don't know, you could have. Why not? Anyways, look at him go. (She smiles and watches Granddaddy Longlegs) Where did he get those moves? I, I'm a bit of a dancer myself but Granddaddy Longlegs - now he's the real deal on the dance floor. We've always had that in common. Granddaddy Longlegs and I. Our love of dancing. Quite similar styles too But who’s to say who rubbed off on who... well. ... As a cub, I couldn't stand the sight of Granddaddy Longlegs! Scared me to death! So tall and lanky, unlike any other creature here. I didn't know what to make of it. And his challenge, well, as adults we understand it's all a game. But back then, it was pure terror, chaos in my mind. An invasion! Yes, one look at him as a cub and I'd cry. Unless... Unless he was dancing. I loved to see him dance! It was like he was a whole other person. And I wouldn't cry - I'd laugh. Now, Granddaddy Longlegs always danced. And always will. But I do like to think that he started dancing a little more back then, just for me. ... ...(She tries to copy Granddaddy Longlegs' dances)... That's right, I know how to do it too. I've put my own spin on it, really made it my own thing. Granddaddy Longlegs, he's even complimented my dancing innovations. (She sways her arms in a wave like motion) He promised me he'll keep my moves alive long after I'm gone. Hmm... Looks like Granddaddy Longlegs headed off somewhere. I really ought to be going as well. (Yawn) To sleep, that is... Here, how about a game of Memory Match before you head off on your quest? Oh! Look! Better make it fast!
 </p><p><i>-During-</i>
 </p><p>(Somehow she's standing in her sleep) ...occupational...safety... ...admin... (Why not let her rest while you complete her quest?)
 </p><p><i>-Completion-</i>
@@ -1281,7 +1281,7 @@ Turns <a href="wind-shrine.html">Wind Shrine</a> into Galentine Shrine
 * You can get to her without 35 bees by using the [Red Cannon](red-cannon.md), then using the [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md) to glide over, then make sure you have high ping so you are able to talk to her before you get kicked out of the 35 bee zone/disconnected.
 * Her idle animation comes from the [Elder Animation Package](https://www.roblox.com/bundles/48/Elder-Animation-Package).
 * She quite often refers to her sister, another bear who was very close to her.
-* She, [Stick Bug](stick-bug.md), the [Cub Buddies](cub-buddy.md), Santa Claws and [Shadow Bear](shadow-bear.md) are the only NPCs that dance.
+* She, [Granddaddy Longlegs](granddaddy-longlegs.md), the [Cub Buddies](cub-buddy.md), Santa Claws and [Shadow Bear](shadow-bear.md) are the only NPCs that dance.
 * She is the second NPC to hold a tool, the first being [Chicken](chicken.md), which makes her the only bear holding a tool.
 * She is the third NPC to wear a belt, the other two being [Leon](leon.md) and [Chicken](chicken.md).
   * Mrs. Petalita, Leon, and Madame Velvet are the only Bears to wear accessories, Mrs. Petalita and Leon being the only bears to wear in-game accessories.
@@ -1317,7 +1317,7 @@ Turns <a href="wind-shrine.html">Wind Shrine</a> into Galentine Shrine
 * The dialogue of her quest "Witness Grandeur" reveals she has known [Ted](ted.md) since he was a cub.
 * In the quest “Beauty Duty“, she mentions that her fur was originally a shade of white, specifically one close to a cream color.
 * Mrs. Petalita mentions in her quest “The Ways Of The Winds / The Wind And Its Ways” that her mother was always in a state of stress, and that she would pull on her fur as a nervous tick.
-* Mrs. Petalita mentions in her quest “Rhubarb That Could Have Been” that she initially wanted to plant Rhubarb to bake pies. She let [Stick Bug](stick-bug.md) decide and the rhubarb field was replaced by the [Pineapple Patch](pineapple-patch.md).
+* Mrs. Petalita mentions in her quest “Rhubarb That Could Have Been” that she initially wanted to plant Rhubarb to bake pies. She let [Granddaddy Longlegs](granddaddy-longlegs.md) decide and the rhubarb field was replaced by the [Pineapple Patch](pineapple-patch.md).
 * Through the donation quests in her storyline, your favor in the [Wind Shrine](wind-shrine.md) will increase by 486,753 (might need a recalculation).
 
 ### Exclusive Information
@@ -1371,7 +1371,7 @@ Mrs. Petalita's dialogue contains information that *by game design* were made to
 <tr>
 <td>Rhubarb That Could Have Been
 </td>
-<td><li><a href="stick-bug.html">Stick Bug</a>'s loot pool of <a href="pineapple.html">Pineapples</a>.</li>
+<td><li><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>'s loot pool of <a href="pineapple.html">Pineapples</a>.</li>
 </td></tr>
 <tr>
 <td>Bear Without Despair

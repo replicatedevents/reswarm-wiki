@@ -86,7 +86,7 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
 * Royal Serum can be claimed using the dispenser in the [Star Hall](star-hall.md) every 22 hours. The number of Royal Serum the player obtain depends on the number of [Blessed bees](blessed-bee.md) in their [hive](hive.md).
 * Finishing the [Ant Challenge](ant-challenge.md) gives at least 2 Royal Serum with the quantity increasing as the score increases by 50 points.
 * From the [sparkles](sparkles.md) made by the faces that can appear on certain objects or by [fireflies](fireflies.md).
-* Finishing the [Stick Bug Challenge](stick-bug-challenge.md) or drops from [Stick Nymphs](stick-nymph.md) during the challenge.
+* Finishing the [Beat the Clock](beat-the-clock.md) or drops from [Secondhands](secondhand.md) during the challenge.
 * Royal Serum can also naturally spawn in [fields](fields.md), but the probability is extremely low.
 * Growing a [sprout](sprout.md) may drop Royal Serum tokens depending on the type of sprout.
 * The [Royal Serum Shop](royal-serum-shop.md) near the [Red HQ](red-hq.md), where players can buy a Royal Serum for 250,000 [honey](honey.md) initially, with the price increasing by 10,000 honey with each purchase until capping at 1,000,000 honey.
@@ -159,8 +159,8 @@ Blessed Serum turns a bee into a random blessed bee, with the same rarity chance
 * Can be crafted using the [Blender](blender.md) (100 Royal Serum and 3 [Moon Dust](moon-dust.md)).
 * Obtained from certain [Robux packs](robux-shop.md).
 * A guaranteed drop from [Mossback Turtle](mossback-turtle.md), [Coconut Crab](coconut-crab.md) and when capturing [Commando Chick](commando-chick.md) for the 15th time.
-* A chance of being a drop from a [Spider](spider.md), [Werewolf](werewolf.md), [Mondo Chick](mondo-chick.md), [Tunnel Bear](tunnel-bear.md), [Stick Bug](stick-bug.md), [Wild Gale Bee](wild-gale-bee.md) and [King Beetle](king-beetle.md).
-* If a player's score is 10M+ in the [Stick Bug Challenge](stick-bug-challenge.md), they are guaranteed at least 1 Blessed Serum. The higher their score, the more Blessed Serum they can get, and also Blessed Serum drops from stick bug when he is defeated.
+* A chance of being a drop from a [Spider](spider.md), [Werewolf](werewolf.md), [Mondo Chick](mondo-chick.md), [Tunnel Bear](tunnel-bear.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [Wild Gale Bee](wild-gale-bee.md) and [King Beetle](king-beetle.md).
+* If a player's score is 10M+ in the [Beat the Clock](beat-the-clock.md), they are guaranteed at least 1 Blessed Serum. The higher their score, the more Blessed Serum they can get, and also Blessed Serum drops from Granddaddy Longlegs when he is defeated.
 * There is an exceptionally rare chance to get a Blessed Serum from the [Clover Field](clover-field.md) or from [leaves](leaves.md) in the Clover Field.
 * There is a chance to get a Blessed Serum from a [Jolly Gifts](ability-tokens.md#jolly-gifts) (only if the [Jolly Bee](jolly-bee.md) is blessed).
 * There is a chance to get a Blessed Serum from nudging [fireflies](fireflies.md).
@@ -577,7 +577,7 @@ Total required for all single-purchase items: 35 Blessed Serums
 * The rarest possible bee obtained from Royal Serum is a specific mythic bee that is blessed and has the mutation bee ability rate with a chance of 1/104T.
 * The description of Royal Serum does not actually say that you can get a Mythic bee.
 * Blessed Serum token behind [Blue Maze](mazes.md#blue-maze) used to give 3 Blessed Serums, instead of 1.
-* An effective method of obtaining large amounts of Blessed Serum is fighting [Stick Bug](stick-bug.md) with its Beesmas quests completed, as the player can obtain a few blessed serums when the challenge ends and some from Festive Nymphs or [Stick Bug](stick-bug.md) himself.
+* An effective method of obtaining large amounts of Blessed Serum is fighting [Granddaddy Longlegs](granddaddy-longlegs.md) with its Beesmas quests completed, as the player can obtain a few blessed serums when the challenge ends and some from Festive Secondhands or [Granddaddy Longlegs](granddaddy-longlegs.md) himself.
 
 * Blessed Serum’s raw ingredients cost:
   * 1125 [Strawberries](strawberry.md)
@@ -733,7 +733,7 @@ Total required for all single-purchase items: 35 Blessed Serums
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

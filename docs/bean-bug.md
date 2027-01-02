@@ -36,7 +36,7 @@ Players are unable to damage it, nor can it damage players, hence why it is a pa
 * They were first introduced in the 2019-09-28 Update when Leon accidentally released the Bean Bugs.
 * Sometimes, they can get stuck in various areas, including the [Mushroom Field](mushroom-field.md), [Cactus Field](cactus-field.md), [Bamboo Field](bamboo-field.md), [Starter Bee Gate](starter-bee-gate.md), the [Spiked Bee Claimer](spiked-bee-claimer.md) and [fields](fields.md) that have solid object(s) while jumping. If they get stuck, they can't change course and will remain useless until de-spawning. Chicken joked about this being "natural selection".
 * These and fireflies are the only passive mobs that are able to produce [tokens.](ability-tokens.md)
-* This, [Stick Bug](stick-bug.md), [Snowbears](snowbear.md) and [Buzzkills](buzzkill.md) are the only mobs being able to spawn a [debuff](buffs-debuffs.md#debuffs). Stick Bug can spawn the Splinter Trap, Snowbear can Freeze with its Snowballs, Buzzkills can apply Buzzkill Toxin by firing at the player, and Bean Bugs can spawn spoiled Candy Beans.
+* This, [Granddaddy Longlegs](granddaddy-longlegs.md), [Snowbears](snowbear.md) and [Buzzkills](buzzkill.md) are the only mobs being able to spawn a [debuff](buffs-debuffs.md#debuffs). Granddaddy Longlegs can spawn the Wake-Up Call, Snowbear can Freeze with its Snowballs, Buzzkills can apply Buzzkill Toxin by firing at the player, and Bean Bugs can spawn spoiled Candy Beans.
 * As confirmed by Santa Claws, Bean Bugs have small brains and cannot understand the concept of naughty or nice.
 * At the end of Beesmas 2020, Chicken spawned them as "The Bean Bug Brigade".
   * They then returned at the end of Beesmas 2021 as they "Awoke from Hibernation".
@@ -75,9 +75,9 @@ Players are unable to damage it, nor can it damage players, hence why it is a pa
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="secondhand.html">Secondhand</a> • <a href="festive-secondhand.html">Festive Secondhand</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

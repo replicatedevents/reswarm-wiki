@@ -90,11 +90,11 @@ Main article: [Fire Ant](fire-ant.md)
 
 ## Trivia
 
-* Normal and Fire Ants, along with [Wild Gale Bee](wild-gale-bee.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Mondo Chick](mondo-chick.md), [Stick Bug](stick-bug.md), and [stick nymphs](stick-nymph.md) are the only mobs that do not grant [battle points](battle-points.md) when defeated.
+* Normal and Fire Ants, along with [Wild Gale Bee](wild-gale-bee.md), [Rogue Spiked Bee](rogue-spiked-bee.md), [Mondo Chick](mondo-chick.md), [Granddaddy Longlegs](granddaddy-longlegs.md), and [Secondhands](secondhand.md) are the only mobs that do not grant [battle points](battle-points.md) when defeated.
 * All ants, along with the [Coconut Crab](coconut-crab.md), [Cave Crawlers](cave-crawler.md), [M0U23 Challenge](m0u23-challenge.md) mobs and [Snowbear](snowbear.md) are the only mobs to not drop [Honey](honey.md) upon defeat.
-* Ants and Stick Bug don't have a respawn timer or time range, unlike other mobs. The only way to spawn them is by starting a Challenge.
+* Ants and Granddaddy Longlegs don't have a respawn timer or time range, unlike other mobs. The only way to spawn them is by starting a Challenge.
 * The amount and types of ants vary for each round, and it's possible to get a different score each time.
-* Ants, [aphids](aphid.md), [chicks](chicks.md), [Stick Nymphs](stick-nymph.md) ([Festive Nymphs](festive-nymph.md)), [Buzzkills](buzzkill.md), [Cogbeetles](cogbeetle.md), [Bugapults](bugapult.md), and [Mega Buzzkills](mega-buzzkill.md) are the only mobs that come in different varieties.
+* Ants, [aphids](aphid.md), [chicks](chicks.md), [Secondhands](secondhand.md) ([Festive Secondhands](festive-secondhand.md)), [Buzzkills](buzzkill.md), [Cogbeetles](cogbeetle.md), [Bugapults](bugapult.md), and [Mega Buzzkills](mega-buzzkill.md) are the only mobs that come in different varieties.
 * All types of ants, Buzzkills, Cogbeetles, Bugapults, and Mega Buzzkills are the only mobs to not drop any loot upon defeat.
 * The Supreme Ant Amulet is the only Ant Amulet that resembles an Electric Ant while the others are normal Ants.
 
@@ -130,9 +130,9 @@ Main article: [Fire Ant](fire-ant.md)
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="secondhand.html">Secondhand</a> • <a href="festive-secondhand.html">Festive Secondhand</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

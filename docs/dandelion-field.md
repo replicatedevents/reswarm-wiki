@@ -194,7 +194,7 @@ This is an 18x36 field, containing 648 [flowers](flowers.md). The flowers are wh
   * This is also the only dandelion in the field that has collision at its top.
 * The [Triple Bubble Blower](triple-bubble-blower.md) model on the [Blue HQ](blue-hq.md) can grow a face and blow [sparkles](sparkles.md) onto this field, along with the [Mushroom Field](mushroom-field.md), [Clover Field](clover-field.md), and [Blue Flower Field](blue-flower-field.md).
 * The [All-Time Top Honeymakers Leaderboard](all-time-top-honeymakers.md) is adjacent to the Dandelion Field.
-* There used to be a glitch where [Stick Bug](stick-bug.md) could fall from the tallest mushroom and land in the Dandelion Field. This has now been patched.
+* There used to be a glitch where [Granddaddy Longlegs](granddaddy-longlegs.md) could fall from the tallest mushroom and land in the Dandelion Field. This has now been patched.
 * During the Ready Player Two event, the field can be seen glitching after using the Computer.
 * [Chicken](chicken.md) threatens to remove every field but the Dandelion Field if the [bees](bees.md) and bears don't stop complaining in his Star Journey 2 quest dialogue. He then follows this up stating he wouldn't really do this though.
 
@@ -230,7 +230,7 @@ This is an 18x36 field, containing 648 [flowers](flowers.md). The flowers are wh
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Clock Beaters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places

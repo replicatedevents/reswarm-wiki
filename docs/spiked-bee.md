@@ -477,7 +477,7 @@ Like any bee, it can also find the stickers listed under [Bee sticker drops](sti
 * Spiked Bee, [Cub Bee](cub-bee.md), [Jelly Bee](jelly-bee.md), Gale Bee, and [Cyber Bee](cyber-bee.md) are the only Event bees that cannot be purchased in the [Ticket Tent](ticket-tent.md). These four bees, along with [Jolly Bee](jolly-bee.md) and Doggy Bee, are also the only Event bees that could have been obtained without spending tickets. Jelly Bee was in the Ticket Tent at one point, however.
 * Spiked Bee, Azure Bee, Scarlet Bee, and [Electron Bee](electron-bee.md) are the only event bees that can't have a 1st Edition Flag.
   * The reason a [First Edition](first-edition-bee.md) Spiked Bee does not exist is because there is no room for a 1st Flag on its back with the spikes.[1]
-* Spiked Bee, the [Stick Bug Amulet](stick-bug-amulet.md), and the Spider Field [Market Boost](boost-market.md) are the only sources of the -% Mob Respawn Time stats.
+* Spiked Bee, the [Longlegs Amulet](longlegs-amulet.md), and the Spider Field [Market Boost](boost-market.md) are the only sources of the -% Mob Respawn Time stats.
 * According to [Honey Bear](honey-bear.md)'s dialogue during his [quest](quests.md) "Honey Bear, Why?", Honey Bear dislikes this bee.
 
 ## References

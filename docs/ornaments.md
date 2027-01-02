@@ -7,7 +7,7 @@ tags: ["Items", "Beesmas"]
 
 ![Ornaments](img/Ornaments.png){ align=right width=150 }
 
-**Ornaments** are limited-time [items](items.md) that are obtainable only during Beesmas events. Ornaments can be obtained from all non limited-time [quest givers](quest-givers.md) upon player giving them a [Gift Box](gift-box.md). When the player receives an ornament, it gets placed on the [Beesmas Tree](beesmas-tree.md). The ornaments will grant additional buffs, always with one field capacity buff, with the exception of Blessed Crimson Captain Bee, Blessed Cobalt Captain Bee, and Stick Bug, who gives two. Nectar Bee just gives extra capacity, no field capacity. Every NPC's ornament will also give +25% Convert Rate, except Jelly Ant Queen, M0U23 and Silly Bee, who all give none.
+**Ornaments** are limited-time [items](items.md) that are obtainable only during Beesmas events. Ornaments can be obtained from all non limited-time [quest givers](quest-givers.md) upon player giving them a [Gift Box](gift-box.md). When the player receives an ornament, it gets placed on the [Beesmas Tree](beesmas-tree.md). The ornaments will grant additional buffs, always with one field capacity buff, with the exception of Blessed Crimson Captain Bee, Blessed Cobalt Captain Bee, and Granddaddy Longlegs, who gives two. Nectar Bee just gives extra capacity, no field capacity. Every NPC's ornament will also give +25% Convert Rate, except Jelly Ant Queen, M0U23 and Silly Bee, who all give none.
 
 ### 2025
 
@@ -202,9 +202,9 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Partridge In A Stick Bug
+<td>Partridge In A Granddaddy Longlegs
 </td>
-<td><a href="stick-bug.html">Stick Bug</a>
+<td><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
 <td>A clearly hand-crafted ornament representing the first of the "12 Days of Beesmas".
 </td>
@@ -392,7 +392,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

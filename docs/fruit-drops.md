@@ -31,7 +31,7 @@ Placing **fruit drops** in a hotbar slot triggers an ON/OFF switch to appear ben
 * As a reward for completing certain [Honey Bear](honey-bear.md) and [Ted](ted.md) [quests](quests.md).
 * Receiving [Professor Buck](professor-buck.md)'s "Chemical Analysis" quest gives the player 10 **Fruit Drops**.
 * As a [Cub Buddy](cub-buddy.md#skins) gift in increments of 1 or 5.
-* As a possible reward for participating in the [Stick Bug Challenge](stick-bug-challenge.md). The number of **Fruit Drops** rewarded increases with score.
+* As a possible reward for participating in the [Beat the Clock](beat-the-clock.md). The number of **Fruit Drops** rewarded increases with score.
 * Collecting tokens from the [Supreme Star Amulet](star-amulet.md) passive, "Jelly Star".
 * There is a token worth 5 **Fruit Drops** in a block near the Ant Gate, it is most likely the gumdrop token left behind from the Jelly Invasion event in 2018.
 * Redeeming certain valid [codes](codes.md):
@@ -271,7 +271,7 @@ Total required for all single-purchase items: 4,525 **Fruit Drops**
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

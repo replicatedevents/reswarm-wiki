@@ -25,7 +25,7 @@ Bee attack can be improved in many ways, every type of bee attack can be improve
 
 * Collecting a [rage](ability-tokens.md#fury) ability token grants a bonus +1 bee attack, stacking up to 4 times, for a maximum of +4 bee attack.
 * [Blessed Valor Bee](valor-bee.md) grants a bonus +1 bee attack.
-* [King Beetle Amulet](king-beetle-amulet.md), [Ant Amulet](ant-amulet.md), and [Stick Bug Amulets](stick-bug-amulet.md) have a chance to grant +1 bee attack.
+* [King Beetle Amulet](king-beetle-amulet.md), [Ant Amulet](ant-amulet.md), and [Longlegs Amulets](longlegs-amulet.md) have a chance to grant +1 bee attack.
 * The [Trailblazer Striders](trailblazer-striders.md) and [Grand Explorer's Striders](grand-explorer-s-striders.md) both grant a bonus +1 bee attack.
 * The [Tropical Sneakers](tropical-sneakers.md) grant a bonus +2 bee attack.
 * The [Jelly Sneakers](jelly-sneakers.md) grant a bonus +3 bee attack.
@@ -40,14 +40,14 @@ Bee attack can be improved in many ways, every type of bee attack can be improve
 
 * The [Scarlet Pauldron](scarlet-pauldron.md) and [Royal Scarlet Pauldron](royal-scarlet-pauldron.md) both grant a bonus +1 red bee attack, the [Briar Pauldron](briar-pauldron.md) grants +2 red bee attack, and the [Supreme Scarlet Pauldron](supreme-scarlet-pauldron.md) grants +3 red bee attack.
 * The King Beetle Amulet has a chance to grant +1 red bee attack.
-* The Stick Bug Amulet has a chance to grant +1 or +2 red bee attack.
+* The Longlegs Amulet has a chance to grant +1 or +2 red bee attack.
 * The Gear Amulet (Gold+) has a chance to grant +1 or +2 red bee attack.
 
 ### Blue Bee Attack
 
 * The [Azure Pauldron](azure-pauldron.md) and [Royal Azure Pauldron](royal-azure-pauldron.md) both grant a bonus +1 blue bee attack, the [Bramble Guard](bramble-guard.md) grants +2 blue bee attack, and the [Supreme Azure Pauldron](supreme-azure-pauldron.md) grants a bonus +3 blue bee attack.
 * The King Beetle Amulet has a chance to grant +1 blue bee attack.
-* The Stick Bug Amulet has a chance to grant +1 or +2 blue bee attack.
+* The Longlegs Amulet has a chance to grant +1 or +2 blue bee attack.
 * The Gear Amulet (Gold+) has a chance to grant +1 or +2 blue bee attack.
 * Adding the Cop and Robber to the Sticker Stack grants +0.5 Blue Bee Attack.
 
@@ -58,7 +58,7 @@ Bee attack can be improved in many ways, every type of bee attack can be improve
 * [Flame heat](buffs-debuffs.md#from-passives) grants a bonus +5-25% bee attack multiplier depending on how high the stack is.
 * The [Scorching Visor](scorching-visor.md) grants a bonus +15% bee attack multiplier.
 * The [Battle Fiend Helm](battle-fiend-helm.md) grants a bonus +25% bee attack multiplier.
-* The Stick Bug Amulet has a chance to grant +1-10% bee attack depending on the tier of the amulet.
+* The Longlegs Amulet has a chance to grant +1-10% bee attack depending on the tier of the amulet.
 * The Gear Amulet has a chance to grant +3-15% bee attack depending on the tier of the amulet.
 * Activating the [Coconut Guard](passive-abilities.md#coconut-guard) grants x1.25 bee attack multiplier for 10 seconds.
 * The Kickup Streak buff gives up to +50% bee attack at 100 stacks.
@@ -72,7 +72,7 @@ Bee attack can be improved in many ways, every type of bee attack can be improve
 * Adding the Festive Pea to the Sticker Stack grants +1% Blessed Bee Attack.
 * Adding the Cyan Hilted Sword to the Sticker Stack grants +2% Bee Attack.
 * Adding the Stick Cub Skin to the Sticker Stack grants +1% Bee Attack.
-* [Festive Nymph Blessing](buffs-debuffs.md#from-other) gives % bee attack, up to +5%.
+* [Festive Secondhand Blessing](buffs-debuffs.md#from-other) gives % bee attack, up to +5%.
 
 ### M0U23 Challenge Upgrades
 

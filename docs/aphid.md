@@ -20,7 +20,7 @@ tags: ["Mobs"]
 </div>
 </aside>
 
-**Aphids** are hostile [mobs](mobs.md) that have a 0.932% chance (1 in 107) of spawning from collecting [leaves](leaves.md), with the chances increasing when a Field is experiencing a period of low activity (i.e. players are not visiting said field very often). Their level and health correlate to which field the aphid spawns in, like [Rogue Spiked Bee](rogue-spiked-bee.md). Sharing a similar trait with [Tunnel Bear](tunnel-bear.md), [Coconut Crab](coconut-crab.md), [Chicks](chicks.md#chick), [Hostage Chicks](chicks.md#hostage-chick), [Wild Gale Bee](wild-gale-bee.md), [Mondo Chick](chicks.md#mondo-chick), and [Puffshrooms](puffshroom.md), players have a limited time (30 seconds) to defeat an aphid. After the time is up, the aphid despawns. The timer is shown above its health. Aphids attack in a similar matter to [Stick Nymphs](stick-nymph.md) and [Giant Ants](ants.md), following the nearest player around slowly. Aphids are public mobs, meaning that anyone can collect the drops regardless of whether or not they attacked it.
+**Aphids** are hostile [mobs](mobs.md) that have a 0.932% chance (1 in 107) of spawning from collecting [leaves](leaves.md), with the chances increasing when a Field is experiencing a period of low activity (i.e. players are not visiting said field very often). Their level and health correlate to which field the aphid spawns in, like [Rogue Spiked Bee](rogue-spiked-bee.md). Sharing a similar trait with [Tunnel Bear](tunnel-bear.md), [Coconut Crab](coconut-crab.md), [Chicks](chicks.md#chick), [Hostage Chicks](chicks.md#hostage-chick), [Wild Gale Bee](wild-gale-bee.md), [Mondo Chick](chicks.md#mondo-chick), and [Puffshrooms](puffshroom.md), players have a limited time (30 seconds) to defeat an aphid. After the time is up, the aphid despawns. The timer is shown above its health. Aphids attack in a similar matter to [Secondhands](secondhand.md) and [Giant Ants](ants.md), following the nearest player around slowly. Aphids are public mobs, meaning that anyone can collect the drops regardless of whether or not they attacked it.
 
 Defeating an aphid awards 10 [Battle Points](battle-points.md) (20 if defeating one of the 3 rare types), [Bond](bond.md), and various other rewards. Some rewards have a cooldown, meaning that they will not be obtainable for a while after receiving them once, regardless of the level or type. However, you can still get them through other players spawning an aphid with said rewards at the expense of applying the same cooldown to them also.
 
@@ -193,9 +193,9 @@ The Diamond Aphid is one of the 3 rare types of aphids, the others being Fury Ap
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="secondhand.html">Secondhand</a> • <a href="festive-secondhand.html">Festive Secondhand</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

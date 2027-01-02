@@ -7,7 +7,7 @@ tags: ["Mechanics"]
 
 ![Buffs & Debuffs](img/Buffs_&_Debuffs.png){ align=right width=150 }
 
-**Buffs and Debuffs** are one of the core gameplay [mechanics](mechanics.md). The player can obtain them from [amulets](amulet.md), [quest givers](quest-givers.md), [items](items.md), [ability tokens](ability-tokens.md), [codes](codes.md), and different dispensers. Some buffs and debuffs are exclusive to one source, such as the Splinter Trap can only be obtained from the [Stick Bug Challenge](stick-bug-challenge.md), while others can be obtained in different ways, such as [blue blooms](ability-tokens.md#boost) can be obtained from the [Blueberry Dispenser](blueberry-dispenser.md), [bees](bees.md), and [flowers](flowers.md).
+**Buffs and Debuffs** are one of the core gameplay [mechanics](mechanics.md). The player can obtain them from [amulets](amulet.md), [quest givers](quest-givers.md), [items](items.md), [ability tokens](ability-tokens.md), [codes](codes.md), and different dispensers. Some buffs and debuffs are exclusive to one source, such as the Wake-Up Call can only be obtained from the [Beat the Clock](beat-the-clock.md), while others can be obtained in different ways, such as [blue blooms](ability-tokens.md#boost) can be obtained from the [Blueberry Dispenser](blueberry-dispenser.md), [bees](bees.md), and [flowers](flowers.md).
 
 All status effects can be found in the top margin of the screen, above the main menu. The effects are sorted from left to right, with newer effects appearing on the right. Hovering over the icon for a buff/debuff will give information on the stack amount, effect, and duration (if possible). On certain devices, icons for accessories can also be found here instead of next to the hotbar.
 
@@ -1479,11 +1479,11 @@ Buffs that aren't obtained from any other way on this page.
 <td>5 seconds
 </td></tr>
 <tr>
-<td><div id="Festive_Nymph_Blessing">Festive Nymph Blessing (Beesmas only)</div>
+<td><div id="Festive_Nymph_Blessing">Festive Secondhand Blessing (Beesmas only)</div>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Guaranteed Token when a <a href="festive-nymph.html">Festive Nymph</a> is defeated.
+<td>Guaranteed Token when a <a href="festive-secondhand.html">Festive Secondhand</a> is defeated.
 </td>
 <td>+1,000 Capacity, 1% Instant Bee Gather Conversion, +1% Honey Per Pollen, +1% Bee Attack
 </td>
@@ -1532,11 +1532,11 @@ Buffs that aren't obtained from any other way on this page.
 </p>
 </th></tr>
 <tr>
-<td><div id="Splinter_Trap">Splinter Trap</div>
+<td><div id="Splinter_Trap">Wake-Up Call</div>
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>When <a href="stick-bug.html">Stick Bug</a> traps the player with twigs.
+<td>When <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> traps the player with twigs.
 </td>
 <td>x0.75 Player Movespeed and Jump Power, 3 damage over time, until the affected player is dead
 </td>
@@ -1609,13 +1609,13 @@ Buffs that aren't obtained from any other way on this page.
 
 ## Trivia
 
-* Puffshroom Blessing, Festive Nymph Blessing and Robo Party Blessing are currently broken and stop working after rejoining a server, even if it still displays above. A player has to refresh it after a rejoin to keep it applied.
+* Puffshroom Blessing, Festive Secondhand Blessing and Robo Party Blessing are currently broken and stop working after rejoining a server, even if it still displays above. A player has to refresh it after a rejoin to keep it applied.
   * The developer is aware of this bug and has attempted to fix it, being unsuccessful so far.[1]
 * The icon for the Frozen debuff is the asset of [Ice Cube](https://battlefordreamisland.fandom.com/wiki/Ice_Cube), a character from the animated web series [Battle for Dream Island](https://en.wikipedia.org/wiki/Battle_for_Dream_Island).
 * The 3YearParty code (now expired) used to reward unlimited fruit drops for an hour, but there was a glitch where if the player left and rejoined the game, the buff would disappear. Chicken later removed the buff from the code.
 * The shortest buff is Coconut Rush Surge (2 seconds) while the longest is the Honeyday event, Launch Code Boost, and Galentine's Blessing (48 hours each).
 * Speaking to [Chicken](chicken.md) during Beesmas would give the player the Honeyday Event buff, even without claiming the hive (if it hadn't been claimed yet).
-* The Splinter Trap icon is the same as the Swiftness+ icon, which is ironic since they have the opposite effect.
+* The Wake-Up Call icon is the same as the Swiftness+ icon, which is ironic since they have the opposite effect.
 * Receiving more stacks of M0U23 Challenge is less detrimental. For example, in round 2, the debuff is x0.12 capacity, which is better than x0.1 in round 1.
 * Swiftness+ was originally planned as one of Shinobi Bee's abilities, but was soon scrapped.[2]
 

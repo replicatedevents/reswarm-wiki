@@ -1155,15 +1155,15 @@ The following is a list of all of the **items** in [Re://:Swarm](re-swarm.md).
 <td><a href="mossback-turtle.html">Mossback Turtle</a>
 </td></tr>
 <tr>
-<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="stick-bug-amulet.html">Stick Bug Amulet</a>
+<td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="longlegs-amulet.html">Longlegs Amulet</a>
 </div></td>
-<td>The Stick Bug Amulet is an amulet that can be obtained from the Stick Bug Challenge.
-<p>In order to obtain these amulets, the player will need to get Stick Bug to a certain level as well as reach a certain score during the Stick Bug Challenge. Stick Bug Amulets will have at least four buffs, with a fifth and sixth possible buff. These buffs can include -% monster respawn time, red or blue bee attack, general bee attack, and bond from battle.
+<td>The Longlegs Amulet is an amulet that can be obtained from Beat the Clock.
+<p>In order to obtain these amulets, the player will need to get Granddaddy Longlegs to a certain level as well as reach a certain score during Beat the Clock. Longlegs Amulets will have at least four buffs, with a fifth and sixth possible buff. These buffs can include -% monster respawn time, red or blue bee attack, general bee attack, and bond from battle.
 </p>
 </td>
 <td>-
 </td>
-<td><a href="stick-bug.html">Stick Bug</a>
+<td><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td></tr>
 <tr>
 <td><figure class="mw-halign-center" typeof="mw:Error mw:File"><figcaption></figcaption></figure><div style="text-align: center;"><a href="gear-amulet.html">Gear Amulet</a>

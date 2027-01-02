@@ -98,7 +98,7 @@ These leaderboards have to do with hostile mobs, bosses, and challenges. There a
 <tabview>
 All-Time Top Battlers (Most Battle Points)
 All-Time Top Ant Exterminators
-All-Time Top Stick Bug Fighters
+All-Time Top Clock Beaters
 All-Time Top M0U23 Challenge Scores
 All-Time Fastest Crab Slayers
 </tabview>
@@ -107,7 +107,7 @@ All-Time Fastest Crab Slayers
 
 <tabview>
 Daily Top Ant Exterminators
-Daily Top Stick Bug Fighters
+Daily Top Clock Beaters
 Daily Top M0U23 Challenge Scores
 Daily Fastest Crab Slayers
 Daily Top Aphid Exterminators

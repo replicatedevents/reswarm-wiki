@@ -23,6 +23,14 @@ plugins:
   - tags
   - redirects:
       redirect_maps:
+        stick-bug-challenge.md: beat-the-clock.md
+        stick-bug-amulet-probability.md: longlegs-amulet-probability.md
+        stick-bug-amulet.md: longlegs-amulet.md
+        all-time-top-stick-bug-fighters.md: all-time-top-clock-beaters.md
+        daily-top-stick-bug-fighters.md: daily-top-clock-beaters.md
+        festive-nymph.md: festive-secondhand.md
+        stick-nymph.md: secondhand.md
+        stick-bug.md: granddaddy-longlegs.md
         cave-monster.md: cave-crawler.md
         flying-ant.md: electric-ant.md
         army-ant.md: big-headed-ant.md
@@ -411,7 +419,7 @@ nav:
       - "Professor Buck": professor-buck.md
       - "Santa Claws": santa-claws.md
       - "Silly Bee": silly-bee.md
-      - "Stick Bug": stick-bug.md
+      - "Granddaddy Longlegs": granddaddy-longlegs.md
       - "Sticker-Seeker Quest Machine": sticker-seeker-quest-machine.md
       - "Ted": ted.md
   - "Fields":
@@ -466,8 +474,8 @@ nav:
       - "Bugapult": bugapult.md
       - "Buzzkill": buzzkill.md
       - "Mega Buzzkill": mega-buzzkill.md
-      - "Stick Bug": stick-bug.md
-      - "Stick Nymph": stick-nymph.md
+      - "Granddaddy Longlegs": granddaddy-longlegs.md
+      - "Secondhand": secondhand.md
       - "Party Cogbeetle": party-cogbeetle.md
       - "Pillbuggy": pillbuggy.md
       - "Party Bugapult": party-bugapult.md
@@ -477,7 +485,7 @@ nav:
       - "Wild Gale Bee": wild-gale-bee.md
       - "Chicks": chicks.md
       - "Snowbear": snowbear.md
-      - "Festive Nymph": festive-nymph.md
+      - "Festive Nymph": festive-secondhand.md
       - "Aphid": aphid.md
       - "Bean Bug": bean-bug.md
       - "Frog": frog.md
@@ -651,7 +659,7 @@ nav:
       - "Moon Amulet": moon-amulet.md
       - "Shell Amulet": shell-amulet.md
       - "Star Amulet": star-amulet.md
-      - "Stick Bug Amulet": stick-bug-amulet.md
+      - "Longlegs Amulet": longlegs-amulet.md
       - "King Beetle Amulet": king-beetle-amulet.md
       - "Sprinklers": sprinklers.md
       - "Basic Sprinkler": basic-sprinkler.md
@@ -920,7 +928,7 @@ nav:
       - "Samovar": samovar.md
       - "Snow Machine": snow-machine.md
       - "Snow Storm": snow-storm.md
-      - "Stick Bug Challenge": stick-bug-challenge.md
+      - "Beat the Clock": beat-the-clock.md
       - "Stockings": stockings.md
       - "Twinkle Lights": twinkle-lights.md
   - "Leaderboards":
@@ -940,7 +948,7 @@ nav:
       - "All-Time Top Nectar Bee Helpers": all-time-top-nectar-bee-helpers.md
       - "All-Time Top Nectar Collectors": all-time-top-nectar-collectors.md
       - "All-Time Top Red Pollen Collectors": all-time-top-red-pollen-collectors.md
-      - "All-Time Top Stick Bug Fighters": all-time-top-stick-bug-fighters.md
+      - "All-Time Top Clock Beaters": all-time-top-clock-beaters.md
       - "All-Time Top Sticker-Seekers": all-time-top-sticker-seekers.md
       - "All-Time Top Ted Helpers": all-time-top-ted-helpers.md
       - "All-Time Top White Pollen Collectors": all-time-top-white-pollen-collectors.md
@@ -979,7 +987,7 @@ nav:
       - "Daily Top Rose Field Collectors": daily-top-rose-field-collectors.md
       - "Daily Top Spider Field Collectors": daily-top-spider-field-collectors.md
       - "Daily Top Sprout Token Collectors": daily-top-sprout-token-collectors.md
-      - "Daily Top Stick Bug Fighters": daily-top-stick-bug-fighters.md
+      - "Daily Top Clock Beaters": daily-top-clock-beaters.md
       - "Daily Top Strawberry Field Collectors": daily-top-strawberry-field-collectors.md
       - "Daily Top Stump Field Collectors": daily-top-stump-field-collectors.md
       - "Daily Top Sunflower Field Collectors": daily-top-sunflower-field-collectors.md
@@ -1034,7 +1042,7 @@ nav:
       - "Snow Tiara/Probability": snow-tiara-probability.md
       - "Snowglobe/Probability": snowglobe-probability.md
       - "Star Amulet/Probability": star-amulet-probability.md
-      - "Stick Bug Amulet/Probability": stick-bug-amulet-probability.md
+      - "Longlegs Amulet/Probability": longlegs-amulet-probability.md
       - "Sticker-Seeker Quest Machine/Probability": sticker-seeker-quest-machine-probability.md
       - "Sweatband/Probability": sweatband-probability.md
       - "Thimble/Probability": thimble-probability.md

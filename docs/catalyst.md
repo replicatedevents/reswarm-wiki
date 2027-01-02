@@ -23,9 +23,9 @@ COOLDOWN
   * 50 [Pineapples](pineapple.md)
   * 10 [Royal Serums](royal-serum.md)
 * As a potential match from all [Memory Matches](memory-match.md).
-* The [Stick Bug Challenge](stick-bug-challenge.md) includes other sources of **Catalyst** on top of rewarding **Catalyst** upon completion:
-  * Stick Bug can drop **Catalyst**.
-  * [Defense Totems](stick-bug-challenge.md#defense-totem) can drop **Catalyst**.
+* The [Beat the Clock](beat-the-clock.md) includes other sources of **Catalyst** on top of rewarding **Catalyst** upon completion:
+  * Granddaddy Longlegs can drop **Catalyst**.
+  * [Grandfather Clocks](beat-the-clock.md#grandfather-clock) can drop **Catalyst**.
 * Redeeming certain valid [Codes](codes.md).
 * As a Stack Reward for adding certain [Stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):
   * Nectar Bee Bear rewards 1 **Catalyst**.
@@ -44,7 +44,7 @@ COOLDOWN
 * Farming in the [Pineapple Patch](pineapple-patch.md) and the [Spider Field](spider-field.md) may rarely yield **Catalyst**.
   * Harvesting [leaves](leaves.md) in those fields may also yield **Catalyst**
 * As a rare drop from [sprouts](sprout.md) (the odds increase depending on the rarity of the sprout and if the sprout is in the Pineapple Patch).
-* As a drop from [Stick Bug](stick-bug.md), [stick nymphs](stick-nymph.md), or [defense totems](stick-bug-challenge.md#defense-totem).
+* As a drop from [Granddaddy Longlegs](granddaddy-longlegs.md), [Secondhands](secondhand.md), or [Grandfather Clocks](beat-the-clock.md#grandfather-clock).
 * As a drop from a [Jolly Gifts](ability-tokens.md#jolly-gifts) (if [Jolly Bee](jolly-bee.md) is [blessed](blessed-bee.md)) or [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a rare gift from a [cub buddy](cub-buddy.md).
 * As a drop from [planters](planter.md).
@@ -68,7 +68,7 @@ COOLDOWN
 * [Chef Penny](chef-penny.md) has a chance to give **Catalyst** after completing a quest.
 * [Mrs. Petalita](mrs-petalita.md) gives catalyst on the following quests:
   * Rhubarb That Could Have Been gives 5 **Catalyst** and other items.
-  * Dancing With Stick Bug gives 25 **Catalyst** and other items.
+  * Dancing With Granddaddy Longlegs gives 25 **Catalyst** and other items.
 
 ### Token Locations
 
@@ -366,7 +366,7 @@ Total required for all single-purchase items: 480 **Catalyst**
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

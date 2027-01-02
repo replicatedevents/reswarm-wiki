@@ -29,15 +29,15 @@ Finish [Professor Buck](professor-buck.md)'s new quests.
 
 ### Who should I give my [translator](translator.md) to?
 
-It is commonly recommended to give your translator to either [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) or [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md). [Stick Bug](stick-bug.md) should be last, because the quest bees have good rewards and other players can summon Stick Bug. Depending on whether you're a better red [pollen](pollen.md) [collector](tools.md) or blue pollen collector, your first translator should go to the color you specialize in. Give it to Blessed Crimson Captain Bee if you are better in red, and Blessed Cobalt Captain Bee in blue. This is so you can start doing the easier quests for you and get rewards. If you're balanced in both red and blue pollen, give the translator to Blessed Crimson Captain Bee, as its quests may reward [stingers](stinger.md), an [item](items.md) that is very useful for acquiring [Spiked Bee](spiked-bee.md) and the [Battle Fiend Helm](battle-fiend-helm.md).
+It is commonly recommended to give your translator to either [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) or [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md). [Granddaddy Longlegs](granddaddy-longlegs.md) should be last, because the quest bees have good rewards and other players can summon Granddaddy Longlegs. Depending on whether you're a better red [pollen](pollen.md) [collector](tools.md) or blue pollen collector, your first translator should go to the color you specialize in. Give it to Blessed Crimson Captain Bee if you are better in red, and Blessed Cobalt Captain Bee in blue. This is so you can start doing the easier quests for you and get rewards. If you're balanced in both red and blue pollen, give the translator to Blessed Crimson Captain Bee, as its quests may reward [stingers](stinger.md), an [item](items.md) that is very useful for acquiring [Spiked Bee](spiked-bee.md) and the [Battle Fiend Helm](battle-fiend-helm.md).
 
 Your second translator should go to the other bee that you *didn't* choose. For example, if you gave your first translator to Blessed Crimson Captain Bee, you would be recommended to give it to Blessed Cobalt Captain Bee. This is so you can get started on the other quests for more rewards.
 
-As mentioned above, your last translator should go to Stick Bug. Stick Bug should be last, because it isn't as rewarding as the two bees. The [Stick Bug Challenge](stick-bug-challenge.md) periodically starts because of Chicken, and other players can summon it as well if they gave a translator to Stick Bug, so giving the translator to Stick Bug will not make a big difference in terms of gameplay.
+As mentioned above, your last translator should go to Granddaddy Longlegs. Granddaddy Longlegs should be last, because it isn't as rewarding as the two bees. The [Beat the Clock](beat-the-clock.md) periodically starts because of Chicken, and other players can summon it as well if they gave a translator to Granddaddy Longlegs, so giving the translator to Granddaddy Longlegs will not make a big difference in terms of gameplay.
 
-### How do I start the Stick Bug Challenge?
+### How do I start Beat the Clock?
 
-First, get a translator, then go talk to the Stick Bug on top of the mushroom. (You'll need a [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md), but if you don't have either of those, you're probably not at a high enough level to challenge Stick Bug.)
+First, get a translator, then go talk to the Granddaddy Longlegs on top of the mushroom. (You'll need a [Leaf Parachute](leaf-parachute.md) or [Hang Glider](hang-glider.md), but if you don't have either of those, you're probably not at a high enough level to challenge Granddaddy Longlegs.)
 
 ### Which [Event bee](bees-event.md) should I get first?
 

@@ -27,7 +27,7 @@ A **Sweet** is a type of [sweet](sweets.md) that can be fed to a [bee](bees.md) 
 
 * Farming in the [Dandelion](dandelion-field.md), [Mushroom](mushroom-field.md), [Clover](clover-field.md), [Spider](spider-field.md), [Cactus](cactus-field.md), [Pumpkin](pumpkin-patch.md), [Coconut](coconut-field.md), or [Stump](stump-field.md) Fields.
   * Drops from [leaves](leaves.md) in these fields may also yield sweets.
-* A relatively high chance of dropping from [rhino beetles](rhino-beetle.md), [ladybugs](ladybug.md), [spiders](spider.md), [mantises](mantis.md), [scorpions](scorpion.md), [werewolves](werewolf.md), [aphids](aphid.md), [Stick Bug](stick-bug.md), [Stick Nymphs](stick-nymph.md), [Tunnel Bear](tunnel-bear.md), [King Beetle](king-beetle.md), and [mossback turtle](mossback-turtle.md).
+* A relatively high chance of dropping from [rhino beetles](rhino-beetle.md), [ladybugs](ladybug.md), [spiders](spider.md), [mantises](mantis.md), [scorpions](scorpion.md), [werewolves](werewolf.md), [aphids](aphid.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [Secondhands](secondhand.md), [Tunnel Bear](tunnel-bear.md), [King Beetle](king-beetle.md), and [mossback turtle](mossback-turtle.md).
 * A guaranteed drop from [Mondo Chicks](mondo-chick.md).
 * 2nd and 3rd capture of [Commando Chick](commando-chick.md) rewards 2 and 5 sweets respectively.
 * "Playing" [Kickball](ability-tokens.md#kickball) with [Doggy Bee](doggy-bee.md).

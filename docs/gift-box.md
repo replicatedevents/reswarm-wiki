@@ -227,7 +227,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 </p>
 </td></tr>
 <tr>
-<td><a href="stick-bug.html">Stick Bug</a>
+<td><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
 <td>NPC must have been given a <img alt="Translator" height="35" src="img/Translator.png" width="35"/><a href="translator.html"><span class="color-template color-template-translator color-template-background-clip">Translator</span></a>.
 </td>
@@ -239,7 +239,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 <p><img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>3 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
 <img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a><br/>
 <img alt="Piña Colada" height="25" src="img/Tropical_Drink.png" width="25"/>5 <a href="pina-colada.html"><span class="color-template color-template-tropical-drink color-template-background-clip">Piña Coladas</span></a><br/>
-⚠️ Summons <a href="stick-bug-challenge.html">Stick Bug Challenge</a>
+⚠️ Summons <a href="beat-the-clock.html">Beat the Clock</a>
 </p>
 </td></tr>
 <tr>
@@ -390,7 +390,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 </p>
 </td></tr>
 <tr>
-<td>Stick Bug
+<td>Granddaddy Longlegs
 </td>
 <td>You beekeepers are funny with your seasonal traditions.
 <p><i>-Present Given-</i>
@@ -568,7 +568,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

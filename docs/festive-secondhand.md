@@ -1,19 +1,21 @@
 ---
-title: "Festive Nymph"
-tags: ["Mobs", "Beesmas", "Stick Bug Challenge"]
+title: "Festive Secondhand"
+tags: ["Mobs", "Beesmas", "Beat the Clock"]
 ---
 
-# Festive Nymph
+# Festive Secondhand
 
-![Festive Nymph](img/mobs/Festive_Nymph.png){ align=right width=180 }
+*Formerly known as the Festive Nymph.*
 
-*Not to be confused with [Stick Nymphs](stick-nymph.md), the standard version of this mob.*
+![Festive Secondhand](img/mobs/Festive_Nymph.png){ align=right width=180 }
+
+*Not to be confused with [Secondhands](secondhand.md), the standard version of this mob.*
 
 
 
-The **Festive Nymph** is a variant of [Stick Nymph](stick-nymph.md) that can be summoned by [Stick Bug](stick-bug.md) during the [Stick Bug Challenge](stick-bug-challenge.md). Festive Nymphs are only available after finishing Stick Bug's Beesmas [quest](quests.md) during Beesmas 2020 and beyond: Stick Bug's Nymph Hats. Other players could attack and collect rewards from Festive Nymphs. (The player who started the challenge must complete Stick Bug's quest first, otherwise no Festive Nymphs will appear.)
+The **Festive Secondhand** is a variant of [Secondhand](secondhand.md) that can be summoned by [Granddaddy Longlegs](granddaddy-longlegs.md) during the [Beat the Clock](beat-the-clock.md). Festive Secondhands are only available after finishing Granddaddy Longlegs' Beesmas [quest](quests.md) during Beesmas 2020 and beyond: Granddaddy's Secondhand Hats. Other players could attack and collect rewards from Festive Secondhands. (The player who started the challenge must complete Granddaddy Longlegs' quest first, otherwise no Festive Secondhands will appear.) It wears a Santa hat.
 
-Festive Nymphs followed the player closest to them and deal damage if they have touched a player, like their regular counterparts. Despite their low stats, Festive Nymphs, along with the Stick Nymphs, would usually be summoned in large groups, often outnumbering players.
+Festive Secondhands followed the player closest to them and deal damage if they have touched a player, like their regular counterparts. Despite their low stats, Festive Secondhands, along with the Secondhands, would usually be summoned in large groups, often outnumbering players.
 
 ## Health per Level
 
@@ -156,11 +158,11 @@ Festive Nymphs followed the player closest to them and deal damage if they have 
 
 ## Drops
 
-Festive Nymphs will drop any of these 21 rewards when defeated.
+Festive Secondhands will drop any of these 21 rewards when defeated.
 
 Rewards can include:
 
-* [Festive Nymph Blessing](buffs-debuffs.md#from-other) (Guaranteed)
+* [Festive Secondhand Blessing](buffs-debuffs.md#from-other) (Guaranteed)
 * [Honey](honey.md)
 * [Snowflakes](snowflake.md)
 * [Fruit Drops](fruit-drops.md)
@@ -187,12 +189,12 @@ Rewards can include:
 
 ## Trivia
 
-* Like Stick Nymphs, Festive Nymphs can follow players out of the [field](fields.md) they were in and can either be gone through or be obstructed by some objects. They can also go into certain locations such as the [King Beetle's Lair](king-beetle-s-lair.md) and get into spots where they couldn't reach the player. This allowed the player to exploit them and deal damage from afar.
-* Just like [Mondo Chick](chicks.md#mondo-chick) and the stick nymphs, they lose health every second; Mondo Chick always loses 333 health per second, but Festive Nymph and Stick Nymph's health depletes faster when their level is higher. It is possible for them to be defeated naturally unlike Mondo Chick who would have 300 health left after 15 minutes. They would drop rewards regardless if they have been attacked or not.
-* Chicken has also summoned the Stick Bug Challenge with Festive Nymphs.
-* Festive Nymphs are unable to jump, so if the player got higher than the Festive Nymph's hitbox, they would not be able to damage them.
-* Festive Nymphs and Stick Nymphs are the only [mobs](mobs.md) that can be summoned by another mob.
-  * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Stick Bug, the five [M0U23 Challenge](m0u23-challenge.md) Mobs, and the four Robo Party mobs.
+* Like Secondhands, Festive Secondhands can follow players out of the [field](fields.md) they were in and can either be gone through or be obstructed by some objects. They can also go into certain locations such as the [King Beetle's Lair](king-beetle-s-lair.md) and get into spots where they couldn't reach the player. This allowed the player to exploit them and deal damage from afar.
+* Just like [Mondo Chick](chicks.md#mondo-chick) and the Secondhands, they lose health every second; Mondo Chick always loses 333 health per second, but Festive Secondhand and Secondhand's health depletes faster when their level is higher. It is possible for them to be defeated naturally unlike Mondo Chick who would have 300 health left after 15 minutes. They would drop rewards regardless if they have been attacked or not.
+* Chicken has also summoned Beat the Clock with Festive Secondhands.
+* Festive Secondhands are unable to jump, so if the player got higher than the Festive Secondhand's hitbox, they would not be able to damage them.
+* Festive Secondhands and Secondhands are the only [mobs](mobs.md) that can be summoned by another mob.
+  * These are two of 18 mobs that cannot spawn naturally, as in the player cannot simply walk in a field and fight it, the other mobs being the five types of [Ants](ants.md), [Snowbear](snowbear.md), Granddaddy Longlegs, the five [M0U23 Challenge](m0u23-challenge.md) Mobs, and the four Robo Party mobs.
 
 <table class="mw-collapsible NavTable">
 <tbody><tr>
@@ -226,9 +228,9 @@ Rewards can include:
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <strong class="mw-selflink selflink">Festive Nymph</strong></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="secondhand.html">Secondhand</a> • <strong class="mw-selflink selflink">Festive Secondhand</strong></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

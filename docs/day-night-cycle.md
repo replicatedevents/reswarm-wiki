@@ -19,7 +19,7 @@ Daytime previously lasted from around 10 to 30 minutes (for an average of 20 min
 
 
 
-When the day ends, the sun goes down quickly, and the sky shifts to black, indicating that it is nighttime. During this cycle, all outdoor music is replaced by [mountaincall](music.md). Entering any area that plays the [vendor](music.md), [crawlers](music.md), [gbtune1](music.md), [hibernation1](music.md), [starhall](music.md) music or music playing during an [Ant](ant-challenge.md), [Robo](m0u23-challenge.md) or [Stick Bug Challenge](stick-bug-challenge.md) will override the night music. [Fireflies](fireflies.md) will also appear, stopping in different [fields](fields.md). The background of the server and walls will turn pitch black. A [Rogue Spiked Bee](rogue-spiked-bee.md) has a higher chance of spawning every night. A moon sprout also has a 60% chance of spawning every night.
+When the day ends, the sun goes down quickly, and the sky shifts to black, indicating that it is nighttime. During this cycle, all outdoor music is replaced by [mountaincall](music.md). Entering any area that plays the [vendor](music.md), [crawlers](music.md), [gbtune1](music.md), [hibernation1](music.md), [starhall](music.md) music or music playing during an [Ant](ant-challenge.md), [Robo](m0u23-challenge.md) or [Beat the Clock](beat-the-clock.md) will override the night music. [Fireflies](fireflies.md) will also appear, stopping in different [fields](fields.md). The background of the server and walls will turn pitch black. A [Rogue Spiked Bee](rogue-spiked-bee.md) has a higher chance of spawning every night. A moon sprout also has a 60% chance of spawning every night.
 
 Walking near a firefly will make it fly into the air and leave a 1x1 patch of [sparkles](sparkles.md). Once a player has removed all the fireflies, one of the tokens below will appear in the middle of their formation:
 
@@ -40,7 +40,7 @@ Night lasts 2 minutes 35 seconds, which is the duration of the night theme (moun
 
 ## Trivia
 
-* If the Stick Bug Challenge ends at night, the normal music will play instead of the night music. If the time cycles from night to day or day to night while a [Honeystorm](honeystorm.md) or [mythic meteor shower](mythic-meteor-shower.md) is active, the fog will disappear, but the honeystorm or mythic meteor shower will still be active.
+* If Beat the Clock ends at night, the normal music will play instead of the night music. If the time cycles from night to day or day to night while a [Honeystorm](honeystorm.md) or [mythic meteor shower](mythic-meteor-shower.md) is active, the fog will disappear, but the honeystorm or mythic meteor shower will still be active.
 * In some occasions, the nighttime OST doesn't have to end for it to be daytime, it just simply fades.
 * A [Dusk Bell](dusk-bell.md) and [Mrs. Petalita](mrs-petalita.md) can manually summon nighttime.
   * Chicken can also summon nighttime, but does it globally and with a message (ex: "🌙 One of [Miss Buttercup](miss-buttercup.md)'s cubs has summoned nighttime... 🌙").

@@ -15,7 +15,7 @@ COOLDOWN
 
 N/A
 
-**Translators** are inventory items that allow the user to speak with [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), and Stick Bug.
+**Translators** are inventory items that allow the user to speak with [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md), [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), and Granddaddy Longlegs.
 
 To use a **translator**, the player needs to talk to the NPC they want to use the translator on. The NPC will talk to the player in its language. It will then prompt the player the option to give the translator to the NPC or leave. Clicking on the option to give the NPC the translator will allow the player to talk and receive quests from the NPC.
 
@@ -26,12 +26,12 @@ All three translators can only be obtained from [Professor Buck](professor-buck.
 ## Trivia
 
 * The player can acquire a total of three translators throughout the game so that they can speak to all three of the NPCs that require them.
-  * Without translators, it is impossible to take quests, receive rewards, talk or give presents to [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Stick Bug](stick-bug.md), and [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md).
+  * Without translators, it is impossible to take quests, receive rewards, talk or give presents to [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md), [Granddaddy Longlegs](granddaddy-longlegs.md), and [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md).
 * Translators were originally implemented in the 2018-11-25 update when [Professor Buck](professor-buck.md) received an additional 10 quests. Only two were available at that time, as the third could only be obtained in Epistemological Endeavor, which is Professor Buck's last quest. His last 5 quests weren't added until 2018-12-19, thus making the total amount of translators available 2 at the time.
 * There is a 5 quest difference between each translator, Limits of Language being the 21st quest, Beesperanto being the 26th, and Epistemological Endeavor being the 31st.
 * This is one of the two unique items that can only be obtained while completing a bear’s questline, the other being [Spirit Petals](spirit-petal.md) from [Mrs. Petalita](mrs-petalita.md).
 * This is one of the only items that can be given to an NPC, the other item being [Gift Boxes](gift-box.md).
-* Trying to give Blessed Crimson Captain, Blessed Cobalt Captain, or Stick Bug a present without giving it a translator will result in the regular dialogue being displayed.
+* Trying to give Blessed Crimson Captain, Blessed Cobalt Captain, or Granddaddy Longlegs a present without giving it a translator will result in the regular dialogue being displayed.
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>
@@ -180,7 +180,7 @@ All three translators can only be obtained from [Professor Buck](professor-buck.
 <tr>
 <th class="NavCategory">Amulets
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Stick Bug Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="stick-bug-amulet.html">Stick Bug Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><img alt="King Beetle Amulet" height="35" src="img/King_Beetle_Amulet.png" width="35"/> <a href="king-beetle-amulet.html">King Beetle Amulet</a> • <img alt="Moon Amulet" height="35" src="img/Moon_Amulet.png" width="35"/> <a href="moon-amulet.html">Moon Amulet</a> • <img alt="Ant Amulet" height="35" src="img/Ant_Amulet.png" width="35"/> <a href="ant-amulet.html">Ant Amulet</a> • <img alt="Star Amulet" height="35" src="img/Star_Amulet.png" width="35"/> <a href="star-amulet.html">Star Amulet</a> • <img alt="Shell Amulet" height="35" src="img/Shell_Amulet.png" width="35"/> <a href="shell-amulet.html">Shell Amulet</a> • <img alt="Longlegs Amulet" height="35" src="img/Stick_Bug_Amulet.png" width="35"/> <a href="longlegs-amulet.html">Longlegs Amulet</a> • <img alt="Gear Amulet" height="35" src="img/Cog_Amulet.png" width="35"/> <a href="gear-amulet.html">Gear Amulet</a></b>
 </td></tr></tbody></table>
 </td></tr>
 <tr>

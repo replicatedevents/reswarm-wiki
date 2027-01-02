@@ -128,7 +128,7 @@ Some things can help the player defeat King Beetle, regardless of which strategy
 * In the back right corner of the lair, there is something written on the floor. This is a hint for a [code](codes.md).
   * The clue is "Song Name", which refers to the music that plays in the lair. If the player checks [Chicken's inventory](https://www.roblox.com/library/1598349092/crawlers), the user will see that it's called Crawlers.
 * King Beetle was the first boss to be added to the game.
-* King Beetle has the fifth-largest amount of health in the game for any mob, with [Tunnel Bear](tunnel-bear.md) being the fourth, [Coconut Crab](coconut-crab.md) the third, [Mondo Chick](chicks.md#mondo-chick) the second, and [Mossback Turtle](mossback-turtle.md) the first. On certain occasions, Rogue Spiked Bee, [Wild Gale Bee](wild-gale-bee.md), [Aphids](aphid.md), and [Stick Bug](stick-bug.md) will have more health depending on their level. In this case, King Beetle can be considered the weakest boss in terms of health.
+* King Beetle has the fifth-largest amount of health in the game for any mob, with [Tunnel Bear](tunnel-bear.md) being the fourth, [Coconut Crab](coconut-crab.md) the third, [Mondo Chick](chicks.md#mondo-chick) the second, and [Mossback Turtle](mossback-turtle.md) the first. On certain occasions, Rogue Spiked Bee, [Wild Gale Bee](wild-gale-bee.md), [Aphids](aphid.md), and [Granddaddy Longlegs](granddaddy-longlegs.md) will have more health depending on their level. In this case, King Beetle can be considered the weakest boss in terms of health.
 * King Beetle and Mossback Turtle are the only mobs that can drop an amulet, the [King Beetle Amulet](king-beetle-amulet.md) and the [Shell Amulet](shell-amulet.md) respectively.
 * There was a myth that clicking on King Beetle has an effect. However, this was disproven, as King Beetle does not even have a [click detector](http://robloxdev.com/api-reference/class/ClickDetector).
 * Before the 2018-07-11 Update, King Beetle took two days to respawn after being defeated, granted more battle points and despawned after about 5 minutes.
@@ -175,9 +175,9 @@ Some things can help the player defeat King Beetle, regardless of which strategy
 <td class="NavLinks NavLinksBasicOdd"><b><a href="ant.html">Ant</a> • <a href="big-headed-ant.html">Big Headed Ant</a> • <a href="electric-ant.html">Electric Ant</a> • <a href="giant-ant.html">Giant Ant</a> • <a href="fire-ant.html">Fire Ant</a></b>
 </td></tr>
 <tr>
-<th class="NavCategory"><a href="stick-bug-challenge.html">Stick Bug</a>
+<th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="stick-bug.html">Stick Bug</a> • <a href="stick-nymph.html">Stick Nymph</a> • <a href="festive-nymph.html">Festive Nymph</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="secondhand.html">Secondhand</a> • <a href="festive-secondhand.html">Festive Secondhand</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

@@ -1,87 +1,89 @@
 ---
-title: "Stick Bug Challenge"
-tags: ["Challenges", "Stick Bug Challenge"]
+title: "Beat the Clock"
+tags: ["Challenges", "Beat the Clock"]
 ---
 
-# Stick Bug Challenge
+# Beat the Clock
 
-![Stick Bug Challenge](img/Stick_Bug_Challenge.png){ align=right width=150 }
+*Formerly known as the Stick Bug Challenge.*
 
-The **Stick Bug Challenge** is a boss fight feature that lasts 10 minutes. It is primarily activated when a player talks to [Stick Bug](stick-bug.md) and starts the challenge but can also initiate when a player begins [Mrs. Petalita](mrs-petalita.md)'s "Dancing With Stick Bug" [quest](quests.md), when Chicken chooses to activate it globally, and during Beesmas when completing Stick Bug's Beesmas quest or giving him a present. Starting the challenge by yourself requires having given a [translator](translator.md) to Stick Bug, and either costs 50 [tickets](ticket.md) or can be started for free once every 36 hours/1.5 days. The option to pay 50 tickets will be unavailable if the challenge can be started for free. The challenge takes place across the entire server and can be participated in by anyone. Giving a [present](gift-box.md) to Stick Bug or starting the Egg Hunt quest will also start the challenge (if a translator has been given to Stick Bug).
+![Beat the Clock](img/Stick_Bug_Challenge.png){ align=right width=150 }
+
+The **Beat the Clock** is a boss fight feature that lasts 10 minutes. It is primarily activated when a player talks to [Granddaddy Longlegs](granddaddy-longlegs.md) and starts the challenge but can also initiate when a player begins [Mrs. Petalita](mrs-petalita.md)'s "Dancing With Granddaddy Longlegs" [quest](quests.md), when Chicken chooses to activate it globally, and during Beesmas when completing Granddaddy Longlegs' Beesmas quest or giving him a present. Starting the challenge by yourself requires having given a [translator](translator.md) to Granddaddy Longlegs, and either costs 50 [tickets](ticket.md) or can be started for free once every 36 hours/1.5 days. The option to pay 50 tickets will be unavailable if the challenge can be started for free. The challenge takes place across the entire server and can be participated in by anyone. Giving a [present](gift-box.md) to Granddaddy Longlegs or starting the Egg Hunt quest will also start the challenge (if a translator has been given to Granddaddy Longlegs).
 
 
 
 When the challenge starts, a message in the chat appears, saying:  
-⚠️ {Username} has started the Stick Bug Challenge! ⚠️  
-Then, Stick Bug spawns in the [Sunflower Field](sunflower-field.md). If Chicken summons Stick Bug, it would say:  
+⚠️ {Username} has started Beat the Clock! ⚠️  
+Then, Granddaddy Longlegs spawns in the [Sunflower Field](sunflower-field.md). If Chicken summons Granddaddy Longlegs, it would say:  
 
-⚠️ Chicken has started the Stick Bug Challenge! ⚠️  
-During the challenge, Stick Bug moves around to different fields and fights players using various attacks. After players deal enough damage to Stick Bug, it will go to a different field, leaving a circle of rewards behind. When Stick Bug moves to different fields, it gains more health, becomes faster, gets better attacks (e.g. more [Stick Nymphs](stick-nymph.md) will spawn) and gains a level. During the challenge, a brown window on the side of the screen shows how long the Stick Bug Challenge will be active, what level and which field Stick Bug is in, and how many points the player has obtained so far.
+⚠️ Chicken has started Beat the Clock! ⚠️  
+During the challenge, Granddaddy Longlegs moves around to different fields and fights players using various attacks. After players deal enough damage to Granddaddy Longlegs, it will go to a different field, leaving a circle of rewards behind. When Granddaddy Longlegs moves to different fields, it gains more health, becomes faster, gets better attacks (e.g. more [Secondhands](secondhand.md) will spawn) and gains a level. During the challenge, a brown window on the side of the screen shows how long Beat the Clock will be active, what level and which field Granddaddy Longlegs is in, and how many points the player has obtained so far.
 
-Stick Bug will only appear in the [Sunflower Field](sunflower-field.md), [Clover Field](clover-field.md), [Strawberry Field](strawberry-field.md), [Bamboo Field](bamboo-field.md), [Pineapple Patch](pineapple-patch.md), [Cactus Field](cactus-field.md), [Pumpkin Patch](pumpkin-patch.md) or [Mountain Top Field](mountain-top-field.md). Stick Bug always starts in the Sunflower Field. When Stick Bug moves to a different field, a message in the chat will appear, saying:  
+Granddaddy Longlegs will only appear in the [Sunflower Field](sunflower-field.md), [Clover Field](clover-field.md), [Strawberry Field](strawberry-field.md), [Bamboo Field](bamboo-field.md), [Pineapple Patch](pineapple-patch.md), [Cactus Field](cactus-field.md), [Pumpkin Patch](pumpkin-patch.md) or [Mountain Top Field](mountain-top-field.md). Granddaddy Longlegs always starts in the Sunflower Field. When Granddaddy Longlegs moves to a different field, a message in the chat will appear, saying:  
 
-⚠️ Stick Bug's headed to the {Field Name}! ⚠️
+⚠️ Granddaddy Longlegs' headed to the {Field Name}! ⚠️
 
 ## Attacks
 
-Stick Bug will attack in many different ways.
+Granddaddy Longlegs will attack in many different ways.
 
 ### Normal Behavior and Sequence
 
-Stick Bug will run towards one of the players in the field regularly and before initiating an attack. Getting hit by him will deal damage to the player. Stick Bug's movement speed, his stick nymphs, and his speed in using his attacks increase with his level. He uses a fixed sequence of attacks, with the arrangement of:
+Granddaddy Longlegs will run towards one of the players in the field regularly and before initiating an attack. Getting hit by him will deal damage to the player. Granddaddy Longlegs' movement speed, his Secondhands, and his speed in using his attacks increase with his level. He uses a fixed sequence of attacks, with the arrangement of:
 
-* Splinter Trap
-* Spinners
-* Flailing Sticks
-* Summon Stick Nymphs
-* Stick Totem
-* Flailing Sticks
+* Wake-Up Call
+* Watch Outs
+* Crunch Time
+* Summon Secondhands
+* Grandfather Clock
+* Crunch Time
 * Hide
-* Stick Flail
+* Crunch Time
 
-Stick Bug uses certain attacks when he reaches certain levels. But he will use the attack in the same pattern.
+Granddaddy Longlegs uses certain attacks when he reaches certain levels. But he will use the attack in the same pattern.
 
-### Flailing Sticks
+### Crunch Time
 
-Stick Bug moves with the dance emote, and a large red warning circle appears around him with a radius of about 6 [flowers](flowers.md), after a few seconds, he will flail sticks and deal damage (Damage scales from his level). Flails only deal damage by one time and the player cannot be damaged by the same flail again. After a moment, he will summon a few [Stick Nymphs](stick-nymph.md) around himself. The number of Stick Nymphs deployed depends on the emote he used. He will either use:
+Granddaddy Longlegs moves with the dance emote, and a large red warning circle appears around him with a radius of about 6 [flowers](flowers.md), after a few seconds, two flat clock hands sweep round and deal damage (Damage scales from his level). The hands only deal damage one time and the player cannot be damaged by the same hand again. After a moment, he will summon a few [Secondhands](secondhand.md) around himself. The number of Secondhands deployed depends on the emote he used. He will either use:
 
 * The dance emote
 * The dance2 emote
 * The point emote
 
-### Stick Nymphs
+### Secondhands
 
-Main article: [Stick Nymph](stick-nymph.md)
+Main article: [Secondhand](secondhand.md)
 
-Stick Bug moves with the dance3 emote and a large red warning circle appears with a radius of about 6 flowers. After a few seconds, he will wave, and a horde of stick nymphs are summoned inside the red circle. The movement speed, amount of stick nymphs spawned, and the stick nymphs' level are based on Stick Bug's level, increasing as he has higher levels.
+Granddaddy Longlegs moves with the dance3 emote and a large red warning circle appears with a radius of about 6 flowers. After a few seconds, he will wave, and a horde of Secondhands are summoned inside the red circle. The movement speed, amount of Secondhands spawned, and the Secondhands' level are based on Granddaddy Longlegs' level, increasing as he has higher levels.
 
-If the player had completed Stick Bug's beesmas quest past 2020, there is a chance that he will instead summon a special variant called [Festive Nymphs](festive-nymph.md). They have the same attributes as normal stick nymphs but drop better loot.
+If the player had completed Granddaddy Longlegs' beesmas quest past 2020, there is a chance that he will instead summon a special variant called [Festive Secondhands](festive-secondhand.md). They have the same attributes as normal Secondhands but drop better loot.
 
-### Spinners
+### Watch Outs
 
-3 or 4 (depending on Stick Bug's level) red warning circles appear on the field, they will always be located near the corners of the field, and the spinners have a radius of about 3 flowers. After a while, he will deploy rotating one-bladed flails on the red circles, the speed of the rotations gradually increases as Stick Bug levels up. As Stick Bug reaches higher levels, he will initiate this attack more than once, stacking more than a single blade in a single spot at once. The deployed flails disappear after a while.
+3 or 4 (depending on Granddaddy Longlegs' level) red warning circles appear on the field, they will always be located near the corners of the field, and the Watch Outs have a radius of about 3 flowers. After a while, he will deploy pocket watches on the red circles, whose hands sweep round; the speed of the rotations gradually increases as Granddaddy Longlegs levels up. As Granddaddy Longlegs reaches higher levels, he will initiate this attack more than once, stacking more than a single hand in a single spot at once. The deployed watches disappear after a while.
 
 ### Hiding
 
-After his attack sequence is finished, he will stand still and hide in the field. He becomes 2 dimensional and can be seen by shadows in the flowers. Stick Bug cannot be targetable in this phase; to get him out of the 2d form, players must collect pollen in the affected flowers on his 2d forms. The requirement increases by his level. After putting it down to 0, he will become 3d again and stand still before restarting his attack sequence. Splinter trap will activate after this ability is executed.
+After his attack sequence is finished, he will stand still and hide in the field. He becomes 2 dimensional and can be seen by shadows in the flowers: 51 dark flowers in the shape of a spider. He and his Secondhands can't hurt a player until they have climbed out of the ground. Granddaddy Longlegs cannot be targetable in this phase; to get him out of the 2d form, players must collect pollen in the affected flowers on his 2d forms. The requirement increases by his level. After putting it down to 0, he will become 3d again and stand still before restarting his attack sequence. Wake-Up Call will activate after this ability is executed.
 
-### Splinter Trap
+### Wake-Up Call
 
 
 
-Upon hiding, Stick Bug leveling up, or during a level 12+ Stick Bug. Stick Bug stands still for a short time and uses the point emote, after that. Players who contributed to attacking Stick Bug during the current level will become targeted by this attack and get put on by a splinter trap on top of their head/s. The Splinter trap decreases the players' movespeed and jump power by 25% and damages the player by 3 per second.
+Upon hiding, Granddaddy Longlegs leveling up, or during a level 12+ Granddaddy Longlegs. Granddaddy Longlegs stands still for a short time and uses the point emote, after that. Players who contributed to attacking Granddaddy Longlegs during the current level will become targeted by this attack and get a Wake-Up Call, an alarm clock that sits on top of their head. The Wake-Up Call decreases the players' movespeed and jump power by 25% and damages the player by 3 per second.
 
-When a player is trapped in twigs, they will receive a message in the chat, saying:  
+When a player gets a Wake-Up Call, they will receive a message in the chat, saying:  
 
 You've been trapped in twigs! Collect pollen to remove them.
-Note that the splinter trap icon is the same as the [Swiftness+](ability-tokens.md#swiftness) icon.
+Note that the Wake-Up Call icon is the same as the [Swiftness+](ability-tokens.md#swiftness) icon.
 
-### Defense Totem
+### Grandfather Clock
 
-When Stick Bug reaches level 6 and above, Stick Bug will build a defense totem based on a nearby field. When the totem is active, Stick Bug receives 25% defense, decreasing the damage he receives by the same amount. Stick Bug can stack them up to 3 times (75% defense) and will not use this attack when there are 3 consecutive totems active. To destroy the totem, the player/s must collect pollen in the field of the defense totem. Upon destroying a totem, the totem will drop rewards.
+When Granddaddy Longlegs reaches level 6 and above, Granddaddy Longlegs will build a Grandfather Clock based on a nearby field. When the clock is active, Granddaddy Longlegs receives 25% defense, decreasing the damage he receives by the same amount. Granddaddy Longlegs can stack them up to 3 times (75% defense) and will not use this attack when there are 3 consecutive clocks active. To destroy the clock, the player/s must collect pollen in the field of the Grandfather Clock. Upon destroying a clock, the clock will drop rewards.
 
 <table class="article-table" style="max-width:100%; white-space:nowrap">
-<caption>Drop table of Defense Totems
+<caption>Drop table of Grandfather Clocks
 </caption>
 <tbody><tr>
 <td><img alt="Honey" height="35" src="img/Honey.png" width="35"/><a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
@@ -95,7 +97,7 @@ When Stick Bug reaches level 6 and above, Stick Bug will build a defense totem b
 </p>
 </td></tr></tbody></table>
 
-Stick Bug builds a totem in the following fields. Note that the fields he summons the totems are based on the field he is currently standing in:
+Granddaddy Longlegs builds a clock in the following fields. Note that the fields he summons the clocks are based on the field he is currently standing in:
 
 * <img alt="Mushroom Field" height="25" src="img/Mushroom_Field.png" width="25"/> [Mushroom Field](mushroom-field.md)
 * <img alt="Dandelion Field" height="25" src="img/Dandelion_Field.png" width="25"/> [Dandelion Field](dandelion-field.md)
@@ -106,13 +108,13 @@ Stick Bug builds a totem in the following fields. Note that the fields he summon
 * <img alt="Rose Field" height="25" src="img/Rose_Field.png" width="25"/> [Rose Field](rose-field.md)
 
 A server-wide message is sent when he uses this attack, saying:
-⚠️ Stick Bug has built a Defense Totem in the {Field Name}! ⚠️
+⚠️ Granddaddy Longlegs has built a Grandfather Clock in the {Field Name}! ⚠️
 
 ## Path
 
 
 
-After Stick Bug's health is depleted, it will drop loot and then move to another field. The field that Stick Bug moves on to next depends on the field it is currently in. These are all the possible outcomes.
+After Granddaddy Longlegs' health is depleted, it will drop loot and then move to another field. The field that Granddaddy Longlegs moves on to next depends on the field it is currently in. These are all the possible outcomes.
 
 <table class="mw-collapsible mw-collapsed wikitable">
 <tbody><tr>
@@ -188,15 +190,15 @@ Pumpkin Patch
 
 ## Tips
 
-In this section, there will be some tips to progress further in the Stick Bug Challenge.
+In this section, there will be some tips to progress further in Beat the Clock.
 
 * Make sure there are no mobs to distract the players' bees, like the [Mondo Chick](chicks.md#mondo-chick), before starting the challenge.
-* Level up your bees. Bees with a lower level than Stick Bug would most likely miss its attacks.
-* Try to get as many strong players on the server as possible. A way of communicating with other players, like voice chat, can be used. The more players that are doing the challenge, the faster Stick Bug will level up.
-* Stickbug has a pattern after landing on a field, which is Flailing sticks then attacking the player.
-* Level 12+ Stickbug has a different pattern than Level 1-11, doing 2 Spinner attacks first then attacking the player.
+* Level up your bees. Bees with a lower level than Granddaddy Longlegs would most likely miss its attacks.
+* Try to get as many strong players on the server as possible. A way of communicating with other players, like voice chat, can be used. The more players that are doing the challenge, the faster Granddaddy Longlegs will level up.
+* Granddaddy Longlegs has a pattern after landing on a field, which is Crunch Time then attacking the player.
+* Level 12+ Granddaddy Longlegs has a different pattern than Level 1-11, doing 2 Watch Out attacks first then attacking the player.
 * Try to use most optimal paths to save time traveling between fields.
-* The Bamboo Copy Paste can help stun the stickbug. To do this, go to the stairs in Bamboo.
+* The Bamboo Copy Paste can help stun the Granddaddy Longlegs. To do this, go to the stairs in Bamboo.
 * Certain equipment can be very useful in the challenge.
   * Many gears boost bee attack in some way.
   * The [Fire](scorching-visor.md) and [Battle Fiend Helms](battle-fiend-helm.md) boost multiple helpful stats, like bee attack and defense, as well as spawning many flames with their passives.
@@ -204,14 +206,14 @@ In this section, there will be some tips to progress further in the Stick Bug Ch
   * The [Scorching Hot Scythe](scorching-hot-scythe.md) can create Dark Flames, which boost Super-Crit Power. The flames themselves also deal more damage.
   * The [Coconut Delight Canister](coconut-delight-canister.md) has two useful passives, being Rally Coconuts and Coconut Guard.
     * When activating the Coconut Guard, it grants 100% defense and x1.25 bee attack for a few seconds. Try to make the most of these boosts, like using the invincibility to escape or using the increased attack to do lots of damage.
-      * It should be activated later on in the challenge. Activating it early would be a waste. Before the Stick Bug Challenge, the shield should be intentionally activated so that there is no risk of it activating early.
+      * It should be activated later on in the challenge. Activating it early would be a waste. Before Beat the Clock, the shield should be intentionally activated so that there is no risk of it activating early.
   * The [Hang Glider](hang-glider.md) and boots can help with navigating the map or escaping tough situations.
     * The [Tropical Sneakers](tropical-sneakers.md)/[Jelly Sneakers](jelly-sneakers.md)' Coconut Rush Surge can prove useful in a pinch.
-* There are many bees that are recommended for the Stick Bug Challenge.
+* There are many bees that are recommended for Beat the Clock.
   * Some bees, like [Lionel Bee](lionel-bee.md), [Sniper Bee](sniper-bee.md), [Inferno Bee](inferno-bee.md), [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) have high attack stats, passive or abilities that do lots of damage.
-    * Spiked Bee, Gale Bee and Inferno Bee abilities are helpful for dealing with both Stick Bug and Stick Nymphs as they deal damage to every mob within their range.
-      * [Spike Trap](ability-tokens.md#spike-trap) ability can be used the moment Stick Nymphs are summoned to increase it's efficiency.
-      * [Whirlwind](ability-tokens.md#whirlwind) pathing can't be controlled, but you still can lure Sticks Nymphs into it.
+    * Spiked Bee, Gale Bee and Inferno Bee abilities are helpful for dealing with both Granddaddy Longlegs and Secondhands as they deal damage to every mob within their range.
+      * [Spike Trap](ability-tokens.md#spike-trap) ability can be used the moment Secondhands are summoned to increase it's efficiency.
+      * [Whirlwind](ability-tokens.md#whirlwind) pathing can't be controlled, but you still can lure Secondhands into it.
   * Bees with helpful blessed hive bonuses like [Valor Bee](valor-bee.md), [Observant Bee](observant-bee.md), [Marshal Bee](marshal-bee.md), [Fury Bee](fury-bee.md) or [Sniper Bee](sniper-bee.md) will increase damage output.
   * Certain abilities from bees can grant useful buffs.
     * Sniper Bee's Shooting Range can boost Super-Crit Chance.
@@ -220,32 +222,32 @@ In this section, there will be some tips to progress further in the Stick Bug Ch
     * Fury Bee and Inferno Bee have Fury, which boosts attack.
     * Swiftness-producing bees are also helpful in traversing the map and dodging attacks.
     * Flame Heat gives additional +5% to +25% Bee Attack
-    * Cyber Bee's [Overload](ability-tokens.md) can stun the Nymphs and Stick Bug.
+    * Cyber Bee's [Overload](ability-tokens.md) can stun the Secondhands and Granddaddy Longlegs.
   * All [blessed bees](blessed-bee.md) have x1.5 attack over their non-gifted counterparts.
   * Certain mutations can grant attack or ability rate bonuses.
   * Certain beequips can grant useful bonuses or abilities.
 * Many items can be used to further enhance helpful stats.
   * Using [Stingers](stinger.md) will boost bee attack by 1.5x for 30 seconds.
-    * Using stingers activates Star Blade, which can deal lots of damage to both Stick Bug and the Stick Nymphs. (Note that you will need the Supreme Star Amulet with the Star Blade passive in order to use it)
+    * Using stingers activates Star Blade, which can deal lots of damage to both Granddaddy Longlegs and the Secondhands. (Note that you will need the Supreme Star Amulet with the Star Blade passive in order to use it)
   * The player can use [Sunflower Oils](sunflower-oil.md) to increase movespeed, and [Piña Coladas](pina-colada.md) to increase the chance for critical hits, each for 10 minutes.
     * [Mega Smoothies](mega-smoothie.md) can also be used for both improved buffs and an additional +1% Super-Crit Chance.
-  * [Coconuts](coconut.md) will deal lots of damage when landing on Stick Bug or any Stick Nymphs.
+  * [Coconuts](coconut.md) will deal lots of damage when landing on Granddaddy Longlegs or any Secondhands.
     * Besides using the coconut item, the two Coconut Delight Canister passives can also summon coconuts.
 * Try to save <img alt="Invigorating Nectar" height="25" src="img/Invigorating_Nectar_Icon.png" width="25"/> [Invigorating Nectar](nectar.md) for an additional x1.01 to x1.10 bee attack. The bee attack depends on how much time the nectar has left.
-* When Stick Bug builds a defense totem on a nearby field, send the teammate(s) who can deal with it the fastest. For example, if a totem is built in the Blue Flower Field, the player with the best blue pollen collection should be sent to take the totem down.
-  * If the defense totem is in the [Stump Field](stump-field.md), send somebody who has taken down the [Mossback Turtle](mossback-turtle.md) recently instead of somebody with a Mossback Turtle still in the field.
-  * Stick bug totems can be safely dealt with when Stick Bug hides into flowers, as in this state it's not able to build more and Stick Nymphs are very likely to despawn by player's return to field.
-* One teammate can try to lure the Stick Nymphs away from the other players so that their bees will not be distracted by them.
-* Place [sprinklers](sprinklers.md) in the field in which Stick Bug is currently in. Since flowers (especially in low-level fields) tend to "drain" quickly, this puts players at risk of dying from the Splinter Trap or losing time when Stick Bug is hiding in flower patches.
+* When Granddaddy Longlegs builds a Grandfather Clock on a nearby field, send the teammate(s) who can deal with it the fastest. For example, if a clock is built in the Blue Flower Field, the player with the best blue pollen collection should be sent to take the clock down.
+  * If the Grandfather Clock is in the [Stump Field](stump-field.md), send somebody who has taken down the [Mossback Turtle](mossback-turtle.md) recently instead of somebody with a Mossback Turtle still in the field.
+  * Grandfather Clocks can be safely dealt with when Granddaddy Longlegs hides into flowers, as in this state it's not able to build more and Secondhands are very likely to despawn by player's return to field.
+* One teammate can try to lure the Secondhands away from the other players so that their bees will not be distracted by them.
+* Place [sprinklers](sprinklers.md) in the field in which Granddaddy Longlegs is currently in. Since flowers (especially in low-level fields) tend to "drain" quickly, this puts players at risk of dying from the Wake-Up Call or losing time when Granddaddy Longlegs is hiding in flower patches.
   * Clouds can also help with flower regeneration.
 * Lag may be an issue for players, so making optimizations, like reducing the graphic settings, could help in the challenge.
-* Stand at higher areas like the ramp at the [Pumpkin Patch](pumpkin-patch.md). Stick Nymphs will not be able to reach these places, and most of Stick Bug's attacks will not hit.
+* Stand at higher areas like the ramp at the [Pumpkin Patch](pumpkin-patch.md). Secondhands will not be able to reach these places, and most of Granddaddy Longlegs' attacks will not hit.
 * [Sticker Stack](sticker-stack.md) may be useful for the challenge, if it has Bee Movespeed, Critical Power, Super Crit Power or Bee Attack buffs.
-* Prism Bee and Sniper Bee can help a lot with pollen collection when Stick Bug is hiding in the field.
+* Prism Bee and Sniper Bee can help a lot with pollen collection when Granddaddy Longlegs is hiding in the field.
 
 ## Points and Health per Level
 
-Points earned are equal to \(damage\times level^{2}\), where *damage* is the damage dealt to Stick Bug and *level* is its level (for example, 2,000 damage against a level 6 Stick Bug would be worth 2,000 \* 6 \* 6 = 72,000 points). Sometimes the player may gain a few extra points.
+Points earned are equal to \(damage\times level^{2}\), where *damage* is the damage dealt to Granddaddy Longlegs and *level* is its level (for example, 2,000 damage against a level 6 Granddaddy Longlegs would be worth 2,000 \* 6 \* 6 = 72,000 points). Sometimes the player may gain a few extra points.
 
 <table class="wikitable">
 <tbody><tr>
@@ -460,7 +462,7 @@ All regular rewards are also available in token form.
 
 ### Amulets
 
-*Main article: [Stick Bug Amulet](stick-bug-amulet.md)*
+*Main article: [Longlegs Amulet](longlegs-amulet.md)*
 
 <table class="sortable fandom-table">
 <tbody><tr>
@@ -469,45 +471,45 @@ All regular rewards are also available in token form.
 <th>Amulet
 </th></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="1,000,000">1M</span> score, must be at least a level 5 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="1,000,000">1M</span> score, must be at least a level 5 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><span typeof="mw:Error mw:File"></span> Bronze Stick Amulet
+<td><span typeof="mw:Error mw:File"></span> Bronze Longlegs Amulet
 </td></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="8,000,000">8M</span> score, must be at least a level 8 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="8,000,000">8M</span> score, must be at least a level 8 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><span typeof="mw:Error mw:File"></span> Silver Stick Amulet
+<td><span typeof="mw:Error mw:File"></span> Silver Longlegs Amulet
 </td></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="20,000,000">20M</span> score, must be at least a level 11 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="20,000,000">20M</span> score, must be at least a level 11 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><span typeof="mw:Error mw:File"></span> Gold Stick Amulet
+<td><span typeof="mw:Error mw:File"></span> Gold Longlegs Amulet
 </td></tr>
 <tr>
-<td>At least <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> score, must be at least a level 13 <a href="stick-bug.html">Stick Bug</a>
+<td>At least <span style="border-bottom:1px dotted;" title="50,000,000">50M</span> score, must be at least a level 13 <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>
-<td><span typeof="mw:Error mw:File"></span> Diamond Stick Amulet
+<td><span typeof="mw:Error mw:File"></span> Diamond Longlegs Amulet
 </td></tr></tbody></table>
 
 ## Audio
 
-The following music "Stickbug" plays during the challenge.
+The following music "Granddaddy Longlegs" plays during the challenge.
 
 
 ## Trivia
 
-* One of the legs on Stick Bug's Defense Totem is slightly lighter than the rest of the totem.
-* There is a glitch that when Stick Bug runs into the walls of the ramp next to the Bamboo Field, he will get stuck and not be able to move, then teleport back into the field after a few seconds. Players can use this to their advantage and deal extra damage to Stick Bug without risk of dying.
-* There is another, similar glitch where Stick Bug will hit the boundary right up against the [Clover Field](clover-field.md) and fall over for a couple seconds.
+* One of the legs on Granddaddy Longlegs' Grandfather Clock is slightly lighter than the rest of the clock.
+* There is a glitch that when Granddaddy Longlegs runs into the walls of the ramp next to the Bamboo Field, he will get stuck and not be able to move, then teleport back into the field after a few seconds. Players can use this to their advantage and deal extra damage to Granddaddy Longlegs without risk of dying.
+* There is another, similar glitch where Granddaddy Longlegs will hit the boundary right up against the [Clover Field](clover-field.md) and fall over for a couple seconds.
 * If the challenge ends during the [night](day-night-cycle.md), normal [music](music.md) will start to play instead of the night music.
-* When beginning the quest "Dancing With Stick Bug" a Stick Bug Challenge will begin saying "⚠ {Username} has started the Stick Bug Challenge! ⚠", opposed to saying that Stick Bug began the challenge.
-  * Even when the player beginning the quest "Dancing With Stick Bug" has completed Stick Bug's Beesmas Quest, Festive Nymphs will not spawn.
-* The second in-game message that played before the first Stick Bug Challenge was "Stick Bug will spawn in the Sunflower Field. Work together to defeat him and level him up. The higher the level, the better the rewards."
-* If players join a server that has already started the challenge, the stat file will say Stick Bug is level 1, but when Stick Bug is defeated again, the level in the stat file will return to normal.
-* Giving [Stick Bug](stick-bug.md) a present will start a Stick Bug Challenge.
-* Completing Stick Bug's Beesmas 2020/2021/2024 Summer and Winter/2025 quests will also start a Stick Bug Challenge.
-* There is a glitch where if the player dies while having the splinter trap activated, it will still keep the effect and damage the player until they die again.
+* When beginning the quest "Dancing With Granddaddy Longlegs" a Beat the Clock will begin saying "⚠ {Username} has started Beat the Clock! ⚠", opposed to saying that Granddaddy Longlegs began the challenge.
+  * Even when the player beginning the quest "Dancing With Granddaddy Longlegs" has completed Granddaddy Longlegs' Beesmas Quest, Festive Secondhands will not spawn.
+* The second in-game message that played before the first Beat the Clock was "Granddaddy Longlegs will spawn in the Sunflower Field. Work together to defeat him and level him up. The higher the level, the better the rewards."
+* If players join a server that has already started the challenge, the stat file will say Granddaddy Longlegs is level 1, but when Granddaddy Longlegs is defeated again, the level in the stat file will return to normal.
+* Giving [Granddaddy Longlegs](granddaddy-longlegs.md) a present will start a Beat the Clock.
+* Completing Granddaddy Longlegs' Beesmas 2020/2021/2024 Summer and Winter/2025 quests will also start a Beat the Clock.
+* There is a glitch where if the player dies while having the Wake-Up Call activated, it will still keep the effect and damage the player until they die again.
   * The pollen counter is still there though, and you can remove them by collecting pollen, it is just invisible.
-* Stick Bug can walk out of the field to attack the player before retracting back to the field and continuing it's usual attack pattern, this attack is inconsistent, but have persisted ever since the challenge was released.
-* When Stick Bug jumps to another field, it maintains its hitbox and can still damage players.
+* Granddaddy Longlegs can walk out of the field to attack the player before retracting back to the field and continuing it's usual attack pattern, this attack is inconsistent, but have persisted ever since the challenge was released.
+* When Granddaddy Longlegs jumps to another field, it maintains its hitbox and can still damage players.
 * This is the only permanent challenge in the game that applies to everyone in the server.

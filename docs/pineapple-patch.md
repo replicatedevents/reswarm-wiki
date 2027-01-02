@@ -190,10 +190,10 @@ This is a 33x23 field, containing 759 [flowers](flowers.md). The flowers are whi
 * This field is one of the three fields to have the word "Patch" in their name instead of "Field," along with the [Pumpkin Patch](pumpkin-patch.md) and the [Pepper Patch](pepper-patch.md).
   * The [Pine Tree Forest](pine-tree-forest.md) is another field without the word "Field" in it, having "Forest" in its name instead.
 * This is one of six fields that [fireflies](fireflies.md) can travel to, with the others being [Bamboo Field](bamboo-field.md), [Cactus Field](cactus-field.md), [Rose Field](rose-field.md), [Spider Field](spider-field.md), and [Strawberry Field](strawberry-field.md).
-* This is one of the fields that the [Stick Bug](stick-bug.md) can move to during the [Stick Bug Challenge](stick-bug-challenge.md).
+* This is one of the fields that the [Granddaddy Longlegs](granddaddy-longlegs.md) can move to during the [Beat the Clock](beat-the-clock.md).
 * This field, along with the [Sunflower Field](sunflower-field.md) and the [Pumpkin Patch](pumpkin-patch.md), is the only field where an object may come to life and shoot sparkles.
 * The biggest pineapple will occasionally grow a face, where it will blow bubbles at patches of flowers, producing [sparkles](sparkles.md) (in diamond formation) upon contact. Collecting pollen on the affected flowers can produce tickets, pineapples, [moon cake](moon-cake.md), [royal serum](royal-serum.md), [catalyst](catalyst.md), or honey tokens.
-* While doing one of [Mrs. Petalita](mrs-petalita.md)'s quests, Mrs. Petalita states that the Pineapple Patch was originally supposed to be a "Rhubarb Field". Instead, she and Stick Bug planted pineapples.
+* While doing one of [Mrs. Petalita](mrs-petalita.md)'s quests, Mrs. Petalita states that the Pineapple Patch was originally supposed to be a "Rhubarb Field". Instead, she and Granddaddy Longlegs planted pineapples.
 * This is the only field to be guarded by two mobs of different tiers (Rhino Beetle and Mantis), if you don't include the [Werewolf](werewolf.md) guarding the Pine Tree Forest as it merely happens to be located in the Werewolf's attack territory.
 
 <table class="mw-collapsible mw-collapsed NavTable">
@@ -228,7 +228,7 @@ This is a 33x23 field, containing 759 [flowers](flowers.md). The flowers are whi
 <tr>
 <th class="NavCategory"><a href="leaderboards.html">Leaderboards</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Stick Bug Fighters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="daily-top-honeymakers.html">Daily Top Honeymakers</a> • <a href="all-time-top-honeymakers.html">All-Time Top Honeymakers</a> • <a href="all-time-top-battlers-most-battle-points.html">All-Time Top Battlers</a> • Top Ant Exterminators • Fastest Crab Slayers • Top Clock Beaters • Top Cobalt Captain Bee Helpers • Top Crimson Captain Bee Helpers • <a href="most-commando-captures.html">Most Commando Captures</a> • Top Ted Helpers • All-Time Top Red Collectors • All-Time Top Blue Collectors • All-Time Top White Collectors • Daily Top Red Collectors • Daily Top Blue Collectors • Daily Top White Collectors • Highest Damage to a Single Puffshroom • Tallest Sticker Stack • Highest M0U23 Challenge Scores • <a href="highest-snowbear-level.html">Highest Snowbear Level</a> • <a href="highest-robo-party-cake-rank.html">Highest Robo Party Cake Rank</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory">Other<br/>Places
