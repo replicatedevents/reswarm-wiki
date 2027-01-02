@@ -30,6 +30,6 @@ All 26 pages in Events.
 <a class="wiki-card wiki-card--photo" href="samovar.html"><img src="img/places/Samovar.png" alt="" loading="lazy"><span>Samovar</span></a>
 <a class="wiki-card" href="snow-machine.html"><img src="img/Snow_Machine.png" alt="" loading="lazy"><span>Snow Machine</span></a>
 <a class="wiki-card" href="snow-storm.html"><img src="img/Snow_Storm.png" alt="" loading="lazy"><span>Snow Storm</span></a>
-<a class="wiki-card" href="beat-the-clock.html"><img src="img/Stick_Bug_Challenge.png" alt="" loading="lazy"><span>Beat the Clock</span></a>
+<a class="wiki-card" href="beat-the-clock.html"><img src="img/mobs/Granddaddy_Longlegs.png" alt="" loading="lazy"><span>Beat the Clock</span></a>
 <a class="wiki-card" href="stockings.html"><img src="img/Stockings.png" alt="" loading="lazy"><span>Stockings</span></a>
 </div>

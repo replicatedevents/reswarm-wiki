@@ -7,7 +7,7 @@ tags: ["Mobs", "Beesmas", "Beat the Clock"]
 
 *Formerly known as the Festive Nymph.*
 
-![Festive Secondhand](img/mobs/Festive_Nymph.png){ align=right width=180 }
+![Festive Secondhand](img/mobs/Festive_Secondhand.png){ align=right width=180 }
 
 *Not to be confused with [Secondhands](secondhand.md), the standard version of this mob.*
 

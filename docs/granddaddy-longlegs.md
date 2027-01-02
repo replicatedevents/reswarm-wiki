@@ -10,7 +10,7 @@ tags: ["Mobs", "Bosses", "Multiplayer Bosses", "NPC", "Quest Giver", "Beat the C
 <aside class="portable-infobox pi-background pi-border-color pi-theme-wikia pi-layout-stacked" role="region">
 <h2 class="pi-item pi-item-spacing pi-title pi-secondary-background" data-source="title">Granddaddy Longlegs</h2>
 <figure class="pi-item pi-image">
-<img alt="Granddaddy Longlegs" src="img/mobs/Stick_Bug.png"/>
+<img alt="Granddaddy Longlegs" src="img/npcs/Granddaddy_Longlegs.png"/>
 </figure>
 <div class="pi-item pi-data pi-item-spacing pi-border-color" data-source="location">
 <h3 class="pi-data-label pi-secondary-font">Location</h3>

@@ -7,7 +7,7 @@ tags: ["Challenges", "Beat the Clock"]
 
 *Formerly known as the Stick Bug Challenge.*
 
-![Beat the Clock](img/Stick_Bug_Challenge.png){ align=right width=150 }
+![Beat the Clock](img/mobs/Granddaddy_Longlegs.png){ align=right width=150 }
 
 The **Beat the Clock** is a boss fight feature that lasts 10 minutes. It is primarily activated when a player talks to [Granddaddy Longlegs](granddaddy-longlegs.md) and starts the challenge but can also initiate when a player begins [Mrs. Petalita](mrs-petalita.md)'s "Dancing With Granddaddy Longlegs" [quest](quests.md), when Chicken chooses to activate it globally, and during Beesmas when completing Granddaddy Longlegs' Beesmas quest or giving him a present. Starting the challenge by yourself requires having given a [translator](translator.md) to Granddaddy Longlegs, and either costs 50 [tickets](ticket.md) or can be started for free once every 36 hours/1.5 days. The option to pay 50 tickets will be unavailable if the challenge can be started for free. The challenge takes place across the entire server and can be participated in by anyone. Giving a [present](gift-box.md) to Granddaddy Longlegs or starting the Egg Hunt quest will also start the challenge (if a translator has been given to Granddaddy Longlegs).
 
@@ -45,6 +45,8 @@ Granddaddy Longlegs uses certain attacks when he reaches certain levels. But he 
 
 ### Crunch Time
 
+![Crunch Time](img/renders/Crunch_Time.png){ align=right width=140 }
+
 Granddaddy Longlegs moves with the dance emote, and a large red warning circle appears around him with a radius of about 6 [flowers](flowers.md), after a few seconds, two flat clock hands sweep round and deal damage (Damage scales from his level). The hands only deal damage one time and the player cannot be damaged by the same hand again. After a moment, he will summon a few [Secondhands](secondhand.md) around himself. The number of Secondhands deployed depends on the emote he used. He will either use:
 
 * The dance emote
@@ -61,6 +63,8 @@ If the player had completed Granddaddy Longlegs' beesmas quest past 2020, there 
 
 ### Watch Outs
 
+![Watch Outs](img/renders/Watch_Out.png){ align=right width=140 }
+
 3 or 4 (depending on Granddaddy Longlegs' level) red warning circles appear on the field, they will always be located near the corners of the field, and the Watch Outs have a radius of about 3 flowers. After a while, he will deploy pocket watches on the red circles, whose hands sweep round; the speed of the rotations gradually increases as Granddaddy Longlegs levels up. As Granddaddy Longlegs reaches higher levels, he will initiate this attack more than once, stacking more than a single hand in a single spot at once. The deployed watches disappear after a while.
 
 ### Hiding
@@ -68,6 +72,8 @@ If the player had completed Granddaddy Longlegs' beesmas quest past 2020, there 
 After his attack sequence is finished, he will stand still and hide in the field. He becomes 2 dimensional and can be seen by shadows in the flowers: 51 dark flowers in the shape of a spider. He and his Secondhands can't hurt a player until they have climbed out of the ground. Granddaddy Longlegs cannot be targetable in this phase; to get him out of the 2d form, players must collect pollen in the affected flowers on his 2d forms. The requirement increases by his level. After putting it down to 0, he will become 3d again and stand still before restarting his attack sequence. Wake-Up Call will activate after this ability is executed.
 
 ### Wake-Up Call
+
+![Wake-Up Call](img/renders/Wake_Up_Call.png){ align=right width=140 }
 
 
 
@@ -79,6 +85,8 @@ You've been trapped in twigs! Collect pollen to remove them.
 Note that the Wake-Up Call icon is the same as the [Swiftness+](ability-tokens.md#swiftness) icon.
 
 ### Grandfather Clock
+
+![Grandfather Clock](img/renders/Grandfather_Clock.png){ align=right width=140 }
 
 When Granddaddy Longlegs reaches level 6 and above, Granddaddy Longlegs will build a Grandfather Clock based on a nearby field. When the clock is active, Granddaddy Longlegs receives 25% defense, decreasing the damage he receives by the same amount. Granddaddy Longlegs can stack them up to 3 times (75% defense) and will not use this attack when there are 3 consecutive clocks active. To destroy the clock, the player/s must collect pollen in the field of the Grandfather Clock. Upon destroying a clock, the clock will drop rewards.
 

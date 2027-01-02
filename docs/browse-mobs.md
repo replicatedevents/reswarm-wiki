@@ -74,8 +74,8 @@ Big mobs with long respawn timers, in zone order.
 ## Beat the Clock
 
 <div class="wiki-cards">
-<a class="wiki-card" href="granddaddy-longlegs.html"><img src="img/mobs/Stick_Bug.png" alt="" loading="lazy"><span>Granddaddy Longlegs</span></a>
-<a class="wiki-card" href="secondhand.html"><img src="img/mobs/Stick_Nymph.png" alt="" loading="lazy"><span>Secondhand</span></a>
+<a class="wiki-card" href="granddaddy-longlegs.html"><img src="img/mobs/Granddaddy_Longlegs.png" alt="" loading="lazy"><span>Granddaddy Longlegs</span></a>
+<a class="wiki-card" href="secondhand.html"><img src="img/mobs/Secondhand.png" alt="" loading="lazy"><span>Secondhand</span></a>
 </div>
 
 ## Event and party mobs
@@ -89,7 +89,7 @@ Big mobs with long respawn timers, in zone order.
 <a class="wiki-card" href="wild-gale-bee.html"><img src="img/mobs/Wild_Windy_Bee.png" alt="" loading="lazy"><span>Wild Gale Bee</span></a>
 <a class="wiki-card" href="chicks.html"><img src="img/mobs/Chick.png" alt="" loading="lazy"><span>Chicks</span></a>
 <a class="wiki-card" href="snowbear.html"><img src="img/mobs/Snowbear.png" alt="" loading="lazy"><span>Snowbear</span></a>
-<a class="wiki-card" href="festive-secondhand.html"><img src="img/mobs/Festive_Nymph.png" alt="" loading="lazy"><span>Festive Secondhand</span></a>
+<a class="wiki-card" href="festive-secondhand.html"><img src="img/mobs/Festive_Secondhand.png" alt="" loading="lazy"><span>Festive Secondhand</span></a>
 </div>
 
 ## Field critters

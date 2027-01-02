@@ -7,7 +7,7 @@ tags: ["Mobs", "Beat the Clock"]
 
 *Formerly known as the Stick Nymph.*
 
-![Secondhand](img/mobs/Stick_Nymph.png){ align=right width=180 }
+![Secondhand](img/mobs/Secondhand.png){ align=right width=180 }
 
 
 
