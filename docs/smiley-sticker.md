@@ -487,7 +487,7 @@ The **Smiley Sticker** is a [level](bond.md) 7 [Beequip](beequip.md). It has an 
 
 * As a very rare drop from [Toadstool Trunk](toadstool-trunk.md) and [Petal Pedestal](petal-pedestal.md).
 * Can be purchased from [Madame Velvet's Beequip shop.](madame-velvet-s-shop.md)
-* As a reward from the [Beat the Clock](beat-the-clock.md).
+* As a reward from [Beat the Clock](beat-the-clock.md).
 
 <table class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; border-radius: 20px; -moz-border-radius: 20px; -webkit-border-radius: 20px; -khtml-border-radius: 20px; -icab-border-radius: 20px; -o-border-radius: 20px;">
 <tbody><tr>

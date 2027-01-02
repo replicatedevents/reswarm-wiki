@@ -231,7 +231,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 </td>
 <td>NPC must have been given a <img alt="Translator" height="35" src="img/Translator.png" width="35"/><a href="translator.html"><span class="color-template color-template-translator color-template-background-clip">Translator</span></a>.
 </td>
-<td><span typeof="mw:Error mw:File"></span> Partridge In A Stick Bug Ornament:
+<td><span typeof="mw:Error mw:File"></span> Partridge In A Longlegs Ornament:
 <ul><li>+25% Convert Rate</li>
 <li>+25% <a href="cactus-field.html">Cactus Field</a> Capacity</li>
 <li>+25% <a href="pepper-patch.html">Pepper Patch</a> Capacity</li>
@@ -394,7 +394,7 @@ Summons a Level 8 <a href="wild-gale-bee.html">Wild Gale Bee</a> in the Dandelio
 </td>
 <td>You beekeepers are funny with your seasonal traditions.
 <p><i>-Present Given-</i>
-</p><p>They keep me entertained for sure. Now, let's see what you've lugged up onto this mushroom. ...(krumple krumple)... Oh wow, a xylophone! Those signature playful percussive notes hit you right in the funny bone. I'll make some really funky music with this. Thank you flesh-bug! Now take this: it's a [Partridge In A Stick Bug Ornament]. With that on the tree, you'll receive the following buffs: +25% Convert Rate... +25% Capacity on the Cactus Field and Pepper Patch... And +5% Blessed Bee Pollen. Hope you find it useful. But first, let's dance.
+</p><p>They keep me entertained for sure. Now, let's see what you've lugged up onto this mushroom. ...(krumple krumple)... Oh wow, a xylophone! Those signature playful percussive notes hit you right in the funny bone. I'll make some really funky music with this. Thank you flesh-bug! Now take this: it's a [Partridge In A Longlegs Ornament]. With that on the tree, you'll receive the following buffs: +25% Convert Rate... +25% Capacity on the Cactus Field and Pepper Patch... And +5% Blessed Bee Pollen. Hope you find it useful. But first, let's dance.
 </p>
 </td></tr>
 <tr>

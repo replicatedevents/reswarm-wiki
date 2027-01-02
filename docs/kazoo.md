@@ -482,7 +482,7 @@ The **Kazoo** is a [level](bond.md) 9 [Beequip](beequip.md). It has an equip lim
 ## Ways to obtain
 
 * Can be a product available for purchase in [Madame Velvet's Shop](madame-velvet-s-shop.md).
-* As a possible reward from the [Beat the Clock](beat-the-clock.md).
+* As a possible reward from [Beat the Clock](beat-the-clock.md).
 * As a very rare drop from the [Petal Pedestal](petal-pedestal.md).
 
 ## Trivia

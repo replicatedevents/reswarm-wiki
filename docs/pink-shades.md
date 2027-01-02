@@ -497,7 +497,7 @@ tags: ["Inventory", "Items", "Beequips"]
 ## Ways to obtain
 
 * As an exceptionally rare reward from the [M0U23 Challenge](m0u23-challenge.md).
-* As an exceptionally rare reward from the [Beat the Clock](beat-the-clock.md).
+* As an exceptionally rare reward from [Beat the Clock](beat-the-clock.md).
 * As an exceptionally rare drop from [Toadstool Trunk](toadstool-trunk.md) (1 in 100,000 at full growth).
 * As an exceptionally rare drop from [The Planter O' Time](the-planter-o-time.md).
 * As a reward for reaching Rebirth 13.

@@ -24,7 +24,7 @@ A **Wonder Bean** is an inventory item that was added in the 2018-11-25 update. 
 
 * Purchasing for 20 [Tickets](ticket.md) each in the [Wonder Bean Shop](wonder-bean-shop.md) on the right side of [Stump Field](stump-field.md).
 * Purchasing for 30 Robux for 1 Magic bean or 200 Robux for 10 Magic beans in the [Robux Shop](robux-shop.md).
-* As a reward from the [Beat the Clock](beat-the-clock.md).
+* As a reward from [Beat the Clock](beat-the-clock.md).
 * As a reward from donating to the [Wind Shrine](wind-shrine.md).
 * As a reward from [Memory Match](memory-match.md) games.
 * As a stack reward for adding certain [Stickers](sticker.md) to the [Sticker Stack](sticker-stack.md):

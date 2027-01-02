@@ -86,7 +86,7 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
 * Royal Serum can be claimed using the dispenser in the [Star Hall](star-hall.md) every 22 hours. The number of Royal Serum the player obtain depends on the number of [Blessed bees](blessed-bee.md) in their [hive](hive.md).
 * Finishing the [Ant Challenge](ant-challenge.md) gives at least 2 Royal Serum with the quantity increasing as the score increases by 50 points.
 * From the [sparkles](sparkles.md) made by the faces that can appear on certain objects or by [fireflies](fireflies.md).
-* Finishing the [Beat the Clock](beat-the-clock.md) or drops from [Secondhands](secondhand.md) during the challenge.
+* Finishing [Beat the Clock](beat-the-clock.md) or drops from [Secondhands](secondhand.md) during the challenge.
 * Royal Serum can also naturally spawn in [fields](fields.md), but the probability is extremely low.
 * Growing a [sprout](sprout.md) may drop Royal Serum tokens depending on the type of sprout.
 * The [Royal Serum Shop](royal-serum-shop.md) near the [Red HQ](red-hq.md), where players can buy a Royal Serum for 250,000 [honey](honey.md) initially, with the price increasing by 10,000 honey with each purchase until capping at 1,000,000 honey.
@@ -160,7 +160,7 @@ Blessed Serum turns a bee into a random blessed bee, with the same rarity chance
 * Obtained from certain [Robux packs](robux-shop.md).
 * A guaranteed drop from [Mossback Turtle](mossback-turtle.md), [Coconut Crab](coconut-crab.md) and when capturing [Commando Chick](commando-chick.md) for the 15th time.
 * A chance of being a drop from a [Spider](spider.md), [Werewolf](werewolf.md), [Mondo Chick](mondo-chick.md), [Tunnel Bear](tunnel-bear.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [Wild Gale Bee](wild-gale-bee.md) and [King Beetle](king-beetle.md).
-* If a player's score is 10M+ in the [Beat the Clock](beat-the-clock.md), they are guaranteed at least 1 Blessed Serum. The higher their score, the more Blessed Serum they can get, and also Blessed Serum drops from Granddaddy Longlegs when he is defeated.
+* If a player's score is 10M+ in [Beat the Clock](beat-the-clock.md), they are guaranteed at least 1 Blessed Serum. The higher their score, the more Blessed Serum they can get, and also Blessed Serum drops from Granddaddy Longlegs when he is defeated.
 * There is an exceptionally rare chance to get a Blessed Serum from the [Clover Field](clover-field.md) or from [leaves](leaves.md) in the Clover Field.
 * There is a chance to get a Blessed Serum from a [Jolly Gifts](ability-tokens.md#jolly-gifts) (only if the [Jolly Bee](jolly-bee.md) is blessed).
 * There is a chance to get a Blessed Serum from nudging [fireflies](fireflies.md).

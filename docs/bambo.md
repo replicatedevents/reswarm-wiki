@@ -472,7 +472,7 @@ You need to complete [Professor Buck](professor-buck.md)'s "Repairing The White 
 <td>
 <ul><li>Reach 500,000,000 Total Red Pollen Collected.</li>
 <li>Earn a Diamond Amulet in the <a href="ant-challenge.html">Ant Challenge</a>.</li>
-<li>Earn a Bronze Amulet in the <a href="beat-the-clock.html">Beat the Clock</a>.</li>
+<li>Earn a Bronze Amulet in <a href="beat-the-clock.html">Beat the Clock</a>.</li>
 <li>Get Blown Away by <a href="wild-gale-bee.html">Gale Bee</a> 50 times.</li>
 <li>Defeat 1 <a href="king-beetle.html">King Beetle</a>.</li></ul>
 </td>
@@ -793,7 +793,7 @@ Bambo gives plenty of information in his quest dialogues. Most of the informatio
 <tr>
 <td>Ready For The Red Chip?
 </td>
-<td>Hold on a second, what's that you've got? Is that a [White Chip]!? Hmm, so I was right... Yesterday while I was putting some Scorpions in their place [sic] I found a [Red Chip] just like yours in the Rose Field. These must be the key to activating that M0U23. But I don't trust that thing, not one bit... My panda-senses are telling me it'll be our TOUGHEST foe yet. Before we power it on, I'll need to TEST your MIGHT. Can you bonk over 100 ants in 5 minutes? Can you whoop the Granddaddy Longlegs for over 1,000,000 points?? Are you hard enough to survive getting flung by the Gale Bee??? If not, you aren't ready for this [Red Chip].
+<td>Hold on a second, what's that you've got? Is that a [White Chip]!? Hmm, so I was right... Yesterday while I was putting some Scorpions in their place [sic] I found a [Red Chip] just like yours in the Rose Field. These must be the key to activating that M0U23. But I don't trust that thing, not one bit... My panda-senses are telling me it'll be our TOUGHEST foe yet. Before we power it on, I'll need to TEST your MIGHT. Can you bonk over 100 ants in 5 minutes? Can you whoop Granddaddy Longlegs for over 1,000,000 points?? Are you hard enough to survive getting flung by the Gale Bee??? If not, you aren't ready for this [Red Chip].
 <p><i>-During-</i>
 </p><p>N/A
 </p><p><i>-Completion-</i>

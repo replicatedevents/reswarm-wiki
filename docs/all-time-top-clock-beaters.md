@@ -10,7 +10,7 @@ tags: ["Locations", "Leaderboards", "Beat the Clock", "Starter Zone"]
 ![All-Time Top Clock Beaters](img/All-Time_Top_Stick_Bug_Fighters.png){ align=right width=150 }
 
 The **Global Top Clock Beaters** is one of the 64 [leaderboards](leaderboards.md) in the game. It can display 10 leaderboard positions at a time
-If the player stands on the white pad in front of the leaderboard, "Your highscore: "..ScoreVariable.."" "ScoreVariable" being the score obtained from the [Beat the Clock](beat-the-clock.md) This allows for players to view their current Highscore for Beat the Clock. This leaderboard tracks the top 100 scores from fighting [Granddaddy Longlegs](granddaddy-longlegs.md) in Beat the Clock. The player can scroll down the leaderboard to see more players, all the way to the 100th place.
+If the player stands on the white pad in front of the leaderboard, "Your Highscore: {Score}" will appear, {Score} being the score obtained from [Beat the Clock](beat-the-clock.md) This allows for players to view their current Highscore for Beat the Clock. This leaderboard tracks the top 100 scores from fighting [Granddaddy Longlegs](granddaddy-longlegs.md) in Beat the Clock. The player can scroll down the leaderboard to see more players, all the way to the 100th place.
 
 The Top Clock Beaters leaderboard was reset at one point due to glitches with the fight. The glitches were fixed on 2019-09-27.
 

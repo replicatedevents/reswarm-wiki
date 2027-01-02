@@ -7,7 +7,7 @@ tags: ["Amulet", "Beat the Clock", "Accessories"]
 
 *Formerly known as the Stick Bug Amulet.*
 
-The **Longlegs Amulet** is an [amulet](amulet.md) that can be obtained from the [Beat the Clock](beat-the-clock.md). In order to obtain these amulets, the player will need to get [Granddaddy Longlegs](granddaddy-longlegs.md) to a certain level as well as reach a certain score during Beat the Clock.
+The **Longlegs Amulet** is an [amulet](amulet.md) that can be obtained from [Beat the Clock](beat-the-clock.md). In order to obtain these amulets, the player will need to get [Granddaddy Longlegs](granddaddy-longlegs.md) to a certain level as well as reach a certain score during Beat the Clock.
 
 The amulets grant buffs to the owner and always increase [capacity](capacity.md), [convert rate](system-page.md#convert-rate) and [Tool Pollen](system-page.md#tool-pollen) as they go up a tier. Higher tier amulets grant more and better buffs.
 

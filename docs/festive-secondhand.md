@@ -13,7 +13,7 @@ tags: ["Mobs", "Beesmas", "Beat the Clock"]
 
 
 
-The **Festive Secondhand** is a variant of [Secondhand](secondhand.md) that can be summoned by [Granddaddy Longlegs](granddaddy-longlegs.md) during the [Beat the Clock](beat-the-clock.md). Festive Secondhands are only available after finishing Granddaddy Longlegs' Beesmas [quest](quests.md) during Beesmas 2020 and beyond: Granddaddy's Secondhand Hats. Other players could attack and collect rewards from Festive Secondhands. (The player who started the challenge must complete Granddaddy Longlegs' quest first, otherwise no Festive Secondhands will appear.) It wears a Santa hat.
+The **Festive Secondhand** is a variant of [Secondhand](secondhand.md) that can be summoned by [Granddaddy Longlegs](granddaddy-longlegs.md) during [Beat the Clock](beat-the-clock.md). Festive Secondhands are only available after finishing Granddaddy Longlegs' Beesmas [quest](quests.md) during Beesmas 2020 and beyond: Granddaddy's Secondhand Hats. Other players could attack and collect rewards from Festive Secondhands. (The player who started the challenge must complete Granddaddy Longlegs' quest first, otherwise no Festive Secondhands will appear.) It wears a Santa hat.
 
 Festive Secondhands followed the player closest to them and deal damage if they have touched a player, like their regular counterparts. Despite their low stats, Festive Secondhands, along with the Secondhands, would usually be summoned in large groups, often outnumbering players.
 

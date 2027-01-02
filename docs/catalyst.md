@@ -23,7 +23,7 @@ COOLDOWN
   * 50 [Pineapples](pineapple.md)
   * 10 [Royal Serums](royal-serum.md)
 * As a potential match from all [Memory Matches](memory-match.md).
-* The [Beat the Clock](beat-the-clock.md) includes other sources of **Catalyst** on top of rewarding **Catalyst** upon completion:
+* [Beat the Clock](beat-the-clock.md) includes other sources of **Catalyst** on top of rewarding **Catalyst** upon completion:
   * Granddaddy Longlegs can drop **Catalyst**.
   * [Grandfather Clocks](beat-the-clock.md#grandfather-clock) can drop **Catalyst**.
 * Redeeming certain valid [Codes](codes.md).

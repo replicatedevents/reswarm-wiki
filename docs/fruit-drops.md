@@ -31,7 +31,7 @@ Placing **fruit drops** in a hotbar slot triggers an ON/OFF switch to appear ben
 * As a reward for completing certain [Honey Bear](honey-bear.md) and [Ted](ted.md) [quests](quests.md).
 * Receiving [Professor Buck](professor-buck.md)'s "Chemical Analysis" quest gives the player 10 **Fruit Drops**.
 * As a [Cub Buddy](cub-buddy.md#skins) gift in increments of 1 or 5.
-* As a possible reward for participating in the [Beat the Clock](beat-the-clock.md). The number of **Fruit Drops** rewarded increases with score.
+* As a possible reward for participating in [Beat the Clock](beat-the-clock.md). The number of **Fruit Drops** rewarded increases with score.
 * Collecting tokens from the [Supreme Star Amulet](star-amulet.md) passive, "Jelly Star".
 * There is a token worth 5 **Fruit Drops** in a block near the Ant Gate, it is most likely the gumdrop token left behind from the Jelly Invasion event in 2018.
 * Redeeming certain valid [codes](codes.md):

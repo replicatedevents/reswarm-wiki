@@ -15,7 +15,7 @@ tags: ["Mobs", "Beat the Clock"]
 
 *Not to be confused with [Festive Secondhands](festive-secondhand.md), a version of this mob that only appears in Beesmas.*
 
-The **Secondhand** is a [mob](mobs.md) that is summoned by [Granddaddy Longlegs](granddaddy-longlegs.md) during the [Beat the Clock](beat-the-clock.md).
+The **Secondhand** is a [mob](mobs.md) that is summoned by [Granddaddy Longlegs](granddaddy-longlegs.md) during [Beat the Clock](beat-the-clock.md).
 
 Secondhands will follow the player closest to them and will deal damage if they touch a player. Despite their low stats, Secondhands are almost always in large groups, often overpowering weaker players.
 

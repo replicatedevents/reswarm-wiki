@@ -14,7 +14,7 @@ The **Beat the Clock** is a boss fight feature that lasts 10 minutes. It is prim
 
 
 When the challenge starts, a message in the chat appears, saying:  
-⚠️ {Username} has started Beat the Clock! ⚠️  
+{Username} has started Beat the Clock!  
 Then, Granddaddy Longlegs spawns in the [Sunflower Field](sunflower-field.md). If Chicken summons Granddaddy Longlegs, it would say:  
 
 ⚠️ Chicken has started Beat the Clock! ⚠️  
@@ -22,7 +22,7 @@ During the challenge, Granddaddy Longlegs moves around to different fields and f
 
 Granddaddy Longlegs will only appear in the [Sunflower Field](sunflower-field.md), [Clover Field](clover-field.md), [Strawberry Field](strawberry-field.md), [Bamboo Field](bamboo-field.md), [Pineapple Patch](pineapple-patch.md), [Cactus Field](cactus-field.md), [Pumpkin Patch](pumpkin-patch.md) or [Mountain Top Field](mountain-top-field.md). Granddaddy Longlegs always starts in the Sunflower Field. When Granddaddy Longlegs moves to a different field, a message in the chat will appear, saying:  
 
-⚠️ Granddaddy Longlegs' headed to the {Field Name}! ⚠️
+Granddaddy Longlegs is headed to the {Field Name}!
 
 ## Attacks
 
@@ -79,9 +79,6 @@ After his attack sequence is finished, he will stand still and hide in the field
 
 Upon hiding, Granddaddy Longlegs leveling up, or during a level 12+ Granddaddy Longlegs. Granddaddy Longlegs stands still for a short time and uses the point emote, after that. Players who contributed to attacking Granddaddy Longlegs during the current level will become targeted by this attack and get a Wake-Up Call, an alarm clock that sits on top of their head. The Wake-Up Call decreases the players' movespeed and jump power by 25% and damages the player by 3 per second.
 
-When a player gets a Wake-Up Call, they will receive a message in the chat, saying:  
-
-You've been trapped in twigs! Collect pollen to remove them.
 Note that the Wake-Up Call icon is the same as the [Swiftness+](ability-tokens.md#swiftness) icon.
 
 ### Grandfather Clock

@@ -187,7 +187,7 @@ This is a 32x23 field made up of 736 [flowers](flowers.md). The flowers are red 
 
 * There is a small [parkour course](obstacle-courses.md#mushroom-field-obby) in the Mushroom Field that can be done to obtain a royal serum.
 * The [Triple Bubble Blower](triple-bubble-blower.md) model on top of the [Blue HQ](blue-hq.md) can occasionally grow a face and blow [sparkles](sparkles.md) onto this field, along with the [Blue Flower](blue-flower-field.md), [Clover](clover-field.md), and [Dandelion Field](dandelion-field.md).
-* [Granddaddy Longlegs](granddaddy-longlegs.md) is found on the tallest mushroom, along with the Top Clock Beaters leaderboard. This is where the player can start the [Beat the Clock](beat-the-clock.md) if they have given Granddaddy Longlegs a [translator](translator.md).
+* [Granddaddy Longlegs](granddaddy-longlegs.md) is found on the tallest mushroom, along with the Top Clock Beaters leaderboard. This is where the player can start [Beat the Clock](beat-the-clock.md) if they have given Granddaddy Longlegs a [translator](translator.md).
 * After the 2018-11-25 update was released, Granddaddy Longlegs would sometimes fall off the tallest mushroom and land in or near the [Dandelion Field](dandelion-field.md). This was a visual glitch and didn't affect gameplay. This glitch was patched a few days after the update.
 * This is one of the two fields in the Starter Zone with a Ladybug in it, the other being the Clover Field.
 * The [Yellow Walking Wiggly Person sticker](sticker.md) cannot spawn in this field.

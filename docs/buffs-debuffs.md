@@ -7,7 +7,7 @@ tags: ["Mechanics"]
 
 ![Buffs & Debuffs](img/Buffs_&_Debuffs.png){ align=right width=150 }
 
-**Buffs and Debuffs** are one of the core gameplay [mechanics](mechanics.md). The player can obtain them from [amulets](amulet.md), [quest givers](quest-givers.md), [items](items.md), [ability tokens](ability-tokens.md), [codes](codes.md), and different dispensers. Some buffs and debuffs are exclusive to one source, such as the Wake-Up Call can only be obtained from the [Beat the Clock](beat-the-clock.md), while others can be obtained in different ways, such as [blue blooms](ability-tokens.md#boost) can be obtained from the [Blueberry Dispenser](blueberry-dispenser.md), [bees](bees.md), and [flowers](flowers.md).
+**Buffs and Debuffs** are one of the core gameplay [mechanics](mechanics.md). The player can obtain them from [amulets](amulet.md), [quest givers](quest-givers.md), [items](items.md), [ability tokens](ability-tokens.md), [codes](codes.md), and different dispensers. Some buffs and debuffs are exclusive to one source, such as the Wake-Up Call can only be obtained from [Beat the Clock](beat-the-clock.md), while others can be obtained in different ways, such as [blue blooms](ability-tokens.md#boost) can be obtained from the [Blueberry Dispenser](blueberry-dispenser.md), [bees](bees.md), and [flowers](flowers.md).
 
 All status effects can be found in the top margin of the screen, above the main menu. The effects are sorted from left to right, with newer effects appearing on the right. Hovering over the icon for a buff/debuff will give information on the stack amount, effect, and duration (if possible). On certain devices, icons for accessories can also be found here instead of next to the hotbar.
 
@@ -1536,7 +1536,7 @@ Buffs that aren't obtained from any other way on this page.
 </td>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>When <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> traps the player with twigs.
+<td>When <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> puts a Wake-Up Call on the player's head.
 </td>
 <td>x0.75 Player Movespeed and Jump Power, 3 damage over time, until the affected player is dead
 </td>

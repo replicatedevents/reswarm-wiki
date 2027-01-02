@@ -33,7 +33,7 @@ It is commonly recommended to give your translator to either [Blessed Crimson Ca
 
 Your second translator should go to the other bee that you *didn't* choose. For example, if you gave your first translator to Blessed Crimson Captain Bee, you would be recommended to give it to Blessed Cobalt Captain Bee. This is so you can get started on the other quests for more rewards.
 
-As mentioned above, your last translator should go to Granddaddy Longlegs. Granddaddy Longlegs should be last, because it isn't as rewarding as the two bees. The [Beat the Clock](beat-the-clock.md) periodically starts because of Chicken, and other players can summon it as well if they gave a translator to Granddaddy Longlegs, so giving the translator to Granddaddy Longlegs will not make a big difference in terms of gameplay.
+As mentioned above, your last translator should go to Granddaddy Longlegs. Granddaddy Longlegs should be last, because it isn't as rewarding as the two bees. [Beat the Clock](beat-the-clock.md) periodically starts because of Chicken, and other players can summon it as well if they gave a translator to Granddaddy Longlegs, so giving the translator to Granddaddy Longlegs will not make a big difference in terms of gameplay.
 
 ### How do I start Beat the Clock?
 

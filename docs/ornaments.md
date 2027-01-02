@@ -202,7 +202,7 @@ There were also 3 unobtainable presents, meaning that aside the aforementioned o
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Partridge In A Granddaddy Longlegs
+<td>Partridge In A Longlegs
 </td>
 <td><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a>
 </td>

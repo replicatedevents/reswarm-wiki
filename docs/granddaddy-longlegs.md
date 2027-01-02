@@ -24,7 +24,7 @@ tags: ["Mobs", "Bosses", "Multiplayer Bosses", "NPC", "Quest Giver", "Beat the C
 
 *This page is for the Granddaddy Longlegs NPC. For attack behaviour and the actual challenge, please see [Beat the Clock](beat-the-clock.md)*
 
-**Granddaddy Longlegs** is a big black daddy long legs with a top hat and monocle. He is an NPC found on the tallest mushroom in the [Mushroom Field](mushroom-field.md), next to the Top Clock Beaters Leaderboard. It is accessible by using the [Red Cannon](red-cannon.md)/[Yellow Cannon](yellow-cannon.md)/[Blue Cannon](blue-cannon.md) with the [Leaf Parachute](leaf-parachute.md)/[Hang Glider](hang-glider.md), or using the [Grand Explorer's Striders](grand-explorer-s-striders.md) and jumping from the second mushroom to the one with the [Royal Serum](royal-serum.md). Players will need a [Translator](translator.md) to talk to Granddaddy Longlegs, where they can then ask it to start the [Beat the Clock](beat-the-clock.md). Granddaddy Longlegs then appears as a boss mob and always spawns in the [Sunflower Field](sunflower-field.md) first. Upon defeat, it flees to a random [Field](fields.md) from this list:
+**Granddaddy Longlegs** is a big black daddy long legs with a top hat and monocle. He is an NPC found on the tallest mushroom in the [Mushroom Field](mushroom-field.md), next to the Top Clock Beaters Leaderboard. It is accessible by using the [Red Cannon](red-cannon.md)/[Yellow Cannon](yellow-cannon.md)/[Blue Cannon](blue-cannon.md) with the [Leaf Parachute](leaf-parachute.md)/[Hang Glider](hang-glider.md), or using the [Grand Explorer's Striders](grand-explorer-s-striders.md) and jumping from the second mushroom to the one with the [Royal Serum](royal-serum.md). Players will need a [Translator](translator.md) to talk to Granddaddy Longlegs, where they can then ask it to start [Beat the Clock](beat-the-clock.md). Granddaddy Longlegs then appears as a boss mob and always spawns in the [Sunflower Field](sunflower-field.md) first. Upon defeat, it flees to a random [Field](fields.md) from this list:
 
 * [Sunflower Field](sunflower-field.md)
 * [Clover Field](clover-field.md)
@@ -35,7 +35,7 @@ tags: ["Mobs", "Bosses", "Multiplayer Bosses", "NPC", "Quest Giver", "Beat the C
 * [Pumpkin Patch](pumpkin-patch.md)
 * [Mountain Top Field](mountain-top-field.md)
 
-The player can start the [Beat the Clock](beat-the-clock.md) for free every 1 and a half days (1d, 12hr), by initiating it anytime for 50 [Tickets](ticket.md), or by giving Granddaddy Longlegs a [Gift Box](gift-box.md) during Beesmas.
+The player can start [Beat the Clock](beat-the-clock.md) for free every 1 and a half days (1d, 12hr), by initiating it anytime for 50 [Tickets](ticket.md), or by giving Granddaddy Longlegs a [Gift Box](gift-box.md) during Beesmas.
 
 When the challenge ends, the player will be awarded an [amulet](longlegs-amulet.md) depending on their score (*More information in the [Longlegs Amulet](longlegs-amulet.md) page*).
 
@@ -61,12 +61,12 @@ VRRZZZ. Tsk tsk.<br/>
 <tr>
 <td>Initial Talk with a Translator (first time)
 </td>
-<td>Hey there flesh-bug. I am Granddaddy Longlegs. I move, I jump, I step to my own beat! I was here before the bees and honey. Jump into my world... You think you and your bees can take on me? Think you can match my stide<i>[sic]</i>? You'll be over in your head. But I'd like to see you try. Come back if you're brave.
+<td>Hey there flesh-bug. I am Granddaddy Longlegs. I move, I jump, I step to my own beat! I was here before the bees and honey. Jump into my world... You think you and your bees can take on me? Think you can match my stide<i>[sic]</i>? You'll be in over your head. But I'd like to see you try. Come back if you're brave.
 </td></tr>
 <tr>
 <td>Initial Talk with a Translator
 </td>
-<td>Hey there flesh-bug. Feeling brave? How about you and your friends join me in my dance? Once it starts. I'll hop into the fields. Deal as much damage to me as you can to me in 10 minutes to earn rewards. The higher the score the better they will be. Ready to get down?<br/>
+<td>Hey there flesh-bug. Feeling brave? How about you and your friends join in my dance? Once it starts, I'll hop into the fields. Deal as much damage as you can to me in 10 minutes to earn rewards. The higher your score, the better they'll be. Ready to get down?<br/>
 <p><br/>
 <i>- Cancel-</i><br/>
 Cold feet? I'll wait.<br/>
@@ -74,27 +74,15 @@ Cold feet? I'll wait.<br/>
 <i>-Start the challenge [Free Entry]-</i>
 Ok then - You're on flesh-bug!!
 </p><p><i>-Pay 50 Tickets to start the challenge-</i><br/>
-Ok then - let's groove.
+Ok then. Let's groove.
 </p>
 </td></tr>
 <tr>
 <td>Giving a present (Beesmas exclusive)
 </td>
-<td>Beesmas is just another day.<br/>
-<p>Like any other day, it's a day to boogie.<br/>
-Holidays come and go.<br/>
-They blow past me like leaves in the wind until they crumble away.<br/>
-But me and my nymphs, we've been dancing forever.<br/>
-Heh heh.<br/>
-(asks if you want to give Granddaddy Longlegs a Gift Box)<br/>
-(If you give it a present:)<br/>
-You're full of surprises <i>[sic]</i>, flesh-bug.<br/>
-Let's take a look in the box.<br/>
-A reel-to-reel machine? How did you fit this in there?<br/>
-Very cool. Let me set this up.<br/>
-...<br/>
-Now let's give it a whirl.<br/>
-<i>(Beat the Clock Starts)</i>
+<td>You beekeepers are funny with your seasonal traditions.<br/>
+<p><i>-Give Present to Granddaddy Longlegs-</i><br/>
+They keep me entertained for sure. Now, let's see what you've lugged up onto this mushroom. ...(krumple krumple)... Oh wow, a xylophone! Those signature playful percussive notes hit you right in the funny bone. I'll make some really funky music with this. Thank you flesh-bug! Now take this: it's a [Partridge In A Longlegs Ornament]. With that on the tree, you'll receive the following buffs: +25% Convert Rate... +25% Capacity on the Cactus Field and Pepper Patch... And +5% Gifted Bee Pollen. Hope you find it useful. But first, let's dance.
 </p>
 </td></tr>
 <tr>
@@ -119,14 +107,13 @@ Now let's give it a whirl.<br/>
 <li>Catch 1,000 <a href="bloom.html">Petals</a> in the <a href="sunflower-field.html">Sunflower Field</a>.</li>
 <li>Collect 4,000,000,000 Pollen with Rare Bees.</li>
 <li>Collect 6,000 Tokens from Granddaddy Longlegs.</li>
-<li>Collect 5,000 Tokens from Grandfather Clocks.</li>
+<li>Collect 1,000 Tokens from Grandfather Clocks.</li>
 <li>Discard 20 <a href="beequip.html">Beequips</a>.</li>
 <li>Use 20 <a href="red-jam.html">Red Jams</a>.</li>
 <li>Defeat 100 <a href="buzzkill.html">Buzzkills</a>.</li>
 <li>Defeat 10 <a href="werewolf.html">Werewolves</a>.</li>
-<li>Defeat 4 <a href="aphid.html">Aphids</a>.</li>
-<li>Defeat 4 <a href="coconut-crab.html">Coconut Crabs</a>.</li>
-<li>Obtain 1 Walking Stick Nymph <a href="sticker.html">Sticker</a> to give to Granddaddy Longlegs.</li></ul>
+<li>Defeat 4 <a href="aphid.html">Aphids</a>, of any kind.</li>
+<li>Defeat 4 <a href="coconut-crab.html">Coconut Crabs</a>.</li></ul>
 </td>
 <td><span typeof="mw:Error mw:File"></span><span style="border-bottom:1px dotted;" title="250,000,000,000">250B</span> <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a><br/>
 <p><img alt="Ticket Voucher" height="25" src="img/Ticket_Voucher.png" width="25"/>1 <a href="sticker.html#sticker-index"><span class="color-template color-template-ticket-voucher color-template-background-clip">Ticket Voucher</span></a><br/>
@@ -135,7 +122,7 @@ Now let's give it a whirl.<br/>
 <img alt="Black Balloon" height="25" src="img/Black_Balloon.png" width="25"/>1 <a href="black-balloon.html"><span class="color-template color-template-black-balloon">Black Balloon</span></a><br/>
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>5 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>10 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
-Starts the <a href="beat-the-clock.html">Beat the Clock</a><br/>
+Starts <a href="beat-the-clock.html">Beat the Clock</a><br/>
 Allows <a href="festive-secondhand.html">Festive Secondhands</a> to spawn during Beat the Clock
 </p>
 </td></tr></tbody></table>
@@ -150,7 +137,7 @@ Allows <a href="festive-secondhand.html">Festive Secondhands</a> to spawn during
 </p><p><i>- During -</i>
 </p><p>N/A
 </p><p><i>- Completion -</i>
-</p><p>That kind of hurt. I'm not complaining. We go [sic] the hats. Now let's take all that stuff you gathered and turn them into hats somehow. Here you go little twigs - looking good. Now that the Secondhands have hats, Festive Secondhands may spawn during challenges you start with me. Festive Secondhands give improved loot, and grant a stack of "Festive Secondhand Blessing" when you defeat them. That blessing gives bonus Capacity, Instant Bee Gather Conversion, Honey Per Pollen, and Bee Attack. It stacks up to 250 times and lasts 8 hours. Should be a nice boost to your hive. Seems like the Nymphs are ready to dance.
+</p><p>That kind of hurt. I'm not complaining. We go [sic] the hats. Now let's take all that stuff you gathered and turn them into hats somehow. Here you go little ones - looking good. ... Instant Bee Gather Conversion ... Honey Per Pollen ... It stacks up to 250 times and lasts 8 hours. Should be a nice boost to your hive. Seems like the Secondhands are ready to dance.
 </p>
 </td></tr></tbody></table>
 
@@ -158,14 +145,14 @@ Allows <a href="festive-secondhand.html">Festive Secondhands</a> to spawn during
 
 ## Trivia
 
-* If the player gave Granddaddy Longlegs a [Gift Box](gift-box.md), started its Egg Hunt quest, started its 2019 Beesmas Quest, or finished any of its Beesmas quests (except for 2019), the [Beat the Clock](beat-the-clock.md) would automatically start.
+* If the player gave Granddaddy Longlegs a [Gift Box](gift-box.md), started its Egg Hunt quest, started its 2019 Beesmas Quest, or finished any of its Beesmas quests (except for 2019), [Beat the Clock](beat-the-clock.md) would automatically start.
 * Granddaddy Longlegs, [Shadow Bear](shadow-bear.md), the [Cub Buddies](cub-buddy.md), [Santa Claws](santa-claws.md) and [Mrs. Petalita](mrs-petalita.md) are the only NPCs that dance.
 * There is a glitch where Granddaddy Longlegs may fall over from its regular location on top of the tallest mushroom. If this occurs, it will either be in the [Dandelion Field](dandelion-field.md), the [Mushroom Field](mushroom-field.md), or somewhere in between.
   * Another glitch is on the [Valor Bee Gate](valor-bee-gate.md) ramp, where walking to the bottom of the ramp and on the corner of the [Bamboo Field](bamboo-field.md) will cause Granddaddy Longlegs to briefly get stuck there when it tries to follow the player.
 * In Beesmas 2019, Granddaddy Longlegs gave the most [Honey](honey.md) when given a present (33,333,333 [Honey](honey.md)), the next being [Bambo](bambo.md) at only 5,000 [Honey](honey.md).
 * If Granddaddy Longlegs moves to the [Mountain Top Field](mountain-top-field.md), it has a chance of falling and getting stuck in the [Pineapple Patch](pineapple-patch.md) or [Pumpkin Patch](pumpkin-patch.md).
 * Granddaddy Longlegs and [Wild Gale Bee](wild-gale-bee.md) are the only mobs that are impossible to defeat, as depleting all of their HP will only level them up and regain their HP.
-* Granddaddy Longlegs waves when the [Beat the Clock](beat-the-clock.md) ends.
+* Granddaddy Longlegs waves when [Beat the Clock](beat-the-clock.md) ends.
 * Granddaddy Longlegs is one of the three NPCs that requires a [Translator](translator.md) to interact with, the others being [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) and [Blessed Cobalt Captain Bee](blessed-cobalt-captain-bee.md).
 * Granddaddy Longlegs' boss fight theme became part of the popular bait-and-switch meme "[Get stickbugged lol](https://www.youtube.com/watch?v=fC7oUOUEEi4)", which spread far from the BSS Community.
   * Granddaddy Longlegs is aware of this meme, indicated by his Beesmas 2020 dialogue for receiving a [Gift Box](gift-box.md).

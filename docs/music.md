@@ -159,7 +159,7 @@ There are 15 songs principally used, all found in [Chicken's inventory.](https:/
 </td>
 <td><span class="mw-default-size" typeof="mw:Error mw:File"></span>
 </td>
-<td><b>Plays during the <a href="beat-the-clock.html">Beat the Clock</a>.</b>
+<td><b>Plays during <a href="beat-the-clock.html">Beat the Clock</a>.</b>
 </td></tr>
 <tr>
 <td>Drone
