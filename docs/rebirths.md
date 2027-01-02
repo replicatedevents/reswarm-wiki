@@ -172,7 +172,7 @@ From [Chicken](chicken.md).
 From [Mrs. Petalita](mrs-petalita.md).
 
 * Defeat 2 [Coconut Crabs](coconut-crab.md), 3 [Aphids](aphid.md), 30 [Ladybugs](ladybug.md), 10 [Spiders](spider.md) and 20 [Snowbears](snowbear.md).
-* Collect 500 [Secondhand](secondhand.md) tokens, 100 [leaf](leaves.md) tokens, 300 [Gale Bee](gale-bee.md) tokens, 1,000 [Mythic Meteor](mythic-meteor-shower.md) tokens and 10,000 [Sprout](sprout.md) tokens.
+* Collect 500 [Grandkid](grandkid.md) tokens, 100 [leaf](leaves.md) tokens, 300 [Gale Bee](gale-bee.md) tokens, 1,000 [Mythic Meteor](mythic-meteor-shower.md) tokens and 10,000 [Sprout](sprout.md) tokens.
 * Get blown away by the [Wild Gale Bee](wild-gale-bee.md) 10 times.
 * Collect pollen in the [Coconut Field](coconut-field.md), [Pepper Patch](pepper-patch.md) and [Stump Field](stump-field.md), and collect [goo](goo.md).
 * Complete a [M0U23 Challenge](m0u23-challenge.md) round.

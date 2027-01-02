@@ -212,7 +212,7 @@ If Rogue Spiked Bee is in attack mode but there is nobody in its range, it will 
   * These are the only hostile mobs that have a bee counterpart.
 * Rogue Spiked Bee is the third boss that was added to the game.
 * Rogue Spiked Bee is the first "mob" in the game to not attack by colliding, as it uses a "special ability," being its spikes.
-* It is the second mob to have varying levels, the first being [Ants](ants.md), and the third, fourth and fifth being [Granddaddy Longlegs](granddaddy-longlegs.md), Secondhands and Wild Gale Bee, respectively.
+* It is the second mob to have varying levels, the first being [Ants](ants.md), and the third, fourth and fifth being [Granddaddy Longlegs](granddaddy-longlegs.md), Grandkids and Wild Gale Bee, respectively.
 * Rogue Spiked Bee and the [Frog](frog.md) are the only mobs that are guaranteed to spawn by using an item, the [Dusk Bells](dusk-bell.md) and [Box-o-Frogs](box-o-frogs.md) respectively.
 * If the player exits the field while Rogue Spiked Bee is using its tracking attack, the base of the spike will be hovering in the air.
 * When Rogue Spiked Bee is in tracking mode, it will face where its last spike was. If more than one player is fighting it, it will instead face a random spike.
@@ -261,7 +261,7 @@ If Rogue Spiked Bee is in attack mode but there is nobody in its range, it will 
 <tr>
 <th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="secondhand.html">Secondhand</a> • <a href="festive-secondhand.html">Festive Secondhand</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

@@ -89,13 +89,13 @@ The player can increase their Honey Per Pollen from the following sources.
 <tr>
 <td><span typeof="mw:Error mw:File"></span>
 </td>
-<td>Festive Secondhand Blessing (from <a href="festive-secondhand.html">Festive Secondhand</a>)
+<td>Festive Grandkid Blessing (from <a href="festive-grandkid.html">Festive Grandkid</a>)
 </td>
 <td>+1~5%
 </td>
 <td>8 hours
 </td>
-<td><a href="festive-secondhand.html">Festive Secondhand</a> is available only during Beesmas.
+<td><a href="festive-grandkid.html">Festive Grandkid</a> is available only during Beesmas.
 </td></tr>
 <tr>
 <td><span typeof="mw:Error mw:File"></span>

@@ -282,7 +282,7 @@ It is also recommended to have another player have their bees attack a high-leve
 * Snowbear is the first and only mob able to freeze a player.
 * Snowbear and [Tunnel Bear](tunnel-bear.md) are the only hostile mobs that are bears.
 * This is the fourth mob to not drop [Honey Tokens,](ability-tokens.md#honey-stash) with the first three being the [Coconut Crab](coconut-crab.md), [ants](ants.md) and the [cave crawlers](cave-crawler.md).
-* This, the [Naughty List](naughty-list.md) (plus the quest related with it), [Festive Secondhands](festive-secondhand.md), and [Snowflakes](snowflake.md) were the only Beesmas 2020 content that was extended.
+* This, the [Naughty List](naughty-list.md) (plus the quest related with it), [Festive Grandkids](festive-grandkid.md), and [Snowflakes](snowflake.md) were the only Beesmas 2020 content that was extended.
 * Although a majority of the game refers to this mob as **Snowbear**, the message the player gets when they fail to defeat Snowbear says "**Snow Bear**".
 * This, [Tunnel Bear](tunnel-bear.md) and [Shadow Bear](shadow-bear.md) are the only faceless bears.
 * There was a glitch which causes the Snowbear to go idle, and it does not move around or attack the player. The cause of this glitch is unknown.

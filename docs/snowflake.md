@@ -63,7 +63,7 @@ Along with [Gingerbread Cubs](gingerbread-cub.md), it could also be used to buy 
   * [Spider](spider.md)
   * [Aphid](aphid.md) (Armored and Diamond Exclusive)
   * [Wild Gale Bee](wild-gale-bee.md)
-  * [Festive Secondhand](festive-secondhand.md)
+  * [Festive Grandkid](festive-grandkid.md)
   * [Mondo Chick](mondo-chick.md)
 * Purchasing the [Stocking-Stuffer Stuff](robux-shop.md) for 400 Robux, granting 500 snowflakes along with other items
 * Purchasing the [Seasonal Slumber Special](robux-shop.md) for 1700 Robux, granting 1000 snowflakes along with other items

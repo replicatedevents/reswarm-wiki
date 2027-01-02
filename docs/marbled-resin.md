@@ -60,7 +60,7 @@ Sometimes, the stats won't show any changes when you use a marbled resin. Most o
 ### Quests
 
 * [Blessed Crimson Captain Bee](blessed-crimson-captain-bee.md) rewards 5 **Marbled Resins** and other items upon completing ["Crimson Captain Bee's Honeyday Candles"](blessed-crimson-captain-bee.md#2025).
-* [Granddaddy Longlegs](granddaddy-longlegs.md) rewards 5 **Marbled Resins** and other items upon completing ["Granddaddy's Secondhand Hats"](granddaddy-longlegs.md#2025).
+* [Granddaddy Longlegs](granddaddy-longlegs.md) rewards 5 **Marbled Resins** and other items upon completing ["Hats for the Grandkids"](granddaddy-longlegs.md#2025).
 * [Madame Velvet](madame-velvet.md) gives **Marbled Resins** upon completion of the following quests:
   * Madame Velvet's "Means of Mutation" (#5) rewards 1 marbled resin and other items.
   * Madame Velvet's "The Long Haul" (#10) rewards 1 marbled resin and other items.

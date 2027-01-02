@@ -86,7 +86,7 @@ Royal Serum does **NOT** necessarily turn a bee into a better rarity. For exampl
 * Royal Serum can be claimed using the dispenser in the [Star Hall](star-hall.md) every 22 hours. The number of Royal Serum the player obtain depends on the number of [Blessed bees](blessed-bee.md) in their [hive](hive.md).
 * Finishing the [Ant Challenge](ant-challenge.md) gives at least 2 Royal Serum with the quantity increasing as the score increases by 50 points.
 * From the [sparkles](sparkles.md) made by the faces that can appear on certain objects or by [fireflies](fireflies.md).
-* Finishing [Beat the Clock](beat-the-clock.md) or drops from [Secondhands](secondhand.md) during the challenge.
+* Finishing [Beat the Clock](beat-the-clock.md) or drops from [Grandkids](grandkid.md) during the challenge.
 * Royal Serum can also naturally spawn in [fields](fields.md), but the probability is extremely low.
 * Growing a [sprout](sprout.md) may drop Royal Serum tokens depending on the type of sprout.
 * The [Royal Serum Shop](royal-serum-shop.md) near the [Red HQ](red-hq.md), where players can buy a Royal Serum for 250,000 [honey](honey.md) initially, with the price increasing by 10,000 honey with each purchase until capping at 1,000,000 honey.
@@ -577,7 +577,7 @@ Total required for all single-purchase items: 35 Blessed Serums
 * The rarest possible bee obtained from Royal Serum is a specific mythic bee that is blessed and has the mutation bee ability rate with a chance of 1/104T.
 * The description of Royal Serum does not actually say that you can get a Mythic bee.
 * Blessed Serum token behind [Blue Maze](mazes.md#blue-maze) used to give 3 Blessed Serums, instead of 1.
-* An effective method of obtaining large amounts of Blessed Serum is fighting [Granddaddy Longlegs](granddaddy-longlegs.md) with its Beesmas quests completed, as the player can obtain a few blessed serums when the challenge ends and some from Festive Secondhands or [Granddaddy Longlegs](granddaddy-longlegs.md) himself.
+* An effective method of obtaining large amounts of Blessed Serum is fighting [Granddaddy Longlegs](granddaddy-longlegs.md) with its Beesmas quests completed, as the player can obtain a few blessed serums when the challenge ends and some from Festive Grandkids or [Granddaddy Longlegs](granddaddy-longlegs.md) himself.
 
 * Blessed Serum’s raw ingredients cost:
   * 1125 [Strawberries](strawberry.md)

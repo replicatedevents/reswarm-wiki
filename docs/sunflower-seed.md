@@ -32,7 +32,7 @@ A **Sunflower Seed** is a type of [sweet](sweets.md) that can be fed to a [Bee](
   * [Werewolf](werewolf.md)
   * [Spider](spider.md)
   * [Granddaddy Longlegs](granddaddy-longlegs.md)
-  * [Secondhand](secondhand.md)
+  * [Grandkid](grandkid.md)
   * [Wild Gale Bee](wild-gale-bee.md)
   * [King Beetle](king-beetle.md)
   * [Commando Chick](commando-chick.md)

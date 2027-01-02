@@ -1283,7 +1283,7 @@ They can be placed on your hive or added to the Sticker Stack.
 <td>3 Stingers
 </td>
 <td><div style="max-height:100px;overflow-y:auto">
-<ul><li>Dropped by Secondhands (Extremely Rare)</li></ul>
+<ul><li>Dropped by Grandkids (Extremely Rare)</li></ul>
 </div></td></tr>
 <tr>
 <td><img alt="Forward Facing Spider" src="img/Forward_Facing_Spider.png" width="70"/>

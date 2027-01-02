@@ -293,7 +293,7 @@ Loses health over time. (333 per second.)
 </p>
 </td>
 <td>Two physical attacks. (Crunch Time, Wake-Up Call.)<br/>
-<p>Two summoning attacks. (Secondhands, Watch Outs.)<br/>
+<p>Two summoning attacks. (Grandkids, Watch Outs.)<br/>
 Two defensive moves. (Flower Hiding, Grandfather Clock Building.)<br/>
 Level and health scales.
 </p>
@@ -395,7 +395,7 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </p>
 </td></tr>
 <tr>
-<td><a href="festive-secondhand.html">Festive Secondhand</a>
+<td><a href="festive-grandkid.html">Festive Grandkid</a>
 </td>
 <td><a href="sunflower-field.html">Sunflower Field</a><br/>
 <p><a href="clover-field.html">Clover Field</a><br/>
@@ -411,10 +411,10 @@ Mobs that doesn't fit in any of the above categories are placed here instead.
 </td>
 <td>No
 </td>
-<td>A special variant of the Secondhand summoned by <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a><br/>
-<p>Festive Secondhands are only available after finishing Granddaddy Longlegs' Beesmas <a href="quests.html">Quests</a>.<br/>
+<td>A special variant of the Grandkid summoned by <a href="granddaddy-longlegs.html">Granddaddy Longlegs</a><br/>
+<p>Festive Grandkids are only available after finishing Granddaddy Longlegs' Beesmas <a href="quests.html">Quests</a>.<br/>
 The player who started the challenge must complete Granddaddy Longlegs' quest first.<br/>
-Other players could attack and collect rewards from Festive Secondhands.<br/>
+Other players could attack and collect rewards from Festive Grandkids.<br/>
 Loses health over time.
 </p>
 </td></tr>
@@ -639,7 +639,7 @@ Rewards and pollen scale up by level and rarity.
 <td>Doesn't target the player.
 </td></tr>
 <tr>
-<td><a href="secondhand.html">Secondhand</a>
+<td><a href="grandkid.html">Grandkid</a>
 </td>
 <td><a href="sunflower-field.html">Sunflower Field</a><br/>
 <p><a href="clover-field.html">Clover Field</a><br/>

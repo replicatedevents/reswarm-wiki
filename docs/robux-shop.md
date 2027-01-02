@@ -68,7 +68,7 @@ This shop sells gamepasses, limited-time packs, [Eggs](egg.md), [Wonder Beans](w
 | Icon | Item | Robux | Description |
 |---|---|---|---|
 |  | Max [Puffshroom](puffshroom.md) Blessing | 5 | Max Puffshroom Blessing stacks for the full 3 hours. |
-| ![](img/Festive_Nymph_Blessing.png){ width=50 } | Max [Festive Secondhand](festive-secondhand.md) Blessing | 7 | Max Festive Secondhand Blessing stacks for the full 8 hours. |
+| ![](img/Festive_Nymph_Blessing.png){ width=50 } | Max [Festive Grandkid](festive-grandkid.md) Blessing | 7 | Max Festive Grandkid Blessing stacks for the full 8 hours. |
 | ![](img/Robo_Party_Blessing.png){ width=50 } | Max [Robo Party](robo-party-cake.md) Blessing | 9 | Max Robo Party Blessing stacks for the full 1 hour. |
 
 ### Expired Packs (2026)

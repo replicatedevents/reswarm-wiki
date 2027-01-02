@@ -44,7 +44,7 @@ COOLDOWN
 * Farming in the [Pineapple Patch](pineapple-patch.md) and the [Spider Field](spider-field.md) may rarely yield **Catalyst**.
   * Harvesting [leaves](leaves.md) in those fields may also yield **Catalyst**
 * As a rare drop from [sprouts](sprout.md) (the odds increase depending on the rarity of the sprout and if the sprout is in the Pineapple Patch).
-* As a drop from [Granddaddy Longlegs](granddaddy-longlegs.md), [Secondhands](secondhand.md), or [Grandfather Clocks](beat-the-clock.md#grandfather-clock).
+* As a drop from [Granddaddy Longlegs](granddaddy-longlegs.md), [Grandkids](grandkid.md), or [Grandfather Clocks](beat-the-clock.md#grandfather-clock).
 * As a drop from a [Jolly Gifts](ability-tokens.md#jolly-gifts) (if [Jolly Bee](jolly-bee.md) is [blessed](blessed-bee.md)) or [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a rare gift from a [cub buddy](cub-buddy.md).
 * As a drop from [planters](planter.md).

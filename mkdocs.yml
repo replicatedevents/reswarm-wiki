@@ -28,8 +28,8 @@ plugins:
         stick-bug-amulet.md: longlegs-amulet.md
         all-time-top-stick-bug-fighters.md: all-time-top-clock-beaters.md
         daily-top-stick-bug-fighters.md: daily-top-clock-beaters.md
-        festive-nymph.md: festive-secondhand.md
-        stick-nymph.md: secondhand.md
+        festive-nymph.md: festive-grandkid.md
+        stick-nymph.md: grandkid.md
         stick-bug.md: granddaddy-longlegs.md
         cave-monster.md: cave-crawler.md
         flying-ant.md: electric-ant.md
@@ -475,7 +475,7 @@ nav:
       - "Buzzkill": buzzkill.md
       - "Mega Buzzkill": mega-buzzkill.md
       - "Granddaddy Longlegs": granddaddy-longlegs.md
-      - "Secondhand": secondhand.md
+      - "Grandkid": grandkid.md
       - "Party Cogbeetle": party-cogbeetle.md
       - "Pillbuggy": pillbuggy.md
       - "Party Bugapult": party-bugapult.md
@@ -485,7 +485,7 @@ nav:
       - "Wild Gale Bee": wild-gale-bee.md
       - "Chicks": chicks.md
       - "Snowbear": snowbear.md
-      - "Festive Nymph": festive-secondhand.md
+      - "Festive Grandkid": festive-grandkid.md
       - "Aphid": aphid.md
       - "Bean Bug": bean-bug.md
       - "Frog": frog.md

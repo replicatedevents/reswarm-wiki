@@ -45,7 +45,7 @@ A **Wonder Bean** is an inventory item that was added in the 2018-11-25 update. 
 * Unknown chance of dropping when collecting [pollen](pollen.md) in [fields](fields.md).
 * As an unknown chance from [Leaves](leaves.md).
 * As a drop from [all aphids](aphid.md) and the [Coconut Crab](coconut-crab.md).
-* As a rare drop from a [rhino beetle](rhino-beetle.md), [ladybug](ladybug.md), [spider](spider.md), [Secondhands](secondhand.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [King Beetle](king-beetle.md), [Wild Gale Bee](wild-gale-bee.md), [Tunnel Bear](tunnel-bear.md), [Mossback Turtle](mossback-turtle.md), and the [Mondo Chick](mondo-chick.md).
+* As a rare drop from a [rhino beetle](rhino-beetle.md), [ladybug](ladybug.md), [spider](spider.md), [Grandkids](grandkid.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [King Beetle](king-beetle.md), [Wild Gale Bee](wild-gale-bee.md), [Tunnel Bear](tunnel-bear.md), [Mossback Turtle](mossback-turtle.md), and the [Mondo Chick](mondo-chick.md).
 * As a rare drop from [Jolly Gifts](ability-tokens.md#jolly-gifts) and [Jolly Zone](ability-tokens.md#jolly-zone).
 * As a rare gift from a [cub buddy](cub-buddy.md).
 * A chance of dropping from any [sprout](sprout.md) except for Moon, Jelly, and Debug sprouts.

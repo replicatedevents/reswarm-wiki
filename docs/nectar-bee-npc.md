@@ -236,7 +236,7 @@ Buzz buzz!
 
 ## Tips
 
-* Fighting [Granddaddy Longlegs](granddaddy-longlegs.md) and [Secondhands](secondhand.md) and/or the [Mondo Chick](mondo-chick.md) are very effective for completing its quests, as they spawn many honey tokens. Defeating normal [mobs](mobs.md) for their token rewards can also help with Nectar Bee's quests.
+* Fighting [Granddaddy Longlegs](granddaddy-longlegs.md) and [Grandkids](grandkid.md) and/or the [Mondo Chick](mondo-chick.md) are very effective for completing its quests, as they spawn many honey tokens. Defeating normal [mobs](mobs.md) for their token rewards can also help with Nectar Bee's quests.
 * Defeating many [Wild Gale Bees](wild-gale-bee.md) is another way of completing this quest faster.
 * Farming [sprouts](sprout.md) is a viable way, as they spawn many honey tokens.
 * [Honey Spill](passive-abilities.md#honey-spill) is also an effective way of collecting honey tokens quickly.

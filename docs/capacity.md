@@ -133,7 +133,7 @@ There are several ways to get a buff to capacity such as inventory items, [abili
 * Balloon Boon can give from a x1.03 capacity multiplier up to a x4 Capacity Multiplier.
 * Galentine's Blessing (Beesmas only) gives +50% Capacity.
 * Beesmas Repentance (Beesmas only) gives a x1.05 Capacity Multiplier.
-* Defeating [Festive Secondhands](festive-secondhand.md) during Beesmas will guarantee a Festive Secondhand Blessing token drop which can stack up to give from +1,000 Capacity up to +250,000 Capacity. The buff can also be given from certain codes.
+* Defeating [Festive Grandkids](festive-grandkid.md) during Beesmas will guarantee a Festive Grandkid Blessing token drop which can stack up to give from +1,000 Capacity up to +250,000 Capacity. The buff can also be given from certain codes.
 * Defeating Party Robots or completing a Robo Party during Beesmas can give Robo Party Blessing which can stack up to give from +1,000 Capacity up to +100,000 Capacity. The buff can also be given from certain codes.
 * The Wander Star Aura gives x2.5 Capacity to the player who summoned the star and x1.25 Capacity to other players.
 * The Capacity Code buff, which is given by certain codes, gives a x2 Capacity Multiplier.
@@ -226,7 +226,7 @@ There are certain upgrades that can be bought with gears during the M0U23 Challe
   * Three Single Mittens (+45K)
   * Three Beesmas Tree Hats (+105K)
   * Festive Wreath (+110K)
-  * Festive Secondhand Blessing (+250K)
+  * Festive Grandkid Blessing (+250K)
   * Robo Party Blessing (+100K)
   * RAM upgrade maxed (+750K)
   * Grandmaster Ability Badge (+250K).

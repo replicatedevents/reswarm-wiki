@@ -72,7 +72,7 @@ Bee attack can be improved in many ways, every type of bee attack can be improve
 * Adding the Festive Pea to the Sticker Stack grants +1% Blessed Bee Attack.
 * Adding the Cyan Hilted Sword to the Sticker Stack grants +2% Bee Attack.
 * Adding the Stick Cub Skin to the Sticker Stack grants +1% Bee Attack.
-* [Festive Secondhand Blessing](buffs-debuffs.md#from-other) gives % bee attack, up to +5%.
+* [Festive Grandkid Blessing](buffs-debuffs.md#from-other) gives % bee attack, up to +5%.
 
 ### M0U23 Challenge Upgrades
 

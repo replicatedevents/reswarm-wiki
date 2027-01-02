@@ -91,7 +91,7 @@ They keep me entertained for sure. Now, let's see what you've lugged up onto thi
 <td>You beekeepers are funny with your seasonal traditions. <b>You are given a choice to give a present to Granddaddy Longlegs or continue talking like normal. You choose to give him a present.</b> If you're having a tough year, remember things'll get better. Life is full of ups and downs. It's a bumpy ride, just gotta hang on tight. So, what did you bring me? ...(krumple krumple)... Hah! It's a wind-up "Get Stick Bugged" figurine. Yeah, of course I like that meme. Feels good to force even the non-beekeepers to hear my song when they least expect it. Speaking of, you better put this [Ornament] on the tree fast.
 </td></tr></tbody></table>
 
-## Beesmas Quest - Granddaddy's Secondhand Hats
+## Beesmas Quest - Hats for the Grandkids
 
 ### 2025
 
@@ -123,7 +123,7 @@ They keep me entertained for sure. Now, let's see what you've lugged up onto thi
 <img alt="Marbled Resin" height="25" src="img/Swirled_Wax.png" width="25"/>5 <a href="marbled-resin.html"><span class="color-template color-template-swirled-wax color-template-background-clip">Marbled Resins</span></a><br/>
 <img alt="Gingerbread Cub" height="25" src="img/Gingerbread_Bear.png" width="25"/>10 <a href="gingerbread-cub.html"><span class="color-template color-template-gingerbread-bear color-template-background-clip">Gingerbread Cubs</span></a><br/>
 Starts <a href="beat-the-clock.html">Beat the Clock</a><br/>
-Allows <a href="festive-secondhand.html">Festive Secondhands</a> to spawn during Beat the Clock
+Allows <a href="festive-grandkid.html">Festive Grandkids</a> to spawn during Beat the Clock
 </p>
 </td></tr></tbody></table>
 
@@ -133,11 +133,11 @@ Allows <a href="festive-secondhand.html">Festive Secondhands</a> to spawn during
 </th></tr>
 <tr>
 <td><i>- Accepting -</i>
-<p>Hey there flesh-bug. Seems like your bees are really enjoying themselves this Beesmas. The Secondhands, though. They're jealous... They've got no Beequips. No Stickers. No nothing. The least we could do is give them some hats. Yeah. Hats make people happy. Heh heh. Let's get some hats for these guys so they'll get back to dancing.
+<p>Hey there flesh-bug. Seems like your bees are really enjoying themselves this Beesmas. The Grandkids, though. They're jealous... They've got no Beequips. No Stickers. No nothing. The least we could do is give them some hats. Yeah. Hats make people happy. Heh heh. Let's get some hats for these guys so they'll get back to dancing.
 </p><p><i>- During -</i>
 </p><p>N/A
 </p><p><i>- Completion -</i>
-</p><p>That kind of hurt. I'm not complaining. We go [sic] the hats. Now let's take all that stuff you gathered and turn them into hats somehow. Here you go little ones - looking good. ... Instant Bee Gather Conversion ... Honey Per Pollen ... It stacks up to 250 times and lasts 8 hours. Should be a nice boost to your hive. Seems like the Secondhands are ready to dance.
+</p><p>That kind of hurt. I'm not complaining. We go [sic] the hats. Now let's take all that stuff you gathered and turn them into hats somehow. Here you go little ones - looking good. ... Instant Bee Gather Conversion ... Honey Per Pollen ... It stacks up to 250 times and lasts 8 hours. Should be a nice boost to your hive. Seems like the Grandkids are ready to dance.
 </p>
 </td></tr></tbody></table>
 
@@ -198,7 +198,7 @@ Allows <a href="festive-secondhand.html">Festive Secondhands</a> to spawn during
 <tr>
 <th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><strong class="mw-selflink selflink">Granddaddy Longlegs</strong> • <a href="secondhand.html">Secondhand</a> • <a href="festive-secondhand.html">Festive Secondhand</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><strong class="mw-selflink selflink">Granddaddy Longlegs</strong> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

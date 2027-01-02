@@ -380,7 +380,7 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
   * On 2025-06-06, he summoned six level one Wild Gale Bees in Sunflower Field.
 * [Honey Bear](honey-bear.md) mentioned this bee in one of his dialogues before it was added to the game, where he said "A powerful bee destroyed fields with gusts of wind."
 * This is the only mob/enemy that can knock players back.
-* This is the fifth [mob](mobs.md) to have non-fixed levels, the first four being [Ants](ants.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [Secondhands](secondhand.md) and [Festive Secondhands](festive-secondhand.md). and the sixth being [Snow Bear](snowbear.md).
+* This is the fifth [mob](mobs.md) to have non-fixed levels, the first four being [Ants](ants.md), [Granddaddy Longlegs](granddaddy-longlegs.md), [Grandkids](grandkid.md) and [Festive Grandkids](festive-grandkid.md). and the sixth being [Snow Bear](snowbear.md).
 * It is possible to damage a Wild Gale Bee while it is summoning rewards, by using flames.
 * This, along with the [Commando Chick](commando-chick.md) and [Snowbear](snowbear.md) are the only Mini-bosses that drop loot in a circle.
 * This, [King beetle](king-beetle.md) and [Commando Chick](commando-chick.md) are the only mobs that drop loot only in the center of the location they are in, even when they are not close to the center.
@@ -422,7 +422,7 @@ Every time Wild Gale Bee is defeated, the following rewards may be dropped. Defe
 <tr>
 <th class="NavCategory"><a href="beat-the-clock.html">Granddaddy Longlegs</a>
 </th>
-<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="secondhand.html">Secondhand</a> • <a href="festive-secondhand.html">Festive Secondhand</a></b>
+<td class="NavLinks NavLinksBasicEven"><b><a href="granddaddy-longlegs.html">Granddaddy Longlegs</a> • <a href="grandkid.html">Grandkid</a> • <a href="festive-grandkid.html">Festive Grandkid</a></b>
 </td></tr>
 <tr>
 <th class="NavCategory"><a href="m0u23-challenge.html">M0U23 Challenge</a>

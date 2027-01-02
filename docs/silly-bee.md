@@ -247,7 +247,7 @@ Nice. You did it, nice. That was sorta hard. Well... uhh... Ok I guess this is i
 * When finishing his Beesmas 2020 quest, he says that you can use the Naughty List every 22 hours, but you can actually use it every 8 hours.
 * He is the NPC that gives the least and most amount of Honey when finishing a quest (14 and 40,023,627,477,283 respectively).
 * All of Silly Bee's quests contain his initials B.B.M. or Silly Bee.
-* During Beesmas 2020, Silly Bee stayed a week after the end of the event so some people could finish his quest (Snowbears, snowflakes, and Festive Secondhands stayed too as they were part of his Quest).
+* During Beesmas 2020, Silly Bee stayed a week after the end of the event so some people could finish his quest (Snowbears, snowflakes, and Festive Grandkids stayed too as they were part of his Quest).
 * Before they were removed, Silly Bee was the only quest-giver to reward [Evictions](eviction.md).
 * This NPC is commonly abbreviated as "Silly Bee".
 * During Winter 2024, if you've claimed Silly Bee's quest in a server on version 563+, but then joined a server which is on a version before 563, it will show only one requirement for B.B.M's Naughty List, that being "Make nf Honey." This, of course, is impossible to complete.

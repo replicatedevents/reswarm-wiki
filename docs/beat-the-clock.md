@@ -18,7 +18,7 @@ When the challenge starts, a message in the chat appears, saying:
 Then, Granddaddy Longlegs spawns in the [Sunflower Field](sunflower-field.md). If Chicken summons Granddaddy Longlegs, it would say:  
 
 ⚠️ Chicken has started Beat the Clock! ⚠️  
-During the challenge, Granddaddy Longlegs moves around to different fields and fights players using various attacks. After players deal enough damage to Granddaddy Longlegs, it will go to a different field, leaving a circle of rewards behind. When Granddaddy Longlegs moves to different fields, it gains more health, becomes faster, gets better attacks (e.g. more [Secondhands](secondhand.md) will spawn) and gains a level. During the challenge, a brown window on the side of the screen shows how long Beat the Clock will be active, what level and which field Granddaddy Longlegs is in, and how many points the player has obtained so far.
+During the challenge, Granddaddy Longlegs moves around to different fields and fights players using various attacks. After players deal enough damage to Granddaddy Longlegs, it will go to a different field, leaving a circle of rewards behind. When Granddaddy Longlegs moves to different fields, it gains more health, becomes faster, gets better attacks (e.g. more [Grandkids](grandkid.md) will spawn) and gains a level. During the challenge, a brown window on the side of the screen shows how long Beat the Clock will be active, what level and which field Granddaddy Longlegs is in, and how many points the player has obtained so far.
 
 Granddaddy Longlegs will only appear in the [Sunflower Field](sunflower-field.md), [Clover Field](clover-field.md), [Strawberry Field](strawberry-field.md), [Bamboo Field](bamboo-field.md), [Pineapple Patch](pineapple-patch.md), [Cactus Field](cactus-field.md), [Pumpkin Patch](pumpkin-patch.md) or [Mountain Top Field](mountain-top-field.md). Granddaddy Longlegs always starts in the Sunflower Field. When Granddaddy Longlegs moves to a different field, a message in the chat will appear, saying:  
 
@@ -30,12 +30,12 @@ Granddaddy Longlegs will attack in many different ways.
 
 ### Normal Behavior and Sequence
 
-Granddaddy Longlegs will run towards one of the players in the field regularly and before initiating an attack. Getting hit by him will deal damage to the player. Granddaddy Longlegs' movement speed, his Secondhands, and his speed in using his attacks increase with his level. He uses a fixed sequence of attacks, with the arrangement of:
+Granddaddy Longlegs will run towards one of the players in the field regularly and before initiating an attack. Getting hit by him will deal damage to the player. Granddaddy Longlegs' movement speed, his Grandkids, and his speed in using his attacks increase with his level. He uses a fixed sequence of attacks, with the arrangement of:
 
 * Wake-Up Call
 * Watch Outs
 * Crunch Time
-* Summon Secondhands
+* Summon Grandkids
 * Grandfather Clock
 * Crunch Time
 * Hide
@@ -47,19 +47,19 @@ Granddaddy Longlegs uses certain attacks when he reaches certain levels. But he 
 
 ![Crunch Time](img/renders/Crunch_Time.png){ align=right width=140 }
 
-Granddaddy Longlegs moves with the dance emote, and a large red warning circle appears around him with a radius of about 6 [flowers](flowers.md), after a few seconds, two flat clock hands sweep round and deal damage (Damage scales from his level). The hands only deal damage one time and the player cannot be damaged by the same hand again. After a moment, he will summon a few [Secondhands](secondhand.md) around himself. The number of Secondhands deployed depends on the emote he used. He will either use:
+Granddaddy Longlegs moves with the dance emote, and a large red warning circle appears around him with a radius of about 6 [flowers](flowers.md), after a few seconds, two flat clock hands sweep round and deal damage (Damage scales from his level). The hands only deal damage one time and the player cannot be damaged by the same hand again. After a moment, he will summon a few [Grandkids](grandkid.md) around himself. The number of Grandkids deployed depends on the emote he used. He will either use:
 
 * The dance emote
 * The dance2 emote
 * The point emote
 
-### Secondhands
+### Grandkids
 
-Main article: [Secondhand](secondhand.md)
+Main article: [Grandkid](grandkid.md)
 
-Granddaddy Longlegs moves with the dance3 emote and a large red warning circle appears with a radius of about 6 flowers. After a few seconds, he will wave, and a horde of Secondhands are summoned inside the red circle. The movement speed, amount of Secondhands spawned, and the Secondhands' level are based on Granddaddy Longlegs' level, increasing as he has higher levels.
+Granddaddy Longlegs moves with the dance3 emote and a large red warning circle appears with a radius of about 6 flowers. After a few seconds, he will wave, and a horde of Grandkids are summoned inside the red circle. The movement speed, amount of Grandkids spawned, and the Grandkids' level are based on Granddaddy Longlegs' level, increasing as he has higher levels.
 
-If the player had completed Granddaddy Longlegs' beesmas quest past 2020, there is a chance that he will instead summon a special variant called [Festive Secondhands](festive-secondhand.md). They have the same attributes as normal Secondhands but drop better loot.
+If the player had completed Granddaddy Longlegs' beesmas quest past 2020, there is a chance that he will instead summon a special variant called [Festive Grandkids](festive-grandkid.md). They have the same attributes as normal Grandkids but drop better loot.
 
 ### Watch Outs
 
@@ -69,7 +69,7 @@ If the player had completed Granddaddy Longlegs' beesmas quest past 2020, there 
 
 ### Hiding
 
-After his attack sequence is finished, he will stand still and hide in the field. He becomes 2 dimensional and can be seen by shadows in the flowers: 51 dark flowers in the shape of a spider. He and his Secondhands can't hurt a player until they have climbed out of the ground. Granddaddy Longlegs cannot be targetable in this phase; to get him out of the 2d form, players must collect pollen in the affected flowers on his 2d forms. The requirement increases by his level. After putting it down to 0, he will become 3d again and stand still before restarting his attack sequence. Wake-Up Call will activate after this ability is executed.
+After his attack sequence is finished, he will stand still and hide in the field. He becomes 2 dimensional and can be seen by shadows in the flowers: 51 dark flowers in the shape of a spider. He and his Grandkids can't hurt a player until they have climbed out of the ground. Granddaddy Longlegs cannot be targetable in this phase; to get him out of the 2d form, players must collect pollen in the affected flowers on his 2d forms. The requirement increases by his level. After putting it down to 0, he will become 3d again and stand still before restarting his attack sequence. Wake-Up Call will activate after this ability is executed.
 
 ### Wake-Up Call
 
@@ -216,9 +216,9 @@ In this section, there will be some tips to progress further in Beat the Clock.
     * The [Tropical Sneakers](tropical-sneakers.md)/[Jelly Sneakers](jelly-sneakers.md)' Coconut Rush Surge can prove useful in a pinch.
 * There are many bees that are recommended for Beat the Clock.
   * Some bees, like [Lionel Bee](lionel-bee.md), [Sniper Bee](sniper-bee.md), [Inferno Bee](inferno-bee.md), [Spiked Bee](spiked-bee.md) and [Gale Bee](gale-bee.md) have high attack stats, passive or abilities that do lots of damage.
-    * Spiked Bee, Gale Bee and Inferno Bee abilities are helpful for dealing with both Granddaddy Longlegs and Secondhands as they deal damage to every mob within their range.
-      * [Spike Trap](ability-tokens.md#spike-trap) ability can be used the moment Secondhands are summoned to increase it's efficiency.
-      * [Whirlwind](ability-tokens.md#whirlwind) pathing can't be controlled, but you still can lure Secondhands into it.
+    * Spiked Bee, Gale Bee and Inferno Bee abilities are helpful for dealing with both Granddaddy Longlegs and Grandkids as they deal damage to every mob within their range.
+      * [Spike Trap](ability-tokens.md#spike-trap) ability can be used the moment Grandkids are summoned to increase it's efficiency.
+      * [Whirlwind](ability-tokens.md#whirlwind) pathing can't be controlled, but you still can lure Grandkids into it.
   * Bees with helpful blessed hive bonuses like [Valor Bee](valor-bee.md), [Observant Bee](observant-bee.md), [Marshal Bee](marshal-bee.md), [Fury Bee](fury-bee.md) or [Sniper Bee](sniper-bee.md) will increase damage output.
   * Certain abilities from bees can grant useful buffs.
     * Sniper Bee's Shooting Range can boost Super-Crit Chance.
@@ -227,26 +227,26 @@ In this section, there will be some tips to progress further in Beat the Clock.
     * Fury Bee and Inferno Bee have Fury, which boosts attack.
     * Swiftness-producing bees are also helpful in traversing the map and dodging attacks.
     * Flame Heat gives additional +5% to +25% Bee Attack
-    * Cyber Bee's [Overload](ability-tokens.md) can stun the Secondhands and Granddaddy Longlegs.
+    * Cyber Bee's [Overload](ability-tokens.md) can stun the Grandkids and Granddaddy Longlegs.
   * All [blessed bees](blessed-bee.md) have x1.5 attack over their non-gifted counterparts.
   * Certain mutations can grant attack or ability rate bonuses.
   * Certain beequips can grant useful bonuses or abilities.
 * Many items can be used to further enhance helpful stats.
   * Using [Stingers](stinger.md) will boost bee attack by 1.5x for 30 seconds.
-    * Using stingers activates Star Blade, which can deal lots of damage to both Granddaddy Longlegs and the Secondhands. (Note that you will need the Supreme Star Amulet with the Star Blade passive in order to use it)
+    * Using stingers activates Star Blade, which can deal lots of damage to both Granddaddy Longlegs and the Grandkids. (Note that you will need the Supreme Star Amulet with the Star Blade passive in order to use it)
   * The player can use [Sunflower Oils](sunflower-oil.md) to increase movespeed, and [Piña Coladas](pina-colada.md) to increase the chance for critical hits, each for 10 minutes.
     * [Mega Smoothies](mega-smoothie.md) can also be used for both improved buffs and an additional +1% Super-Crit Chance.
-  * [Coconuts](coconut.md) will deal lots of damage when landing on Granddaddy Longlegs or any Secondhands.
+  * [Coconuts](coconut.md) will deal lots of damage when landing on Granddaddy Longlegs or any Grandkids.
     * Besides using the coconut item, the two Coconut Delight Canister passives can also summon coconuts.
 * Try to save <img alt="Invigorating Nectar" height="25" src="img/Invigorating_Nectar_Icon.png" width="25"/> [Invigorating Nectar](nectar.md) for an additional x1.01 to x1.10 bee attack. The bee attack depends on how much time the nectar has left.
 * When Granddaddy Longlegs builds a Grandfather Clock on a nearby field, send the teammate(s) who can deal with it the fastest. For example, if a clock is built in the Blue Flower Field, the player with the best blue pollen collection should be sent to take the clock down.
   * If the Grandfather Clock is in the [Stump Field](stump-field.md), send somebody who has taken down the [Mossback Turtle](mossback-turtle.md) recently instead of somebody with a Mossback Turtle still in the field.
-  * Grandfather Clocks can be safely dealt with when Granddaddy Longlegs hides into flowers, as in this state it's not able to build more and Secondhands are very likely to despawn by player's return to field.
-* One teammate can try to lure the Secondhands away from the other players so that their bees will not be distracted by them.
+  * Grandfather Clocks can be safely dealt with when Granddaddy Longlegs hides into flowers, as in this state it's not able to build more and Grandkids are very likely to despawn by player's return to field.
+* One teammate can try to lure the Grandkids away from the other players so that their bees will not be distracted by them.
 * Place [sprinklers](sprinklers.md) in the field in which Granddaddy Longlegs is currently in. Since flowers (especially in low-level fields) tend to "drain" quickly, this puts players at risk of dying from the Wake-Up Call or losing time when Granddaddy Longlegs is hiding in flower patches.
   * Clouds can also help with flower regeneration.
 * Lag may be an issue for players, so making optimizations, like reducing the graphic settings, could help in the challenge.
-* Stand at higher areas like the ramp at the [Pumpkin Patch](pumpkin-patch.md). Secondhands will not be able to reach these places, and most of Granddaddy Longlegs' attacks will not hit.
+* Stand at higher areas like the ramp at the [Pumpkin Patch](pumpkin-patch.md). Grandkids will not be able to reach these places, and most of Granddaddy Longlegs' attacks will not hit.
 * [Sticker Stack](sticker-stack.md) may be useful for the challenge, if it has Bee Movespeed, Critical Power, Super Crit Power or Bee Attack buffs.
 * Prism Bee and Sniper Bee can help a lot with pollen collection when Granddaddy Longlegs is hiding in the field.
 
@@ -508,7 +508,7 @@ The following music "Granddaddy Longlegs" plays during the challenge.
 * There is another, similar glitch where Granddaddy Longlegs will hit the boundary right up against the [Clover Field](clover-field.md) and fall over for a couple seconds.
 * If the challenge ends during the [night](day-night-cycle.md), normal [music](music.md) will start to play instead of the night music.
 * When beginning the quest "Dancing With Granddaddy Longlegs" a Beat the Clock will begin saying "⚠ {Username} has started Beat the Clock! ⚠", opposed to saying that Granddaddy Longlegs began the challenge.
-  * Even when the player beginning the quest "Dancing With Granddaddy Longlegs" has completed Granddaddy Longlegs' Beesmas Quest, Festive Secondhands will not spawn.
+  * Even when the player beginning the quest "Dancing With Granddaddy Longlegs" has completed Granddaddy Longlegs' Beesmas Quest, Festive Grandkids will not spawn.
 * The second in-game message that played before the first Beat the Clock was "Granddaddy Longlegs will spawn in the Sunflower Field. Work together to defeat him and level him up. The higher the level, the better the rewards."
 * If players join a server that has already started the challenge, the stat file will say Granddaddy Longlegs is level 1, but when Granddaddy Longlegs is defeated again, the level in the stat file will return to normal.
 * Giving [Granddaddy Longlegs](granddaddy-longlegs.md) a present will start a Beat the Clock.

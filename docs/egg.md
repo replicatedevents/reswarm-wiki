@@ -96,7 +96,7 @@ Ways to obtain a Gold Egg:
 * An extremely rare chance of dropping from [leaves](leaves.md) when collecting pollen in the [Clover Field](clover-field.md).
 * A rare drop from a [Ticket Tumbler](ticket-tumbler.md), [Bonbon Bowl](bonbon-bowl.md), [Crimson Crackpot](crimson-crackpot.md), [Gingerbread Garden](gingerbread-garden.md), [Venom Vat](venom-vat.md) and [Petal Pedestal](petal-pedestal.md).
 * A rare drop from the [Stockings](stockings.md).
-* A low chance to drop from a [Festive Secondhand](festive-secondhand.md).
+* A low chance to drop from a [Festive Grandkid](festive-grandkid.md).
 * As a rare reward from the [Winter Memory Match](memory-match.md#winter-memory-match).
 
 ### Blessed Gold Egg

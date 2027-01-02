@@ -2928,7 +2928,7 @@ x3 Catalyst
 <li>Collect 50,000,000 Goo from the Clover Field.</li>
 <li>Collect 500 Sprout Tokens.</li>
 <li>Collect 50 Tokens from Grandfather Clocks.</li>
-<li>Collect 500 Tokens from Secondhands.</li>
+<li>Collect 500 Tokens from Grandkids.</li>
 <li>Collect 500 Tokens from Festive Gifts.</li></ul>
 </td>
 <td>132,471,795 Honey<br/>
@@ -3878,7 +3878,7 @@ Summons Wild Gale Bee
 <li>Collect 1,300,000,000 Pollen from the Cactus Field.</li>
 <li>Collect 1,000,000,000 Pollen from the Spider Field.</li>
 <li>Collect 300,000,000 Goo from Blue Flowers.</li>
-<li>Collect 2,000 Tokens from Secondhands.</li>
+<li>Collect 2,000 Tokens from Grandkids.</li>
 <li>Collect <img alt="Honey" height="25" src="img/Honey.png" width="25"/>3,000 <a href="honey.html"><span class="color-template color-template-honey">Honey</span></a> Tokens .</li>
 <li>Feed <img alt="Pineapple" height="25" src="img/Pineapple.png" width="25"/>1,000 <a href="pineapple.html"><span class="color-template color-template-pineapple color-template-background-clip">Pineapples</span></a> to your Bees.</li>
 <li>Donate <img alt="Sunflower Oil" height="25" src="img/Oil.png" width="25"/>25 <a href="sunflower-oil.html"><span class="color-template color-template-oil color-template-background-clip">Sunflower Oils</span></a> to the Wind Shrine.</li>
